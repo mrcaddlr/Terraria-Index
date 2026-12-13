@@ -23,6 +23,24 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Check JavaScript syntax
+        run: node --check js/app.js
+      - name: Validate page structure and JSON
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          html = Path("index.html").read_text()
+          required_ids = ["navigation", "categories", "entries", "details", "search", "platform", "version", "sort", "clear", "empty", "crumb", "heading", "list-heading", "count"]
+          missing = [name for name in required_ids if f'id="{name}"' not in html]
+          if missing:
+              raise SystemExit("Missing page elements: " + ", ".join(missing))
+          for path in Path("data").glob("*.json"):
+              value = json.loads(path.read_text())
+              if not isinstance(value, list):
+                  raise SystemExit(f"{path} must contain a JSON array")
+          print("Page structure and JSON data are valid.")
+          PY
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
