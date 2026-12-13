@@ -24,19 +24,23 @@ UA = f"TerrariaIndexDataBuilder/1.0 ({PROJECT}; contact: {os.getenv('WIKI_CONTAC
 PAGE_SIZE = 500
 DELAY = 0.15
 
-# Positive allow-list: only non-combat reference categories are requested.
-TYPE_RULES = {
-    "tiles": ("block", "wall", "tile"),
-    "furniture": ("furniture", "crafting station"),
-    "materials": ("crafting material", "material", "ore", "bar", "gem", "wood"),
-    "fishing": ("bait", "fishing", "quest fish"),
-    "pets": ("pet",),
-    "mounts": ("mount",),
-    "vanity": ("vanity", "dye", "paint"),
-    "consumables": ("potion", "food", "drink", "consumable"),
-    "currency": ("coin",),
-}
-SAFE_TOKENS = tuple(dict.fromkeys(token for values in TYPE_RULES.values() for token in values))
+# Classify every item returned by the wiki, rather than filtering out combat equipment.
+TYPE_RULES = [
+    ("weapons", ("melee weapon", "ranged weapon", "magic weapon", "summon weapon", "whip", "weapon")),
+    ("ammunition", ("ammunition", "ammo")),
+    ("armor", ("armor", "armour", "helmet", "breastplate", "greaves")),
+    ("accessories", ("accessory", "accessories")),
+    ("tools", ("tool", "pickaxe", "axe", "hammer", "fishing pole", "paintbrush", "hamaxe")),
+    ("mounts", ("mount",)),
+    ("pets", ("pet", "light pet")),
+    ("fishing", ("bait", "fishing", "quest fish")),
+    ("vanity", ("vanity", "dye", "paint")),
+    ("consumables", ("potion", "food", "drink", "consumable")),
+    ("currency", ("coin", "currency")),
+    ("materials", ("crafting material", "material", "ore", "bar", "gem", "wood")),
+    ("furniture", ("furniture", "crafting station")),
+    ("tiles", ("block", "wall", "tile", "placeable")),
+]
 
 BOSS_SUMMONS = {
     "King Slime": "Use a Slime Crown, or encounter it during a qualifying Slime Rain.",
@@ -164,10 +168,10 @@ def truthy(value) -> bool:
 
 def type_category(item_type: str) -> str | None:
     value = (item_type or "").lower()
-    for category, tokens in TYPE_RULES.items():
+    for category, tokens in TYPE_RULES:
         if any(token in value for token in tokens):
             return category
-    return None
+    return "items"
 
 def sql_values(values: list[str]) -> str:
     return ",".join("'" + value.replace("\\", "\\\\").replace("'", "\\'") + "'" for value in values)
@@ -179,17 +183,17 @@ def build():
 
     item_schema = wiki.schema("Items")
     item_fields = ["_pageName", "name", "type", "itemid", "stack", "rare", "buy", "sell",
-                   "use", "placeable", "placedwidth", "placedheight", "hardmode",
-                   "introduced", "version"]
+                   "use", "useanimation", "damage", "knockback", "crit", "mana", "defense",
+                   "shootspeed", "speed", "pick", "axe", "hammer", "placeable",
+                   "placedwidth", "placedheight", "hardmode", "introduced", "version"]
     item_fields = [field for field in item_fields if field == "_pageName" or field in item_schema]
-    type_where = " OR ".join(f"Items.type LIKE '%{token}%'" for token in SAFE_TOKENS)
-    raw_items = wiki.query("Items", item_fields, f"({type_where})")
+    raw_items = wiki.query("Items", item_fields)
 
     items = []
     for row in raw_items:
         item_type = str(row.get("type") or "")
         category = type_category(item_type)
-        if not category or any(term in item_type.lower() for term in ("weapon", "ammunition", "ammo", "projectile")):
+        if not category:
             continue
         name = str(row.get("name") or "").strip()
         if not name:
@@ -201,7 +205,10 @@ def build():
             "rare": "Rarity", "buy": "Buy price", "sell": "Sell price",
             "use": "Use time", "placeable": "Placeable",
             "placedwidth": "Width", "placedheight": "Height",
-            "hardmode": "Hardmode",
+            "hardmode": "Hardmode", "damage": "Damage", "knockback": "Knockback",
+            "crit": "Critical chance", "mana": "Mana cost", "defense": "Defense",
+            "shootspeed": "Projectile speed", "speed": "Speed", "pick": "Pickaxe power",
+            "axe": "Axe power", "hammer": "Hammer power", "useanimation": "Use animation",
         }
         for field, label in stat_names.items():
             value = row.get(field)
@@ -220,7 +227,7 @@ def build():
             record["versions"] = [str(introduced)]
         items.append(record)
 
-    # Platform exclusivity is queried only for pages already in the safe item set.
+    # Platform exclusivity is queried only for pages present in the item catalogue.
     page_names = sorted({str(r.get("_pageName")) for r in raw_items if r.get("_pageName")})
     try:
         exclusive_schema = wiki.schema("Exclusive")
@@ -248,7 +255,7 @@ def build():
     except Exception as exc:
         log(f"  platform metadata skipped: {exc}")
 
-    # Version history is restricted to the same safe item pages.
+    # Version history is restricted to pages present in the item catalogue.
     try:
         history_schema = wiki.schema("History")
         history_page = next((f for f in ("pagename", "page", "_pageName") if f in history_schema), None)
@@ -277,7 +284,7 @@ def build():
     except Exception as exc:
         log(f"  historical version metadata skipped: {exc}")
 
-    # Recipe rows are requested only for the safe item names above.
+    # Recipe rows are requested for every item in the catalogue.
     recipes = []
     try:
         recipe_schema = wiki.schema("Recipes")
@@ -326,7 +333,7 @@ def build():
     except Exception as exc:
         log(f"  recipe data skipped: {exc}")
 
-    # Drop rows are requested only when the dropped result is one of the safe item names.
+    # Drop rows are requested for every item in the catalogue.
     try:
         drop_schema = wiki.schema("Drops")
         drop_item_field = next((f for f in ("item", "drop", "itemname", "dropname") if f in drop_schema), None)
@@ -359,7 +366,7 @@ def build():
     except Exception as exc:
         log(f"  drop data skipped: {exc}")
 
-    # NPC data contains town NPCs, creatures and bosses. No item-combat equipment is requested.
+    # NPC data contains town NPCs, creatures and bosses.
     npcs, enemies, bosses = [], [], []
     try:
         npc_schema = wiki.schema("NPCs")
@@ -428,6 +435,10 @@ def build():
     ]
 
     write_json("items", items)
+    for category in ("weapons", "ammunition", "armor", "accessories", "tools", "tiles",
+                     "furniture", "materials", "consumables", "currency", "vanity",
+                     "fishing", "pets", "mounts", "items"):
+        write_json(category, [item for item in items if item["category"] == category])
     write_json("recipes", recipes)
     write_json("npcs", npcs)
     write_json("enemies", enemies)
@@ -452,7 +463,7 @@ def build():
         "npcEntries": len(npcs),
         "enemyEntries": len(enemies),
         "bossEntries": len(bosses),
-        "note": "Only non-combat item categories are included. Some legacy platform/version records may be incomplete."
+        "note": "All item categories are imported. Some legacy platform/version records may be incomplete."
     }])
     log("Terraria Index data build finished.")
 
