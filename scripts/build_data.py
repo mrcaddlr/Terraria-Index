@@ -25,8 +25,9 @@ PAGE_SIZE = 500
 DELAY = 0.15
 
 # Classify every item returned by the wiki, rather than filtering out combat equipment.
+WEAPON_TYPE_TOKENS = ("melee weapon", "ranged weapon", "magic weapon", "summon weapon", "whip", "weapon")
+
 TYPE_RULES = [
-    ("weapons", ("melee weapon", "ranged weapon", "magic weapon", "summon weapon", "whip", "weapon")),
     ("ammunition", ("ammunition", "ammo")),
     ("armor", ("armor", "armour", "helmet", "breastplate", "greaves")),
     ("accessories", ("accessory", "accessories")),
@@ -179,6 +180,8 @@ def truthy(value) -> bool:
 
 def type_category(item_type: str) -> str | None:
     value = (item_type or "").lower()
+    if any(token in value for token in WEAPON_TYPE_TOKENS):
+        return None
     for category, tokens in TYPE_RULES:
         if any(token in value for token in tokens):
             return category
@@ -448,7 +451,7 @@ def build():
     write_json("items", items)
     for category in ("weapons", "ammunition", "armor", "accessories", "tools", "tiles",
                      "furniture", "materials", "consumables", "currency", "vanity",
-                     "fishing", "pets", "mounts", "items"):
+                     "fishing", "pets", "mounts"):
         write_json(category, [item for item in items if item["category"] == category])
     write_json("recipes", recipes)
     write_json("npcs", npcs)
