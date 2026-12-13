@@ -252,6 +252,32 @@ def build():
     except Exception as exc:
         log(f"  platform metadata skipped: {exc}")
 
+    # Version history is restricted to the same safe item pages.
+    try:
+        history_schema = wiki.schema("History")
+        history_page = next((f for f in ("pagename", "page", "_pageName") if f in history_schema), None)
+        history_version = next((f for f in ("version", "patch", "gameversion") if f in history_schema), None)
+        if history_page and history_version and page_names:
+            history_rows = wiki.query(
+                "History", [history_page, history_version],
+                f"History.{history_page} IN ({sql_values(page_names)})"
+            )
+            versions_by_page = {}
+            for history_row in history_rows:
+                page = str(history_row.get(history_page) or "")
+                value = str(history_row.get(history_version) or "")
+                match = re.search(r"\\d+\\.\\d+(?:\\.\\d+)?", value)
+                if page and match:
+                    versions_by_page.setdefault(page, set()).add(match.group(0))
+            for record in items:
+                source = next((r for r in raw_items if str(r.get("name") or "") == record["name"]), None)
+                if source:
+                    versions = versions_by_page.get(str(source.get("_pageName") or ""), set())
+                    if versions:
+                        record["versions"] = sorted(versions, key=lambda v: tuple(int(p) for p in v.split(".")))
+    except Exception as exc:
+        log(f"  historical version metadata skipped: {exc}")
+
     # Recipe rows are requested only for the safe item names above.
     recipes = []
     try:
