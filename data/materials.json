@@ -1,0 +1,31 @@
+[
+  {
+    "id": "wood",
+    "name": "Wood",
+    "category": "materials",
+    "symbol": "♧",
+    "rarity": "Common",
+    "description": "A basic material obtained from trees.",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile",
+      "oldgen",
+      "3ds",
+      "japanese"
+    ],
+    "versions": [
+      "1.0"
+    ],
+    "stats": {
+      "type": "Material",
+      "stack": "9999"
+    },
+    "obtaining": [
+      {
+        "method": "Gathering",
+        "source": "Trees"
+      }
+    ]
+  }
+]
