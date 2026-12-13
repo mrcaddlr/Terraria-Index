@@ -1,0 +1,73 @@
+[
+  {
+    "id": "work-bench",
+    "name": "Work Bench",
+    "category": "items",
+    "symbol": "▤",
+    "rarity": "Common",
+    "description": "A basic crafting station used to create many early-game items.",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile",
+      "oldgen",
+      "3ds",
+      "japanese"
+    ],
+    "versions": [
+      "1.0"
+    ],
+    "stats": {
+      "type": "Crafting station",
+      "placement": "Placed on a flat surface"
+    },
+    "obtaining": [
+      {
+        "method": "Crafting",
+        "source": "Wood"
+      }
+    ],
+    "recipes": [
+      {
+        "ingredients": [
+          {
+            "name": "Wood",
+            "amount": 10
+          }
+        ],
+        "station": "By hand"
+      }
+    ],
+    "related": [
+      "wood"
+    ]
+  },
+  {
+    "id": "furnace",
+    "name": "Furnace",
+    "category": "items",
+    "symbol": "▥",
+    "rarity": "Common",
+    "description": "A crafting station used to smelt ores and craft glass.",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile",
+      "oldgen",
+      "3ds",
+      "japanese"
+    ],
+    "versions": [
+      "1.0"
+    ],
+    "stats": {
+      "type": "Crafting station"
+    },
+    "obtaining": [
+      {
+        "method": "Crafting",
+        "source": "Stone, wood and torches"
+      }
+    ]
+  }
+]
