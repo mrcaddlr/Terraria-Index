@@ -1,0 +1,24 @@
+[
+  {
+    "id": "guide",
+    "name": "Guide",
+    "category": "npcs",
+    "symbol": "♙",
+    "description": "The first town NPC encountered in a new world. Provides crafting guidance.",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile",
+      "oldgen",
+      "3ds",
+      "japanese"
+    ],
+    "versions": [
+      "1.0"
+    ],
+    "stats": {
+      "role": "Guide",
+      "arrival": "Present when a new world is created"
+    }
+  }
+]
