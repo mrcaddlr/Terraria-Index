@@ -2,31 +2,60 @@ name: Refresh Terraria database
 
 on:
   workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/build_data.py"
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: terraria-data-refresh
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  refresh-and-deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Install data builder dependency
         run: python -m pip install --disable-pip-version-check requests
+
       - name: Build Terraria reference database
         env:
           WIKI_CONTACT: https://github.com/mrcaddlr/Terraria-Index
         run: python scripts/build_data.py
+
+      - name: Validate generated database
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data = Path("data")
+          def load(name):
+              return json.loads((data / f"{name}.json").read_text())
+          items = load("items")
+          bosses = load("bosses")
+          biomes = load("biomes")
+          recipes = load("recipes")
+          if len(items) < 100:
+              raise SystemExit(f"Database validation failed: only {len(items)} items")
+          if len(bosses) < 10 or len(biomes) < 10:
+              raise SystemExit("Database validation failed: boss or biome data is incomplete")
+          print(f"Validated {len(items)} items, {len(recipes)} recipes, {len(bosses)} bosses, {len(biomes)} biomes")
+          PY
+
       - name: Commit generated database to repository
         run: |
           git config user.name "github-actions[bot]"
@@ -35,6 +64,18 @@ jobs:
           if git diff --cached --quiet; then
             echo "Database is already up to date."
           else
-            git commit -m "Refresh Terraria reference database"
+            git commit -m "Populate Terraria reference database"
             git push
           fi
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload site with populated database
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+
+      - name: Deploy populated site
+        id: deployment
+        uses: actions/deploy-pages@v4
