@@ -109,10 +109,17 @@ class Wiki:
     def get(self, **params):
         params.update({"format": "json", "formatversion": "2", "maxlag": "5"})
         last_error = None
-        for attempt in range(5):
+        for attempt in range(7):
             try:
                 response = self.session.get(API, params=params, timeout=90)
-                if response.status_code in (429, 500, 502, 503, 504):
+                if response.status_code == 429:
+                    retry_after = response.headers.get("Retry-After")
+                    wait = min(float(retry_after), 300) if retry_after and retry_after.isdigit() else min(30 * (attempt + 1), 180)
+                    last_error = requests.HTTPError("HTTP 429")
+                    log(f"  Wiki rate limit reached; waiting {int(wait)}s before retry {attempt + 1}/7.")
+                    time.sleep(wait)
+                    continue
+                if response.status_code in (500, 502, 503, 504):
                     raise requests.HTTPError(f"HTTP {response.status_code}")
                 response.raise_for_status()
                 data = response.json()
@@ -122,7 +129,7 @@ class Wiki:
                 return data
             except (requests.RequestException, ValueError, RuntimeError) as exc:
                 last_error = exc
-                time.sleep(min(2 ** attempt, 12))
+                time.sleep(min(5 * (attempt + 1), 30))
         raise RuntimeError(f"Wiki API request failed: {last_error}")
 
     def schema(self, table: str) -> list[str]:
@@ -156,6 +163,10 @@ class Wiki:
                 break
             offset += PAGE_SIZE
         return rows
+
+def wiki_url(page: str) -> str:
+    from urllib.parse import quote
+    return "https://terraria.wiki.gg/wiki/" + quote(str(page).replace(" ", "_"), safe="()_,'")
 
 def write_json(name: str, rows: list[dict]) -> None:
     DATA.mkdir(parents=True, exist_ok=True)
