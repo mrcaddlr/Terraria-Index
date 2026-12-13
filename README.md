@@ -32,15 +32,15 @@ python3 scripts/build_data.py
 
 ## Data and attribution
 
-The data builder queries structured tables from the [Official Terraria Wiki](https://terraria.wiki.gg/), including supported item, NPC, and recipe records. Generated records retain source attribution; the interface does not expose per-entry outbound links.
+The data builder queries structured tables from the [Official Terraria Wiki](https://terraria.wiki.gg/), including item, weapon, armor, accessory, tool, ammunition, NPC, creature, and recipe records. Generated records retain source attribution; the interface does not expose per-entry outbound links.
 
 Wiki-derived data is attributed to the Official Terraria Wiki and is subject to its [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) terms. If you redistribute adapted wiki-derived data, retain attribution and the same license, and do not use it commercially. Terraria and its original assets are owned by Re-Logic. This is an unofficial fan project and is not affiliated with Re-Logic.
 
 ## Scope and data quality
 
-The reference focuses on world content, crafting, NPCs, creatures, bosses, biomes, events, progression, and non-combat item categories. Combat-equipment catalogues and their crafting or acquisition details are not included.
+The reference is being expanded toward the full game catalogue: weapons, armor, accessories, tools, ammunition, blocks, furniture, materials, consumables, vanity, fishing, pets, mounts, NPCs, enemies, bosses, crafting, biomes, events, and progression. Coverage depends on the fields exposed by the wiki's structured data and is validated incrementally.
 
-Platform availability is taken from wiki metadata where available. Historical version coverage is still being expanded, and missing platform/version metadata is shown as unspecified rather than guessed. Boss encounter summaries include concise summon/spawn notes and link to their wiki pages for verification.
+Platform availability is taken from wiki metadata where available. Historical version coverage is still being expanded, and missing platform/version metadata is shown as unspecified rather than guessed. Boss encounter summaries include concise summon/spawn notes.
 
 ## Data format
 
