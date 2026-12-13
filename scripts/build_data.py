@@ -234,10 +234,13 @@ def build():
         page_field = next((f for f in ("pagename", "page", "_pageName") if f in exclusive_schema), None)
         platform_fields = [f for f in ("desktop", "console", "oldgen", "mobile", "3ds", "japanese") if f in exclusive_schema]
         if page_field and platform_fields and page_names:
-            platform_rows = wiki.query(
-                "Exclusive", [page_field] + platform_fields,
-                f"Exclusive.{page_field} IN ({sql_values(page_names)})"
-            )
+            platform_rows = []
+            for start in range(0, len(page_names), 60):
+                batch = page_names[start:start + 60]
+                platform_rows.extend(wiki.query(
+                    "Exclusive", [page_field] + platform_fields,
+                    f"Exclusive.{page_field} IN ({sql_values(batch)})"
+                ))
             by_page = {str(r.get(page_field)): r for r in platform_rows}
             for record in items:
                 source = next((r for r in raw_items if str(r.get("name") or "") == record["name"]), None)
@@ -258,10 +261,13 @@ def build():
         history_page = next((f for f in ("pagename", "page", "_pageName") if f in history_schema), None)
         history_version = next((f for f in ("version", "patch", "gameversion") if f in history_schema), None)
         if history_page and history_version and page_names:
-            history_rows = wiki.query(
-                "History", [history_page, history_version],
-                f"History.{history_page} IN ({sql_values(page_names)})"
-            )
+            history_rows = []
+            for start in range(0, len(page_names), 60):
+                batch = page_names[start:start + 60]
+                history_rows.extend(wiki.query(
+                    "History", [history_page, history_version],
+                    f"History.{history_page} IN ({sql_values(batch)})"
+                ))
             versions_by_page = {}
             for history_row in history_rows:
                 page = str(history_row.get(history_page) or "")
