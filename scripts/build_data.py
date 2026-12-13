@@ -13,7 +13,6 @@ import re
 import sys
 import time
 from pathlib import Path
-from urllib.parse import quote
 
 import requests
 
@@ -163,11 +162,6 @@ def write_json(name: str, rows: list[dict]) -> None:
 def truthy(value) -> bool:
     return str(value or "").strip().lower() in {"1", "yes", "true", "y"}
 
-def wiki_url(page: str | None) -> str | None:
-    if not page:
-        return None
-    return "https://terraria.wiki.gg/wiki/" + quote(str(page).replace(" ", "_"), safe="()'!,._-")
-
 def type_category(item_type: str) -> str | None:
     value = (item_type or "").lower()
     for category, tokens in TYPE_RULES.items():
@@ -219,7 +213,6 @@ def build():
             "category": category,
             "description": f"{item_type or 'Terraria item'}.",
             "stats": stats,
-            "sourceUrl": wiki_url(page),
             "source": "Official Terraria Wiki Cargo data",
         }
         introduced = row.get("introduced") or row.get("version")
@@ -310,7 +303,7 @@ def build():
                     for field in ingredient_fields:
                         value = row.get(field)
                         if value:
-                            values = [v.strip() for v in str(value).split(";") if v.strip()]
+                            values = [v.strip() for v in str(value).split(";") if v.strip() and v.strip() in by_name]
                             ingredients.extend({"name": v, "amount": 1} for v in values)
                     if ingredients and amount_fields:
                         amounts = []
@@ -327,7 +320,6 @@ def build():
                         "description": "Crafting recipe",
                         "stats": {"Crafting station": station or "See source"},
                         "recipes": [{"station": station or "See source", "ingredients": ingredients}],
-                        "sourceUrl": wiki_url(row.get("_pageName") or result),
                     }
                     recipes.append(recipe)
                     by_name[result].setdefault("recipes", []).append(recipe["recipes"][0])
@@ -394,7 +386,6 @@ def build():
                 "name": name,
                 "description": str(row.get("type") or "Terraria creature or town NPC"),
                 "stats": stats,
-                "sourceUrl": wiki_url(page),
                 "source": "Official Terraria Wiki Cargo data",
             }
             if spawn_parts:
@@ -420,14 +411,13 @@ def build():
                 "id": "boss-" + re.sub(r"[^a-z0-9]+", "-", boss_name.lower()).strip("-"),
                 "name": boss_name, "category": "bosses",
                 "description": "Boss encounter.", "summon": summon_text,
-                "sourceUrl": wiki_url(boss_name),
             })
 
     # Keep a readable, small set of world reference pages alongside the live Cargo records.
     biome_rows = [
         {"id": "biome-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
          "name": name, "category": "biomes", "description": description,
-         "sourceUrl": wiki_url(name)}
+         "source": "Official Terraria Wiki"}
         for name, description in BIOMES
     ]
     event_rows = [
