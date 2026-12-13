@@ -36,7 +36,7 @@ async function load(){
  render();
 }
 function filtered(){
- let a=state.data.filter(x=>state.category==="overview"||belongs(x,state.category));
+ let a=state.category==="overview"&&!state.query?[]:state.data.filter(x=>state.category==="overview"||belongs(x,state.category));
  if(state.query){const q=state.query.toLowerCase();a=a.filter(x=>[x.name,x.description,x.category,...(x.aliases||[])].join(" ").toLowerCase().includes(q))}
  if(state.platform!=="all")a=a.filter(x=>!x.platforms||x.platforms.includes(state.platform));
  if(state.version!=="all")a=a.filter(x=>!x.versions||x.versions.some(v=>String(v).startsWith(state.version)));
@@ -48,9 +48,9 @@ function render(){
  $("#categories").innerHTML=categories.filter(c=>c[0]!=="overview").map(([id,name,icon])=>'<button class="category-card" data-card="'+id+'"><i>'+icon+'</i><b>'+name+'</b><small>'+state.data.filter(x=>belongs(x,id)).length+' entries loaded</small></button>').join("");
  document.querySelectorAll("[data-card]").forEach(b=>b.onclick=()=>{state.category=b.dataset.card;state.selected=null;render()});
  $("#crumb").textContent=label(state.category).toUpperCase();$("#heading").textContent=state.category==="overview"?"Explore the database":label(state.category);
- const rows=filtered();$("#count").textContent=rows.length+" ENTRIES";$("#list-heading").textContent=state.query?"Search results":state.category==="overview"?"Database entries":label(state.category);
+ const allRows=filtered();const rows=allRows.slice(0,100);$("#count").textContent=(allRows.length>100?"100+ / ":"")+allRows.length+" ENTRIES";$("#list-heading").textContent=state.query?"Search results":state.category==="overview"?"Search the database":label(state.category);
  $("#entries").innerHTML=rows.map(x=>'<button class="entry '+(state.selected?.id===x.id?'selected':'')+'" data-entry="'+esc(x.id)+'"><span class="sprite">'+esc(x.symbol||"✧")+'</span><span><b>'+esc(x.name)+'</b><small>'+esc(x.description||label(x.category))+'</small></span><em>'+esc(label(x.category))+' ↗</em></button>').join("");
- $("#empty").hidden=rows.length>0;$("#entries").hidden=rows.length===0;
+ $("#empty").hidden=rows.length>0||state.category==="overview";$("#entries").hidden=rows.length===0;
  document.querySelectorAll("[data-entry]").forEach(b=>b.onclick=()=>show(b.dataset.entry));
  if(state.selected)show(state.selected.id);
 }
