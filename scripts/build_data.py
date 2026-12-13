@@ -1,0 +1,410 @@
+#!/usr/bin/env python3
+"""Build the static, non-combat Terraria reference data from the official wiki Cargo API.
+
+Only whitelisted, non-combat item types are queried. Recipe and drop queries are then
+restricted to those returned item names. The script runs during the GitHub Pages build,
+so the published site remains static and needs no backend.
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+import time
+from pathlib import Path
+from urllib.parse import quote
+
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+API = "https://terraria.wiki.gg/api.php"
+PROJECT = "https://github.com/mrcaddlr/Terraria-Index"
+UA = f"TerrariaIndexDataBuilder/1.0 ({PROJECT}; contact: {os.getenv('WIKI_CONTACT', PROJECT)})"
+PAGE_SIZE = 500
+DELAY = 0.15
+
+# Positive allow-list: only non-combat reference categories are requested.
+TYPE_RULES = {
+    "tiles": ("block", "wall", "tile"),
+    "furniture": ("furniture", "crafting station"),
+    "materials": ("crafting material", "material", "ore", "bar", "gem", "wood"),
+    "fishing": ("bait", "fishing", "quest fish"),
+    "pets": ("pet",),
+    "mounts": ("mount",),
+    "vanity": ("vanity", "dye", "paint"),
+    "consumables": ("potion", "food", "drink", "consumable"),
+    "currency": ("coin",),
+}
+SAFE_TOKENS = tuple(dict.fromkeys(token for values in TYPE_RULES.values() for token in values))
+
+BOSS_SUMMONS = {
+    "King Slime": "Use a Slime Crown, or encounter it during a qualifying Slime Rain.",
+    "Eye of Cthulhu": "Use a Suspicious Looking Eye at night. It can also spawn naturally when world conditions are met.",
+    "Eater of Worlds": "Break three Shadow Orbs, or use Worm Food in the Corruption.",
+    "Brain of Cthulhu": "Break three Crimson Hearts, or use a Bloody Spine in the Crimson.",
+    "Queen Bee": "Destroy a Larva inside a Bee Hive, or use Abeemination in the Jungle.",
+    "Skeletron": "Speak to the Old Man at the Dungeon entrance at night and choose the curse option.",
+    "Deerclops": "Use a Deer Thing in the Snow biome, or meet its natural blizzard spawn conditions.",
+    "Wall of Flesh": "Drop a Guide Voodoo Doll into lava in the Underworld while the Guide is alive.",
+    "Queen Slime": "Use a Gelatin Crystal in the Underground Hallow.",
+    "The Twins": "Use a Mechanical Eye at night, or meet its natural spawn conditions.",
+    "The Destroyer": "Use a Mechanical Worm at night, or meet its natural spawn conditions.",
+    "Skeletron Prime": "Use a Mechanical Skull at night, or meet its natural spawn conditions.",
+    "Plantera": "Break a Plantera's Bulb in the Underground Jungle after the mechanical bosses are defeated.",
+    "Golem": "Use a Lihzahrd Power Cell at the Lihzahrd Altar in the Jungle Temple.",
+    "Duke Fishron": "Fish in the Ocean using a Truffle Worm as bait.",
+    "Empress of Light": "Defeat a Prismatic Lacewing in the Hallow at night.",
+    "Lunatic Cultist": "Defeat the four Cultists at the Dungeon entrance after Golem has been defeated.",
+    "Moon Lord": "Use a Celestial Sigil, or defeat the four Celestial Pillars.",
+}
+
+BIOMES = [
+    ("Forest", "A common surface biome with trees, grass and early-game wildlife."),
+    ("Desert", "A sandy biome with surface and underground variants."),
+    ("Ocean", "The large body of water at either edge of the world."),
+    ("Snow biome", "A cold biome with snow, ice and unique underground areas."),
+    ("Jungle", "A dense, hazardous biome with surface and underground regions."),
+    ("Underground Jungle", "The cavernous Jungle region containing unique plants and structures."),
+    ("Glowing Mushroom biome", "A biome characterized by glowing mushroom grass and vegetation."),
+    ("The Corruption", "An evil biome with purple terrain and unique world-generation features."),
+    ("The Crimson", "An evil biome with red terrain and unique world-generation features."),
+    ("The Hallow", "A bright biome that appears after Hardmode begins."),
+    ("The Underworld", "The deepest layer of the world, beneath the Caverns."),
+    ("Space", "The uppermost layer of the world."),
+    ("Dungeon", "A large underground structure guarded at its entrance."),
+    ("Underground Desert", "The underground region beneath a surface Desert."),
+    ("Granite Cave", "An underground mini-biome made of granite."),
+    ("Marble Cave", "An underground mini-biome made of marble."),
+    ("Aether", "A rare underground mini-biome containing Shimmer."),
+]
+EVENTS = [
+    ("Blood Moon", "A nighttime event that changes enemy spawns and several world interactions."),
+    ("Slime Rain", "An event in which slimes fall from the sky."),
+    ("Goblin Army", "An invasion event that approaches the world spawn area."),
+    ("Pirate Invasion", "An invasion event involving pirates."),
+    ("Frost Legion", "A seasonal invasion event."),
+    ("Martian Madness", "A late-game invasion event triggered by Martian probes."),
+    ("Solar Eclipse", "A daytime event with unusual enemy spawns."),
+    ("Pumpkin Moon", "A nighttime wave event that begins with a Pumpkin Moon Medallion."),
+    ("Frost Moon", "A nighttime wave event that begins with a Naughty Present."),
+    ("Old One's Army", "A tower-defense style event started at an Eternia Crystal Stand."),
+    ("Sandstorm", "A weather event that can occur in the Desert."),
+    ("Party", "A town event with decorations and special NPC behavior."),
+    ("Lantern Night", "A peaceful town event that follows certain milestones."),
+]
+
+def log(message: str) -> None:
+    print(message, flush=True)
+
+class Wiki:
+    def __init__(self) -> None:
+        self.session = requests.Session()
+        self.session.headers.update({"User-Agent": UA})
+
+    def get(self, **params):
+        params.update({"format": "json", "formatversion": "2", "maxlag": "5"})
+        last_error = None
+        for attempt in range(5):
+            try:
+                response = self.session.get(API, params=params, timeout=90)
+                if response.status_code in (429, 500, 502, 503, 504):
+                    raise requests.HTTPError(f"HTTP {response.status_code}")
+                response.raise_for_status()
+                data = response.json()
+                if "error" in data:
+                    raise RuntimeError(str(data["error"]))
+                time.sleep(DELAY)
+                return data
+            except (requests.RequestException, ValueError, RuntimeError) as exc:
+                last_error = exc
+                time.sleep(min(2 ** attempt, 12))
+        raise RuntimeError(f"Wiki API request failed: {last_error}")
+
+    def schema(self, table: str) -> list[str]:
+        data = self.get(action="cargofields", table=table)
+        fields = list(data.get("cargofields", {}).keys())
+        if not fields:
+            raise RuntimeError(f"No Cargo schema returned for {table}")
+        return fields
+
+    def query(self, table: str, fields: list[str], where: str | None = None) -> list[dict]:
+        aliases = {field: "f_" + re.sub(r"\\W", "_", field).strip("_") for field in fields}
+        rows, offset = [], 0
+        while True:
+            params = {
+                "action": "cargoquery",
+                "tables": table,
+                "fields": ",".join(f"{table}.{field}={alias}" for field, alias in aliases.items()),
+                "limit": PAGE_SIZE,
+                "offset": offset,
+                "order_by": f"{table}._ID",
+            }
+            if where:
+                params["where"] = where
+            data = self.get(**params)
+            page = []
+            for result in data.get("cargoquery", []):
+                record = result.get("title", result)
+                page.append({field: record.get(alias) for field, alias in aliases.items()})
+            rows.extend(page)
+            if len(page) < PAGE_SIZE:
+                break
+            offset += PAGE_SIZE
+        return rows
+
+def write_json(name: str, rows: list[dict]) -> None:
+    DATA.mkdir(parents=True, exist_ok=True)
+    path = DATA / f"{name}.json"
+    path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    log(f"  wrote {path.relative_to(ROOT)}: {len(rows)} entries")
+
+def truthy(value) -> bool:
+    return str(value or "").strip().lower() in {"1", "yes", "true", "y"}
+
+def wiki_url(page: str | None) -> str | None:
+    if not page:
+        return None
+    return "https://terraria.wiki.gg/wiki/" + quote(str(page).replace(" ", "_"), safe="()'!,._-")
+
+def type_category(item_type: str) -> str | None:
+    value = (item_type or "").lower()
+    for category, tokens in TYPE_RULES.items():
+        if any(token in value for token in tokens):
+            return category
+    return None
+
+def sql_values(values: list[str]) -> str:
+    return ",".join("'" + value.replace("\\", "\\\\").replace("'", "\\'") + "'" for value in values)
+
+def build():
+    DATA.mkdir(parents=True, exist_ok=True)
+    wiki = Wiki()
+    log("Terraria Index: querying the official wiki's non-combat item categories…")
+
+    item_schema = wiki.schema("Items")
+    item_fields = ["_pageName", "name", "type", "itemid", "stack", "rare", "buy", "sell",
+                   "use", "placeable", "placedwidth", "placedheight", "hardmode",
+                   "introduced", "version"]
+    item_fields = [field for field in item_fields if field == "_pageName" or field in item_schema]
+    type_where = " OR ".join(f"Items.type LIKE '%{token}%'" for token in SAFE_TOKENS)
+    raw_items = wiki.query("Items", item_fields, f"({type_where})")
+
+    items = []
+    for row in raw_items:
+        item_type = str(row.get("type") or "")
+        category = type_category(item_type)
+        if not category:
+            continue
+        name = str(row.get("name") or "").strip()
+        if not name:
+            continue
+        page = row.get("_pageName")
+        stats = {}
+        stat_names = {
+            "itemid": "Internal ID", "type": "Type", "stack": "Max stack",
+            "rare": "Rarity", "buy": "Buy price", "sell": "Sell price",
+            "use": "Use time", "placeable": "Placeable",
+            "placedwidth": "Width", "placedheight": "Height",
+            "hardmode": "Hardmode",
+        }
+        for field, label in stat_names.items():
+            value = row.get(field)
+            if value not in (None, ""):
+                stats[label] = value
+        record = {
+            "id": f"item-{row.get('itemid') or re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')}",
+            "name": name,
+            "category": category,
+            "description": f"{item_type or 'Terraria item'}.",
+            "stats": stats,
+            "platforms": ["desktop", "console", "mobile", "oldgen", "3ds", "japanese"],
+            "sourceUrl": wiki_url(page),
+            "source": "Official Terraria Wiki Cargo data",
+        }
+        introduced = row.get("introduced") or row.get("version")
+        if introduced:
+            record["versions"] = [str(introduced)]
+        items.append(record)
+
+    # Platform exclusivity is queried only for pages already in the safe item set.
+    page_names = sorted({str(r.get("_pageName")) for r in raw_items if r.get("_pageName")})
+    try:
+        exclusive_schema = wiki.schema("Exclusive")
+        page_field = next((f for f in ("pagename", "page", "_pageName") if f in exclusive_schema), None)
+        platform_fields = [f for f in ("desktop", "console", "oldgen", "mobile", "3ds", "japanese") if f in exclusive_schema]
+        if page_field and platform_fields and page_names:
+            platform_rows = wiki.query(
+                "Exclusive", [page_field] + platform_fields,
+                f"Exclusive.{page_field} IN ({sql_values(page_names)})"
+            )
+            by_page = {str(r.get(page_field)): r for r in platform_rows}
+            for item, raw in zip(items, []):
+                pass
+            for record in items:
+                source = next((r for r in raw_items if str(r.get("name") or "") == record["name"]), None)
+                if not source:
+                    continue
+                page = str(source.get("_pageName") or "")
+                row = by_page.get(page)
+                if row:
+                    available = [p for p in platform_fields if truthy(row.get(p))]
+                    if available:
+                        record["platforms"] = available
+    except Exception as exc:
+        log(f"  platform metadata skipped: {exc}")
+
+    # Recipe rows are requested only for the safe item names above.
+    recipes = []
+    try:
+        recipe_schema = wiki.schema("Recipes")
+        result_field = next((f for f in ("result", "resultname") if f in recipe_schema), None)
+        if result_field and items:
+            fields = [f for f in recipe_schema if f not in {"_ID", "_pageName", "_pageID"}]
+            by_name = {item["name"]: item for item in items}
+            names = sorted(by_name)
+            for start in range(0, len(names), 35):
+                batch = names[start:start + 35]
+                rows = wiki.query(
+                    "Recipes", fields,
+                    f"Recipes.{result_field} IN ({sql_values(batch)})"
+                )
+                for row in rows:
+                    result = str(row.get(result_field) or "")
+                    if result not in by_name:
+                        continue
+                    station = row.get("station") or row.get("craftingstation") or ""
+                    ingredients = []
+                    ingredient_fields = [f for f in fields if "ingredient" in f.lower()]
+                    amount_fields = [f for f in fields if "amount" in f.lower() and f != "amount"]
+                    for field in ingredient_fields:
+                        value = row.get(field)
+                        if value:
+                            values = [v.strip() for v in str(value).split(";") if v.strip()]
+                            ingredients.extend({"name": v, "amount": 1} for v in values)
+                    if ingredients and amount_fields:
+                        amounts = []
+                        for field in amount_fields:
+                            value = row.get(field)
+                            if value:
+                                amounts.extend(v.strip() for v in str(value).split(";") if v.strip())
+                        for ingredient, amount in zip(ingredients, amounts):
+                            ingredient["amount"] = amount
+                    recipe = {
+                        "id": "recipe-" + re.sub(r"[^a-z0-9]+", "-", result.lower()).strip("-") + "-" + str(len(recipes) + 1),
+                        "name": result,
+                        "category": "recipes",
+                        "description": "Crafting recipe",
+                        "stats": {"Crafting station": station or "See source"},
+                        "recipes": [{"station": station or "See source", "ingredients": ingredients}],
+                        "sourceUrl": wiki_url(row.get("_pageName") or result),
+                    }
+                    recipes.append(recipe)
+                    by_name[result].setdefault("recipes", []).append(recipe["recipes"][0])
+    except Exception as exc:
+        log(f"  recipe data skipped: {exc}")
+
+    # NPC data contains town NPCs, creatures and bosses. No item-combat equipment is requested.
+    npcs, enemies, bosses = [], [], []
+    try:
+        npc_schema = wiki.schema("NPCs")
+        wanted = ["_pageName", "name", "id", "type", "environment", "life", "defense",
+                  "damage", "boss", "town", "spawn", "spawntime", "spawncondition"]
+        npc_fields = [f for f in wanted if f == "_pageName" or f in npc_schema]
+        npc_rows = wiki.query("NPCs", npc_fields)
+        known_bosses = set(BOSS_SUMMONS)
+        for row in npc_rows:
+            name = str(row.get("name") or row.get("_pageName") or "").strip()
+            if not name:
+                continue
+            page = row.get("_pageName") or name
+            stats = {}
+            for field, label in (("id", "NPC ID"), ("type", "Type"), ("life", "Life"),
+                                 ("defense", "Defense"), ("damage", "Contact damage"),
+                                 ("environment", "Environment")):
+                if row.get(field) not in (None, ""):
+                    stats[label] = row[field]
+            spawn_parts = [row.get(f) for f in ("spawn", "spawntime", "spawncondition") if row.get(f)]
+            record = {
+                "id": "npc-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
+                "name": name,
+                "description": str(row.get("type") or "Terraria creature or town NPC"),
+                "stats": stats,
+                "sourceUrl": wiki_url(page),
+                "source": "Official Terraria Wiki Cargo data",
+            }
+            if spawn_parts:
+                record["summon"] = " ".join(str(v) for v in spawn_parts)
+            if name in known_bosses:
+                record["category"] = "bosses"
+                if name in BOSS_SUMMONS:
+                    record["summon"] = BOSS_SUMMONS[name]
+                bosses.append(record)
+            elif truthy(row.get("town")) or "town" in str(row.get("type") or "").lower():
+                record["category"] = "npcs"
+                npcs.append(record)
+            else:
+                record["category"] = "enemies"
+                enemies.append(record)
+    except Exception as exc:
+        log(f"  NPC data skipped: {exc}")
+
+    # Keep a readable, small set of world reference pages alongside the live Cargo records.
+    biome_rows = [
+        {"id": "biome-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
+         "name": name, "category": "biomes", "description": description,
+         "sourceUrl": wiki_url(name)}
+        for name, description in BIOMES
+    ]
+    event_rows = [
+        {"id": "event-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
+         "name": name, "category": "events", "description": description,
+         "sourceUrl": wiki_url(name)}
+        for name, description in EVENTS
+    ]
+
+    write_json("items", items)
+    write_json("tiles", [r for r in items if r["category"] == "tiles"])
+    write_json("furniture", [r for r in items if r["category"] == "furniture"])
+    write_json("materials", [r for r in items if r["category"] == "materials"])
+    write_json("fishing", [r for r in items if r["category"] == "fishing"])
+    write_json("pets", [r for r in items if r["category"] == "pets"])
+    write_json("mounts", [r for r in items if r["category"] == "mounts"])
+    write_json("vanity", [r for r in items if r["category"] == "vanity"])
+    write_json("consumables", [r for r in items if r["category"] == "consumables"])
+    write_json("currency", [r for r in items if r["category"] == "currency"])
+    write_json("recipes", recipes)
+    write_json("npcs", npcs)
+    write_json("enemies", enemies)
+    write_json("bosses", bosses)
+    write_json("biomes", biome_rows)
+    write_json("events", event_rows)
+    write_json("buffs", [])
+    write_json("progression", [
+        {"id": "progression-pre-hardmode", "name": "Pre-Hardmode", "category": "progression", "description": "The opening stage of a world, before the transition to Hardmode."},
+        {"id": "progression-hardmode", "name": "Hardmode", "category": "progression", "description": "A major world-state transition after the Wall of Flesh is defeated."},
+        {"id": "progression-mechanical", "name": "Mechanical bosses", "category": "progression", "description": "The three mechanical boss encounters that unlock later progression."},
+        {"id": "progression-plantera", "name": "Plantera", "category": "progression", "description": "Defeating Plantera advances the world into the later stages of Hardmode."},
+        {"id": "progression-golem", "name": "Golem", "category": "progression", "description": "A major encounter found in the Jungle Temple."},
+        {"id": "progression-cultist", "name": "Lunatic Cultist", "category": "progression", "description": "The encounter that begins the Lunar Events."},
+        {"id": "progression-moon-lord", "name": "Moon Lord", "category": "progression", "description": "The final major boss encounter in the main progression."},
+    ])
+    write_json("meta", [{
+        "generatedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+        "source": "Official Terraria Wiki Cargo API",
+        "itemEntries": len(items),
+        "recipeEntries": len(recipes),
+        "npcEntries": len(npcs),
+        "enemyEntries": len(enemies),
+        "bossEntries": len(bosses),
+        "note": "Only non-combat item categories are included. Some legacy platform/version records may be incomplete."
+    }])
+    log("Terraria Index data build finished.")
+
+if __name__ == "__main__":
+    try:
+        build()
+    except Exception as exc:
+        log(f"Data refresh failed; existing checked-in data will be used: {exc}")
+        sys.exit(0)
