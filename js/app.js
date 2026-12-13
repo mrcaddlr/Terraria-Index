@@ -1,29 +1,40 @@
 const categories=[
- ["overview","Overview","⌂"],
- ["items","All items","◇"],
- ["weapons","Weapons","⚔"],
- ["armor","Armor","⬡"],
- ["accessories","Accessories","✧"],
- ["tools","Tools","⚒"],
- ["ammunition","Ammunition","➶"],
- ["tiles","Blocks & tiles","▦"],
- ["furniture","Furniture","⌂"],
- ["materials","Materials","◈"],
- ["consumables","Consumables","✧"],
- ["currency","Currency","◉"],
- ["vanity","Vanity & dyes","✿"],
- ["fishing","Fishing","⌁"],
- ["pets","Pets","♧"],
- ["mounts","Mounts","♘"],
- ["npcs","Town NPCs","♙"],
- ["enemies","Enemies","♧"],
- ["bosses","Bosses","✳"],
- ["recipes","Crafting","⚒"],
- ["biomes","Biomes","♧"],
- ["events","Events","◷"],
- ["progression","Progression","⇢"]
+ ["overview","Overview","compass"],["items","All items","package"],["weapons","Weapons","sword"],
+ ["armor","Armor","shield"],["accessories","Accessories","sparkles"],["tools","Tools","pickaxe"],
+ ["ammunition","Ammunition","target"],["tiles","Blocks & tiles","blocks"],["furniture","Furniture","chair"],
+ ["materials","Materials","gem"],["consumables","Consumables","flask"],["currency","Currency","coins"],
+ ["vanity","Vanity & dyes","palette"],["fishing","Fishing","fish"],["pets","Pets","paw"],
+ ["mounts","Mounts","horse"],["npcs","Town NPCs","users"],["enemies","Enemies","skull"],
+ ["bosses","Bosses","crown"],["recipes","Crafting","hammer"],["biomes","Biomes","trees"],
+ ["events","Events","calendar"],["progression","Progression","route"]
 ];
-const itemCategories=new Set(["weapons","armor","accessories","tools","ammunition","tiles","furniture","materials","consumables","currency","vanity","fishing","pets","mounts","items"]);
+const iconPaths={
+ compass:'<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8 4.8-2.2Z"/>',
+ package:'<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="M3 8v8l9 5 9-5V8M12 13v8"/>',
+ sword:'<path d="m14 6 4-4 4 4-4 4M18 2l-9 9M7 13l4 4M5 15l4 4M3 21l5-5"/>',
+ shield:'<path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/>',
+ sparkles:'<path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3ZM19 15l1 2.5 2.5 1-2.5 1L19 22l-1-2.5-2.5-1 2.5-1 1-2.5Z"/>',
+ pickaxe:'<path d="m3 7 5-4 5 4-5 4-5-4ZM8 11l10 10M14 17l4-4 3 3-4 4"/>',
+ target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3m10 7h-3M12 22v-3M2 12h3"/>',
+ blocks:'<rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/>',
+ chair:'<path d="M6 4v8h12V4M6 12v8m12-8v8M4 20h16M4 12h16"/>',
+ gem:'<path d="m12 2 8 6-8 14L4 8l8-6Z"/><path d="M4 8h16M9 8l3 14 3-14M9 2l-5 6m11-6 5 6"/>',
+ flask:'<path d="M9 3h6m-5 0v6l-5.5 9A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7 16h10"/>',
+ coins:'<ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7M15 10c3.3 0 6 1.3 6 3s-2.7 3-6 3M15 13v5c0 1.7-2.7 3-6 3s-6-1.3-6-3v-5"/>',
+ palette:'<circle cx="12" cy="12" r="9"/><circle cx="8" cy="9" r="1"/><circle cx="12" cy="7" r="1"/><circle cx="16" cy="9" r="1"/><path d="M12 21c-1-2 1-3 3-4 2-1 1-3-1-3h-2"/>',
+ fish:'<path d="M3 12c4-6 11-7 16-2l3-3v10l-3-3c-5 5-12 4-16-2Z"/><circle cx="15" cy="11" r="1"/>',
+ paw:'<ellipse cx="12" cy="16" rx="6" ry="4"/><ellipse cx="5" cy="10" rx="2" ry="3"/><ellipse cx="10" cy="6" rx="2" ry="3"/><ellipse cx="15" cy="6" rx="2" ry="3"/><ellipse cx="20" cy="10" rx="2" ry="3"/>',
+ horse:'<path d="M4 20V9l4-5 5 2 4-2 4 4-2 5-3 1-2 6M8 20l1-5m7 5v-5M16 8h.01"/>',
+ users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM20 8v6m3-3h-6"/>',
+ skull:'<path d="M12 3a8 8 0 0 0-5 14v3h10v-3a8 8 0 0 0-5-14Z"/><circle cx="9" cy="11" r="1.5"/><circle cx="15" cy="11" r="1.5"/><path d="M10 17v3m4-3v3"/>',
+ crown:'<path d="m2 8 5 4 5-8 5 8 5-4-2 12H4L2 8Z"/><path d="M4 22h16"/>',
+ hammer:'<path d="m14 5 5 5M3 21l10-10M8 5l3-3 8 8-3 3-8-8Z"/>',
+ trees:'<path d="m12 3 6 8h-4l5 7H5l5-7H6l6-8ZM12 18v4M4 6l3 4H4l4 5M5 15v6"/>',
+ calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>',
+ route:'<circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M9 18h2a4 4 0 0 0 4-4v-4a4 4 0 0 1 4-4"/>'
+};
+function iconSvg(name){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(iconPaths[name]||iconPaths.package)+'</svg>';}
+\nconst itemCategories=new Set(["weapons","armor","accessories","tools","ammunition","tiles","furniture","materials","consumables","currency","vanity","fishing","pets","mounts","items"]);
 const files=["items","npcs","enemies","bosses","recipes","biomes","events","progression"];
 const state={data:[],category:"overview",query:"",selected:null,platform:"all",version:"all",sort:"name"};
 const $=s=>document.querySelector(s);
@@ -43,9 +54,9 @@ function filtered(){
  return a.sort((x,y)=>state.sort==="category"?x.category.localeCompare(y.category)||x.name.localeCompare(y.name):x.name.localeCompare(y.name));
 }
 function render(){
- $("#navigation").innerHTML=categories.map(([id,name,icon])=>'<button class="nav-item '+(state.category===id?'active':'')+'" data-cat="'+id+'">'+icon+' &nbsp; '+name+'</button>').join("");
+ $("#navigation").innerHTML=categories.map(([id,name,icon])=>'<button class="nav-item '+(state.category===id?'active':'')+'" data-cat="'+id+'">'+iconSvg(icon)+'<span>'+name+'</span></button>').join("");
  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{state.category=b.dataset.cat;state.selected=null;render()});
- $("#categories").innerHTML=categories.filter(c=>c[0]!=="overview").map(([id,name,icon])=>'<button class="category-card" data-card="'+id+'"><i>'+icon+'</i><b>'+name+'</b><small>'+state.data.filter(x=>belongs(x,id)).length+' entries loaded</small></button>').join("");
+ $("#categories").innerHTML=categories.filter(c=>c[0]!=="overview").map(([id,name,icon])=>'<button class="category-card" data-card="'+id+'"><span class="category-icon">'+iconSvg(icon)+'</span><b>'+name+'</b><small>'+state.data.filter(x=>belongs(x,id)).length+' entries</small><span class="card-arrow">↗</span></button>').join("");
  document.querySelectorAll("[data-card]").forEach(b=>b.onclick=()=>{state.category=b.dataset.card;state.selected=null;render()});
  $("#crumb").textContent=label(state.category).toUpperCase();$("#heading").textContent=state.category==="overview"?"Explore the database":label(state.category);
  const allRows=filtered();const rows=allRows.slice(0,100);$("#count").textContent=(allRows.length>100?"100+ / ":"")+allRows.length+" ENTRIES";$("#list-heading").textContent=state.query?"Search results":state.category==="overview"?"Search the database":label(state.category);
