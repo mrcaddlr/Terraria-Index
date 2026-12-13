@@ -49,9 +49,9 @@ jobs:
           bosses = load("bosses")
           biomes = load("biomes")
           recipes = load("recipes")
-          if len(items) < 100:
+          if len(items) < 1000:
               raise SystemExit(f"Database validation failed: only {len(items)} items")
-          if len(bosses) < 10 or len(biomes) < 10:
+          if len(recipes) < 1000 or len(bosses) < 10 or len(biomes) < 10:
               raise SystemExit("Database validation failed: boss or biome data is incomplete")
           print(f"Validated {len(items)} items, {len(recipes)} recipes, {len(bosses)} bosses, {len(biomes)} biomes")
           PY
