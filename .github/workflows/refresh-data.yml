@@ -65,6 +65,7 @@ jobs:
             echo "Database is already up to date."
           else
             git commit -m "Populate Terraria reference database"
+            git pull --rebase origin main
             git push
           fi
 
