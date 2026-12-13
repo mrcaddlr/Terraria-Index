@@ -1,6 +1,11 @@
 const categories=[
  ["overview","Overview","⌂"],
- ["items","Items","◇"],
+ ["items","All items","◇"],
+ ["weapons","Weapons","⚔"],
+ ["armor","Armor","⬡"],
+ ["accessories","Accessories","✧"],
+ ["tools","Tools","⚒"],
+ ["ammunition","Ammunition","➶"],
  ["tiles","Blocks & tiles","▦"],
  ["furniture","Furniture","⌂"],
  ["materials","Materials","◈"],
@@ -18,7 +23,7 @@ const categories=[
  ["events","Events","◷"],
  ["progression","Progression","⇢"]
 ];
-const itemCategories=new Set(["tiles","furniture","materials","consumables","currency","vanity","fishing","pets","mounts"]);
+const itemCategories=new Set(["weapons","armor","accessories","tools","ammunition","tiles","furniture","materials","consumables","currency","vanity","fishing","pets","mounts","items"]);
 const files=["items","npcs","enemies","bosses","recipes","biomes","events","progression"];
 const state={data:[],category:"overview",query:"",selected:null,platform:"all",version:"all",sort:"name"};
 const $=s=>document.querySelector(s);
