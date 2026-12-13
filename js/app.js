@@ -56,14 +56,22 @@ function filtered(){
 function render(){
  $("#navigation").innerHTML=categories.map(([id,name,icon])=>'<button class="nav-item '+(state.category===id?'active':'')+'" data-cat="'+id+'">'+iconSvg(icon)+'<span>'+name+'</span></button>').join("");
  document.querySelectorAll("[data-cat]").forEach(b=>b.onclick=()=>{state.category=b.dataset.cat;state.selected=null;render()});
+ const showCards=state.category==="overview"&&!state.query;
+ $("#categories").hidden=!showCards;
  $("#categories").innerHTML=categories.filter(c=>c[0]!=="overview").map(([id,name,icon])=>'<button class="category-card" data-card="'+id+'"><span class="category-icon">'+iconSvg(icon)+'</span><b>'+name+'</b><small>'+state.data.filter(x=>belongs(x,id)).length+' entries</small><span class="card-arrow">↗</span></button>').join("");
  document.querySelectorAll("[data-card]").forEach(b=>b.onclick=()=>{state.category=b.dataset.card;state.selected=null;render()});
  $("#crumb").textContent=label(state.category).toUpperCase();$("#heading").textContent=state.category==="overview"?"Explore the database":label(state.category);
  const allRows=filtered();const rows=allRows.slice(0,100);$("#count").textContent=(allRows.length>100?"100+ / ":"")+allRows.length+" ENTRIES";$("#list-heading").textContent=state.query?"Search results":state.category==="overview"?"Search the database":label(state.category);
  $("#entries").innerHTML=rows.map(x=>'<button class="entry '+(state.selected?.id===x.id?'selected':'')+'" data-entry="'+esc(x.id)+'"><span class="sprite">'+iconSvg(x.category)+'</span><span><b>'+esc(x.name)+'</b><small>'+esc(x.description||label(x.category))+'</small></span><em>'+esc(label(x.category))+' ↗</em></button>').join("");
- $("#empty").hidden=rows.length>0||state.category==="overview";$("#entries").hidden=rows.length===0;
+ const hasSearch=Boolean(state.query);
+ $("#empty").hidden=rows.length>0||(state.category==="overview"&&!hasSearch);
+ $("#entries").hidden=rows.length===0;
+ if(state.selected&&!allRows.some(x=>String(x.id)===String(state.selected.id)))state.selected=null;
  document.querySelectorAll("[data-entry]").forEach(b=>b.onclick=()=>show(b.dataset.entry));
- if(state.selected)show(state.selected.id);
+ if(state.selected)show(state.selected.id);else showPlaceholder();
+}
+function showPlaceholder(){
+ $("#details").innerHTML='<div class="detail-placeholder"><div class="placeholder-art"></div><small>YOUR FIELD NOTES</small><h2>pick something!</h2><p>Choose an entry and its details will appear here, including stats, recipes, drops and sources.</p><div class="placeholder-line"></div></div>';
 }
 function show(id){
  const x=state.data.find(v=>String(v.id)===String(id));if(!x)return;state.selected=x;
