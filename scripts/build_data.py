@@ -310,17 +310,18 @@ def build():
     try:
         npc_schema = wiki.schema("NPCs")
         wanted = ["_pageName", "name", "id", "type", "environment", "life", "defense",
-                  "damage", "boss", "town", "spawn", "spawntime", "spawncondition"]
+                  "damage", "boss", "town", "townnpc", "spawn", "spawntime", "spawncondition", "maxlife", "maxhealth"]
         npc_fields = [f for f in wanted if f == "_pageName" or f in npc_schema]
         npc_rows = wiki.query("NPCs", npc_fields)
-        known_bosses = set(BOSS_SUMMONS)
+        known_bosses = set(BOSS_SUMMONS) | {"Retinazer", "Spazmatism"}
+        town_names = {"Guide", "Merchant", "Nurse", "Demolitionist", "Dye Trader", "Angler", "Zoologist", "Dryad", "Painter", "Golfer", "Arms Dealer", "Tavernkeep", "Stylist", "Goblin Tinkerer", "Witch Doctor", "Clothier", "Mechanic", "Party Girl", "Wizard", "Tax Collector", "Truffle", "Pirate", "Steampunker", "Cyborg", "Santa Claus", "Princess", "Old Man", "Traveling Merchant", "Skeleton Merchant"}
         for row in npc_rows:
             name = str(row.get("name") or row.get("_pageName") or "").strip()
             if not name:
                 continue
             page = row.get("_pageName") or name
             stats = {}
-            for field, label in (("id", "NPC ID"), ("type", "Type"), ("life", "Life"),
+            for field, label in (("id", "NPC ID"), ("type", "Type"), ("life", "Life"), ("maxlife", "Life"), ("maxhealth", "Life"),
                                  ("defense", "Defense"), ("damage", "Contact damage"),
                                  ("environment", "Environment")):
                 if row.get(field) not in (None, ""):
@@ -338,10 +339,9 @@ def build():
                 record["summon"] = " ".join(str(v) for v in spawn_parts)
             if name in known_bosses:
                 record["category"] = "bosses"
-                if name in BOSS_SUMMONS:
-                    record["summon"] = BOSS_SUMMONS[name]
+                record["summon"] = BOSS_SUMMONS.get(name, BOSS_SUMMONS["The Twins"])
                 bosses.append(record)
-            elif truthy(row.get("town")) or "town" in str(row.get("type") or "").lower():
+            elif truthy(row.get("town")) or truthy(row.get("townnpc")) or name in town_names or "town" in str(row.get("type") or "").lower():
                 record["category"] = "npcs"
                 npcs.append(record)
             else:
@@ -349,6 +349,17 @@ def build():
                 enemies.append(record)
     except Exception as exc:
         log(f"  NPC data skipped: {exc}")
+
+    # Add encounter pages even when the NPC table represents a multi-part encounter separately.
+    existing_bosses = {entry["name"] for entry in bosses}
+    for boss_name, summon_text in BOSS_SUMMONS.items():
+        if boss_name not in existing_bosses:
+            bosses.append({
+                "id": "boss-" + re.sub(r"[^a-z0-9]+", "-", boss_name.lower()).strip("-"),
+                "name": boss_name, "category": "bosses",
+                "description": "Boss encounter.", "summon": summon_text,
+                "sourceUrl": wiki_url(boss_name),
+            })
 
     # Keep a readable, small set of world reference pages alongside the live Cargo records.
     biome_rows = [
@@ -365,15 +376,6 @@ def build():
     ]
 
     write_json("items", items)
-    write_json("tiles", [r for r in items if r["category"] == "tiles"])
-    write_json("furniture", [r for r in items if r["category"] == "furniture"])
-    write_json("materials", [r for r in items if r["category"] == "materials"])
-    write_json("fishing", [r for r in items if r["category"] == "fishing"])
-    write_json("pets", [r for r in items if r["category"] == "pets"])
-    write_json("mounts", [r for r in items if r["category"] == "mounts"])
-    write_json("vanity", [r for r in items if r["category"] == "vanity"])
-    write_json("consumables", [r for r in items if r["category"] == "consumables"])
-    write_json("currency", [r for r in items if r["category"] == "currency"])
     write_json("recipes", recipes)
     write_json("npcs", npcs)
     write_json("enemies", enemies)
