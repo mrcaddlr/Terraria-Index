@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build the static, non-combat Terraria reference data from the official wiki Cargo API.
+"""Build the complete Terraria Index reference data from the Official Terraria Wiki Cargo API.
 
-Only whitelisted, non-combat item types are queried. Recipe and drop queries are then
-restricted to those returned item names. The script runs during the GitHub Pages build,
+All item types are queried. Recipe and drop queries are then
+restricted to the returned item names. The script runs during the GitHub Pages build,
 so the published site remains static and needs no backend.
 """
 from __future__ import annotations
@@ -272,7 +272,7 @@ def build():
             for history_row in history_rows:
                 page = str(history_row.get(history_page) or "")
                 value = str(history_row.get(history_version) or "")
-                match = re.search(r"\\d+\\.\\d+(?:\\.\\d+)?", value)
+                match = re.search(r"\d+\.\d+(?:\.\d+)?", value)
                 if page and match:
                     versions_by_page.setdefault(page, set()).add(match.group(0))
             for record in items:
