@@ -130,7 +130,7 @@ class Wiki:
         return fields
 
     def query(self, table: str, fields: list[str], where: str | None = None) -> list[dict]:
-        aliases = {field: "f_" + re.sub(r"\\W", "_", field).strip("_") for field in fields}
+        aliases = {field: "f_" + re.sub(r"\W", "_", field).strip("_") for field in fields}
         rows, offset = [], 0
         while True:
             params = {
@@ -195,7 +195,7 @@ def build():
     for row in raw_items:
         item_type = str(row.get("type") or "")
         category = type_category(item_type)
-        if not category:
+        if not category or any(term in item_type.lower() for term in ("weapon", "ammunition", "ammo", "projectile")):
             continue
         name = str(row.get("name") or "").strip()
         if not name:
@@ -219,7 +219,6 @@ def build():
             "category": category,
             "description": f"{item_type or 'Terraria item'}.",
             "stats": stats,
-            "platforms": ["desktop", "console", "mobile", "oldgen", "3ds", "japanese"],
             "sourceUrl": wiki_url(page),
             "source": "Official Terraria Wiki Cargo data",
         }
@@ -240,8 +239,6 @@ def build():
                 f"Exclusive.{page_field} IN ({sql_values(page_names)})"
             )
             by_page = {str(r.get(page_field)): r for r in platform_rows}
-            for item, raw in zip(items, []):
-                pass
             for record in items:
                 source = next((r for r in raw_items if str(r.get("name") or "") == record["name"]), None)
                 if not source:
