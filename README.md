@@ -32,7 +32,7 @@ python3 scripts/build_data.py
 
 ## Data and attribution
 
-The data builder queries structured tables from the [Official Terraria Wiki](https://terraria.wiki.gg/), including item, NPC, and recipe records. The generated data links back to its corresponding wiki page.
+The data builder queries structured tables from the [Official Terraria Wiki](https://terraria.wiki.gg/), including supported item, NPC, and recipe records. Generated records retain source attribution; the interface does not expose per-entry outbound links.
 
 Wiki-derived data is attributed to the Official Terraria Wiki and is subject to its [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) terms. If you redistribute adapted wiki-derived data, retain attribution and the same license, and do not use it commercially. Terraria and its original assets are owned by Re-Logic. This is an unofficial fan project and is not affiliated with Re-Logic.
 
