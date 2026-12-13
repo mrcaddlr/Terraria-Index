@@ -3,6 +3,9 @@ name: Deploy to GitHub Pages
 on:
   push:
     branches: ["main"]
+    paths-ignore:
+      - "scripts/build_data.py"
+      - ".github/workflows/refresh-data.yml"
   workflow_dispatch:
 
 permissions:
