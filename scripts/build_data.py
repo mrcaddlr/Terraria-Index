@@ -328,6 +328,39 @@ def build():
     except Exception as exc:
         log(f"  recipe data skipped: {exc}")
 
+    # Drop rows are requested only when the dropped result is one of the safe item names.
+    try:
+        drop_schema = wiki.schema("Drops")
+        drop_item_field = next((f for f in ("item", "drop", "itemname", "dropname") if f in drop_schema), None)
+        if drop_item_field and items:
+            drop_fields = [f for f in drop_schema if f not in {"_ID", "_pageName", "_pageID"}]
+            item_map = {item["name"]: item for item in items}
+            names = sorted(item_map)
+            for start in range(0, len(names), 35):
+                batch = names[start:start + 35]
+                rows = wiki.query(
+                    "Drops", drop_fields,
+                    f"Drops.{drop_item_field} IN ({sql_values(batch)})"
+                )
+                for row in rows:
+                    dropped_name = str(row.get(drop_item_field) or "")
+                    item = item_map.get(dropped_name)
+                    if not item:
+                        continue
+                    source_field = next((f for f in ("source", "sourcepage", "npc", "enemy", "container", "_pageName") if row.get(f)), None)
+                    chance_field = next((f for f in ("rate", "chance", "dropchance") if row.get(f) not in (None, "")), None)
+                    quantity_field = next((f for f in ("quantity", "amount", "stack") if row.get(f) not in (None, "")), None)
+                    detail = {"method": "Dropped by"}
+                    if source_field:
+                        detail["source"] = str(row.get(source_field))
+                    if chance_field:
+                        detail["chance"] = str(row.get(chance_field))
+                    if quantity_field:
+                        detail["quantity"] = str(row.get(quantity_field))
+                    item.setdefault("obtaining", []).append(detail)
+    except Exception as exc:
+        log(f"  drop data skipped: {exc}")
+
     # NPC data contains town NPCs, creatures and bosses. No item-combat equipment is requested.
     npcs, enemies, bosses = [], [], []
     try:
