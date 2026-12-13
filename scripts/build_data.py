@@ -2,8 +2,8 @@
 """Build the complete Terraria Index reference data from the Official Terraria Wiki Cargo API.
 
 All item types are queried. Recipe and drop queries are then
-restricted to the returned item names. The script runs during the GitHub Pages build,
-so the published site remains static and needs no backend.
+restricted to the returned item names. Run this script only when refreshing the
+checked-in static database, not during ordinary site deployment.
 """
 from __future__ import annotations
 
@@ -179,7 +179,7 @@ def sql_values(values: list[str]) -> str:
 def build():
     DATA.mkdir(parents=True, exist_ok=True)
     wiki = Wiki()
-    log("Terraria Index: querying the official wiki's non-combat item categories…")
+    log("Terraria Index: querying the official wiki's all item categories…")
 
     item_schema = wiki.schema("Items")
     item_fields = ["_pageName", "name", "type", "itemid", "stack", "rare", "buy", "sell",
@@ -341,8 +341,8 @@ def build():
             drop_fields = [f for f in drop_schema if f not in {"_ID", "_pageName", "_pageID"}]
             item_map = {item["name"]: item for item in items}
             names = sorted(item_map)
-            for start in range(0, len(names), 35):
-                batch = names[start:start + 35]
+            for start in range(0, len(names), 150):
+                batch = names[start:start + 150]
                 rows = wiki.query(
                     "Drops", drop_fields,
                     f"Drops.{drop_item_field} IN ({sql_values(batch)})"
@@ -471,5 +471,5 @@ if __name__ == "__main__":
     try:
         build()
     except Exception as exc:
-        log(f"Data refresh failed; existing checked-in data will be used: {exc}")
-        sys.exit(0)
+        log(f"Data refresh failed: {exc}")
+        sys.exit(1)
