@@ -1,0 +1,23 @@
+[
+  {
+    "id": "forest",
+    "name": "Forest",
+    "category": "biomes",
+    "symbol": "♧",
+    "description": "A common surface biome with trees, grass and a variety of wildlife.",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile",
+      "oldgen",
+      "3ds",
+      "japanese"
+    ],
+    "versions": [
+      "1.0"
+    ],
+    "stats": {
+      "location": "Surface"
+    }
+  }
+]
