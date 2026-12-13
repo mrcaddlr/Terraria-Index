@@ -293,8 +293,8 @@ def build():
             fields = [f for f in recipe_schema if f not in {"_ID", "_pageName", "_pageID"}]
             by_name = {item["name"]: item for item in items}
             names = sorted(by_name)
-            for start in range(0, len(names), 35):
-                batch = names[start:start + 35]
+            for start in range(0, len(names), 150):
+                batch = names[start:start + 150]
                 rows = wiki.query(
                     "Recipes", fields,
                     f"Recipes.{result_field} IN ({sql_values(batch)})"
