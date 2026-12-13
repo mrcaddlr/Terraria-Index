@@ -1,1 +1,1966 @@
-[]
+[
+  {
+    "id": "item-4508",
+    "name": "Crimson Grass Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "4508",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"2 Silver&#32;50 Copper&#32;Coins\" data-sort-value=\"250\"><span class=\"sc\">2<i> SC</i></span><span class=\"cc\">50<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"50 Copper&#32;Coins\" data-sort-value=\"50\"><span class=\"cc\">50<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1148",
+    "name": "Spiky Ball Trap",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "1148",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4040",
+    "name": "Golf Cup",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "4040",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3574",
+    "name": "Vortex Fragment Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3574",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2120",
+    "name": "Sandstone Slab",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "2120",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3573",
+    "name": "Solar Fragment Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3573",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4391",
+    "name": "Thin Ice",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "4391",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2008",
+    "name": "Fancy Gray Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2008",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2009",
+    "name": "Ice Floe Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2009",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2010",
+    "name": "Music Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2010",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2011",
+    "name": "Purple Rain Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2011",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2012",
+    "name": "Rainbow Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2012",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2013",
+    "name": "Sparkle Stone Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2013",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2014",
+    "name": "Starlit Heaven Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2014",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2158",
+    "name": "Bubble Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2158",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2159",
+    "name": "Copper Pipe Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2159",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2160",
+    "name": "Ducky Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2160",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1948",
+    "name": "Christmas Tree Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1948",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1949",
+    "name": "Ornament Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1949",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1950",
+    "name": "Candy Cane Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1950",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1951",
+    "name": "Festive Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1951",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1952",
+    "name": "Stars Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1952",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1953",
+    "name": "Squiggles Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1953",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1954",
+    "name": "Snowflake Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1954",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1955",
+    "name": "Krampus Horn Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1955",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1956",
+    "name": "Bluegreen Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1956",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1957",
+    "name": "Grinch Finger Wallpaper",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1957",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"75 Copper&#32;Coins\" data-sort-value=\"75\"><span class=\"cc\">75<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Copper&#32;Coins\" data-sort-value=\"15\"><span class=\"cc\">15<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4505",
+    "name": "Hallowed Grass Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "4505",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"2 Silver&#32;50 Copper&#32;Coins\" data-sort-value=\"250\"><span class=\"sc\">2<i> SC</i></span><span class=\"cc\">50<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"50 Copper&#32;Coins\" data-sort-value=\"50\"><span class=\"cc\">50<i> CC</i></span></span>",
+      "Placeable": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4962",
+    "name": "Stone Accent Slab",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "4962",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-745",
+    "name": "Grass Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "745",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Copper&#32;Coins\" data-sort-value=\"2\"><span class=\"cc\">2<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-2271",
+    "name": "Arcane Rune Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2271",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"2 Silver&#32;50 Copper&#32;Coins\" data-sort-value=\"250\"><span class=\"sc\">2<i> SC</i></span><span class=\"cc\">50<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"50 Copper&#32;Coins\" data-sort-value=\"50\"><span class=\"cc\">50<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3575",
+    "name": "Nebula Fragment Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3575",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1149",
+    "name": "Spear Trap",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "1149",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3113",
+    "name": "Pink Slime Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3113",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Solidifier",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2434",
+    "name": "Sail",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "2434",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"50 Copper&#32;Coins\" data-sort-value=\"50\"><span class=\"cc\">50<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-766",
+    "name": "Bone Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "766",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1146",
+    "name": "Super Dart Trap",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "1146",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3576",
+    "name": "Stardust Fragment Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3576",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-479",
+    "name": "Planked Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "479",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Sawmill",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1267",
+    "name": "Purple Stained Glass",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1267",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"20 Copper&#32;Coins\" data-sort-value=\"20\"><span class=\"cc\">20<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1268",
+    "name": "Yellow Stained Glass",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1268",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"40 Copper&#32;Coins\" data-sort-value=\"40\"><span class=\"cc\">40<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1269",
+    "name": "Blue Stained Glass",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1269",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"60 Copper&#32;Coins\" data-sort-value=\"60\"><span class=\"cc\">60<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1270",
+    "name": "Green Stained Glass",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1270",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"80 Copper&#32;Coins\" data-sort-value=\"80\"><span class=\"cc\">80<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1271",
+    "name": "Red Stained Glass",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1271",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"1 Silver&#32;20 Copper&#32;Coins\" data-sort-value=\"120\"><span class=\"sc\">1<i> SC</i></span><span class=\"cc\">20<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1272",
+    "name": "Multicolored Stained Glass",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "1272",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"1 Silver&#32;Coin\" data-sort-value=\"100\"><span class=\"sc\">1<i> SC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4260",
+    "name": "Orange Stained Glass",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "4260",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"1 Silver&#32;60 Copper&#32;Coins\" data-sort-value=\"160\"><span class=\"sc\">1<i> SC</i></span><span class=\"cc\">60<i> CC</i></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2262",
+    "name": "Blue Dynasty Shingles",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "2262",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"50 Copper&#32;Coins\" data-sort-value=\"50\"><span class=\"cc\">50<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2261",
+    "name": "Red Dynasty Shingles",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "2261",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"50 Copper&#32;Coins\" data-sort-value=\"50\"><span class=\"cc\">50<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4422",
+    "name": "Grate",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "4422",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1147",
+    "name": "Flame Trap",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "1147",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-767",
+    "name": "Frozen Slime Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "767",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Solidifier",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-765",
+    "name": "Rain Cloud",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "765",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Sky Mill and Water",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3756",
+    "name": "Snow Cloud",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3756",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Sky Mill and Snow Biome",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5569",
+    "name": "Lava Cloud",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5569",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Sky Mill and Lava",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5570",
+    "name": "Star Cloud",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5570",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Sky Mill",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5571",
+    "name": "Rainbow Cloud",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5571",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Sky Mill",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5546",
+    "name": "Natural Dirt Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5546",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5363",
+    "name": "Infested Spider Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5363",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5375",
+    "name": "Treacherous Hardened Sand Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5375",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5374",
+    "name": "Treacherous Sandstone Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5374",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-929",
+    "name": "Cannonball",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "929",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40\" title=\"40 Copper&#32;Coins\"><span class=\"cc\">40<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5365",
+    "name": "Cursed Blue Brick Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5365",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5368",
+    "name": "Cursed Pink Brick Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5368",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5371",
+    "name": "Cursed Green Brick Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5371",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5366",
+    "name": "Cursed Blue Slab Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5366",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5369",
+    "name": "Cursed Pink Slab Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5369",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5372",
+    "name": "Cursed Green Slab Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5372",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5367",
+    "name": "Cursed Blue Tiled Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5367",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5370",
+    "name": "Cursed Pink Tiled Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5370",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-5373",
+    "name": "Cursed Green Tiled Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5373",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by"
+      }
+    ]
+  },
+  {
+    "id": "item-4090",
+    "name": "Shell Pile",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "4090",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"33.33\">1/3 (33.33%)</span>",
+        "quantity": "20–50"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"33.33\">1/3 (33.33%)</span>",
+        "quantity": "20–50"
+      }
+    ]
+  },
+  {
+    "id": "item-2435",
+    "name": "Coralstone Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "2435",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10\" title=\"10 Copper&#32;Coins\"><span class=\"cc\">10<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Water",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1103",
+    "name": "Slush Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "1103",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "10–25"
+      }
+    ]
+  },
+  {
+    "id": "item-5545",
+    "name": "Overgrown Living Wood Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5545",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-511",
+    "name": "Active Stone Block",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "511",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-512",
+    "name": "Inactive Stone Block",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "512",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4504",
+    "name": "Corrupt Grass Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "4504",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250\" title=\"2 Silver&#32;50 Copper&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50\" title=\"50 Copper&#32;Coins\"><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-775",
+    "name": "Asphalt Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "775",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Blend-O-Matic",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5135",
+    "name": "Venom Dart Trap",
+    "category": "tiles",
+    "description": "block^mechanism.",
+    "stats": {
+      "Internal ID": "5135",
+      "Type": "block^mechanism",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"6000\" title=\"60 Silver&#32;Coins\"><span class=\"sc\">60<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-746",
+    "name": "Jungle Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "746",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"10\" title=\"10 Copper&#32;Coins\"><span class=\"cc\">10<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2\" title=\"2 Copper&#32;Coins\"><span class=\"cc\">2<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1150",
+    "name": "Wooden Spike",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "1150",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4091",
+    "name": "Anti-Portal Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "4091",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-747",
+    "name": "Flower Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "747",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"10\" title=\"10 Copper&#32;Coins\"><span class=\"cc\">10<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2\" title=\"2 Copper&#32;Coins\"><span class=\"cc\">2<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5376",
+    "name": "Forbidden Lihzahrd Brick Wall",
+    "category": "tiles",
+    "description": "wall.",
+    "stats": {
+      "Internal ID": "5376",
+      "Type": "wall",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      }
+    ]
+  }
+]

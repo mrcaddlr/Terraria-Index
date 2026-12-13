@@ -1,1 +1,2151 @@
-[]
+[
+  {
+    "id": "item-669",
+    "name": "Fish",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "669",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1311",
+    "name": "Eye Spring",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1311",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "6",
+      "Sell price": "<span class=\"coin\" title=\"3 Gold&#32;Coins\" data-sort-value=\"30000\"><span class=\"gc\">3<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">6.67%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">10%</abbr>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4960",
+    "name": "Regal Delicacy",
+    "category": "pets",
+    "description": "pet summon^crafting material.",
+    "stats": {
+      "Internal ID": "4960",
+      "Type": "pet summon^crafting material",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1182",
+    "name": "Seedling",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1182",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "6.67%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5048",
+    "name": "Shiny Black Slab",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5048",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "<span class=\"rarity\"><s class=\"sortkey\" style=\"display:none;\">05*</s>[[File:Rarity color 5.png|Pink (Rarity level: 5)|link=Category:Items of rarity 5]]</span>[[Category:Items of rarity 5]]"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4550",
+    "name": "Bamboo Leaf",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4550",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"75 Gold&#32;Coins\" data-sort-value=\"750000\"><span class=\"gc\">75<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"15 Gold&#32;Coins\" data-sort-value=\"150000\"><span class=\"gc\">15<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4805",
+    "name": "Robotic Skull",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4805",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4813",
+    "name": "Shrub Star",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4813",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >5–25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5088",
+    "name": "Bernie's Button",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5088",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"25 Gold&#32;Coins\" data-sort-value=\"250000\"><span class=\"gc\">25<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4803",
+    "name": "Deactivated Probe",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4803",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3628",
+    "name": "Companion Cube",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "3628",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"5 Platinum&#32;Coins\" data-sort-value=\"5000000\"><span class=\"pc\">5<i> PC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"1 Platinum&#32;Coin\" data-sort-value=\"1000000\"><span class=\"pc\">1<i> PC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5054",
+    "name": "Mysterious Package",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5054",
+      "Type": "pet summon",
+      "Max stack": "1",
+      "Rarity": "<span class=\"rarity\"><s class=\"sortkey\" style=\"display:none;\">05*</s>[[File:Rarity color 5.png|Pink (Rarity level: 5)|link=Category:Items of rarity 5]]</span>[[Category:Items of rarity 5]]"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1927",
+    "name": "Dog Whistle",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1927",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">0.24%<br/>0.23% <span class=\"note-text \">(Hardmode)</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4809",
+    "name": "Tablet Fragment",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4809",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4804",
+    "name": "Pair of Eyeballs",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4804",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4366",
+    "name": "Eucalyptus Sap",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4366",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.0992%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5089",
+    "name": "Glommer's Flower",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5089",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "1%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1799",
+    "name": "Magical Pumpkin Seed",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1799",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4777",
+    "name": "Lightning Carrot",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4777",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"50 Gold&#32;Coins\" data-sort-value=\"500000\"><span class=\"gc\">50<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4808",
+    "name": "Pork of the Sea",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4808",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4816",
+    "name": "Ogre's Club",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4816",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">25%</abbr>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4603",
+    "name": "Birdie Rattle",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4603",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"50 Gold&#32;Coins\" data-sort-value=\"500000\"><span class=\"gc\">50<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1798",
+    "name": "Spider Egg",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1798",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2.5–12.5%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >6.25–12.5%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4798",
+    "name": "Suspicious Grinning Eye",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4798",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3855",
+    "name": "Gato Egg",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "3855",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">16.67%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >25%</span>]]</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "8.33%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4802",
+    "name": "Sparkling Honey",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4802",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5055",
+    "name": "Golden Seaweed",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5055",
+      "Type": "pet summon",
+      "Max stack": "1",
+      "Rarity": "<span class=\"rarity\"><s class=\"sortkey\" style=\"display:none;\">06*</s>[[File:Rarity color 6.png|Light Purple (Rarity level: 6)|link=Category:Items of rarity 6]]</span>[[Category:Items of rarity 6]]"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1312",
+    "name": "Toy Sled",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1312",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "6",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;50 Silver&#32;Coins\" data-sort-value=\"25000\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">50<i> SC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2420",
+    "name": "Zephyr Fish",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "2420",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"3 Gold&#32;Coins\" data-sort-value=\"30000\"><span class=\"gc\">3<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1183",
+    "name": "Wisp in a Bottle",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "1183",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;50 Silver&#32;Coins\" data-sort-value=\"55000\"><span class=\"gc\">5<i> GC</i></span><span class=\"sc\">50<i> SC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal\">0.25%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">0.5%</abbr>]]</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">0.25%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">0.5%</abbr>]]</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">0.25%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >0.5%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1180",
+    "name": "Parrot Cracker",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1180",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"3 Platinum&#32;75 Gold&#32;Coins\" data-sort-value=\"3750000\"><span class=\"pc\">3<i> PC</i></span><span class=\"gc\">75<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"75 Gold&#32;Coins\" data-sort-value=\"750000\"><span class=\"gc\">75<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4701",
+    "name": "Mud Bud",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4701",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"50 Gold&#32;Coins\" data-sort-value=\"500000\"><span class=\"gc\">50<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4806",
+    "name": "Plantera Seedling",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4806",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4817",
+    "name": "Betsy's Egg",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4817",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3857",
+    "name": "Dragon Egg",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "3857",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">16.67%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >25%</span>]]</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "8.33%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1171",
+    "name": "Tiki Totem",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1171",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"2 Platinum&#32;Coins\" data-sort-value=\"2000000\"><span class=\"pc\">2<i> PC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"40 Gold&#32;Coins\" data-sort-value=\"400000\"><span class=\"gc\">40<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4736",
+    "name": "Full Moon Squeaky Toy",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4736",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"30 Gold&#32;Coins\" data-sort-value=\"300000\"><span class=\"gc\">30<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1181",
+    "name": "Strange Glowing Mushroom",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1181",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"45 Gold&#32;Coins\" data-sort-value=\"450000\"><span class=\"gc\">45<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"9 Gold&#32;Coins\" data-sort-value=\"90000\"><span class=\"gc\">9<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5090",
+    "name": "Deerclops Eyeball",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5090",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4605",
+    "name": "Bedazzled Nectar",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4605",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"1 Platinum&#32;Coin\" data-sort-value=\"1000000\"><span class=\"pc\">1<i> PC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"20 Gold&#32;Coins\" data-sort-value=\"200000\"><span class=\"gc\">20<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4365",
+    "name": "Celestial Wand",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4365",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Buy price": "<span class=\"coin\" title=\"1 Platinum&#32;Coin\" data-sort-value=\"1000000\"><span class=\"pc\">1<i> PC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"20 Gold&#32;Coins\" data-sort-value=\"200000\"><span class=\"gc\">20<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4814",
+    "name": "Frozen Crown",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4814",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">12.5–25%</abbr>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1169",
+    "name": "Bone Key",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1169",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4815",
+    "name": "Cosmic Skateboard",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4815",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1837",
+    "name": "Cursed Sapling",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1837",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2.86–20%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >5–20%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5131",
+    "name": "Resplendent Dessert",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5131",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5332",
+    "name": "Spiffo Plush",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5332",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5513",
+    "name": "Puffer Shrimp",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5513",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4799",
+    "name": "Writhing Remains",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4799",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4801",
+    "name": "Possessed Skull",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4801",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5400",
+    "name": "The Dirtiest Block",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5400",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"2 Silver&#32;Coins\" data-sort-value=\"200\"><span class=\"sc\">2<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4425",
+    "name": "Shark Bait",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4425",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"10\">1/10 (10%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"10\">1/10 (10%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4737",
+    "name": "Ornate Shadow Key",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4737",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"10\">1/10 (10%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5276",
+    "name": "Stardrop",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5276",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1959",
+    "name": "Baby Grinch's Mischief Whistle",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1959",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">1.11–2.22%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">3.33–6.67%</abbr>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5333",
+    "name": "Glow Tulip",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5333",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-994",
+    "name": "Eater's Bone",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "994",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"75000\" title=\"7 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3060",
+    "name": "Bone Rattle",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "3060",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"75000\" title=\"7 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5466",
+    "name": "Swarm Grenade",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5466",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-603",
+    "name": "Carrot",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "603",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1242",
+    "name": "Amber Mosquito",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1242",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"75000\" title=\"7 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4811",
+    "name": "Jewel of Light",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "4811",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4604",
+    "name": "Exotic Chew Toy",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4604",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1000000\" title=\"1 Platinum&#32;Coin\"><span class=\"pc\">1<span class=\"t\">&nbsp;Platinum</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"200000\" title=\"20 Gold&#32;Coins\"><span class=\"gc\">20<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1172",
+    "name": "Lizard Egg",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1172",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.1%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.1%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-753",
+    "name": "Seaweed",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "753",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1810",
+    "name": "Unlucky Yarn",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1810",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"0.67\">1/150 (0.67%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4810",
+    "name": "Piece of Moon Squid",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4810",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5297",
+    "name": "Blue Chicken Egg",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5297",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1170",
+    "name": "Nectar",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "1170",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"30000\" title=\"3 Gold&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "6.7%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >11%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4735",
+    "name": "Ball O' Fuse Wire",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4735",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"500000\" title=\"50 Gold&#32;Coins\"><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-115",
+    "name": "Shadow Orb",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "115",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span> / <span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3062",
+    "name": "Crimson Heart",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "3062",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4807",
+    "name": "Guardian Golem",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "4807",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5523",
+    "name": "Friendly Boulder",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5523",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5654",
+    "name": "Friendly Rainbow Boulder",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5654",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3856",
+    "name": "Creeper Egg",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "3856",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">20%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">25%</abbr>]]</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "10%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4797",
+    "name": "Royal Delight",
+    "category": "pets",
+    "description": "pet summon^crafting material.",
+    "stats": {
+      "Internal ID": "4797",
+      "Type": "pet summon^crafting material",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4800",
+    "name": "Brain in a Jar",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4800",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3043",
+    "name": "Magic Lantern",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "3043",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">[[I am error#chest loot|More info]] <div class=\"note-text \">(In [[I am error]] worlds)</div></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3577",
+    "name": "Suspicious Looking Tentacle",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "3577",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "-12",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4551",
+    "name": "Slice of Hell Cake",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "4551",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"10\">1/10 (10%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-425",
+    "name": "Fairy Bell",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "425",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5517",
+    "name": "Faecorn",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5517",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.0993%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2587",
+    "name": "Beguiling Lyre",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "2587",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"4.72\">59/1250 (4.72%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"4.8\">6/125 (4.8%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5098",
+    "name": "Eye Bone",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5098",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "33%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "33%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4812",
+    "name": "Pumpkin Scented Candle",
+    "category": "pets",
+    "description": "light pet.",
+    "stats": {
+      "Internal ID": "4812",
+      "Type": "light pet",
+      "Max stack": "9999",
+      "Rarity": "-13",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >12.5–25%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5091",
+    "name": "Monster Meat",
+    "category": "pets",
+    "description": "pet summon.",
+    "stats": {
+      "Internal ID": "5091",
+      "Type": "pet summon",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.07%",
+        "quantity": "1"
+      }
+    ]
+  }
+]

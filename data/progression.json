@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": "progression-pre-hardmode",
+    "name": "Pre-Hardmode",
+    "category": "progression",
+    "description": "The opening stage of a world, before the transition to Hardmode."
+  },
+  {
+    "id": "progression-hardmode",
+    "name": "Hardmode",
+    "category": "progression",
+    "description": "A major world-state transition after the Wall of Flesh is defeated."
+  },
+  {
+    "id": "progression-mechanical",
+    "name": "Mechanical bosses",
+    "category": "progression",
+    "description": "The three mechanical boss encounters that unlock later progression."
+  },
+  {
+    "id": "progression-plantera",
+    "name": "Plantera",
+    "category": "progression",
+    "description": "Defeating Plantera advances the world into the later stages of Hardmode."
+  },
+  {
+    "id": "progression-golem",
+    "name": "Golem",
+    "category": "progression",
+    "description": "A major encounter found in the Jungle Temple."
+  },
+  {
+    "id": "progression-cultist",
+    "name": "Lunatic Cultist",
+    "category": "progression",
+    "description": "The encounter that begins the Lunar Events."
+  },
+  {
+    "id": "progression-moon-lord",
+    "name": "Moon Lord",
+    "category": "progression",
+    "description": "The final major boss encounter in the main progression."
+  }
+]

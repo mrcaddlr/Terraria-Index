@@ -1,0 +1,2596 @@
+[
+  {
+    "id": "item-283",
+    "name": "Seed",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "283",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Damage": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3103",
+    "name": "Endless Quiver",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3103",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "5",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Crystal Ball",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4459",
+    "name": "Dry Rocket",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "4459",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"50 Silver&#32;Coins\" data-sort-value=\"5000\"><span class=\"sc\">50<i> SC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "40",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4447",
+    "name": "Wet Rocket",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "4447",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "40",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Water",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4448",
+    "name": "Lava Rocket",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "4448",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "40",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Lava",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4449",
+    "name": "Honey Rocket",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "4449",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "40",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Honey",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1310",
+    "name": "Poison Dart",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1310",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Damage": "10",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4446",
+    "name": "Cluster Rocket II",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "4446",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"15 Silver&#32;Coins\" data-sort-value=\"1500\"><span class=\"sc\">15<i> SC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"3 Silver&#32;Coins\" data-sort-value=\"300\"><span class=\"sc\">3<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "50",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1334",
+    "name": "Ichor Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1334",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"8 Copper&#32;Coins\" data-sort-value=\"8\"><span class=\"cc\">8<i> CC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "16",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3567",
+    "name": "Luminite Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3567",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" title=\"2 Copper&#32;Coins\" data-sort-value=\"2\"><span class=\"cc\">2<i> CC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "20",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-516",
+    "name": "Holy Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "516",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"16 Copper&#32;Coins\" data-sort-value=\"16\"><span class=\"cc\">16<i> CC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "13",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3009",
+    "name": "Crystal Dart",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3009",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"6 Copper&#32;Coins\" data-sort-value=\"6\"><span class=\"cc\">6<i> CC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "14",
+      "Knockback": "3.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4445",
+    "name": "Cluster Rocket I",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "4445",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" title=\"7 Silver&#32;50 Copper&#32;Coins\" data-sort-value=\"750\"><span class=\"sc\">7<i> SC</i></span><span class=\"cc\">50<i> CC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"1 Silver&#32;50 Copper&#32;Coins\" data-sort-value=\"150\"><span class=\"sc\">1<i> SC</i></span><span class=\"cc\">50<i> CC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "50",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1352",
+    "name": "Golden Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1352",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"8 Copper&#32;Coins\" data-sort-value=\"8\"><span class=\"cc\">8<i> CC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "10",
+      "Knockback": "3.6"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-27",
+    "name": "Acorn",
+    "category": "ammunition",
+    "description": "seeds^ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "27",
+      "Type": "seeds^ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"10\" title=\"10 Copper&#32;Coins\"><span class=\"cc\">10<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2\" title=\"2 Copper&#32;Coins\"><span class=\"cc\">2<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "14.0206%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "14.1429%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "14.1429%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "14.1429%",
+        "quantity": "1–2"
+      }
+    ]
+  },
+  {
+    "id": "item-1235",
+    "name": "Chlorophyte Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1235",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "16",
+      "Knockback": "3.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4458",
+    "name": "Mini Nuke II",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "4458",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "75",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Autohammer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4457",
+    "name": "Mini Nuke I",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "4457",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "75",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Autohammer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1341",
+    "name": "Venom Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1341",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"18\" title=\"18 Copper&#32;Coins\"><span class=\"cc\">18<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "19",
+      "Knockback": "4.2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1350",
+    "name": "Nano Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1350",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"8\" title=\"8 Copper&#32;Coins\"><span class=\"cc\">8<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "10",
+      "Knockback": "3.6"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1335",
+    "name": "Ichor Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1335",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"6\" title=\"6 Copper&#32;Coins\"><span class=\"cc\">6<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "13",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1302",
+    "name": "High Velocity Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1302",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"8\" title=\"8 Copper&#32;Coins\"><span class=\"cc\">8<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "11",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-265",
+    "name": "Hellfire Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "265",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "13",
+      "Knockback": "8"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "50–74"
+      }
+    ]
+  },
+  {
+    "id": "item-3010",
+    "name": "Cursed Dart",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3010",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"6\" title=\"6 Copper&#32;Coins\"><span class=\"cc\">6<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "9",
+      "Knockback": "2.2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3104",
+    "name": "Endless Musket Pouch",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3104",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "7",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Crystal Ball",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-546",
+    "name": "Cursed Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "546",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"6\" title=\"6 Copper&#32;Coins\"><span class=\"cc\">6<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "15",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-515",
+    "name": "Crystal Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "515",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"6\" title=\"6 Copper&#32;Coins\"><span class=\"cc\">6<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "9",
+      "Knockback": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1349",
+    "name": "Party Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1349",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2\" title=\"2 Copper&#32;Coins\"><span class=\"cc\">2<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "10",
+      "Knockback": "5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"11.11\">1/9 (11.11%)</span>",
+        "quantity": "30–90"
+      }
+    ]
+  },
+  {
+    "id": "item-1342",
+    "name": "Venom Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1342",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"8\" title=\"8 Copper&#32;Coins\"><span class=\"cc\">8<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "15",
+      "Knockback": "4.1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-23",
+    "name": "Gel",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "23",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "2–3"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "2–4"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–20"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "97.78%",
+        "quantity": "2–6"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "5–10"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "2–5"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "2–5"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100% <span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span>",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "2–4"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100% <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span>",
+        "quantity": "2–4"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "2–4"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      }
+    ]
+  },
+  {
+    "id": "item-1261",
+    "name": "Stynger Bolt",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1261",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"75\" title=\"75 Copper&#32;Coins\"><span class=\"cc\">75<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15\" title=\"15 Copper&#32;Coins\"><span class=\"cc\">15<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "17",
+      "Knockback": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "14.29%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "14.29%"
+      }
+    ]
+  },
+  {
+    "id": "item-75",
+    "name": "Fallen Star",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "75",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"500\" title=\"5 Silver&#32;Coins\"><span class=\"sc\">5<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3011",
+    "name": "Ichor Dart",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3011",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"6\" title=\"6 Copper&#32;Coins\"><span class=\"cc\">6<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "10",
+      "Knockback": "2.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-40",
+    "name": "Wooden Arrow",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "40",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"5\" title=\"5 Copper&#32;Coins\"><span class=\"cc\">5<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "5",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span> <span class=\"note-text \">(Underground)</span></span>",
+        "quantity": "25–49"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"33.33\">1/3 (33.33%)</span>",
+        "quantity": "25–50"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–9"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–9"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–9"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–9"
+      }
+    ]
+  },
+  {
+    "id": "item-3003",
+    "name": "Bone Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3003",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"15\" title=\"15 Copper&#32;Coins\"><span class=\"cc\">15<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3\" title=\"3 Copper&#32;Coins\"><span class=\"cc\">3<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "8",
+      "Knockback": "2.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-545",
+    "name": "Cursed Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "545",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"8\" title=\"8 Copper&#32;Coins\"><span class=\"cc\">8<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "17",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-41",
+    "name": "Flaming Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "41",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2\" title=\"2 Copper&#32;Coins\"><span class=\"cc\">2<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "7",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span> <span class=\"note-text \">(Cavern)</span></span>",
+        "quantity": "25–50"
+      }
+    ]
+  },
+  {
+    "id": "item-988",
+    "name": "Frostburn Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "988",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3\" title=\"3 Copper&#32;Coins\"><span class=\"cc\">3<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "9",
+      "Knockback": "2.2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-780",
+    "name": "Green Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "780",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5392",
+    "name": "Yellow Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5392",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5393",
+    "name": "White Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5393",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5394",
+    "name": "Brown Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5394",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-781",
+    "name": "Blue Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "781",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-782",
+    "name": "Purple Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "782",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-783",
+    "name": "Dark Blue Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "783",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-784",
+    "name": "Red Solution",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "784",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300\" title=\"3 Silver&#32;Coins\"><span class=\"sc\">3<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1836",
+    "name": "Stake",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1836",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"15\" title=\"15 Copper&#32;Coins\"><span class=\"cc\">15<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3\" title=\"3 Copper&#32;Coins\"><span class=\"cc\">3<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "25",
+      "Knockback": "4.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2.86–20%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >5–20%</span>]]</span></span>"
+      }
+    ]
+  },
+  {
+    "id": "item-3108",
+    "name": "Nail",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3108",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "30",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">4%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >7.84%</span>]]</span></span>"
+      }
+    ]
+  },
+  {
+    "id": "item-5348",
+    "name": "Shimmer Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5348",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2\" title=\"2 Copper&#32;Coins\"><span class=\"cc\">2<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "12",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-169",
+    "name": "Sand Block",
+    "category": "ammunition",
+    "description": "block^ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "169",
+      "Type": "block^ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Chlorophyte Extractinator",
+        "ingredients": []
+      },
+      {
+        "station": "Chlorophyte Extractinator",
+        "ingredients": []
+      },
+      {
+        "station": "Chlorophyte Extractinator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-370",
+    "name": "Ebonsand Block",
+    "category": "ammunition",
+    "description": "block^ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "370",
+      "Type": "block^ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-408",
+    "name": "Pearlsand Block",
+    "category": "ammunition",
+    "description": "block^ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "408",
+      "Type": "block^ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1246",
+    "name": "Crimsand Block",
+    "category": "ammunition",
+    "description": "block^ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "1246",
+      "Type": "block^ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-771",
+    "name": "Rocket I",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "771",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"50\" title=\"50 Copper&#32;Coins\"><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10\" title=\"10 Copper&#32;Coins\"><span class=\"cc\">10<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "40",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "12.5%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "12.5%"
+      }
+    ]
+  },
+  {
+    "id": "item-772",
+    "name": "Rocket II",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "772",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250\" title=\"2 Silver&#32;50 Copper&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50\" title=\"50 Copper&#32;Coins\"><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "40",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-773",
+    "name": "Rocket III",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "773",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "65",
+      "Knockback": "6"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-774",
+    "name": "Rocket IV",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "774",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"500\" title=\"5 Silver&#32;Coins\"><span class=\"sc\">5<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "65",
+      "Knockback": "6"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-47",
+    "name": "Unholy Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "47",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"40\" title=\"40 Copper&#32;Coins\"><span class=\"cc\">40<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"8\" title=\"8 Copper&#32;Coins\"><span class=\"cc\">8<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "12",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "20–50"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "20–50"
+      }
+    ]
+  },
+  {
+    "id": "item-1179",
+    "name": "Chlorophyte Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1179",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10\" title=\"10 Copper&#32;Coins\"><span class=\"cc\">10<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "9",
+      "Knockback": "4.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1783",
+    "name": "Candy Corn",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1783",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"5\" title=\"5 Copper&#32;Coins\"><span class=\"cc\">5<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "9",
+      "Knockback": "1.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2.5–12.5%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >6.25–12.5%</span>]]</span></span>"
+      }
+    ]
+  },
+  {
+    "id": "item-1351",
+    "name": "Exploding Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1351",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"8\" title=\"8 Copper&#32;Coins\"><span class=\"cc\">8<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "10",
+      "Knockback": "6.6"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-234",
+    "name": "Meteor Shot",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "234",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "8",
+      "Knockback": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-51",
+    "name": "Jester's Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "51",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "10",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span> <span class=\"note-text \">(Cavern)</span></span>",
+        "quantity": "25–50"
+      }
+    ]
+  },
+  {
+    "id": "item-931",
+    "name": "Flare",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "931",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"7\" title=\"7 Copper&#32;Coins\"><span class=\"cc\">7<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "1",
+      "Knockback": "1.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"4.75\">19/400 (4.75%)</span> <span class=\"note-text \">(Underground)</span><br/>\n<span class=\"chance\" data-sort-value=\"13.33\">2/15 (13.33%)</span> <span class=\"note-text \">(Cavern)</span><br/>\n<span class=\"chance\" data-sort-value=\"12.67\">19/150 (12.67%)</span> <span class=\"note-text \">(\"lava layer\")</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1614",
+    "name": "Blue Flare",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1614",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"7\" title=\"7 Copper&#32;Coins\"><span class=\"cc\">7<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "1",
+      "Knockback": "1.5"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5377",
+    "name": "Spelunker Flare",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5377",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"150\" title=\"1 Silver&#32;50 Copper&#32;Coins\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"30\" title=\"30 Copper&#32;Coins\"><span class=\"cc\">30<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "1",
+      "Knockback": "1.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5378",
+    "name": "Cursed Flare",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5378",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "1",
+      "Knockback": "1.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5379",
+    "name": "Rainbow Flare",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5379",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "1",
+      "Knockback": "1.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5380",
+    "name": "Shimmer Flare",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "5380",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "1",
+      "Knockback": "1.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-71",
+    "name": "Copper Coin",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "71",
+      "Type": "ammunition^crafting material",
+      "Max stack": "100",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Damage": "25"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/12 * 0.2262190625",
+        "quantity": "50–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "50–99"
+      }
+    ]
+  },
+  {
+    "id": "item-72",
+    "name": "Silver Coin",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "72",
+      "Type": "ammunition^crafting material",
+      "Max stack": "100",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Damage": "50"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"9.52\">2/21 (9.52%)</span>",
+        "quantity": "20–90"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"9.52\">2/21 (9.52%)</span>",
+        "quantity": "20–90"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span> <span class=\"note-text \">(Underground)</span></span>",
+        "quantity": "50–89"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/12 * 0.2262190625",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "20–99"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"77.78\">7/9 (77.78%)</span>",
+        "quantity": "10–200"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span>",
+        "quantity": "10–29"
+      }
+    ]
+  },
+  {
+    "id": "item-73",
+    "name": "Gold Coin",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "73",
+      "Type": "ammunition^crafting material",
+      "Max stack": "100",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Damage": "100"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–10"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"33.33\">1/3 (33.33%)</span>",
+        "quantity": "8–20"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"33.33\">1/3 (33.33%)</span>",
+        "quantity": "8–20"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"4.76\">1/21 (4.76%)</span>",
+        "quantity": "1–5"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"4.76\">1/21 (4.76%)</span>",
+        "quantity": "1–5"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span>",
+        "quantity": "2–4"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span> <span class=\"note-text \">(Cavern)</span></span>",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/12 * 0.2262190625",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–10"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "1/240",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      }
+    ]
+  },
+  {
+    "id": "item-74",
+    "name": "Platinum Coin",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "74",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Damage": "200"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-97",
+    "name": "Musket Ball",
+    "category": "ammunition",
+    "description": "ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "97",
+      "Type": "ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"7\" title=\"7 Copper&#32;Coins\"><span class=\"cc\">7<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1\" title=\"1 Copper&#32;Coin\"><span class=\"cc\">1<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "7",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100% <span class=\"note-text \">(on first destruction)</span><br/>20% <span class=\"note-text \">(all other destructions)</span>"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100% <span class=\"note-text \">(on first destruction)</span><br/>20% <span class=\"note-text \">(all other destructions)</span>"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">0.64%<br/>0.6% <span class=\"note-text \">(Hardmode)</span></span>",
+        "quantity": "30–60"
+      }
+    ]
+  },
+  {
+    "id": "item-4915",
+    "name": "Tungsten Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "4915",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"18\" title=\"18 Copper&#32;Coins\"><span class=\"cc\">18<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3\" title=\"3 Copper&#32;Coins\"><span class=\"cc\">3<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "9",
+      "Knockback": "4"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "50–74"
+      }
+    ]
+  },
+  {
+    "id": "item-1785",
+    "name": "Explosive Jack O' Lantern",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "1785",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"15\" title=\"15 Copper&#32;Coins\"><span class=\"cc\">15<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3\" title=\"3 Copper&#32;Coins\"><span class=\"cc\">3<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "60",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2.5–12.5%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >6.25–12.5%</span>]]</span></span>"
+      }
+    ]
+  },
+  {
+    "id": "item-353",
+    "name": "Ale",
+    "category": "ammunition",
+    "description": "potion^ammunition^crafting material.",
+    "stats": {
+      "Internal ID": "353",
+      "Type": "potion^ammunition^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Keg",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-278",
+    "name": "Silver Bullet",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "278",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"15\" title=\"15 Copper&#32;Coins\"><span class=\"cc\">15<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3\" title=\"3 Copper&#32;Coins\"><span class=\"cc\">3<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "9",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "50–74"
+      }
+    ]
+  },
+  {
+    "id": "item-3568",
+    "name": "Luminite Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "3568",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2\" title=\"2 Copper&#32;Coins\"><span class=\"cc\">2<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "15",
+      "Knockback": "3.5"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  }
+]

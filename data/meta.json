@@ -1,0 +1,12 @@
+[
+  {
+    "generatedAt": "2026-12-13T18:49:12Z",
+    "source": "Official Terraria Wiki Cargo API",
+    "itemEntries": 5901,
+    "recipeEntries": 3948,
+    "npcEntries": 0,
+    "enemyEntries": 771,
+    "bossEntries": 18,
+    "note": "All item categories are imported. Some legacy platform/version records may be incomplete."
+  }
+]

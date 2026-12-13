@@ -1,1 +1,128 @@
-[]
+[
+  {
+    "id": "boss-king-slime",
+    "name": "King Slime",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Slime Crown, or encounter it during a qualifying Slime Rain."
+  },
+  {
+    "id": "boss-eye-of-cthulhu",
+    "name": "Eye of Cthulhu",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Suspicious Looking Eye at night. It can also spawn naturally when world conditions are met."
+  },
+  {
+    "id": "boss-eater-of-worlds",
+    "name": "Eater of Worlds",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Break three Shadow Orbs, or use Worm Food in the Corruption."
+  },
+  {
+    "id": "boss-brain-of-cthulhu",
+    "name": "Brain of Cthulhu",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Break three Crimson Hearts, or use a Bloody Spine in the Crimson."
+  },
+  {
+    "id": "boss-queen-bee",
+    "name": "Queen Bee",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Destroy a Larva inside a Bee Hive, or use Abeemination in the Jungle."
+  },
+  {
+    "id": "boss-skeletron",
+    "name": "Skeletron",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Speak to the Old Man at the Dungeon entrance at night and choose the curse option."
+  },
+  {
+    "id": "boss-deerclops",
+    "name": "Deerclops",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Deer Thing in the Snow biome, or meet its natural blizzard spawn conditions."
+  },
+  {
+    "id": "boss-wall-of-flesh",
+    "name": "Wall of Flesh",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Drop a Guide Voodoo Doll into lava in the Underworld while the Guide is alive."
+  },
+  {
+    "id": "boss-queen-slime",
+    "name": "Queen Slime",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Gelatin Crystal in the Underground Hallow."
+  },
+  {
+    "id": "boss-the-twins",
+    "name": "The Twins",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Mechanical Eye at night, or meet its natural spawn conditions."
+  },
+  {
+    "id": "boss-the-destroyer",
+    "name": "The Destroyer",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Mechanical Worm at night, or meet its natural spawn conditions."
+  },
+  {
+    "id": "boss-skeletron-prime",
+    "name": "Skeletron Prime",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Mechanical Skull at night, or meet its natural spawn conditions."
+  },
+  {
+    "id": "boss-plantera",
+    "name": "Plantera",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Break a Plantera's Bulb in the Underground Jungle after the mechanical bosses are defeated."
+  },
+  {
+    "id": "boss-golem",
+    "name": "Golem",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Lihzahrd Power Cell at the Lihzahrd Altar in the Jungle Temple."
+  },
+  {
+    "id": "boss-duke-fishron",
+    "name": "Duke Fishron",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Fish in the Ocean using a Truffle Worm as bait."
+  },
+  {
+    "id": "boss-empress-of-light",
+    "name": "Empress of Light",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Defeat a Prismatic Lacewing in the Hallow at night."
+  },
+  {
+    "id": "boss-lunatic-cultist",
+    "name": "Lunatic Cultist",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Defeat the four Cultists at the Dungeon entrance after Golem has been defeated."
+  },
+  {
+    "id": "boss-moon-lord",
+    "name": "Moon Lord",
+    "category": "bosses",
+    "description": "Boss encounter.",
+    "summon": "Use a Celestial Sigil, or defeat the four Celestial Pillars."
+  }
+]

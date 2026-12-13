@@ -1,0 +1,6155 @@
+[
+  {
+    "id": "item-383",
+    "name": "Cobalt Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "383",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;8 Silver&#32;Coins\" data-sort-value=\"10800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">8<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "23",
+      "Knockback": "2.75",
+      "Axe power": "70%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-387",
+    "name": "Adamantite Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "387",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;16 Silver&#32;Coins\" data-sort-value=\"21600\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">16<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "33",
+      "Knockback": "4.5",
+      "Axe power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1190",
+    "name": "Palladium Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1190",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;44 Silver&#32;Coins\" data-sort-value=\"14400\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">44<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "26",
+      "Knockback": "2.9",
+      "Axe power": "75%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1204",
+    "name": "Titanium Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1204",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;52 Silver&#32;Coins\" data-sort-value=\"25200\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">52<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "34",
+      "Knockback": "4.6",
+      "Axe power": "105%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1233",
+    "name": "Chlorophyte Greataxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1233",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;32 Silver&#32;Coins\" data-sort-value=\"43200\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">32<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "70",
+      "Knockback": "7",
+      "Axe power": "115%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-993",
+    "name": "Adamantite Waraxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "993",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;16 Silver&#32;Coins\" data-sort-value=\"21600\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">16<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "43",
+      "Knockback": "7",
+      "Axe power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1507",
+    "name": "Spectre Hamaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1507",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;32 Silver&#32;Coins\" data-sort-value=\"43200\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">32<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "60",
+      "Knockback": "7",
+      "Axe power": "150%",
+      "Hammer power": "90%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1232",
+    "name": "Chlorophyte Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1232",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;32 Silver&#32;Coins\" data-sort-value=\"43200\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">32<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "50",
+      "Knockback": "4.6",
+      "Axe power": "115%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-799",
+    "name": "Blood Lust Cluster",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "799",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"27 Silver&#32;Coins\" data-sort-value=\"2700\"><span class=\"sc\">27<i> SC</i></span></span>",
+      "Damage": "22",
+      "Knockback": "6",
+      "Axe power": "75%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1262",
+    "name": "Chlorophyte Jackhammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1262",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;32 Silver&#32;Coins\" data-sort-value=\"43200\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">32<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "45",
+      "Knockback": "5.2",
+      "Hammer power": "90%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-7",
+    "name": "Iron Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "7",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"3 Silver&#32;20 Copper&#32;Coins\" data-sort-value=\"320\"><span class=\"sc\">3<i> SC</i></span><span class=\"cc\">20<i> CC</i></span></span>",
+      "Damage": "7",
+      "Knockback": "5.5",
+      "Hammer power": "40%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-654",
+    "name": "Ebonwood Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "654",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Damage": "7",
+      "Knockback": "5.5",
+      "Hammer power": "40%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1305",
+    "name": "The Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1305",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "72",
+      "Knockback": "7.25",
+      "Axe power": "175%",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "2%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2782",
+    "name": "Solar Flare Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2782",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "100",
+      "Knockback": "6",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2772",
+    "name": "Vortex Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2772",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "100",
+      "Knockback": "6",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2777",
+    "name": "Nebula Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2777",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "100",
+      "Knockback": "6",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3462",
+    "name": "Stardust Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3462",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "100",
+      "Knockback": "6",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2516",
+    "name": "Palm Wood Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2516",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Damage": "4",
+      "Knockback": "5.5",
+      "Hammer power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1",
+    "name": "Iron Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"4 Silver&#32;Coins\" data-sort-value=\"400\"><span class=\"sc\">4<i> SC</i></span></span>",
+      "Damage": "5",
+      "Knockback": "2",
+      "Pickaxe power": "40%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-384",
+    "name": "Mythril Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "384",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;62 Silver&#32;Coins\" data-sort-value=\"16200\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">62<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "29",
+      "Knockback": "3",
+      "Axe power": "85%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4821",
+    "name": "Lavaproof Bug Net",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4821",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Hellforge",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-991",
+    "name": "Cobalt Waraxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "991",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;8 Silver&#32;Coins\" data-sort-value=\"10800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">8<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "33",
+      "Knockback": "5",
+      "Axe power": "70%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4095",
+    "name": "Golf Whistle",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4095",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Buy price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1222",
+    "name": "Palladium Waraxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1222",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;44 Silver&#32;Coins\" data-sort-value=\"14400\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">44<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "36",
+      "Knockback": "5.5",
+      "Axe power": "75%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2746",
+    "name": "Boreal Wood Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2746",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Damage": "4",
+      "Knockback": "5.5",
+      "Hammer power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-204",
+    "name": "Meteor Hamaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "204",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"30 Silver&#32;Coins\" data-sort-value=\"3000\"><span class=\"sc\">30<i> SC</i></span></span>",
+      "Damage": "20",
+      "Knockback": "7",
+      "Axe power": "100%",
+      "Hammer power": "60%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-660",
+    "name": "Pearlwood Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "660",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "10",
+      "Knockback": "5.5",
+      "Hammer power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-797",
+    "name": "Flesh Grinder",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "797",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"30 Silver&#32;Coins\" data-sort-value=\"3000\"><span class=\"sc\">30<i> SC</i></span></span>",
+      "Damage": "23",
+      "Knockback": "6",
+      "Hammer power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2783",
+    "name": "Solar Flare Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2783",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "4",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2773",
+    "name": "Vortex Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2773",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "4",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2778",
+    "name": "Nebula Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2778",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "4",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3463",
+    "name": "Stardust Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3463",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "4",
+      "Axe power": "135%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2785",
+    "name": "Solar Flare Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2785",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"8 Gold&#32;Coins\" data-sort-value=\"80000\"><span class=\"gc\">8<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "110",
+      "Knockback": "7",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2775",
+    "name": "Vortex Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2775",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"8 Gold&#32;Coins\" data-sort-value=\"80000\"><span class=\"gc\">8<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "110",
+      "Knockback": "7",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2780",
+    "name": "Nebula Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2780",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"8 Gold&#32;Coins\" data-sort-value=\"80000\"><span class=\"gc\">8<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "110",
+      "Knockback": "7",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3465",
+    "name": "Stardust Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3465",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"8 Gold&#32;Coins\" data-sort-value=\"80000\"><span class=\"gc\">8<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "110",
+      "Knockback": "7",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-10",
+    "name": "Iron Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "10",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"3 Silver&#32;20 Copper&#32;Coins\" data-sort-value=\"320\"><span class=\"sc\">3<i> SC</i></span><span class=\"cc\">20<i> CC</i></span></span>",
+      "Damage": "5",
+      "Knockback": "4.5",
+      "Axe power": "45%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-992",
+    "name": "Mythril Waraxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "992",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;62 Silver&#32;Coins\" data-sort-value=\"16200\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">62<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "39",
+      "Knockback": "6",
+      "Axe power": "85%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-104",
+    "name": "The Breaker",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "104",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"30 Silver&#32;Coins\" data-sort-value=\"3000\"><span class=\"sc\">30<i> SC</i></span></span>",
+      "Damage": "24",
+      "Knockback": "6",
+      "Hammer power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-510",
+    "name": "Wire Cutter",
+    "category": "tools",
+    "description": "tool^mechanism^crafting material.",
+    "stats": {
+      "Internal ID": "510",
+      "Type": "tool^mechanism^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"40 Silver&#32;Coins\" data-sort-value=\"4000\"><span class=\"sc\">40<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3572",
+    "name": "Lunar Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3572",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1197",
+    "name": "Orichalcum Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1197",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;98 Silver&#32;Coins\" data-sort-value=\"19800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">98<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "31",
+      "Knockback": "3.75",
+      "Axe power": "90%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1234",
+    "name": "Chlorophyte Warhammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1234",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;32 Silver&#32;Coins\" data-sort-value=\"43200\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">32<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "8",
+      "Hammer power": "90%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1223",
+    "name": "Orichalcum Waraxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1223",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;98 Silver&#32;Coins\" data-sort-value=\"19800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">98<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "41",
+      "Knockback": "6.5",
+      "Axe power": "90%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-657",
+    "name": "Rich Mahogany Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "657",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Damage": "4",
+      "Knockback": "5.5",
+      "Hammer power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-922",
+    "name": "Shadewood Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "922",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Damage": "7",
+      "Knockback": "5.5",
+      "Hammer power": "40%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5283",
+    "name": "Ash Wood Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5283",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Damage": "9",
+      "Knockback": "5.5",
+      "Hammer power": "45%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3625",
+    "name": "Multicolor Wrench",
+    "category": "tools",
+    "description": "tool^mechanism^crafting material.",
+    "stats": {
+      "Internal ID": "3625",
+      "Type": "tool^mechanism^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;40 Silver&#32;Coins\" data-sort-value=\"24000\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">40<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3183",
+    "name": "Golden Bug Net",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3183",
+      "Type": "tool",
+      "Max stack": "1",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1917",
+    "name": "Candy Cane Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1917",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>",
+      "Damage": "7",
+      "Knockback": "2.5",
+      "Pickaxe power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">0.63%<br/>0.59% <span class=\"note-text \">(Hardmode)</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3522",
+    "name": "Solar Flare Hamaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3522",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "60",
+      "Knockback": "7",
+      "Axe power": "150%",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3523",
+    "name": "Vortex Hamaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3523",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "60",
+      "Knockback": "7",
+      "Axe power": "150%",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3524",
+    "name": "Nebula Hamaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3524",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "60",
+      "Knockback": "7",
+      "Axe power": "150%",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3525",
+    "name": "Stardust Hamaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3525",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "60",
+      "Knockback": "7",
+      "Axe power": "150%",
+      "Hammer power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2798",
+    "name": "Laser Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2798",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "35",
+      "Knockback": "4.75",
+      "Pickaxe power": "230%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-776",
+    "name": "Cobalt Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "776",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;8 Silver&#32;Coins\" data-sort-value=\"10800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">8<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "10",
+      "Knockback": "5",
+      "Pickaxe power": "110%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-778",
+    "name": "Adamantite Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "778",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;16 Silver&#32;Coins\" data-sort-value=\"21600\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">16<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "20",
+      "Knockback": "5",
+      "Pickaxe power": "180%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-990",
+    "name": "Pickaxe Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "990",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;40 Silver&#32;Coins\" data-sort-value=\"44000\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">40<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "35",
+      "Knockback": "4.75",
+      "Pickaxe power": "200%",
+      "Axe power": "110%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1195",
+    "name": "Orichalcum Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1195",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;98 Silver&#32;Coins\" data-sort-value=\"19800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">98<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "17",
+      "Knockback": "5",
+      "Pickaxe power": "165%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-777",
+    "name": "Mythril Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "777",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;62 Silver&#32;Coins\" data-sort-value=\"16200\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">62<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "15",
+      "Knockback": "5",
+      "Pickaxe power": "150%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1196",
+    "name": "Orichalcum Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1196",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;98 Silver&#32;Coins\" data-sort-value=\"19800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">98<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "17",
+      "Knockback": "0.5",
+      "Pickaxe power": "165%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1189",
+    "name": "Palladium Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1189",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;44 Silver&#32;Coins\" data-sort-value=\"14400\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">44<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "12",
+      "Knockback": "0.5",
+      "Pickaxe power": "130%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-385",
+    "name": "Cobalt Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "385",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;8 Silver&#32;Coins\" data-sort-value=\"10800\"><span class=\"gc\">1<i> GC</i></span><span class=\"sc\">8<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "10",
+      "Knockback": "0.5",
+      "Pickaxe power": "110%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2784",
+    "name": "Solar Flare Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2784",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"7 Gold&#32;Coins\" data-sort-value=\"70000\"><span class=\"gc\">7<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "50",
+      "Knockback": "0.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2774",
+    "name": "Vortex Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2774",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"7 Gold&#32;Coins\" data-sort-value=\"70000\"><span class=\"gc\">7<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "50",
+      "Knockback": "0.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2779",
+    "name": "Nebula Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2779",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"7 Gold&#32;Coins\" data-sort-value=\"70000\"><span class=\"gc\">7<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "50",
+      "Knockback": "0.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3464",
+    "name": "Stardust Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3464",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" title=\"7 Gold&#32;Coins\" data-sort-value=\"70000\"><span class=\"gc\">7<i> GC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "50",
+      "Knockback": "0.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3611",
+    "name": "The Grand Design",
+    "category": "tools",
+    "description": "tool^mechanism.",
+    "stats": {
+      "Internal ID": "3611",
+      "Type": "tool^mechanism",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;Coins\" data-sort-value=\"40000\"><span class=\"gc\">4<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-579",
+    "name": "Drax",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "579",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;40 Silver&#32;Coins\" data-sort-value=\"44000\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">40<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "35",
+      "Knockback": "4.75",
+      "Pickaxe power": "200%",
+      "Axe power": "110%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4460",
+    "name": "Sandcastle Bucket",
+    "category": "tools",
+    "description": "tool^furniture.",
+    "stats": {
+      "Internal ID": "4460",
+      "Type": "tool^furniture",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>",
+      "Placeable": "1",
+      "Width": "3",
+      "Height": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"10\">1/10 (10%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"10\">1/10 (10%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-509",
+    "name": "Red Wrench",
+    "category": "tools",
+    "description": "tool^mechanism^crafting material.",
+    "stats": {
+      "Internal ID": "509",
+      "Type": "tool^mechanism^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"40 Silver&#32;Coins\" data-sort-value=\"4000\"><span class=\"sc\">40<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-850",
+    "name": "Blue Wrench",
+    "category": "tools",
+    "description": "tool^mechanism^crafting material.",
+    "stats": {
+      "Internal ID": "850",
+      "Type": "tool^mechanism^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"40 Silver&#32;Coins\" data-sort-value=\"4000\"><span class=\"sc\">40<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-851",
+    "name": "Green Wrench",
+    "category": "tools",
+    "description": "tool^mechanism^crafting material.",
+    "stats": {
+      "Internal ID": "851",
+      "Type": "tool^mechanism^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"40 Silver&#32;Coins\" data-sort-value=\"4000\"><span class=\"sc\">40<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3612",
+    "name": "Yellow Wrench",
+    "category": "tools",
+    "description": "tool^mechanism^crafting material.",
+    "stats": {
+      "Internal ID": "3612",
+      "Type": "tool^mechanism^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"40 Silver&#32;Coins\" data-sort-value=\"4000\"><span class=\"sc\">40<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-388",
+    "name": "Adamantite Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "388",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;16 Silver&#32;Coins\" data-sort-value=\"21600\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">16<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "20",
+      "Knockback": "0.5 <span class=knockback>(Extremely weak)</span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span> / 0 <span class=knockback>(No knockback)</span> <span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span>",
+      "Pickaxe power": "180%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1203",
+    "name": "Titanium Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1203",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;52 Silver&#32;Coins\" data-sort-value=\"25200\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">52<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "27",
+      "Knockback": "0.5",
+      "Pickaxe power": "190%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-217",
+    "name": "Molten Hamaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "217",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" title=\"54 Silver&#32;Coins\" data-sort-value=\"5400\"><span class=\"sc\">54<i> SC</i></span></span>",
+      "Damage": "20",
+      "Knockback": "7",
+      "Axe power": "150%",
+      "Hammer power": "70%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1506",
+    "name": "Spectre Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1506",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"4 Gold&#32;32 Silver&#32;Coins\" data-sort-value=\"43200\"><span class=\"gc\">4<i> GC</i></span><span class=\"sc\">32<i> SC</i></span></span>",
+      "Hardmode": "1",
+      "Damage": "32",
+      "Knockback": "5.25",
+      "Pickaxe power": "200%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-45",
+    "name": "War Axe of the Night",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "45",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"27 Silver&#32;Coins\" data-sort-value=\"2700\"><span class=\"sc\">27<i> SC</i></span></span>",
+      "Damage": "20",
+      "Knockback": "6",
+      "Axe power": "75%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4587",
+    "name": "Worn Golf Club (Iron)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4587",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Silver&#32;Coins\" data-sort-value=\"200\"><span class=\"sc\">2<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4039",
+    "name": "Golf Club (Iron)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4039",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4591",
+    "name": "Fancy Golf Club (Iron)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4591",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4595",
+    "name": "Premium Golf Club (Iron)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4595",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Buy price": "<span class=\"coin\" title=\"25 Gold&#32;Coins\" data-sort-value=\"250000\"><span class=\"gc\">25<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4590",
+    "name": "Worn Golf Club (Driver)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4590",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Silver&#32;Coins\" data-sort-value=\"200\"><span class=\"sc\">2<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4094",
+    "name": "Golf Club (Driver)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4094",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4594",
+    "name": "Fancy Golf Club (Driver)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4594",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4598",
+    "name": "Premium Golf Club (Driver)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4598",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Buy price": "<span class=\"coin\" title=\"25 Gold&#32;Coins\" data-sort-value=\"250000\"><span class=\"gc\">25<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4589",
+    "name": "Worn Golf Club (Wedge)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4589",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Silver&#32;Coins\" data-sort-value=\"200\"><span class=\"sc\">2<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4093",
+    "name": "Golf Club (Wedge)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4093",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4593",
+    "name": "Fancy Golf Club (Wedge)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4593",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4597",
+    "name": "Premium Golf Club (Wedge)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4597",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Buy price": "<span class=\"coin\" title=\"25 Gold&#32;Coins\" data-sort-value=\"250000\"><span class=\"gc\">25<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4588",
+    "name": "Worn Golf Club (Putter)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4588",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" title=\"10 Silver&#32;Coins\" data-sort-value=\"1000\"><span class=\"sc\">10<i> SC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Silver&#32;Coins\" data-sort-value=\"200\"><span class=\"sc\">2<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4092",
+    "name": "Golf Club (Putter)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4092",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4592",
+    "name": "Fancy Golf Club (Putter)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4592",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Buy price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4596",
+    "name": "Premium Golf Club (Putter)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4596",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Buy price": "<span class=\"coin\" title=\"25 Gold&#32;Coins\" data-sort-value=\"250000\"><span class=\"gc\">25<i> GC</i></span></span>",
+      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-196",
+    "name": "Wooden Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "196",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" title=\"10 Copper&#32;Coins\" data-sort-value=\"10\"><span class=\"cc\">10<i> CC</i></span></span>",
+      "Damage": "2",
+      "Knockback": "5.5",
+      "Hammer power": "25%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5391",
+    "name": "Uncumbering Stone",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5391",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4346",
+    "name": "Encumbering Stone",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4346",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"14.29\">1/7 (14.29%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5437",
+    "name": "Shellphone",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5437",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5358",
+    "name": "Shellphone (Home)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5358",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5359",
+    "name": "Shellphone (Spawn)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5359",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5360",
+    "name": "Shellphone (Ocean)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5360",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5361",
+    "name": "Shellphone (Underworld)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5361",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-367",
+    "name": "Pwnhammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "367",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"7800\" title=\"78 Silver&#32;Coins\"><span class=\"sc\">78<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "26",
+      "Knockback": "7.5",
+      "Hammer power": "80%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2610",
+    "name": "Slime Gun",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2610",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "66.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >50%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4262",
+    "name": "Snake Charmer's Flute",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4262",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5335",
+    "name": "Rod of Harmony",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5335",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5574",
+    "name": "Lucky Clover",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5574",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4819",
+    "name": "Demon Conch",
+    "category": "tools",
+    "description": "tool^miscellaneous^crafting material.",
+    "stats": {
+      "Internal ID": "4819",
+      "Type": "tool^miscellaneous^crafting material",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-2320",
+    "name": "Rockfish",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2320",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "24",
+      "Knockback": "6",
+      "Hammer power": "70%"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1800",
+    "name": "Bat Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1800",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"0.66\">149/22500 (0.66%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"10\">1/10 (10%)</span> <div class=\"note-text \">(In [[what a horrible night to have a curse]] worlds (underground / cavern))</div></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2800",
+    "name": "Anti-Gravity Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2800",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"25000\" title=\"2 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.13%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">[[I am error#chest loot|More info]] <div class=\"note-text \">(In [[I am error]] worlds)</div></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2341",
+    "name": "Reaver Shark",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2341",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "16",
+      "Knockback": "3",
+      "Pickaxe power": "59%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">[[I am error#chest loot|More info]] <div class=\"note-text \">(In [[I am error]] worlds)</div></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2342",
+    "name": "Sawtooth Shark",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2342",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "13",
+      "Knockback": "2.25",
+      "Axe power": "70%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">[[I am error#chest loot|More info]] <div class=\"note-text \">(In [[I am error]] worlds)</div></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4263",
+    "name": "Magic Conch",
+    "category": "tools",
+    "description": "tool^miscellaneous^crafting material.",
+    "stats": {
+      "Internal ID": "4263",
+      "Type": "tool^miscellaneous^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-437",
+    "name": "Dual Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "437",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"30000\" title=\"3 Gold&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "16.67%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1202",
+    "name": "Titanium Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1202",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"25200\" title=\"2 Gold&#32;52 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">52<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "27",
+      "Knockback": "5",
+      "Pickaxe power": "190%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5324",
+    "name": "Rubblemaker (Small)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5324",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5329",
+    "name": "Rubblemaker (Medium)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5329",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5330",
+    "name": "Rubblemaker (Large)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5330",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1320",
+    "name": "Bone Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1320",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "8",
+      "Knockback": "3",
+      "Pickaxe power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1299",
+    "name": "Binoculars",
+    "category": "tools",
+    "description": "miscellaneous^tool.",
+    "stats": {
+      "Internal ID": "1299",
+      "Type": "miscellaneous^tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"30000\" title=\"3 Gold&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "2.5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >3.33%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4059",
+    "name": "Fossil Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4059",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "8",
+      "Knockback": "4",
+      "Pickaxe power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3481",
+    "name": "Platinum Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3481",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2400\" title=\"24 Silver&#32;Coins\"><span class=\"sc\">24<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "10",
+      "Knockback": "5.5",
+      "Hammer power": "59%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3482",
+    "name": "Platinum Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3482",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2400\" title=\"24 Silver&#32;Coins\"><span class=\"sc\">24<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "8",
+      "Knockback": "4.5",
+      "Axe power": "60%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3485",
+    "name": "Platinum Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3485",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "7",
+      "Knockback": "2",
+      "Pickaxe power": "59%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3487",
+    "name": "Tungsten Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3487",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1200\" title=\"12 Silver&#32;Coins\"><span class=\"sc\">12<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "9",
+      "Knockback": "5.5",
+      "Hammer power": "50%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3488",
+    "name": "Tungsten Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3488",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1200\" title=\"12 Silver&#32;Coins\"><span class=\"sc\">12<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "7",
+      "Knockback": "4.5",
+      "Axe power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3491",
+    "name": "Tungsten Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3491",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1500\" title=\"15 Silver&#32;Coins\"><span class=\"sc\">15<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "6",
+      "Knockback": "2",
+      "Pickaxe power": "50%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3493",
+    "name": "Lead Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3493",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"480\" title=\"4 Silver&#32;80 Copper&#32;Coins\"><span class=\"sc\">4<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">80<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "8",
+      "Knockback": "5.5",
+      "Hammer power": "43%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3494",
+    "name": "Lead Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3494",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"480\" title=\"4 Silver&#32;80 Copper&#32;Coins\"><span class=\"sc\">4<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">80<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "6",
+      "Knockback": "4.5",
+      "Axe power": "50%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3497",
+    "name": "Lead Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3497",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"600\" title=\"6 Silver&#32;Coins\"><span class=\"sc\">6<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "6",
+      "Knockback": "2",
+      "Pickaxe power": "43%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3499",
+    "name": "Tin Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3499",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"120\" title=\"1 Silver&#32;20 Copper&#32;Coins\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "6",
+      "Knockback": "5.5",
+      "Hammer power": "38%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3503",
+    "name": "Tin Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3503",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"150\" title=\"1 Silver&#32;50 Copper&#32;Coins\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "5",
+      "Knockback": "2",
+      "Pickaxe power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3505",
+    "name": "Copper Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3505",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80\" title=\"80 Copper&#32;Coins\"><span class=\"cc\">80<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "4",
+      "Knockback": "5.5",
+      "Hammer power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3511",
+    "name": "Silver Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3511",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"800\" title=\"8 Silver&#32;Coins\"><span class=\"sc\">8<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "9",
+      "Knockback": "5.5",
+      "Hammer power": "45%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3512",
+    "name": "Silver Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3512",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"800\" title=\"8 Silver&#32;Coins\"><span class=\"sc\">8<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "6",
+      "Knockback": "4.5",
+      "Axe power": "50%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3515",
+    "name": "Silver Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3515",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1000\" title=\"10 Silver&#32;Coins\"><span class=\"sc\">10<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "6",
+      "Knockback": "2",
+      "Pickaxe power": "45%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3517",
+    "name": "Gold Hammer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3517",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1600\" title=\"16 Silver&#32;Coins\"><span class=\"sc\">16<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "9",
+      "Knockback": "5.5",
+      "Hammer power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3518",
+    "name": "Gold Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3518",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"1600\" title=\"16 Silver&#32;Coins\"><span class=\"sc\">16<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "7",
+      "Knockback": "4.5",
+      "Axe power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3521",
+    "name": "Gold Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3521",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "6",
+      "Knockback": "2",
+      "Pickaxe power": "55%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1230",
+    "name": "Chlorophyte Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1230",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"43200\" title=\"4 Gold&#32;32 Silver&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">32<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "40",
+      "Knockback": "5",
+      "Pickaxe power": "200%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1231",
+    "name": "Chlorophyte Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1231",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"43200\" title=\"4 Gold&#32;32 Silver&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">32<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "35",
+      "Knockback": "1",
+      "Pickaxe power": "200%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-798",
+    "name": "Deathbringer Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "798",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3600\" title=\"36 Silver&#32;Coins\"><span class=\"sc\">36<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "12",
+      "Knockback": "3.5",
+      "Pickaxe power": "70%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-103",
+    "name": "Nightmare Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "103",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3600\" title=\"36 Silver&#32;Coins\"><span class=\"sc\">36<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "9",
+      "Knockback": "3",
+      "Pickaxe power": "65%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5295",
+    "name": "Axe of Regrowth",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5295",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Damage": "20",
+      "Knockback": "5",
+      "Axe power": "125%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5095",
+    "name": "Lucy the Axe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5095",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "27",
+      "Knockback": "5",
+      "Axe power": "150%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "25%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "25%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3620",
+    "name": "Actuation Rod",
+    "category": "tools",
+    "description": "tool^mechanism.",
+    "stats": {
+      "Internal ID": "3620",
+      "Type": "tool^mechanism",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1294",
+    "name": "Picksaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1294",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"43200\" title=\"4 Gold&#32;32 Silver&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">32<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "34",
+      "Knockback": "5.5",
+      "Pickaxe power": "210%",
+      "Axe power": "125%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "25%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "33.33%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      }
+    ]
+  },
+  {
+    "id": "item-2781",
+    "name": "Nebula Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2781",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"70000\" title=\"7 Gold&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "5.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2786",
+    "name": "Solar Flare Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2786",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"70000\" title=\"7 Gold&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "5.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3466",
+    "name": "Stardust Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3466",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"70000\" title=\"7 Gold&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "5.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2776",
+    "name": "Vortex Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2776",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"70000\" title=\"7 Gold&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "80",
+      "Knockback": "5.5",
+      "Pickaxe power": "225%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-882",
+    "name": "Cactus Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "882",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"400\" title=\"4 Silver&#32;Coins\"><span class=\"sc\">4<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "4",
+      "Knockback": "2",
+      "Pickaxe power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-932",
+    "name": "Bone Wand",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "932",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.4%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.4%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.4%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.4%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1129",
+    "name": "Hive Wand",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1129",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "33%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >100%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-832",
+    "name": "Living Wood Wand",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "832",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2500\" title=\"25 Silver&#32;Coins\"><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.3333%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"66.67\">2/3 (66.67%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-933",
+    "name": "Leaf Wand",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "933",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2500\" title=\"25 Silver&#32;Coins\"><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.3322%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"66.67\">2/3 (66.67%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3360",
+    "name": "Living Mahogany Wand",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3360",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2500\" title=\"25 Silver&#32;Coins\"><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"20\">1/5 (20%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3361",
+    "name": "Rich Mahogany Leaf Wand",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3361",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2500\" title=\"25 Silver&#32;Coins\"><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.4975%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"20\">1/5 (20%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1326",
+    "name": "Rod of Discord",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1326",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">0.2%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >0.25%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-213",
+    "name": "Staff of Regrowth",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "213",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "7",
+      "Knockback": "3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"19\">19/100 (19%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"19\">19/100 (19%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"22.17\">133/600 (22.17%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2272",
+    "name": "Water Gun",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2272",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "33%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-779",
+    "name": "Clentaminator",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "779",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"2000000\" title=\"2 Platinum&#32;Coins\"><span class=\"pc\">2<span class=\"t\">&nbsp;Platinum</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"400000\" title=\"40 Gold&#32;Coins\"><span class=\"gc\">40<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Knockback": "0.3"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1188",
+    "name": "Palladium Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1188",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"14400\" title=\"1 Gold&#32;44 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">44<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "12",
+      "Knockback": "5",
+      "Pickaxe power": "130%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-122",
+    "name": "Molten Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "122",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"5400\" title=\"54 Silver&#32;Coins\"><span class=\"sc\">54<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "12",
+      "Knockback": "2",
+      "Pickaxe power": "100%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1543",
+    "name": "Spectre Paintbrush",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1543",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span><br/><span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i3\" title=\"Old-gen console version\"><b></b><i></i><span>(Old-gen console version)</span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1072",
+    "name": "Paint Roller",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1072",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1544",
+    "name": "Spectre Paint Roller",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1544",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span><br/><span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i3\" title=\"Old-gen console version\"><b></b><i></i><span>(Old-gen console version)</span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1100",
+    "name": "Paint Scraper",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1100",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1545",
+    "name": "Spectre Paint Scraper",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1545",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span><br/><span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i3\" title=\"Old-gen console version\"><b></b><i></i><span>(Old-gen console version)</span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1071",
+    "name": "Paintbrush",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1071",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5481",
+    "name": "Portable Kiln",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5481",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3031",
+    "name": "Bottomless Water Bucket",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3031",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4820",
+    "name": "Bottomless Lava Bucket",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4820",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5302",
+    "name": "Bottomless Honey Bucket",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5302",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5364",
+    "name": "Bottomless Shimmer Bucket",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5364",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3032",
+    "name": "Super Absorbant Sponge",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3032",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4872",
+    "name": "Lava Absorbant Sponge",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "4872",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5303",
+    "name": "Honey Absorbant Sponge",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "5303",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5304",
+    "name": "Ultra Absorbant Sponge",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5304",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300000\" title=\"30 Gold&#32;Coins\"><span class=\"gc\">30<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5575",
+    "name": "Wilted Clover",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5575",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2176",
+    "name": "Shroomite Digging Claw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2176",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40000\" title=\"4 Gold&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "45",
+      "Knockback": "6",
+      "Pickaxe power": "200%",
+      "Axe power": "125%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "oldgen",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3500",
+    "name": "Tin Axe",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3500",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"120\" title=\"1 Silver&#32;20 Copper&#32;Coins\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "4",
+      "Knockback": "4.5",
+      "Axe power": "40%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5495",
+    "name": "Shimmer Gun",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5495",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3384",
+    "name": "Portal Gun",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3384",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\">14.29%</span> <div class=\"note-text \">(In [[We don't even test for that]] worlds)</div></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      }
+    ]
+  },
+  {
+    "id": "item-3623",
+    "name": "Static Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3623",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"500000\" title=\"50 Gold&#32;Coins\"><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">[[I am error#chest loot|More info]] <div class=\"note-text \">(In [[I am error]] worlds)</div></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2289",
+    "name": "Wood Fishing Pole",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2289",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60\" title=\"60 Copper&#32;Coins\"><span class=\"cc\">60<span class=\"t\">&nbsp;Copper</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2291",
+    "name": "Reinforced Fishing Pole",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2291",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2400\" title=\"24 Silver&#32;Coins\"><span class=\"sc\">24<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2293",
+    "name": "Fisher of Souls",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2293",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"24000\" title=\"2 Gold&#32;40 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2421",
+    "name": "Fleshcatcher",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2421",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"31200\" title=\"3 Gold&#32;12 Silver&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">12<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4325",
+    "name": "Chum Caster",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4325",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4442",
+    "name": "Scarab Fishing Rod",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4442",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2292",
+    "name": "Fiberglass Fishing Pole",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2292",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"19\">19/100 (19%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"19\">19/100 (19%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"6.67\">1/15 (6.67%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2295",
+    "name": "Mechanic's Rod",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2295",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"200000\" title=\"20 Gold&#32;Coins\"><span class=\"gc\">20<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40000\" title=\"4 Gold&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-2296",
+    "name": "Sitting Duck's Fishing Pole",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2296",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"350000\" title=\"35 Gold&#32;Coins\"><span class=\"gc\">35<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"70000\" title=\"7 Gold&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-2422",
+    "name": "Hotline Fishing Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2422",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-2294",
+    "name": "Golden Fishing Rod",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2294",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"200000\" title=\"20 Gold&#32;Coins\"><span class=\"gc\">20<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5464",
+    "name": "Mitey-Titey",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5464",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-1224",
+    "name": "Titanium Waraxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1224",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"25200\" title=\"2 Gold&#32;52 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">52<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "44",
+      "Knockback": "7.5",
+      "Axe power": "105%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-386",
+    "name": "Mythril Drill",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "386",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"16200\" title=\"1 Gold&#32;62 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">62<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "15",
+      "Knockback": "0.5",
+      "Pickaxe power": "150%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4317",
+    "name": "Haemorrhaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4317",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "30",
+      "Knockback": "7",
+      "Axe power": "150%",
+      "Hammer power": "80%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "12.5%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3098",
+    "name": "Butcher's Chainsaw",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3098",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "120",
+      "Knockback": "8",
+      "Axe power": "150%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2.5%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">4.94%</abbr>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4049",
+    "name": "Lawn Mower",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4049",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "8",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5453",
+    "name": "Guide to Critter Companionship (Inactive)",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "5453",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-4767",
+    "name": "Guide to Critter Companionship",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "4767",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5454",
+    "name": "Guide to Environmental Preservation (Inactive)",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "5454",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5309",
+    "name": "Guide to Environmental Preservation",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "5309",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-6195",
+    "name": "Guide to Old World Parkour (Inactive)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "6195",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"70000\" title=\"7 Gold&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-6190",
+    "name": "Guide to Old World Parkour",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "6190",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"70000\" title=\"7 Gold&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5455",
+    "name": "Guide to Peaceful Coexistence (Inactive)",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5455",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5323",
+    "name": "Guide to Peaceful Coexistence",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5323",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-787",
+    "name": "Hammush",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "787",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"400000\" title=\"40 Gold&#32;Coins\"><span class=\"gc\">40<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "26",
+      "Knockback": "7.5",
+      "Hammer power": "85%"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5134",
+    "name": "Terraformer",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5134",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"400000\" title=\"40 Gold&#32;Coins\"><span class=\"gc\">40<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Knockback": "0.3"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1991",
+    "name": "Bug Net",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "1991",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"2500\" title=\"25 Silver&#32;Coins\"><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span> / <span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span> <span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"500\" title=\"5 Silver&#32;Coins\"><span class=\"sc\">5<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span> / <span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3199",
+    "name": "Ice Mirror",
+    "category": "tools",
+    "description": "tool^miscellaneous^crafting material.",
+    "stats": {
+      "Internal ID": "3199",
+      "Type": "tool^miscellaneous^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"20\">1/5 (20%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-50",
+    "name": "Magic Mirror",
+    "category": "tools",
+    "description": "tool^miscellaneous^crafting material.",
+    "stats": {
+      "Internal ID": "50",
+      "Type": "tool^miscellaneous^crafting material",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Furnace",
+        "ingredients": []
+      },
+      {
+        "station": "Furnace",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span> <span class=\"note-text \">(Underground)</span><br/>\n<span class=\"chance\" data-sort-value=\"13.33\">2/15 (13.33%)</span> <span class=\"note-text \">(Cavern)</span><br/>\n<span class=\"chance\" data-sort-value=\"12.67\">19/150 (12.67%)</span> <span class=\"note-text \">(\"lava layer\")</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "16.67%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3124",
+    "name": "Cell Phone",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3124",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      },
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4759",
+    "name": "Squirrel Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4759",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-84",
+    "name": "Grappling Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "84",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1236",
+    "name": "Amethyst Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1236",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1237",
+    "name": "Topaz Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1237",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1238",
+    "name": "Sapphire Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1238",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1239",
+    "name": "Emerald Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1239",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1240",
+    "name": "Ruby Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1240",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4257",
+    "name": "Amber Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4257",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1241",
+    "name": "Diamond Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1241",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-939",
+    "name": "Web Slinger",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "939",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"100\">1/1 (100%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1273",
+    "name": "Skeletron Hand",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1273",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"9000\" title=\"90 Silver&#32;Coins\"><span class=\"sc\">90<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "12.24%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "33%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2585",
+    "name": "Slime Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2585",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "33.33%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >50%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2360",
+    "name": "Fish Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "2360",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-185",
+    "name": "Ivy Whip",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "185",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"4000\" title=\"40 Silver&#32;Coins\"><span class=\"sc\">40<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1915",
+    "name": "Candy Cane Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1915",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">0.63%<br/>0.59% <span class=\"note-text \">(Hardmode)</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3022",
+    "name": "Illuminant Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3022",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "6",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "20%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3023",
+    "name": "Worm Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3023",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "6",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "20%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3020",
+    "name": "Tendon Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3020",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "6",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "20%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3021",
+    "name": "Thorn Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3021",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "6",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "10%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "10%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1829",
+    "name": "Spooky Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1829",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40000\" title=\"4 Gold&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2.86–20%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >5–20%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1916",
+    "name": "Christmas Hook",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "1916",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40000\" title=\"4 Gold&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1",
+      "Knockback": "7"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">3.46–10.37%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >6.22–31.11%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3509",
+    "name": "Copper Pickaxe",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3509",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"500\" title=\"5 Silver&#32;Coins\"><span class=\"sc\">5<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Damage": "4",
+      "Knockback": "2",
+      "Pickaxe power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3506",
+    "name": "Copper Axe",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3506",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"400\" title=\"4 Silver&#32;Coins\"><span class=\"sc\">4<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80\" title=\"80 Copper&#32;Coins\"><span class=\"cc\">80<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Damage": "3",
+      "Knockback": "4.5",
+      "Axe power": "35%"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5644",
+    "name": "Scrying Orb",
+    "category": "tools",
+    "description": "tool^miscellaneous.",
+    "stats": {
+      "Internal ID": "5644",
+      "Type": "tool^miscellaneous",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6174",
+    "name": "Trusty Digtoise",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "6174",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5667",
+    "name": "Digtoise",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "5667",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3185",
+    "name": "Magic Honey Dropper",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3185",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40\" title=\"40 Copper&#32;Coins\"><span class=\"cc\">40<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Crystal Ball and Honey",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3184",
+    "name": "Magic Lava Dropper",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3184",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40\" title=\"40 Copper&#32;Coins\"><span class=\"cc\">40<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Crystal Ball and Lava",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3782",
+    "name": "Magic Sand Dropper",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "3782",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40\" title=\"40 Copper&#32;Coins\"><span class=\"cc\">40<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Crystal Ball",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3182",
+    "name": "Magic Water Dropper",
+    "category": "tools",
+    "description": "tool^crafting material.",
+    "stats": {
+      "Internal ID": "3182",
+      "Type": "tool^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40\" title=\"40 Copper&#32;Coins\"><span class=\"cc\">40<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Crystal Ball and Water",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5492",
+    "name": "Magic Shimmer Dropper",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "5492",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"40\" title=\"40 Copper&#32;Coins\"><span class=\"cc\">40<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4980",
+    "name": "Hook of Dissonance",
+    "category": "tools",
+    "description": "tool.",
+    "stats": {
+      "Internal ID": "4980",
+      "Type": "tool",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "33.33%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >50%</span>]]",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\">[[I am error#chest loot|More info]] <div class=\"note-text \">(In [[I am error]] worlds)</div></span>",
+        "quantity": "1"
+      }
+    ]
+  }
+]
