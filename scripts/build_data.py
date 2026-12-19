@@ -10,6 +10,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from html.parser import HTMLParser
 import sys
 import time
 from pathlib import Path
@@ -174,6 +175,33 @@ def write_json(name: str, rows: list[dict]) -> None:
     path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     log(f"  wrote {path.relative_to(ROOT)}: {len(rows)} entries")
 
+class _WikiTextParser(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts = []
+
+    def handle_data(self, data: str) -> None:
+        if data and data.strip():
+            self.parts.append(data.strip())
+
+def clean_wiki_value(value, *, type_value: bool = False) -> str:
+    """Convert Cargo's HTML-formatted values into readable plain text."""
+    if value is None:
+        return ""
+    parser = _WikiTextParser()
+    try:
+        parser.feed(str(value))
+        parser.close()
+        text = " ".join(parser.parts)
+    except Exception:
+        text = re.sub(r"<[^>]*>", " ", str(value))
+    text = re.sub(r"\\s+", " ", text).strip()
+    text = text.replace("\\xa0", " ")
+    if type_value:
+        text = re.sub(r"\\s*\\^\\s*", " · ", text)
+        text = re.sub(r"\\s+", " ", text).strip(" ·")
+    return text
+
 def truthy(value) -> bool:
     return str(value or "").strip().lower() in {"1", "yes", "true", "y"}
 
@@ -202,11 +230,11 @@ def build():
 
     items = []
     for row in raw_items:
-        item_type = str(row.get("type") or "")
+        item_type = clean_wiki_value(row.get("type"), type_value=True)
         category = type_category(item_type)
         if not category:
             continue
-        name = str(row.get("name") or "").strip()
+        name = clean_wiki_value(row.get("name"))
         if not name:
             continue
         page = row.get("_pageName")
@@ -224,7 +252,7 @@ def build():
         for field, label in stat_names.items():
             value = row.get(field)
             if value not in (None, ""):
-                stats[label] = value
+                stats[label] = clean_wiki_value(value, type_value=(field == "type"))
         record = {
             "id": f"item-{row.get('itemid') or re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')}",
             "name": name,
