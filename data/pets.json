@@ -9,7 +9,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+      "Sell price": "2 GC"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -23,7 +23,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "6",
-      "Sell price": "<span class=\"coin\" title=\"3 Gold&#32;Coins\" data-sort-value=\"30000\"><span class=\"gc\">3<i> GC</i></span></span>",
+      "Sell price": "3 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -45,7 +45,7 @@
       "Type": "pet summon^crafting material",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -72,7 +72,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "2 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -98,7 +98,7 @@
       "Internal ID": "5048",
       "Type": "pet summon",
       "Max stack": "9999",
-      "Rarity": "<span class=\"rarity\"><s class=\"sortkey\" style=\"display:none;\">05*</s>[[File:Rarity color 5.png|Pink (Rarity level: 5)|link=Category:Items of rarity 5]]</span>[[Category:Items of rarity 5]]"
+      "Rarity": "05* [[File:Rarity color 5.png|Pink (Rarity level: 5)|link=Category:Items of rarity 5]] [[Category:Items of rarity 5]]"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -112,8 +112,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"75 Gold&#32;Coins\" data-sort-value=\"750000\"><span class=\"gc\">75<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"15 Gold&#32;Coins\" data-sort-value=\"150000\"><span class=\"gc\">15<i> GC</i></span></span>"
+      "Buy price": "75 GC",
+      "Sell price": "15 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -132,7 +132,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -159,7 +159,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -186,8 +186,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"25 Gold&#32;Coins\" data-sort-value=\"250000\"><span class=\"gc\">25<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Buy price": "25 GC",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -207,7 +207,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -234,8 +234,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Buy price": "<span class=\"coin\" title=\"5 Platinum&#32;Coins\" data-sort-value=\"5000000\"><span class=\"pc\">5<i> PC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"1 Platinum&#32;Coin\" data-sort-value=\"1000000\"><span class=\"pc\">1<i> PC</i></span></span>"
+      "Buy price": "5 PC",
+      "Sell price": "1 PC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -253,7 +253,7 @@
       "Internal ID": "5054",
       "Type": "pet summon",
       "Max stack": "1",
-      "Rarity": "<span class=\"rarity\"><s class=\"sortkey\" style=\"display:none;\">05*</s>[[File:Rarity color 5.png|Pink (Rarity level: 5)|link=Category:Items of rarity 5]]</span>[[Category:Items of rarity 5]]"
+      "Rarity": "05* [[File:Rarity color 5.png|Pink (Rarity level: 5)|link=Category:Items of rarity 5]] [[Category:Items of rarity 5]]"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -293,7 +293,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -320,7 +320,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -347,7 +347,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+      "Sell price": "2 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -373,7 +373,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -400,7 +400,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+      "Sell price": "2 GC"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -414,8 +414,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"50 Gold&#32;Coins\" data-sort-value=\"500000\"><span class=\"gc\">50<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+      "Buy price": "50 GC",
+      "Sell price": "10 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -434,7 +434,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -461,7 +461,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -488,8 +488,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"50 Gold&#32;Coins\" data-sort-value=\"500000\"><span class=\"gc\">50<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>"
+      "Buy price": "50 GC",
+      "Sell price": "10 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -508,7 +508,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "2 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -530,7 +530,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+      "Sell price": "5 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -556,7 +556,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+      "Sell price": "2 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -587,7 +587,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+      "Sell price": "5 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -612,7 +612,7 @@
       "Internal ID": "5055",
       "Type": "pet summon",
       "Max stack": "1",
-      "Rarity": "<span class=\"rarity\"><s class=\"sortkey\" style=\"display:none;\">06*</s>[[File:Rarity color 6.png|Light Purple (Rarity level: 6)|link=Category:Items of rarity 6]]</span>[[Category:Items of rarity 6]]"
+      "Rarity": "06* [[File:Rarity color 6.png|Light Purple (Rarity level: 6)|link=Category:Items of rarity 6]] [[Category:Items of rarity 6]]"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -626,7 +626,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "6",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;50 Silver&#32;Coins\" data-sort-value=\"25000\"><span class=\"gc\">2<i> GC</i></span><span class=\"sc\">50<i> SC</i></span></span>",
+      "Sell price": "2 GC 50 SC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -653,7 +653,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"3 Gold&#32;Coins\" data-sort-value=\"30000\"><span class=\"gc\">3<i> GC</i></span></span>"
+      "Sell price": "3 GC"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -667,7 +667,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;50 Silver&#32;Coins\" data-sort-value=\"55000\"><span class=\"gc\">5<i> GC</i></span><span class=\"sc\">50<i> SC</i></span></span>",
+      "Sell price": "5 GC 50 SC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -699,8 +699,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"3 Platinum&#32;75 Gold&#32;Coins\" data-sort-value=\"3750000\"><span class=\"pc\">3<i> PC</i></span><span class=\"gc\">75<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"75 Gold&#32;Coins\" data-sort-value=\"750000\"><span class=\"gc\">75<i> GC</i></span></span>",
+      "Buy price": "3 PC 75 GC",
+      "Sell price": "75 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data"
@@ -715,8 +715,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"50 Gold&#32;Coins\" data-sort-value=\"500000\"><span class=\"gc\">50<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"10 Gold&#32;Coins\" data-sort-value=\"100000\"><span class=\"gc\">10<i> GC</i></span></span>",
+      "Buy price": "50 GC",
+      "Sell price": "10 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -736,7 +736,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -763,7 +763,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -790,7 +790,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+      "Sell price": "2 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -821,8 +821,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"2 Platinum&#32;Coins\" data-sort-value=\"2000000\"><span class=\"pc\">2<i> PC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"40 Gold&#32;Coins\" data-sort-value=\"400000\"><span class=\"gc\">40<i> GC</i></span></span>",
+      "Buy price": "2 PC",
+      "Sell price": "40 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data"
@@ -837,8 +837,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"30 Gold&#32;Coins\" data-sort-value=\"300000\"><span class=\"gc\">30<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"6 Gold&#32;Coins\" data-sort-value=\"60000\"><span class=\"gc\">6<i> GC</i></span></span>",
+      "Buy price": "30 GC",
+      "Sell price": "6 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -858,8 +858,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"45 Gold&#32;Coins\" data-sort-value=\"450000\"><span class=\"gc\">45<i> GC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"9 Gold&#32;Coins\" data-sort-value=\"90000\"><span class=\"gc\">9<i> GC</i></span></span>",
+      "Buy price": "45 GC",
+      "Sell price": "9 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data"
@@ -874,7 +874,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+      "Sell price": "5 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -900,8 +900,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" title=\"1 Platinum&#32;Coin\" data-sort-value=\"1000000\"><span class=\"pc\">1<i> PC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"20 Gold&#32;Coins\" data-sort-value=\"200000\"><span class=\"gc\">20<i> GC</i></span></span>"
+      "Buy price": "1 PC",
+      "Sell price": "20 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -920,8 +920,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "5",
-      "Buy price": "<span class=\"coin\" title=\"1 Platinum&#32;Coin\" data-sort-value=\"1000000\"><span class=\"pc\">1<i> PC</i></span></span>",
-      "Sell price": "<span class=\"coin\" title=\"20 Gold&#32;Coins\" data-sort-value=\"200000\"><span class=\"gc\">20<i> GC</i></span></span>"
+      "Buy price": "1 PC",
+      "Sell price": "20 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -940,7 +940,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -967,7 +967,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+      "Sell price": "5 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -988,7 +988,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1015,7 +1015,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "2 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1037,7 +1037,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1063,7 +1063,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+      "Sell price": "2 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1099,7 +1099,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "2",
-      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
+      "Sell price": "1 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1124,7 +1124,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+      "Sell price": "5 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1150,7 +1150,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+      "Sell price": "5 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1176,7 +1176,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" title=\"2 Silver&#32;Coins\" data-sort-value=\"200\"><span class=\"sc\">2<i> SC</i></span></span>"
+      "Sell price": "2 SC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1195,7 +1195,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "5",
-      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
+      "Sell price": "1 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1231,7 +1231,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>"
+      "Sell price": "2 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1267,7 +1267,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"20 Silver&#32;Coins\" data-sort-value=\"2000\"><span class=\"sc\">20<i> SC</i></span></span>"
+      "Sell price": "20 SC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1286,7 +1286,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"2 Gold&#32;Coins\" data-sort-value=\"20000\"><span class=\"gc\">2<i> GC</i></span></span>",
+      "Sell price": "2 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1308,7 +1308,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1327,7 +1327,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"75000\" title=\"7 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "7 Gold 50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1353,7 +1353,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"75000\" title=\"7 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "7 Gold 50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1401,7 +1401,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"75000\" title=\"7 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">7<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "7 Gold 50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -1415,7 +1415,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1442,8 +1442,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"1000000\" title=\"1 Platinum&#32;Coin\"><span class=\"pc\">1<span class=\"t\">&nbsp;Platinum</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"200000\" title=\"20 Gold&#32;Coins\"><span class=\"gc\">20<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "1 Platinum",
+      "Sell price": "20 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1462,7 +1462,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "2 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1489,7 +1489,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -1503,7 +1503,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1524,7 +1524,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1551,8 +1551,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "25 Gold",
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1571,7 +1571,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"30000\" title=\"3 Gold&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "3 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1597,8 +1597,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"500000\" title=\"50 Gold&#32;Coins\"><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Buy price": "50 Gold",
+      "Sell price": "10 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1618,7 +1618,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span> / <span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span> <span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span>"
+      "Sell price": "1 Gold 50 Silver (Desktop, Console and Mobile versions) / 20 Silver (Old-gen console and 3DS versions)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -1632,7 +1632,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "1 Gold 50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1651,7 +1651,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1678,7 +1678,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "2 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1703,7 +1703,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "2 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1728,7 +1728,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "2 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1760,7 +1760,7 @@
       "Type": "pet summon^crafting material",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1786,7 +1786,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1812,8 +1812,8 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "10 Gold",
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1839,7 +1839,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "-12",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "10 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1866,7 +1866,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1902,7 +1902,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1927,7 +1927,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1953,7 +1953,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1979,7 +1979,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -2010,7 +2010,7 @@
       "Type": "light pet",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -2037,7 +2037,7 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -2138,8 +2138,8 @@
       "Type": "pet summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "10 Gold",
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [

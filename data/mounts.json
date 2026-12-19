@@ -9,7 +9,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -35,7 +35,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>"
+      "Sell price": "5 GC"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -55,7 +55,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" title=\"5 Gold&#32;Coins\" data-sort-value=\"50000\"><span class=\"gc\">5<i> GC</i></span></span>",
+      "Sell price": "5 GC",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -76,7 +76,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -108,7 +108,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-12",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -135,8 +135,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"200000\" title=\"20 Gold&#32;Coins\"><span class=\"gc\">20<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"40000\" title=\"4 Gold&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "20 Gold",
+      "Sell price": "4 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -155,7 +155,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "1 Gold 50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -181,7 +181,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -212,8 +212,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "25 Gold",
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -232,7 +232,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -268,8 +268,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"150000\" title=\"15 Gold&#32;Coins\"><span class=\"gc\">15<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"30000\" title=\"3 Gold&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "15 Gold",
+      "Sell price": "3 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -288,8 +288,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "10 Gold",
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -308,8 +308,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "10 Gold",
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -328,8 +328,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "3",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "10 Gold",
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -348,7 +348,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -375,7 +375,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -402,7 +402,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -429,8 +429,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "25 Gold",
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -449,8 +449,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "25 Gold",
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -469,8 +469,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"250000\" title=\"25 Gold&#32;Coins\"><span class=\"gc\">25<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "25 Gold",
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -489,7 +489,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -510,7 +510,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -537,7 +537,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -564,7 +564,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -596,7 +596,7 @@
       "Type": "mount summon^crafting material",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "1 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -622,7 +622,7 @@
       "Type": "mount summon^crafting material",
       "Max stack": "9999",
       "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "1 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -648,7 +648,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "1 Silver",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -674,7 +674,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "1 Silver",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -700,7 +700,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -720,7 +720,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -747,7 +747,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -779,7 +779,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -810,8 +810,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"500000\" title=\"50 Gold&#32;Coins\"><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "50 Gold",
+      "Sell price": "10 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -830,7 +830,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "1 Gold 50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -855,7 +855,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-13",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -882,7 +882,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-12",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -909,7 +909,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "5 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -941,7 +941,7 @@
       "Type": "mount summon^crafting material",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"200\" title=\"2 Silver&#32;Coins\"><span class=\"sc\">2<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "2 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -961,7 +961,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "-12",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "1 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data"
@@ -976,7 +976,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -997,7 +997,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -1011,7 +1011,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1032,7 +1032,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1053,7 +1053,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "1 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1075,7 +1075,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1096,7 +1096,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1127,7 +1127,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "obtaining": [
@@ -1148,7 +1148,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1168,7 +1168,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1188,7 +1188,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1208,7 +1208,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1228,7 +1228,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1248,7 +1248,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1268,7 +1268,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "1 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1288,7 +1288,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"40000\" title=\"4 Gold&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "4 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1308,7 +1308,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "10",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "10 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1335,8 +1335,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "10 Gold",
+      "Sell price": "2 Gold"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -1350,7 +1350,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "1 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1372,8 +1372,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Buy price": "10 Gold",
+      "Sell price": "2 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data"
@@ -1388,7 +1388,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"2000\" title=\"20 Silver&#32;Coins\"><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "20 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1412,7 +1412,7 @@
       "Type": "mount summon^crafting material",
       "Max stack": "9999",
       "Rarity": "2",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+      "Sell price": "50 Silver"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
@@ -1432,7 +1432,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "1 Gold",
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -1453,7 +1453,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1478,8 +1478,8 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"500000\" title=\"50 Gold&#32;Coins\"><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Buy price": "50 Gold",
+      "Sell price": "10 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1498,7 +1498,7 @@
       "Type": "mount summon",
       "Max stack": "9999",
       "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+      "Sell price": "5 Gold"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
