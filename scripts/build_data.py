@@ -732,14 +732,10 @@ def build():
     except Exception as exc:
         log(f"  terrustia-proto data skipped: {exc}")
 
-    # Keep the refreshed non-combat item catalogue separate so the deployment
-    # can update it without overwriting the existing legacy catalogue.
-    write_json("items", items)
+    # Write only the refreshed catalogue. The legacy items.json and its
+    # category files are intentionally preserved; the site merges this file
+    # into the existing index at runtime.
     write_json("items-refresh", items)
-    for category in ("weapons", "ammunition", "armor", "accessories", "tools", "tiles",
-                     "furniture", "materials", "consumables", "currency", "vanity",
-                     "fishing", "pets", "mounts"):
-        write_json(category, [item for item in items if item["category"] == category])
     write_json("recipes", recipes)
     write_json("npcs", npcs)
     write_json("enemies", enemies)
