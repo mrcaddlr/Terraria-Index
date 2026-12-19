@@ -205,7 +205,7 @@ def clean_wiki_value(value, *, type_value: bool = False) -> str:
         text = " ".join(parser.parts)
     except Exception:
         text = re.sub(r"<[^>]*>", " ", str(value))
-    text = text.replace("\\xa0", " ").replace("\\u00a0", " ")
+    text = text.replace("\xa0", " ").replace("\u00a0", " ")
     text = re.sub(r"\s*;\s*", "; ", text)
     text = re.sub(r"\s+", " ", text).strip(" ;")
     if type_value:
