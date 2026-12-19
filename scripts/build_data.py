@@ -368,6 +368,52 @@ def import_terrustia_npc_data(items: list[dict], records: list[dict]) -> int:
 
 
 
+
+def deduplicate_item_ids(items: list[dict]) -> list[dict]:
+    """Ensure stable unique IDs while merging duplicate rows for the same item."""
+    by_id = {}
+    result = []
+    for item in items:
+        base_id = str(item.get("id") or "").strip()
+        if not base_id:
+            base_id = "item-" + re.sub(r"[^a-z0-9]+", "-", str(item.get("name") or "unknown").lower()).strip("-")
+        existing = by_id.get(base_id)
+        if existing is None:
+            item["id"] = base_id
+            by_id[base_id] = item
+            result.append(item)
+            continue
+
+        if normalized_name(existing.get("name", "")) == normalized_name(item.get("name", "")):
+            # Repeated Cargo rows for the same item should enrich, not duplicate, it.
+            merged_stats = dict(item.get("stats") or {})
+            merged_stats.update(existing.get("stats") or {})
+            existing["stats"] = merged_stats
+            if not existing.get("description") and item.get("description"):
+                existing["description"] = item["description"]
+            for key, value in item.items():
+                if key in {"id", "name", "stats", "description"}:
+                    continue
+                if not existing.get(key) and value:
+                    existing[key] = value
+                elif isinstance(existing.get(key), list) and isinstance(value, list):
+                    existing[key] = list(dict.fromkeys(existing[key] + value))
+            continue
+
+        # Distinct names can occasionally share a source ID. Keep both records
+        # and make the index key deterministic without changing the source stat.
+        slug = re.sub(r"[^a-z0-9]+", "-", str(item.get("name") or "duplicate").lower()).strip("-")
+        candidate = f"{base_id}-{slug or 'duplicate'}"
+        suffix = 2
+        while candidate in by_id:
+            candidate = f"{base_id}-{slug or 'duplicate'}-{suffix}"
+            suffix += 1
+        item["id"] = candidate
+        by_id[candidate] = item
+        result.append(item)
+    return result
+
+
 def build():
     """Refresh the non-combat catalogue and its connected reference data."""
     DATA.mkdir(parents=True, exist_ok=True)
@@ -676,6 +722,8 @@ def build():
             existing.setdefault("source", row["source"])
         else:
             items.append(row)
+
+    items = deduplicate_item_ids(items)
 
     terrustia_stats = 0
     try:
