@@ -221,7 +221,7 @@ def build():
     log("Terraria Index: querying the official wiki's all item categories…")
 
     item_schema = wiki.schema("Items")
-    item_fields = ["_pageName", "name", "type", "itemid", "stack", "rare", "buy", "sell",
+    item_fields = ["_pageName", "name", "type", "itemid", "stack", "rare", "buy", "sell", "allversions",
                    "use", "useanimation", "damage", "knockback", "crit", "mana", "defense",
                    "shootspeed", "speed", "pick", "axe", "hammer", "placeable",
                    "placedwidth", "placedheight", "hardmode", "introduced", "version"]
@@ -281,8 +281,13 @@ def build():
                     f"Exclusive.{page_field} IN ({sql_values(batch)})"
                 ))
             by_page = {str(r.get(page_field)): r for r in platform_rows}
+            source_by_name = {
+                clean_wiki_value(r.get("name")): r
+                for r in raw_items if r.get("name")
+            }
+            all_platforms = ["desktop", "console", "oldgen", "mobile", "3ds", "japanese"]
             for record in items:
-                source = next((r for r in raw_items if str(r.get("name") or "") == record["name"]), None)
+                source = source_by_name.get(record["name"])
                 if not source:
                     continue
                 page = str(source.get("_pageName") or "")
@@ -291,6 +296,14 @@ def build():
                     available = [p for p in platform_fields if truthy(row.get(p))]
                     if available:
                         record["platforms"] = available
+                    else:
+                        record["platforms"] = []
+                        record["availabilityStatus"] = "unavailable"
+                elif truthy(source.get("allversions")):
+                    record["platforms"] = all_platforms
+                elif str(source.get("allversions") or "").strip().lower() in {"0", "no", "false"}:
+                    record["platforms"] = []
+                    record["availabilityStatus"] = "unavailable"
     except Exception as exc:
         log(f"  platform metadata skipped: {exc}")
 
@@ -298,7 +311,7 @@ def build():
     try:
         history_schema = wiki.schema("History")
         history_page = next((f for f in ("pagename", "page", "_pageName") if f in history_schema), None)
-        history_version = next((f for f in ("version", "patch", "gameversion") if f in history_schema), None)
+        history_version = next((f for f in ("patch", "gameversion", "version") if f in history_schema), None)
         if history_page and history_version and page_names:
             history_rows = []
             for start in range(0, len(page_names), 60):
