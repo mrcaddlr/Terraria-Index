@@ -414,6 +414,7 @@ def build():
             "stats": stats,
             "recipes": [],
             "source": "Official Terraria Wiki Cargo data",
+            "sourceUrl": wiki_url(page or name),
         }
         introduced = row.get("introduced") or row.get("version")
         if introduced:
@@ -573,7 +574,7 @@ def build():
     npcs, enemies, bosses = [], [], []
     try:
         npc_schema = wiki.schema("NPCs")
-        wanted = ["_pageName", "name", "id", "type", "environment", "life", "defense",
+        wanted = ["_pageName", "name", "id", "type", "description", "tooltip", "environment", "life", "defense",
                   "damage", "boss", "town", "townnpc", "spawn", "spawntime", "spawncondition", "maxlife", "maxhealth"]
         npc_fields = [f for f in wanted if f == "_pageName" or f in npc_schema]
         npc_rows = wiki.query("NPCs", npc_fields)
@@ -594,9 +595,10 @@ def build():
             record = {
                 "id": "npc-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
                 "name": name,
-                "description": str(row.get("type") or "Terraria creature or town NPC"),
+                "description": clean_wiki_value(row.get("description") or row.get("tooltip") or row.get("type")),
                 "stats": stats,
                 "source": "Official Terraria Wiki Cargo data",
+                "sourceUrl": wiki_url(page),
             }
             if spawn_parts:
                 record["summon"] = " ".join(str(v) for v in spawn_parts)
@@ -622,7 +624,8 @@ def build():
                 "id": "npc-" + re.sub(r"[^a-z0-9]+", "-", town_name.lower()).strip("-"),
                 "name": town_name, "category": "npcs",
                 "description": town_description,
-                "source": "Official Terraria Wiki"
+                "source": "Official Terraria Wiki",
+                "sourceUrl": wiki_url(town_name),
             })
 
     # Add encounter pages even when the NPC table represents a multi-part encounter separately.
@@ -632,14 +635,16 @@ def build():
             bosses.append({
                 "id": "boss-" + re.sub(r"[^a-z0-9]+", "-", boss_name.lower()).strip("-"),
                 "name": boss_name, "category": "bosses",
-                "description": "Boss encounter.", "summon": summon_text,
+                "summon": summon_text,
+                "source": "Official Terraria Wiki",
+                "sourceUrl": wiki_url(boss_name),
             })
 
     # Keep a readable, small set of world reference pages alongside the live Cargo records.
     biome_rows = [
         {"id": "biome-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),
          "name": name, "category": "biomes", "description": description,
-         "source": "Official Terraria Wiki"}
+         "source": "Official Terraria Wiki", "sourceUrl": wiki_url(name)}
         for name, description in BIOMES
     ]
     event_rows = [
