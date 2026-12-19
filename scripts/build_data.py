@@ -21,6 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 API = "https://terraria.wiki.gg/api.php"
 PROJECT = "https://github.com/mrcaddlr/Terraria-Index"
+TERRUSTIA_COMMIT = "70c8ab328a0f87671c885083b382f127e3dbaf88"
+TERRUSTIA_RAW = f"https://raw.githubusercontent.com/bybrooklyn/terrustia/{TERRUSTIA_COMMIT}/crates/terrustia-proto/src"
 UA = f"TerrariaIndexDataBuilder/1.0 ({PROJECT}; contact: {os.getenv('WIKI_CONTACT', PROJECT)})"
 PAGE_SIZE = 500
 DELAY = 0.15
@@ -214,6 +216,160 @@ def type_category(item_type: str) -> str | None:
 
 def sql_values(values: list[str]) -> str:
     return ",".join("'" + value.replace("\\", "\\\\").replace("'", "\\'") + "'" for value in values)
+
+def rust_table(path: str) -> str:
+    """Fetch a pinned, public terrustia-proto source table."""
+    response = requests.get(f"{TERRUSTIA_RAW}/{path}", headers={"User-Agent": UA}, timeout=90)
+    response.raise_for_status()
+    return response.text
+
+
+def normalized_name(value: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", clean_wiki_value(value).lower())
+
+
+def import_terrustia_npc_data(items: list[dict], records: list[dict]) -> tuple[int, int]:
+    """Merge protocol-crate NPC stats and safe, unconditional non-weapon drops."""
+    npc_source = rust_table("npc_data.rs")
+    npc_stats = {}
+    pattern = re.compile(r'(?m)^\s*(\d+)\s*=>\s*NpcStats\s*\{(.*?)^\s*\},', re.S)
+    for match in pattern.finditer(npc_source):
+        npc_id = int(match.group(1))
+        body = match.group(2)
+        def field(name: str, default=None):
+            found = re.search(rf'\b{name}:\s*([^,\n]+)', body)
+            return found.group(1).strip() if found else default
+        name_match = re.search(r'\bname:\s*"([^"]+)"', body)
+        if not name_match:
+            continue
+        npc_stats[npc_id] = {
+            "name": name_match.group(1),
+            "width": field("width"),
+            "height": field("height"),
+            "ai_style": field("ai_style"),
+            "damage": field("damage"),
+            "defense": field("defense"),
+            "life_max": field("life_max"),
+            "knockback_resist": field("knockback_resist"),
+            "value": field("value"),
+            "npc_slots": field("npc_slots"),
+            "friendly": field("friendly", "false") == "true",
+            "town_npc": field("town_npc", "false") == "true",
+            "boss": field("boss", "false") == "true",
+            "lava_immune": field("lava_immune", "false") == "true",
+            "dont_take_damage": field("dont_take_damage", "false") == "true",
+        }
+
+    if not npc_stats:
+        raise RuntimeError("Could not parse terrustia-proto NPC stats")
+
+    by_npc_id = {}
+    by_name = {normalized_name(r.get("name", "")): r for r in records if r.get("name")}
+    boss_ids = {
+        "king slime": 50, "eye of cthulhu": 4, "eater of worlds": 13,
+        "brain of cthulhu": 266, "queen bee": 222, "skeletron": 35,
+        "wall of flesh": 113, "queen slime": 657, "the twins": 125,
+        "retinazer": 125, "spazmatism": 126, "the destroyer": 134,
+        "skeletron prime": 127, "plantera": 262, "golem": 245,
+        "duke fishron": 370, "empress of light": 636,
+        "lunatic cultist": 439, "moon lord": 398, "betsy": 551,
+    }
+    matched = 0
+    for record in records:
+        stats = record.setdefault("stats", {})
+        raw_id = stats.get("NPC ID") or stats.get("id")
+        npc_id = None
+        if raw_id is not None:
+            id_match = re.search(r"\d+", str(raw_id))
+            if id_match:
+                npc_id = int(id_match.group(0))
+        if npc_id is None:
+            npc_id = boss_ids.get(record.get("name", "").lower())
+        if npc_id is None:
+            npc_id = next((key for key, value in npc_stats.items()
+                           if normalized_name(value["name"]) == normalized_name(record.get("name", ""))), None)
+        source = npc_stats.get(npc_id)
+        if not source:
+            continue
+        by_npc_id[npc_id] = record
+        stats.update({
+            "NPC ID": str(npc_id),
+            "Contact damage": source["damage"],
+            "Defense": source["defense"],
+            "Life": source["life_max"],
+            "AI style": source["ai_style"],
+            "Size": f'{source["width"]} × {source["height"]} px',
+            "Knockback resistance": source["knockback_resist"],
+            "Coin value (copper)": source["value"],
+            "NPC slots": source["npc_slots"],
+            "Boss": "Yes" if source["boss"] else "No",
+            "Town NPC": "Yes" if source["town_npc"] else "No",
+            "Friendly": "Yes" if source["friendly"] else "No",
+        })
+        record["statsSource"] = "terrustia-proto NPC.SetDefaults table"
+        matched += 1
+
+    # The crate preserves fallback chains. Keep their chain number visible rather than
+    # pretending every rule is an independent roll. Weapon and ammunition drops are
+    # intentionally omitted from the public index data.
+    item_by_id = {}
+    for item in items:
+        match = re.fullmatch(r"item-(\d+)", str(item.get("id", "")))
+        if match:
+            item_by_id[int(match.group(1))] = item
+
+    drop_source = rust_table("npc_drops.rs")
+    function_start = drop_source.find("pub fn drops(")
+    if function_start < 0:
+        raise RuntimeError("Could not find terrustia-proto drops() table")
+    drop_body = drop_source[function_start:]
+    arm_starts = list(re.finditer(r"(?m)^\s*(\d+)\s*=>", drop_body))
+    drops_by_npc = {}
+    drop_pattern = re.compile(
+        r"Drop\s*\{\s*item:\s*(\d+),\s*one_in:\s*(\d+),\s*min:\s*(-?\d+),"
+        r"\s*max:\s*(-?\d+),\s*luck:\s*LuckScaling::(\w+),\s*\}",
+        re.S
+    )
+    for index, arm in enumerate(arm_starts):
+        npc_id = int(arm.group(1))
+        end = arm_starts[index + 1].start() if index + 1 < len(arm_starts) else len(drop_body)
+        segment = drop_body[arm.end():end]
+        parsed = []
+        for drop in drop_pattern.finditer(segment):
+            item_id, denominator, minimum, maximum, luck = drop.groups()
+            item = item_by_id.get(int(item_id))
+            if not item or item.get("category") in {"weapons", "ammunition"}:
+                continue
+            chain = max(1, segment[:drop.start()].count("&[") - 1)
+            chance = "Guaranteed" if int(denominator) == 1 else f"1 in {denominator}"
+            quantity = minimum if minimum == maximum else f"{minimum}–{maximum}"
+            details = [chance, f"Qty {quantity}"]
+            if chain > 1:
+                details.append(f"fallback chain {chain}")
+            if luck != "Full":
+                details.append(f"luck: {luck.lower()}")
+            parsed.append({
+                "name": item["name"],
+                "chance": chance,
+                "quantity": str(quantity),
+                "chain": chain,
+                "source": " · ".join(details),
+            })
+        if parsed:
+            drops_by_npc[npc_id] = parsed
+
+    for npc_id, drops in drops_by_npc.items():
+        record = by_npc_id.get(npc_id)
+        if not record:
+            continue
+        record["drops"] = drops
+        record["dropNotes"] = (
+            "Unconditional base drops only. Mode-, biome-, event- and progression-gated "
+            "loot is not included in this list."
+        )
+
+    return matched, sum(len(v) for v in drops_by_npc.values())
+
 
 def build():
     DATA.mkdir(parents=True, exist_ok=True)
@@ -520,6 +676,13 @@ def build():
         else:
             items.append(row)
 
+    terrustia_stats, terrustia_drops = 0, 0
+    try:
+        terrustia_stats, terrustia_drops = import_terrustia_npc_data(items, npcs + enemies + bosses)
+        log(f"  terrustia-proto: merged {terrustia_stats} NPC stat records and {terrustia_drops} safe base-drop entries")
+    except Exception as exc:
+        log(f"  terrustia-proto data skipped: {exc}")
+
     write_json("items", items)
     for category in ("weapons", "ammunition", "armor", "accessories", "tools", "tiles",
                      "furniture", "materials", "consumables", "currency", "vanity",
@@ -549,6 +712,9 @@ def build():
         "npcEntries": len(npcs),
         "enemyEntries": len(enemies),
         "bossEntries": len(bosses),
+        "terrustiaNpcStatRecords": terrustia_stats,
+        "terrustiaBaseDropEntries": terrustia_drops,
+        "terrustiaSourceCommit": TERRUSTIA_COMMIT,
         "note": "All item categories are imported. Some legacy platform/version records may be incomplete."
     }])
     log("Terraria Index data build finished.")
