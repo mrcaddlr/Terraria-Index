@@ -78,7 +78,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -103,7 +108,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -258,7 +268,7 @@
     "id": "item-d-town-s-set",
     "name": "D-Town's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -277,7 +287,7 @@
     "id": "item-1581",
     "name": "D-Town's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1581",
       "Type": "vanity",
@@ -297,7 +307,7 @@
     "id": "item-1580",
     "name": "D-Town's Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1580",
       "Type": "vanity",
@@ -317,7 +327,7 @@
     "id": "item-1582",
     "name": "D-Town's Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1582",
       "Type": "vanity",
@@ -337,7 +347,7 @@
     "id": "item-leinfors-set",
     "name": "Leinfors' set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -356,7 +366,7 @@
     "id": "item-3926",
     "name": "Leinfors' Excessive Style",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'Bringing sexy back'",
     "stats": {
       "Internal ID": "3926",
       "Type": "vanity",
@@ -376,7 +386,7 @@
     "id": "item-3925",
     "name": "Leinfors' Hair Protector",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'To keep those luscious locks as gorgeous as ever'",
     "stats": {
       "Internal ID": "3925",
       "Type": "vanity",
@@ -396,7 +406,7 @@
     "id": "item-3927",
     "name": "Leinfors' Fancypants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'There might be pasta in the pockets'",
     "stats": {
       "Internal ID": "3927",
       "Type": "vanity",
@@ -910,7 +920,7 @@
     "id": "item-4322",
     "name": "Master Gamer's Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'I thought I told you to clean up your room!'",
     "stats": {
       "Internal ID": "4322",
       "Type": "vanity",
@@ -930,7 +940,7 @@
     "id": "item-4321",
     "name": "Master Gamer's Jacket",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'I thought I told you to clean up your room!'",
     "stats": {
       "Internal ID": "4321",
       "Type": "vanity",
@@ -1395,7 +1405,7 @@
     "id": "item-3599",
     "name": "Loki's Dye",
     "category": "vanity",
-    "description": "dye.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3599",
       "Type": "dye",
@@ -1524,7 +1534,7 @@
     "id": "item-260",
     "name": "Red Hat",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "It smells funny...",
     "stats": {
       "Internal ID": "260",
       "Type": "vanity",
@@ -1801,7 +1811,7 @@
     "id": "item-will-s-set",
     "name": "Will's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -1820,7 +1830,7 @@
     "id": "item-1561",
     "name": "Will's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1561",
       "Type": "vanity",
@@ -1840,7 +1850,7 @@
     "id": "item-1560",
     "name": "Will's Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1560",
       "Type": "vanity",
@@ -1860,7 +1870,7 @@
     "id": "item-1562",
     "name": "Will's Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1562",
       "Type": "vanity",
@@ -2105,7 +2115,7 @@
     "id": "item-1988",
     "name": "Fez",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Fezzes are cool'",
     "stats": {
       "Internal ID": "1988",
       "Type": "vanity",
@@ -2245,7 +2255,7 @@
     "id": "item-3479",
     "name": "Wedding Dress",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Mawwiage...'",
     "stats": {
       "Internal ID": "3479",
       "Type": "vanity",
@@ -2271,7 +2281,7 @@
     "id": "item-3478",
     "name": "Wedding Veil",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Wuv... twue wuv...'",
     "stats": {
       "Internal ID": "3478",
       "Type": "vanity",
@@ -2297,7 +2307,7 @@
     "id": "item-4562",
     "name": "Fedora",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'*tips* M'lady'",
     "stats": {
       "Internal ID": "4562",
       "Type": "vanity",
@@ -2317,7 +2327,7 @@
     "id": "item-crowno-s-set",
     "name": "Crowno's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -2336,7 +2346,7 @@
     "id": "item-1558",
     "name": "Crowno's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1558",
       "Type": "vanity",
@@ -2356,7 +2366,7 @@
     "id": "item-1557",
     "name": "Crowno's Mask",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1557",
       "Type": "vanity",
@@ -2376,7 +2386,7 @@
     "id": "item-1559",
     "name": "Crowno's Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1559",
       "Type": "vanity",
@@ -2436,7 +2446,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Leather",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2477,7 +2492,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Leather",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2651,7 +2671,7 @@
     "id": "item-foodbarbarian-s-set",
     "name": "FoodBarbarian's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -2670,7 +2690,7 @@
     "id": "item-4555",
     "name": "Chef Hat",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'This chicken is raw!'",
     "stats": {
       "Internal ID": "4555",
       "Type": "vanity",
@@ -2690,7 +2710,7 @@
     "id": "item-4752",
     "name": "FoodBarbarian's Wild Wolf Spaulders",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'Max was a good boy.'",
     "stats": {
       "Internal ID": "4752",
       "Type": "vanity",
@@ -2730,7 +2750,7 @@
     "id": "item-4751",
     "name": "FoodBarbarian's Horned Helm",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'Safety First'",
     "stats": {
       "Internal ID": "4751",
       "Type": "vanity",
@@ -2750,7 +2770,7 @@
     "id": "item-4753",
     "name": "FoodBarbarian's Savage Greaves",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'They don't let me wear a loincloth anymore.'",
     "stats": {
       "Internal ID": "4753",
       "Type": "vanity",
@@ -3295,7 +3315,7 @@
     "id": "item-5055",
     "name": "Floret Protector Shirt",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'ID.170122 - RSS ZEPHYRUS III' ; Concept by yikescloud",
     "stats": {
       "Internal ID": "5055",
       "Type": "vanity",
@@ -3320,7 +3340,7 @@
     "id": "item-5054",
     "name": "Floret Protector Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'When a cosmic ray penetrates a star cloud, that fantastic light...' ; Concept by yikescloud",
     "stats": {
       "Internal ID": "5054",
       "Type": "vanity",
@@ -3345,7 +3365,7 @@
     "id": "item-5056",
     "name": "Floret Protector Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'I am a duck QUACK-QUACK-QUACK' ; Concept by yikescloud",
     "stats": {
       "Internal ID": "5056",
       "Type": "vanity",
@@ -3781,7 +3801,7 @@
     "id": "item-skiphs-set",
     "name": "Skiphs' set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -3800,7 +3820,7 @@
     "id": "item-3586",
     "name": "Skiphs' Skin",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3586",
       "Type": "vanity",
@@ -3820,7 +3840,7 @@
     "id": "item-3585",
     "name": "Skiphs' Mask",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3585",
       "Type": "vanity",
@@ -3840,7 +3860,7 @@
     "id": "item-3587",
     "name": "Skiphs' Bear Butt",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3587",
       "Type": "vanity",
@@ -4229,7 +4249,7 @@
     "id": "item-5052",
     "name": "Timeless Traveler's Cloak",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'...Despite the journey's bygone end...' ; Concept by DisRicardo",
     "stats": {
       "Internal ID": "5052",
       "Type": "vanity",
@@ -4254,7 +4274,7 @@
     "id": "item-5051",
     "name": "Timeless Traveler's Hood",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'May time itself with gentle hands' ; 'Guide you, who travel on...' ; Concept by DisRicardo",
     "stats": {
       "Internal ID": "5051",
       "Type": "vanity",
@@ -4279,7 +4299,7 @@
     "id": "item-5053",
     "name": "Timeless Traveler's Footwear",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'...And passing of aeons!' ; Concept by DisRicardo",
     "stats": {
       "Internal ID": "5053",
       "Type": "vanity",
@@ -4374,7 +4394,7 @@
     "id": "item-grox-the-great-s-set",
     "name": "Grox The Great's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -4393,7 +4413,7 @@
     "id": "item-5049",
     "name": "Wandering Yukata",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Incredibly old, yet unnaturally durable. Who knows how long it traveled just to find you.' ; Concept by crowflux",
     "stats": {
       "Internal ID": "5049",
       "Type": "vanity",
@@ -4418,7 +4438,7 @@
     "id": "item-4756",
     "name": "Grox The Great's Chestplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "4756",
       "Type": "vanity",
@@ -4438,7 +4458,7 @@
     "id": "item-5048",
     "name": "Wandering Jingasa",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Your most loyal travel companion. The glowing orb is soft and welcoming.' ; Concept by crowflux",
     "stats": {
       "Internal ID": "5048",
       "Type": "vanity",
@@ -4463,7 +4483,7 @@
     "id": "item-4755",
     "name": "Grox The Great's Horned Cowl",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "4755",
       "Type": "vanity",
@@ -4483,7 +4503,7 @@
     "id": "item-5050",
     "name": "Wandering Geta",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'It constantly reminds you that there is more than one path to the top of the mountain.' ; Concept by crowflux",
     "stats": {
       "Internal ID": "5050",
       "Type": "vanity",
@@ -4508,7 +4528,7 @@
     "id": "item-4757",
     "name": "Grox The Great's Greaves",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "4757",
       "Type": "vanity",
@@ -4695,7 +4715,7 @@
     "id": "item-arkhalis-set",
     "name": "Arkhalis' set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!' ; 'I didn't get this from the Grid'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -4714,7 +4734,7 @@
     "id": "item-3922",
     "name": "Arkhalis' Bodice",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'I didn't get this from the Grid'",
     "stats": {
       "Internal ID": "3922",
       "Type": "vanity",
@@ -4734,7 +4754,7 @@
     "id": "item-3921",
     "name": "Arkhalis' Hood",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'I didn't get this from the Grid'",
     "stats": {
       "Internal ID": "3921",
       "Type": "vanity",
@@ -4754,7 +4774,7 @@
     "id": "item-3923",
     "name": "Arkhalis' Tights",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'I didn't get this from the Grid'",
     "stats": {
       "Internal ID": "3923",
       "Type": "vanity",
@@ -5058,7 +5078,7 @@
     "id": "item-lazure-s-set",
     "name": "Lazure's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -5077,7 +5097,7 @@
     "id": "item-3227",
     "name": "Lazure's Valkyrie Cloak",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; Bejeweled and elegant for soaring through the thundering skies",
     "stats": {
       "Internal ID": "3227",
       "Type": "vanity",
@@ -5097,7 +5117,7 @@
     "id": "item-3226",
     "name": "Lazure's Valkyrie Circlet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; Become the wind, ride the lightning.",
     "stats": {
       "Internal ID": "3226",
       "Type": "vanity",
@@ -5222,7 +5242,7 @@
     "id": "item-856",
     "name": "Unicorn on a Stick",
     "category": "vanity",
-    "description": "miscellaneous^vanity.",
+    "description": "'Having a wonderful time!'",
     "stats": {
       "Internal ID": "856",
       "Type": "miscellaneous^vanity",
@@ -5292,7 +5312,7 @@
     "id": "item-safeman-s-set",
     "name": "Safeman's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -5332,7 +5352,7 @@
     "id": "item-4748",
     "name": "Safeman's Sun Dress",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'Fashionable and functional'",
     "stats": {
       "Internal ID": "4748",
       "Type": "vanity",
@@ -5367,7 +5387,7 @@
     "id": "item-4747",
     "name": "Safeman's Sunny Day",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'Bright idea'",
     "stats": {
       "Internal ID": "4747",
       "Type": "vanity",
@@ -5387,7 +5407,7 @@
     "id": "item-4749",
     "name": "Safeman's Pink Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'Almost like pants'",
     "stats": {
       "Internal ID": "4749",
       "Type": "vanity",
@@ -5407,7 +5427,7 @@
     "id": "item-aaron-s-set",
     "name": "Aaron's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -5426,7 +5446,7 @@
     "id": "item-1567",
     "name": "Aaron's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1567",
       "Type": "vanity",
@@ -5446,7 +5466,7 @@
     "id": "item-1566",
     "name": "Aaron's Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1566",
       "Type": "vanity",
@@ -5466,7 +5486,7 @@
     "id": "item-1568",
     "name": "Aaron's Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1568",
       "Type": "vanity",
@@ -5896,7 +5916,7 @@
     "id": "item-5386",
     "name": "Raynbro's Hoodie",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Property of Raynbro'",
     "stats": {
       "Internal ID": "5386",
       "Type": "vanity",
@@ -5916,7 +5936,7 @@
     "id": "item-5390",
     "name": "Raynbro's Hood",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Property of Raynbro'",
     "stats": {
       "Internal ID": "5390",
       "Type": "vanity",
@@ -5936,7 +5956,7 @@
     "id": "item-5387",
     "name": "Raynbro's Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Property of Raynbro'",
     "stats": {
       "Internal ID": "5387",
       "Type": "vanity",
@@ -6052,7 +6072,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6060,7 +6085,7 @@
     "id": "item-chicken-bones-set",
     "name": "Chicken Bones' set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -6079,7 +6104,7 @@
     "id": "item-5584",
     "name": "Chicken Bones' Vest",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "5584",
       "Type": "vanity",
@@ -6099,7 +6124,7 @@
     "id": "item-5583",
     "name": "Chicken Bones' Visor",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "5583",
       "Type": "vanity",
@@ -6119,7 +6144,7 @@
     "id": "item-5585",
     "name": "Chicken Bones' Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "5585",
       "Type": "vanity",
@@ -6139,7 +6164,7 @@
     "id": "item-kazzymodus-set",
     "name": "Kazzymodus' set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -6158,7 +6183,7 @@
     "id": "item-5684",
     "name": "Kazzymodus' Chestpiece",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "5684",
       "Type": "vanity",
@@ -6178,7 +6203,7 @@
     "id": "item-5683",
     "name": "Kazzymodus' Hood",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'I have a cunning plan...'",
     "stats": {
       "Internal ID": "5683",
       "Type": "vanity",
@@ -6198,7 +6223,7 @@
     "id": "item-5685",
     "name": "Kazzymodus' Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "5685",
       "Type": "vanity",
@@ -6236,7 +6261,7 @@
     "id": "item-5062",
     "name": "Lazer Blazer",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'How bad could business possibly be?' ; Concept by Dr.Zootsuit",
     "stats": {
       "Internal ID": "5062",
       "Type": "vanity",
@@ -6261,7 +6286,7 @@
     "id": "item-5061",
     "name": "Video Visage",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'You can't see me behind the screen, I'm half human and half machine...' ; Concept by Dr.Zootsuit",
     "stats": {
       "Internal ID": "5061",
       "Type": "vanity",
@@ -6286,7 +6311,7 @@
     "id": "item-5063",
     "name": "Pinstripe Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'I can't decide... leather or suede?' ; Concept by Dr.Zootsuit",
     "stats": {
       "Internal ID": "5063",
       "Type": "vanity",
@@ -6311,7 +6336,7 @@
     "id": "item-3024",
     "name": "Skiphs' Blood",
     "category": "vanity",
-    "description": "dye.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3024",
       "Type": "dye",
@@ -6376,7 +6401,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flying Carpet",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6403,7 +6433,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sandstorm in a Bottle",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6701,7 +6736,7 @@
     "id": "item-5046",
     "name": "Plaguebringer's Cloak",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Who knew a blight-weaving world-ender would have such good taste in fashion?' ; Concept by SodaHunter",
     "stats": {
       "Internal ID": "5046",
       "Type": "vanity",
@@ -6726,7 +6761,7 @@
     "id": "item-5045",
     "name": "Plaguebringer's Skull",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'That right there is 100% genuine Ahamkara, trust!' ; Concept by SodaHunter",
     "stats": {
       "Internal ID": "5045",
       "Type": "vanity",
@@ -6751,7 +6786,7 @@
     "id": "item-5047",
     "name": "Plaguebringer's Treads",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'The horrors these boots have seen, or should I say, stepped on.' ; Concept by SodaHunter",
     "stats": {
       "Internal ID": "5047",
       "Type": "vanity",
@@ -6822,7 +6857,7 @@
     "id": "item-5101",
     "name": "Eyebrella",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Don't get rain in your eye!'",
     "stats": {
       "Internal ID": "5101",
       "Type": "vanity",
@@ -6853,7 +6888,7 @@
     "id": "item-yoraiz0r-s-set",
     "name": "Yoraiz0r's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -6872,7 +6907,7 @@
     "id": "item-3578",
     "name": "Yoraiz0r's Uniform",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3578",
       "Type": "vanity",
@@ -6892,7 +6927,7 @@
     "id": "item-3583",
     "name": "Yoraiz0r's Recolored Goggles",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3583",
       "Type": "vanity",
@@ -6912,7 +6947,7 @@
     "id": "item-3579",
     "name": "Yoraiz0r's Skirt",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3579",
       "Type": "vanity",
@@ -7266,7 +7301,7 @@
     "id": "item-237",
     "name": "Sunglasses",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Makes you look cool!'",
     "stats": {
       "Internal ID": "237",
       "Type": "vanity",
@@ -7278,11 +7313,21 @@
     "recipes": [
       {
         "station": "Work Bench and Chair",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Black Lens",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Black Lens",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7338,7 +7383,7 @@
     "id": "item-loki-s-set",
     "name": "Loki's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -7357,7 +7402,7 @@
     "id": "item-3590",
     "name": "Loki's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; Know thy self, know thy enemy. A thousand battles, a thousand victories…",
     "stats": {
       "Internal ID": "3590",
       "Type": "vanity",
@@ -7377,7 +7422,7 @@
     "id": "item-3589",
     "name": "Loki's Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; Disorder came from order, fear came from courage, weakness came from strength",
     "stats": {
       "Internal ID": "3589",
       "Type": "vanity",
@@ -7397,7 +7442,7 @@
     "id": "item-3591",
     "name": "Loki's Greaves",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; Wheels of justice grind slow but grind fine.",
     "stats": {
       "Internal ID": "3591",
       "Type": "vanity",
@@ -7703,7 +7748,7 @@
     "id": "item-red-s-set",
     "name": "Red's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -7722,7 +7767,7 @@
     "id": "item-667",
     "name": "Red's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "667",
       "Type": "vanity",
@@ -7742,7 +7787,7 @@
     "id": "item-666",
     "name": "Red's Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "666",
       "Type": "vanity",
@@ -7762,7 +7807,7 @@
     "id": "item-668",
     "name": "Red's Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "668",
       "Type": "vanity",
@@ -7842,7 +7887,7 @@
     "id": "item-ghostar-s-set",
     "name": "Ghostar's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -7861,7 +7906,7 @@
     "id": "item-4733",
     "name": "Ghostar's Garb",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'A fine dress handmade by a dragon'",
     "stats": {
       "Internal ID": "4733",
       "Type": "vanity",
@@ -7881,7 +7926,7 @@
     "id": "item-4732",
     "name": "Ghostar's Soul Jar",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'Could this be the real Ghostar?'",
     "stats": {
       "Internal ID": "4732",
       "Type": "vanity",
@@ -7901,7 +7946,7 @@
     "id": "item-4734",
     "name": "Ghostar's Tights",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!' ; 'The journey of a thousand miles begins with one step'",
     "stats": {
       "Internal ID": "4734",
       "Type": "vanity",
@@ -8040,7 +8085,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8048,7 +8098,7 @@
     "id": "item-luna-s-set",
     "name": "Luna's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -8067,7 +8117,7 @@
     "id": "item-6138",
     "name": "Luna's Runic Pixie Shirt",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "6138",
       "Type": "vanity",
@@ -8087,7 +8137,7 @@
     "id": "item-6137",
     "name": "Luna's Runic Pixie Hood",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "6137",
       "Type": "vanity",
@@ -8107,7 +8157,7 @@
     "id": "item-6139",
     "name": "Luna's Runic Pixie Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "6139",
       "Type": "vanity",
@@ -8127,7 +8177,7 @@
     "id": "item-4955",
     "name": "Rabbit Perch",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'It looks like a bunny, but it's actually a bunny'",
     "stats": {
       "Internal ID": "4955",
       "Type": "vanity",
@@ -8165,7 +8215,7 @@
     "id": "item-5657",
     "name": "Heroicis' Coat",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Draw wisdom from many places, lest it become stale.'",
     "stats": {
       "Internal ID": "5657",
       "Type": "vanity",
@@ -8184,7 +8234,7 @@
     "id": "item-5656",
     "name": "Heroicis' Hat",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Believe in yourself, and value others. Both are blessings.'",
     "stats": {
       "Internal ID": "5656",
       "Type": "vanity",
@@ -8203,7 +8253,7 @@
     "id": "item-5658",
     "name": "Heroicis' Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'True humility is the only antidote to shame.'",
     "stats": {
       "Internal ID": "5658",
       "Type": "vanity",
@@ -8300,7 +8350,7 @@
     "id": "item-5736",
     "name": "Pal Metal Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "Armor fully utilizing the latest otherworldy technology. ; 'Maybe its overwhelming defense is the pals you made along the way?'",
     "stats": {
       "Internal ID": "5736",
       "Type": "vanity",
@@ -8320,7 +8370,7 @@
     "id": "item-5735",
     "name": "Pal Metal Chestplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "Armor fully utilizing the latest otherworldy technology. ; 'Maybe its overwhelming defense is the pals you made along the way?'",
     "stats": {
       "Internal ID": "5735",
       "Type": "vanity",
@@ -8357,7 +8407,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8382,7 +8437,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8407,7 +8467,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8608,7 +8673,7 @@
     "id": "item-1768",
     "name": "Leprechaun Shirt",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "I just wanna know where the gold at!",
     "stats": {
       "Internal ID": "1768",
       "Type": "vanity",
@@ -8622,7 +8687,7 @@
     "id": "item-1767",
     "name": "Leprechaun Hat",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "To me it look like a leprechaun to me",
     "stats": {
       "Internal ID": "1767",
       "Type": "vanity",
@@ -8636,7 +8701,7 @@
     "id": "item-1769",
     "name": "Leprechaun Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "I want the gold. I want the gold. I want the gold. Gimme the gold!",
     "stats": {
       "Internal ID": "1769",
       "Type": "vanity",
@@ -10316,7 +10381,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10341,7 +10411,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10384,7 +10459,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10409,7 +10489,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10417,7 +10502,7 @@
     "id": "item-5099",
     "name": "Garland",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'It smells like prettiness.'",
     "stats": {
       "Internal ID": "5099",
       "Type": "vanity",
@@ -10442,7 +10527,7 @@
     "id": "item-4275",
     "name": "Gold Fish Bowl",
     "category": "vanity",
-    "description": "furniture^vanity.",
+    "description": "'Is it a gold bowl? Or a gold fish?'",
     "stats": {
       "Internal ID": "4275",
       "Type": "furniture^vanity",
@@ -10569,7 +10654,7 @@
     "id": "item-jim-s-set",
     "name": "Jim's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -10588,7 +10673,7 @@
     "id": "item-1564",
     "name": "Jim's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1564",
       "Type": "vanity",
@@ -10608,7 +10693,7 @@
     "id": "item-1563",
     "name": "Jim's Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1563",
       "Type": "vanity",
@@ -10628,7 +10713,7 @@
     "id": "item-1565",
     "name": "Jim's Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1565",
       "Type": "vanity",
@@ -10666,7 +10751,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Husk",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10692,7 +10782,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orange Bloodroot",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10718,7 +10813,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Yellow Marigold",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10744,7 +10844,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lime Kelp",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10770,7 +10875,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Green Mushroom",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10796,7 +10906,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Teal Mushroom",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10822,7 +10937,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cyan Husk",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10848,7 +10968,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sky Blue Flower",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10874,7 +10999,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Berries",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10900,7 +11030,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Purple Mucus",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10926,7 +11061,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Violet Husk",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10952,7 +11092,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pink Prickly Pear",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -10978,7 +11123,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Black Ink",
+            "amount": "2"
+          }
+        ]
       }
     ]
   },
@@ -11384,7 +11534,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Dye",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11592,7 +11747,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flame Dye",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11618,7 +11778,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Green Flame Dye",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11644,7 +11809,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Flame Dye",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11670,7 +11840,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rainbow Dye",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -12620,7 +12795,7 @@
     "id": "item-cenx-s-set",
     "name": "Cenx's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -12639,7 +12814,7 @@
     "id": "item-1555",
     "name": "Cenx's Breastplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1555",
       "Type": "vanity",
@@ -12659,7 +12834,7 @@
     "id": "item-1554",
     "name": "Cenx's Tiara",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1554",
       "Type": "vanity",
@@ -12679,7 +12854,7 @@
     "id": "item-1556",
     "name": "Cenx's Leggings",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1556",
       "Type": "vanity",
@@ -12699,7 +12874,7 @@
     "id": "item-cenx-s-dress-set",
     "name": "Cenx's Dress set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -12718,7 +12893,7 @@
     "id": "item-1587",
     "name": "Cenx's Dress",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1587",
       "Type": "vanity",
@@ -12738,7 +12913,7 @@
     "id": "item-1588",
     "name": "Cenx's Dress Pants",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "1588",
       "Type": "vanity",
@@ -12777,7 +12952,7 @@
     "id": "item-5458",
     "name": "The Beheaded's Cuirass",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Helps keep the Malaise at bay'",
     "stats": {
       "Internal ID": "5458",
       "Type": "vanity",
@@ -12803,7 +12978,7 @@
     "id": "item-5457",
     "name": "The Beheaded's Head",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'A mysterious dark cloud, with what appears to be a glowing crystal within...'",
     "stats": {
       "Internal ID": "5457",
       "Type": "vanity",
@@ -12833,7 +13008,7 @@
     "id": "item-5459",
     "name": "The Beheaded's Trousers",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Possession is 9/10 of the law'",
     "stats": {
       "Internal ID": "5459",
       "Type": "vanity",
@@ -13260,7 +13435,7 @@
     "id": "item-5515",
     "name": "Moon Lord Torso",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'The legs, the torso, the whole darn thing...'",
     "stats": {
       "Internal ID": "5515",
       "Type": "vanity",
@@ -13430,7 +13605,7 @@
     "id": "item-5058",
     "name": "Capricorn Chestplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'As protective as glass!' ; Concept by R-MK",
     "stats": {
       "Internal ID": "5058",
       "Type": "vanity",
@@ -13455,7 +13630,7 @@
     "id": "item-5057",
     "name": "Capricorn Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Embodiment of the star's majesty, shiny!' ; Concept by R-MK",
     "stats": {
       "Internal ID": "5057",
       "Type": "vanity",
@@ -13480,7 +13655,7 @@
     "id": "item-5060",
     "name": "Capricorn Tail",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Sadly, does not provide the ability to swim.' ; Right click to transform ; Concept by R-MK",
     "stats": {
       "Internal ID": "5060",
       "Type": "vanity",
@@ -13505,7 +13680,7 @@
     "id": "item-5059",
     "name": "Capricorn Hooves",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Now you can wear shoes! Maybe!' ; Right click to transform ; Concept by R-MK",
     "stats": {
       "Internal ID": "5059",
       "Type": "vanity",
@@ -13622,7 +13797,7 @@
     "id": "item-pedguin-s-set",
     "name": "Pedguin's set",
     "category": "vanity",
-    "description": "vanity^set.",
+    "description": "Become the Pedguin ; 'Great for impersonating streamers!'",
     "stats": {
       "Type": "vanity^set",
       "Max stack": "9999",
@@ -13640,7 +13815,7 @@
     "id": "item-3758",
     "name": "Pedguin's Jacket",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "Become the Pedguin ; 'Great for impersonating streamers!'",
     "stats": {
       "Internal ID": "3758",
       "Type": "vanity",
@@ -13671,7 +13846,7 @@
     "id": "item-3757",
     "name": "Pedguin's Hood",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "Become the Pedguin ; 'Great for impersonating streamers!'",
     "stats": {
       "Internal ID": "3757",
       "Type": "vanity",
@@ -13702,7 +13877,7 @@
     "id": "item-3759",
     "name": "Pedguin's Trousers",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "Become the Pedguin ; 'Great for impersonating streamers!'",
     "stats": {
       "Internal ID": "3759",
       "Type": "vanity",
@@ -13751,7 +13926,7 @@
     "id": "item-5625",
     "name": "Chippy's Chestplate",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating Terraria Enthusiasts!' ; 'Stylish, and functional'",
     "stats": {
       "Internal ID": "5625",
       "Type": "vanity",
@@ -13777,7 +13952,7 @@
     "id": "item-5624",
     "name": "Chippy's Helmet",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating Terraria Enthusiasts!' ; 'To be worn only in battle'",
     "stats": {
       "Internal ID": "5624",
       "Type": "vanity",
@@ -13803,7 +13978,7 @@
     "id": "item-5626",
     "name": "Chippy's Greaves",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'Great for impersonating Terraria Enthusiasts!' ; 'Trousers, not pants'",
     "stats": {
       "Internal ID": "5626",
       "Type": "vanity",
@@ -13829,7 +14004,7 @@
     "id": "item-3763",
     "name": "0x33's Aviators",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "Enables your inner wingman ; 'Great for impersonating streamers!'",
     "stats": {
       "Internal ID": "3763",
       "Type": "vanity",
@@ -13855,7 +14030,7 @@
     "id": "item-5004",
     "name": "Badger's Hat",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "You seem to have a problem with your green screen ; 'Great for impersonating streamers!'",
     "stats": {
       "Internal ID": "5004",
       "Type": "vanity",
@@ -13885,7 +14060,7 @@
     "id": "item-5385",
     "name": "Dizzy's Rare Gecko Chester",
     "category": "vanity",
-    "description": "vanity.",
+    "description": "'The Blue Traktor is coming' ; 'Great for impersonating streamers!'",
     "stats": {
       "Internal ID": "5385",
       "Type": "vanity",

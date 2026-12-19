@@ -35,7 +35,7 @@
     "id": "item-4989",
     "name": "Soaring Insignia",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Grants infinite wing and rocket boot flight ; Increases flight and jump mobility",
     "stats": {
       "Internal ID": "4989",
       "Type": "accessory",
@@ -62,7 +62,7 @@
     "id": "item-1923",
     "name": "Toolbox",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases block placement & tool range by 1",
     "stats": {
       "Internal ID": "1923",
       "Type": "accessory",
@@ -89,7 +89,7 @@
     "id": "item-3061",
     "name": "Architect Gizmo Pack",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases block & wall placement speed ; Increases block placement & tool range by 3 ; Automatically paints or coats placed objects",
     "stats": {
       "Internal ID": "3061",
       "Type": "accessory^crafting material",
@@ -134,7 +134,7 @@
     "id": "item-3929",
     "name": "Leinfors' Luxury Shampoo",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Great for impersonating devs!' ; 'Brought to you by LeinCorp'",
     "stats": {
       "Internal ID": "3929",
       "Type": "accessory^vanity",
@@ -154,7 +154,7 @@
     "id": "item-907",
     "name": "Obsidian Water Walking Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Provides the ability to walk on water & honey ; Grants immunity to fire blocks",
     "stats": {
       "Internal ID": "907",
       "Type": "boots^accessory^crafting material",
@@ -220,7 +220,7 @@
     "id": "item-889",
     "name": "Fast Clock",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Slow",
     "stats": {
       "Internal ID": "889",
       "Type": "accessory^crafting material",
@@ -233,7 +233,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Trifold Map",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -258,7 +263,7 @@
     "id": "item-936",
     "name": "Mechanical Glove",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases melee knockback ; 12% increased melee damage and speed ; Enables auto swing for melee weapons ; Increases the size of melee weapons",
     "stats": {
       "Internal ID": "936",
       "Type": "accessory^crafting material",
@@ -299,7 +304,7 @@
     "id": "item-902",
     "name": "Medicated Bandage",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Poisoned and Bleeding",
     "stats": {
       "Internal ID": "902",
       "Type": "accessory^crafting material",
@@ -319,7 +324,7 @@
     "id": "item-4007",
     "name": "Stinger Necklace",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases armor penetration by 5 ; Releases bees and douses the user in honey when damaged",
     "stats": {
       "Internal ID": "4007",
       "Type": "accessory",
@@ -344,7 +349,7 @@
     "id": "item-3033",
     "name": "Gold Ring",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases coin pickup range",
     "stats": {
       "Internal ID": "3033",
       "Type": "accessory^crafting material",
@@ -362,7 +367,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lucky Coin",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -402,7 +412,7 @@
     "id": "item-897",
     "name": "Power Glove",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases melee knockback ; 12% increased melee speed ; Enables auto swing for melee weapons ; Increases the size of melee weapons",
     "stats": {
       "Internal ID": "897",
       "Type": "accessory^crafting material",
@@ -423,7 +433,7 @@
     "id": "item-4775",
     "name": "Bunny Tail",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'That's why they call me Thumper'",
     "stats": {
       "Internal ID": "4775",
       "Type": "accessory^vanity",
@@ -463,7 +473,7 @@
     "id": "item-2215",
     "name": "Extendo Grip",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases block placement & tool range by 3 (Desktop, Console and Mobile versions) ; Increases tile reach (Old-gen console version)",
     "stats": {
       "Internal ID": "2215",
       "Type": "accessory^crafting material",
@@ -484,7 +494,7 @@
     "id": "item-904",
     "name": "Countercurse Mantra",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Silenced and Cursed",
     "stats": {
       "Internal ID": "904",
       "Type": "accessory^crafting material",
@@ -504,7 +514,7 @@
     "id": "item-4056",
     "name": "Ancient Chisel",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases mining speed by 25% ; 'Ancient problems require ancient solutions'",
     "stats": {
       "Internal ID": "4056",
       "Type": "accessory^crafting material",
@@ -540,7 +550,7 @@
     "id": "item-903",
     "name": "The Plan",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Slow and Confusion",
     "stats": {
       "Internal ID": "903",
       "Type": "accessory^crafting material",
@@ -561,7 +571,7 @@
     "id": "item-901",
     "name": "Armor Bracing",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Weakness and Broken Armor",
     "stats": {
       "Internal ID": "901",
       "Type": "accessory^crafting material",
@@ -602,7 +612,7 @@
     "id": "item-887",
     "name": "Bezoar",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Poisoned",
     "stats": {
       "Internal ID": "887",
       "Type": "accessory^crafting material",
@@ -614,7 +624,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adhesive Bandage",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -639,7 +654,7 @@
     "id": "item-3994",
     "name": "Frog Flipper",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants the ability to swim ; Increases jump speed and allows auto-jump ; Increases fall resistance",
     "stats": {
       "Internal ID": "3994",
       "Type": "accessory^crafting material",
@@ -664,7 +679,7 @@
     "id": "item-4762",
     "name": "Critter Shampoo",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "Applies dye to minions",
     "stats": {
       "Internal ID": "4762",
       "Type": "accessory^vanity",
@@ -747,7 +762,7 @@
     "id": "item-3212",
     "name": "Shark Tooth Necklace",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases armor penetration by 5",
     "stats": {
       "Internal ID": "3212",
       "Type": "accessory^crafting material",
@@ -778,7 +793,7 @@
     "id": "item-3034",
     "name": "Coin Ring",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases coin pickup range ; Hitting enemies will sometimes drop extra coins",
     "stats": {
       "Internal ID": "3034",
       "Type": "accessory^crafting material",
@@ -804,7 +819,7 @@
     "id": "item-3119",
     "name": "DPS Meter",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays your damage per second",
     "stats": {
       "Internal ID": "3119",
       "Type": "accessory^crafting material",
@@ -824,7 +839,7 @@
     "id": "item-394",
     "name": "Diving Gear",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants the ability to swim ; Greatly extends underwater breathing",
     "stats": {
       "Internal ID": "394",
       "Type": "accessory^crafting material",
@@ -844,7 +859,7 @@
     "id": "item-3995",
     "name": "Frog Gear",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Grants the ability to swim ; Allows the ability to climb walls ; Increases jump speed and allows auto-jump ; Increases fall resistance ; 'It ain't easy being green'",
     "stats": {
       "Internal ID": "3995",
       "Type": "accessory",
@@ -893,7 +908,7 @@
     "id": "item-1862",
     "name": "Frostspark Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Allows flight, super fast running, and extra mobility on ice ; 8% increased movement speed",
     "stats": {
       "Internal ID": "1862",
       "Type": "boots^accessory^crafting material",
@@ -913,7 +928,7 @@
     "id": "item-3624",
     "name": "Presserator",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Automatically places actuators on placed objects",
     "stats": {
       "Internal ID": "3624",
       "Type": "accessory",
@@ -933,7 +948,7 @@
     "id": "item-3996",
     "name": "Frog Webbing",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the ability to climb walls ; Increases jump speed and allows auto-jump ; Increases fall resistance",
     "stats": {
       "Internal ID": "3996",
       "Type": "accessory^crafting material",
@@ -958,7 +973,7 @@
     "id": "item-5010",
     "name": "Treasure Magnet",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases pickup range for items",
     "stats": {
       "Internal ID": "5010",
       "Type": "accessory^crafting material",
@@ -989,7 +1004,7 @@
     "id": "item-4874",
     "name": "Hellfire Treads",
     "category": "accessories",
-    "description": "boots^accessory.",
+    "description": "Allows flight ; The wearer can run super fast ; Leaves a trail of flames in your wake",
     "stats": {
       "Internal ID": "4874",
       "Type": "boots^accessory",
@@ -1014,7 +1029,7 @@
     "id": "item-4563",
     "name": "Fake Unicorn Horn",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'It's a new day, yes it is!'",
     "stats": {
       "Internal ID": "4563",
       "Type": "accessory^vanity",
@@ -1034,7 +1049,7 @@
     "id": "item-893",
     "name": "Trifold Map",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Confusion",
     "stats": {
       "Internal ID": "893",
       "Type": "accessory^crafting material",
@@ -1047,7 +1062,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Fast Clock",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1072,7 +1092,7 @@
     "id": "item-4004",
     "name": "Obsidian Skull Rose",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to fire blocks ; Reduces damage from touching lava",
     "stats": {
       "Internal ID": "4004",
       "Type": "accessory^crafting material",
@@ -1097,7 +1117,7 @@
     "id": "item-885",
     "name": "Adhesive Bandage",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Bleeding",
     "stats": {
       "Internal ID": "885",
       "Type": "accessory^crafting material",
@@ -1109,7 +1129,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bezoar",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1134,7 +1159,7 @@
     "id": "item-3036",
     "name": "Fish Finder",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays weather, moon phase, and fishing information",
     "stats": {
       "Internal ID": "3036",
       "Type": "accessory^crafting material",
@@ -1159,7 +1184,7 @@
     "id": "item-5354",
     "name": "Reflective Shades",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Darkness and Stoned",
     "stats": {
       "Internal ID": "5354",
       "Type": "accessory^crafting material",
@@ -1185,7 +1210,7 @@
     "id": "item-5587",
     "name": "Chicken Bones' Robe",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "5587",
       "Type": "accessory^vanity",
@@ -1205,7 +1230,7 @@
     "id": "item-3998",
     "name": "Hero Shield",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Grants immunity to knockback ; Absorbs 25% of damage done to players on your team when above 25% life ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "3998",
       "Type": "shield^accessory",
@@ -1232,7 +1257,7 @@
     "id": "item-2220",
     "name": "Celestial Emblem",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases pickup range for mana stars ; 15% increased magic damage",
     "stats": {
       "Internal ID": "2220",
       "Type": "accessory",
@@ -1259,7 +1284,7 @@
     "id": "item-3096",
     "name": "Sextant",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays the phase of the moon",
     "stats": {
       "Internal ID": "3096",
       "Type": "accessory^crafting material",
@@ -1276,7 +1301,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Fisherman's Pocket Guide",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1284,7 +1314,7 @@
     "id": "item-3016",
     "name": "Flesh Knuckles",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Enemies are more likely to target you",
     "stats": {
       "Internal ID": "3016",
       "Type": "accessory^crafting material",
@@ -1303,7 +1333,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Putrid Scent",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1318,7 +1353,7 @@
     "id": "item-3037",
     "name": "Weather Radio",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays the weather",
     "stats": {
       "Internal ID": "3037",
       "Type": "accessory^crafting material",
@@ -1335,7 +1370,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sextant",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1343,7 +1383,7 @@
     "id": "item-2375",
     "name": "Tackle Box",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Decreases chance of bait consumption",
     "stats": {
       "Internal ID": "2375",
       "Type": "accessory^crafting material",
@@ -1355,7 +1395,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Angler Earring",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1363,7 +1408,7 @@
     "id": "item-2373",
     "name": "High Test Fishing Line",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Fishing line will never break",
     "stats": {
       "Internal ID": "2373",
       "Type": "accessory^crafting material",
@@ -1375,7 +1420,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tackle Box",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1383,7 +1433,7 @@
     "id": "item-3721",
     "name": "Angler Tackle Bag",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Fishing line will never break, decreases chance of bait consumption, increases fishing power by 10",
     "stats": {
       "Internal ID": "3721",
       "Type": "accessory^crafting material",
@@ -1408,7 +1458,7 @@
     "id": "item-5064",
     "name": "Lavaproof Tackle Bag",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Fishing line will never break, decreases chance of bait consumption, increases fishing power by 10 ; Allows fishing in lava",
     "stats": {
       "Internal ID": "5064",
       "Type": "accessory",
@@ -1433,7 +1483,7 @@
     "id": "item-2799",
     "name": "Mechanical Ruler",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Creates measurement lines on screen for block placement",
     "stats": {
       "Internal ID": "2799",
       "Type": "accessory^crafting material",
@@ -1453,7 +1503,7 @@
     "id": "item-4003",
     "name": "Molten Skull Rose",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Provides 7 seconds of immunity to lava ; Grants immunity to fire blocks ; Reduces damage from touching lava",
     "stats": {
       "Internal ID": "4003",
       "Type": "accessory^crafting material",
@@ -1486,7 +1536,7 @@
     "id": "item-3120",
     "name": "Fisherman's Pocket Guide",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays fishing information",
     "stats": {
       "Internal ID": "3120",
       "Type": "accessory^crafting material",
@@ -1503,7 +1553,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Weather Radio",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1511,7 +1566,7 @@
     "id": "item-1865",
     "name": "Celestial Stone",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Minor increase to damage, melee speed, ; critical strike chance, life regeneration, ; defense, mining speed, and minion knockback",
     "stats": {
       "Internal ID": "1865",
       "Type": "accessory^crafting material",
@@ -1532,7 +1587,7 @@
     "id": "item-3997",
     "name": "Frozen Shield",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Grants immunity to knockback ; Puts a shell around the owner when below 50% life that reduces damage by 25% ; Absorbs 25% of damage done to players on your team when above 25% life",
     "stats": {
       "Internal ID": "3997",
       "Type": "shield^accessory",
@@ -1559,7 +1614,7 @@
     "id": "item-4954",
     "name": "Celestial Starboard",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Press Down to toggle hover ; Press Up to deactivate hover ; Hold Up to boost faster! ; 'The more you know'",
     "stats": {
       "Internal ID": "4954",
       "Type": "accessory",
@@ -1586,7 +1641,7 @@
     "id": "item-1866",
     "name": "Hoverboard",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Press Down to toggle hover ; Press Up to deactivate hover",
     "stats": {
       "Internal ID": "1866",
       "Type": "accessory",
@@ -1607,7 +1662,7 @@
     "id": "item-3309",
     "name": "Black Counterweight",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Throws a counterweight after hitting an enemy with a yoyo",
     "stats": {
       "Internal ID": "3309",
       "Type": "accessory^crafting material",
@@ -1627,7 +1682,7 @@
     "id": "item-3314",
     "name": "Yellow Counterweight",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Throws a counterweight after hitting an enemy with a yoyo",
     "stats": {
       "Internal ID": "3314",
       "Type": "accessory^crafting material",
@@ -1647,7 +1702,7 @@
     "id": "item-3310",
     "name": "Blue Counterweight",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Throws a counterweight after hitting an enemy with a yoyo",
     "stats": {
       "Internal ID": "3310",
       "Type": "accessory^crafting material",
@@ -1667,7 +1722,7 @@
     "id": "item-3313",
     "name": "Red Counterweight",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Throws a counterweight after hitting an enemy with a yoyo",
     "stats": {
       "Internal ID": "3313",
       "Type": "accessory^crafting material",
@@ -1687,7 +1742,7 @@
     "id": "item-3312",
     "name": "Purple Counterweight",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Throws a counterweight after hitting an enemy with a yoyo",
     "stats": {
       "Internal ID": "3312",
       "Type": "accessory^crafting material",
@@ -1707,7 +1762,7 @@
     "id": "item-3311",
     "name": "Green Counterweight",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Throws a counterweight after hitting an enemy with a yoyo",
     "stats": {
       "Internal ID": "3311",
       "Type": "accessory^crafting material",
@@ -1727,7 +1782,7 @@
     "id": "item-3366",
     "name": "Yoyo Bag",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Gives the user master yoyo skills",
     "stats": {
       "Internal ID": "3366",
       "Type": "accessory^crafting material",
@@ -1753,7 +1808,7 @@
     "id": "item-5541",
     "name": "Magic Yoyo Bag",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Gives the user magic yoyo skills",
     "stats": {
       "Internal ID": "5541",
       "Type": "accessory",
@@ -1779,7 +1834,7 @@
     "id": "item-3121",
     "name": "Goblin Tech",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays movement speed, damage per second, and valuable ore",
     "stats": {
       "Internal ID": "3121",
       "Type": "accessory^crafting material",
@@ -1804,7 +1859,7 @@
     "id": "item-3095",
     "name": "Tally Counter",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays how many monsters have been killed",
     "stats": {
       "Internal ID": "3095",
       "Type": "accessory^crafting material",
@@ -1845,7 +1900,7 @@
     "id": "item-3122",
     "name": "R.E.K. 3000",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays number of monsters, kill count, and rare creatures",
     "stats": {
       "Internal ID": "3122",
       "Type": "accessory^crafting material",
@@ -1870,7 +1925,7 @@
     "id": "item-3581",
     "name": "Yoraiz0r's Scowl",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Great for impersonating devs!' ; If you see this you should probably run away...",
     "stats": {
       "Internal ID": "3581",
       "Type": "accessory^vanity",
@@ -1890,7 +1945,7 @@
     "id": "item-3035",
     "name": "Greedy Ring",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases coin pickup range ; Hitting enemies will sometimes drop extra coins ; Lowers shop prices by 20%",
     "stats": {
       "Internal ID": "3035",
       "Type": "accessory",
@@ -1916,7 +1971,7 @@
     "id": "item-489",
     "name": "Sorcerer Emblem",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "15% increased magic damage",
     "stats": {
       "Internal ID": "489",
       "Type": "accessory^crafting material",
@@ -1929,7 +1984,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ranger Emblem",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1949,7 +2009,7 @@
     "id": "item-1131",
     "name": "Gravity Globe",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows the holder to reverse gravity ; Press Up to change gravity",
     "stats": {
       "Internal ID": "1131",
       "Type": "accessory",
@@ -1976,7 +2036,7 @@
     "id": "item-490",
     "name": "Warrior Emblem",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "15% increased melee damage",
     "stats": {
       "Internal ID": "490",
       "Type": "accessory^crafting material",
@@ -1989,7 +2049,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Summoner Emblem",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2009,7 +2074,7 @@
     "id": "item-2998",
     "name": "Summoner Emblem",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "15% increased summon damage",
     "stats": {
       "Internal ID": "2998",
       "Type": "accessory^crafting material",
@@ -2027,7 +2092,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sorcerer Emblem",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2047,7 +2117,7 @@
     "id": "item-5075",
     "name": "Rainbow Cursor",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "Causes your mouse cursor to have shifting rainbow colors",
     "stats": {
       "Internal ID": "5075",
       "Type": "accessory^vanity",
@@ -2079,7 +2149,7 @@
     "id": "item-888",
     "name": "Blindfold",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Darkness",
     "stats": {
       "Internal ID": "888",
       "Type": "accessory^crafting material",
@@ -2092,7 +2162,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pocket Mirror",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2132,7 +2207,7 @@
     "id": "item-3619",
     "name": "Mechanical Lens",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants improved wire vision",
     "stats": {
       "Internal ID": "3619",
       "Type": "accessory^crafting material",
@@ -2152,7 +2227,7 @@
     "id": "item-4005",
     "name": "Recon Scope",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases view range for guns (Right click to zoom out) ; 10% increased ranged damage and critical strike chance ; Enemies are less likely to target you ; 'Enemy spotted'",
     "stats": {
       "Internal ID": "4005",
       "Type": "accessory",
@@ -2178,7 +2253,7 @@
     "id": "item-3110",
     "name": "Celestial Shell",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Turns the holder into a werewolf at night ; Turns the holder into a merfolk when entering water ; Minor increase to damage, melee speed, ; critical strike chance, life regeneration, ; defense, mining speed, and minion knockback",
     "stats": {
       "Internal ID": "3110",
       "Type": "accessory",
@@ -2225,7 +2300,7 @@
     "id": "item-3781",
     "name": "Pocket Mirror",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Stoned",
     "stats": {
       "Internal ID": "3781",
       "Type": "accessory^crafting material",
@@ -2243,7 +2318,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blindfold",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2258,7 +2338,7 @@
     "id": "item-4987",
     "name": "Volatile Gelatin",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Releases volatile gelatin periodically that damages enemies",
     "stats": {
       "Internal ID": "4987",
       "Type": "accessory",
@@ -2285,7 +2365,7 @@
     "id": "item-3097",
     "name": "Shield of Cthulhu",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Allows the player to dash into the enemy ; Double tap a direction",
     "stats": {
       "Internal ID": "3097",
       "Type": "shield^accessory",
@@ -2314,7 +2394,7 @@
     "id": "item-1864",
     "name": "Papyrus Scarab",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases your max number of minions by 1 ; Increases your summon damage by 15% and the knockback of your minions",
     "stats": {
       "Internal ID": "1864",
       "Type": "accessory",
@@ -2335,7 +2415,7 @@
     "id": "item-1845",
     "name": "Necromantic Scroll",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "1845",
       "Type": "accessory^crafting material",
@@ -2357,7 +2437,7 @@
     "id": "item-1158",
     "name": "Pygmy Necklace",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "1158",
       "Type": "accessory",
@@ -2372,7 +2452,7 @@
     "id": "item-3811",
     "name": "Huntress's Buckler",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Increase your max number of sentries by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "3811",
       "Type": "shield^accessory",
@@ -2404,7 +2484,7 @@
     "id": "item-3812",
     "name": "Monk's Belt",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increase your max number of sentries by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "3812",
       "Type": "accessory",
@@ -2436,7 +2516,7 @@
     "id": "item-3809",
     "name": "Apprentice's Scarf",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increase your max number of sentries by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "3809",
       "Type": "accessory",
@@ -2467,7 +2547,7 @@
     "id": "item-3810",
     "name": "Squire's Shield",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Increase your max number of sentries by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "3810",
       "Type": "shield^accessory",
@@ -2498,7 +2578,7 @@
     "id": "item-1167",
     "name": "Hercules Beetle",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases summon damage by 15% ; Increases the knockback of your minions",
     "stats": {
       "Internal ID": "1167",
       "Type": "accessory^crafting material",
@@ -2514,7 +2594,7 @@
     "id": "item-5355",
     "name": "Chromatic Cloak",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Grants immunity to Shimmer Phasing ; Hold Down to Phase while submerged in Shimmer",
     "stats": {
       "Internal ID": "5355",
       "Type": "accessory",
@@ -2532,7 +2612,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Star Cloak",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2540,7 +2625,7 @@
     "id": "item-4404",
     "name": "Inner Tube",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Grants the ability to float in water",
     "stats": {
       "Internal ID": "4404",
       "Type": "accessory",
@@ -2576,7 +2661,7 @@
     "id": "item-215",
     "name": "Whoopie Cushion",
     "category": "accessories",
-    "description": "accessory^vanity^crafting material.",
+    "description": "'May annoy others'",
     "stats": {
       "Internal ID": "215",
       "Type": "accessory^vanity^crafting material",
@@ -2588,7 +2673,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Zombie Arm",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2608,7 +2698,7 @@
     "id": "item-3090",
     "name": "Royal Gel",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Slimes become friendly",
     "stats": {
       "Internal ID": "3090",
       "Type": "accessory",
@@ -2634,7 +2724,7 @@
     "id": "item-976",
     "name": "Tiger Climbing Gear",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the ability to climb walls",
     "stats": {
       "Internal ID": "976",
       "Type": "accessory^crafting material",
@@ -2654,7 +2744,7 @@
     "id": "item-187",
     "name": "Flipper",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants the ability to swim",
     "stats": {
       "Internal ID": "187",
       "Type": "accessory^crafting material",
@@ -2685,7 +2775,7 @@
     "id": "item-5547",
     "name": "Strung Counterweight",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases yoyo range and duration ; Throws a counterweight after hitting an enemy with a yoyo",
     "stats": {
       "Internal ID": "5547",
       "Type": "accessory^crafting material",
@@ -2730,7 +2820,7 @@
     "id": "item-497",
     "name": "Neptune's Shell",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Transforms the holder into merfolk when entering water",
     "stats": {
       "Internal ID": "497",
       "Type": "accessory^crafting material",
@@ -2758,7 +2848,7 @@
     "id": "item-3306",
     "name": "White String",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3306",
       "Type": "accessory^crafting material",
@@ -2775,7 +2865,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobweb",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2783,7 +2878,7 @@
     "id": "item-3308",
     "name": "Black String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3308",
       "Type": "accessory",
@@ -2808,7 +2903,7 @@
     "id": "item-3301",
     "name": "Blue String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3301",
       "Type": "accessory",
@@ -2833,7 +2928,7 @@
     "id": "item-3305",
     "name": "Brown String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3305",
       "Type": "accessory",
@@ -2858,7 +2953,7 @@
     "id": "item-3299",
     "name": "Cyan String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3299",
       "Type": "accessory",
@@ -2883,7 +2978,7 @@
     "id": "item-3297",
     "name": "Green String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3297",
       "Type": "accessory",
@@ -2908,7 +3003,7 @@
     "id": "item-3296",
     "name": "Lime String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3296",
       "Type": "accessory",
@@ -2933,7 +3028,7 @@
     "id": "item-3294",
     "name": "Orange String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3294",
       "Type": "accessory",
@@ -2958,7 +3053,7 @@
     "id": "item-3304",
     "name": "Pink String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3304",
       "Type": "accessory",
@@ -2983,7 +3078,7 @@
     "id": "item-3302",
     "name": "Purple String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3302",
       "Type": "accessory",
@@ -3008,7 +3103,7 @@
     "id": "item-3307",
     "name": "Rainbow String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3307",
       "Type": "accessory",
@@ -3033,7 +3128,7 @@
     "id": "item-3293",
     "name": "Red String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3293",
       "Type": "accessory",
@@ -3058,7 +3153,7 @@
     "id": "item-3300",
     "name": "Sky Blue String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3300",
       "Type": "accessory",
@@ -3083,7 +3178,7 @@
     "id": "item-3298",
     "name": "Teal String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3298",
       "Type": "accessory",
@@ -3108,7 +3203,7 @@
     "id": "item-3303",
     "name": "Violet String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3303",
       "Type": "accessory",
@@ -3133,7 +3228,7 @@
     "id": "item-3295",
     "name": "Yellow String",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases yoyo range and duration",
     "stats": {
       "Internal ID": "3295",
       "Type": "accessory",
@@ -3158,7 +3253,7 @@
     "id": "item-950",
     "name": "Ice Skates",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Provides extra mobility on ice ; Ice will not break when you fall on it",
     "stats": {
       "Internal ID": "950",
       "Type": "boots^accessory^crafting material",
@@ -3194,7 +3289,7 @@
     "id": "item-2216",
     "name": "Paint Sprayer",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Automatically paints or coats placed objects",
     "stats": {
       "Internal ID": "2216",
       "Type": "accessory^crafting material",
@@ -3215,7 +3310,7 @@
     "id": "item-892",
     "name": "Vitamins",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Weakness",
     "stats": {
       "Internal ID": "892",
       "Type": "accessory^crafting material",
@@ -3228,7 +3323,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Armor Polish",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -3248,7 +3348,7 @@
     "id": "item-208",
     "name": "Jungle Rose",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'It's pretty, oh so pretty'",
     "stats": {
       "Internal ID": "208",
       "Type": "accessory^vanity",
@@ -3282,7 +3382,7 @@
     "id": "item-1579",
     "name": "Flurry Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "The wearer can run super fast",
     "stats": {
       "Internal ID": "1579",
       "Type": "boots^accessory^crafting material",
@@ -3318,7 +3418,7 @@
     "id": "item-3200",
     "name": "Sailfish Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "The wearer can run super fast",
     "stats": {
       "Internal ID": "3200",
       "Type": "boots^accessory^crafting material",
@@ -3359,7 +3459,7 @@
     "id": "item-267",
     "name": "Guide Voodoo Doll",
     "category": "accessories",
-    "description": "boss summon^accessory.",
+    "description": "'You are a terrible person'",
     "stats": {
       "Internal ID": "267",
       "Type": "boss summon^accessory",
@@ -3380,7 +3480,7 @@
     "id": "item-1578",
     "name": "Sweetheart Necklace",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Releases bees, douses the user in honey and increases movement speed when damaged",
     "stats": {
       "Internal ID": "1578",
       "Type": "accessory",
@@ -3400,7 +3500,7 @@
     "id": "item-748",
     "name": "Jetpack",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Hold Up to boost faster!",
     "stats": {
       "Internal ID": "748",
       "Type": "accessory",
@@ -3423,7 +3523,7 @@
     "id": "item-3334",
     "name": "Yoyo Glove",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the use of two yoyos at once",
     "stats": {
       "Internal ID": "3334",
       "Type": "accessory^crafting material",
@@ -3451,7 +3551,7 @@
     "id": "item-5126",
     "name": "Hand Of Creation",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases mining speed by 25% ; Increases block & wall placement speed ; Increases block placement & tool range by 3 ; Increases pickup range for items ; Automatically paints or coats placed objects ; Hold Up to reach higher",
     "stats": {
       "Internal ID": "5126",
       "Type": "accessory",
@@ -3476,7 +3576,7 @@
     "id": "item-3099",
     "name": "Stopwatch",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays how fast the player is moving",
     "stats": {
       "Internal ID": "3099",
       "Type": "accessory^crafting material",
@@ -3522,7 +3622,7 @@
     "id": "item-3333",
     "name": "Hive Pack",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases the strength of friendly bees",
     "stats": {
       "Internal ID": "3333",
       "Type": "accessory",
@@ -3548,7 +3648,7 @@
     "id": "item-1132",
     "name": "Honey Comb",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Releases bees and douses the user in honey when damaged",
     "stats": {
       "Internal ID": "1132",
       "Type": "accessory^crafting material",
@@ -3574,7 +3674,7 @@
     "id": "item-6141",
     "name": "Luna's Runic Pixie Cloak",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "6141",
       "Type": "accessory^vanity",
@@ -3594,7 +3694,7 @@
     "id": "item-2214",
     "name": "Brick Layer",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases tile placement speed",
     "stats": {
       "Internal ID": "2214",
       "Type": "accessory^crafting material",
@@ -3615,7 +3715,7 @@
     "id": "item-860",
     "name": "Charm of Myths",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Provides life regeneration and reduces the cooldown of healing potions by 25%",
     "stats": {
       "Internal ID": "860",
       "Type": "accessory",
@@ -3636,7 +3736,7 @@
     "id": "item-1612",
     "name": "Ankh Charm",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to most debuffs",
     "stats": {
       "Internal ID": "1612",
       "Type": "accessory^crafting material",
@@ -3661,7 +3761,7 @@
     "id": "item-899",
     "name": "Sun Stone",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "During daytime, grants minor increase to damage, ; melee speed, critical strike chance, life regeneration, ; defense, mining speed, and minion knockback",
     "stats": {
       "Internal ID": "899",
       "Type": "accessory^crafting material",
@@ -3688,7 +3788,7 @@
     "id": "item-861",
     "name": "Moon Shell",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Turns the holder into a werewolf at night and a merfolk when entering water",
     "stats": {
       "Internal ID": "861",
       "Type": "accessory^crafting material",
@@ -3709,7 +3809,7 @@
     "id": "item-5465",
     "name": "Ram Rune",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Jump while holding DOWN to slam downward ; Slamming into the ground will deal damage to nearby enemies ; 'Pound the ground like the heroes of old'",
     "stats": {
       "Internal ID": "5465",
       "Type": "accessory",
@@ -3740,7 +3840,7 @@
     "id": "item-1323",
     "name": "Obsidian Rose",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Reduces damage from touching lava",
     "stats": {
       "Internal ID": "1323",
       "Type": "accessory^crafting material",
@@ -3761,7 +3861,7 @@
     "id": "item-5540",
     "name": "Magic String",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows offstring yoyo tricks",
     "stats": {
       "Internal ID": "5540",
       "Type": "accessory^crafting material",
@@ -3782,7 +3882,7 @@
     "id": "item-977",
     "name": "Tabi",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the ability to dash ; Double tap a direction",
     "stats": {
       "Internal ID": "977",
       "Type": "accessory^crafting material",
@@ -3804,7 +3904,7 @@
     "id": "item-491",
     "name": "Ranger Emblem",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "15% increased ranged damage",
     "stats": {
       "Internal ID": "491",
       "Type": "accessory^crafting material",
@@ -3817,7 +3917,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Warrior Emblem",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -3921,7 +4026,7 @@
     "id": "item-4341",
     "name": "Step Stool",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Hold Up to reach higher",
     "stats": {
       "Internal ID": "4341",
       "Type": "accessory^crafting material",
@@ -3958,7 +4063,7 @@
     "id": "item-3084",
     "name": "Radar",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Detects enemies around you",
     "stats": {
       "Internal ID": "3084",
       "Type": "accessory^crafting material",
@@ -3995,7 +4100,7 @@
     "id": "item-1300",
     "name": "Rifle Scope",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases view range for guns ; Right click to zoom out",
     "stats": {
       "Internal ID": "1300",
       "Type": "accessory^crafting material",
@@ -4017,7 +4122,7 @@
     "id": "item-4006",
     "name": "Stalker's Quiver",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases arrow damage by 10% and greatly increases arrow speed ; 20% chance not to consume arrows ; Enemies are less likely to target you",
     "stats": {
       "Internal ID": "4006",
       "Type": "accessory",
@@ -4043,7 +4148,7 @@
     "id": "item-6187",
     "name": "Crossed Heart Necklace",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases movement speed after taking damage ; Increases length of invincibility after taking damage",
     "stats": {
       "Internal ID": "6187",
       "Type": "accessory",
@@ -4069,7 +4174,7 @@
     "id": "item-963",
     "name": "Black Belt",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Gives a chance to dodge attacks",
     "stats": {
       "Internal ID": "963",
       "Type": "accessory^crafting material",
@@ -4091,7 +4196,7 @@
     "id": "item-984",
     "name": "Master Ninja Gear",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows the ability to climb walls and dash ; Gives a chance to dodge attacks",
     "stats": {
       "Internal ID": "984",
       "Type": "accessory",
@@ -4112,7 +4217,7 @@
     "id": "item-1247",
     "name": "Bee Cloak",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Causes stars to fall, releases bees and douses the user in honey when damaged",
     "stats": {
       "Internal ID": "1247",
       "Type": "accessory",
@@ -4133,7 +4238,7 @@
     "id": "item-1248",
     "name": "Eye of the Golem",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "10% increased critical strike chance",
     "stats": {
       "Internal ID": "1248",
       "Type": "accessory^crafting material",
@@ -4160,7 +4265,7 @@
     "id": "item-900",
     "name": "Moon Stone",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "During nighttime, grants minor increase to damage, ; melee speed, critical strike chance, life regeneration, ; defense, mining speed, and minion knockback",
     "stats": {
       "Internal ID": "900",
       "Type": "accessory^crafting material",
@@ -4192,7 +4297,7 @@
     "id": "item-285",
     "name": "Aglet",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "5% increased movement speed",
     "stats": {
       "Internal ID": "285",
       "Type": "accessory^crafting material",
@@ -4224,7 +4329,7 @@
     "id": "item-407",
     "name": "Toolbelt",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases block placement range by 1",
     "stats": {
       "Internal ID": "407",
       "Type": "accessory",
@@ -4245,7 +4350,7 @@
     "id": "item-3999",
     "name": "Magma Skull",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Provides 7 seconds of immunity to lava ; Grants immunity to fire blocks",
     "stats": {
       "Internal ID": "3999",
       "Type": "accessory^crafting material",
@@ -4270,7 +4375,7 @@
     "id": "item-4038",
     "name": "Molten Charm",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Provides 7 seconds of immunity to lava ; Grants immunity to fire blocks",
     "stats": {
       "Internal ID": "4038",
       "Type": "accessory^crafting material",
@@ -4295,7 +4400,7 @@
     "id": "item-1322",
     "name": "Magma Stone",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Melee attacks inflict fire damage",
     "stats": {
       "Internal ID": "1322",
       "Type": "accessory^crafting material",
@@ -4307,7 +4412,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lava Charm",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -4327,7 +4437,7 @@
     "id": "item-908",
     "name": "Lava Waders",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Provides the ability to walk on water, honey & lava ; Grants immunity to fire blocks and 7 seconds of immunity to lava ; Reduces damage from touching lava",
     "stats": {
       "Internal ID": "908",
       "Type": "boots^accessory^crafting material",
@@ -4367,7 +4477,7 @@
     "id": "item-3336",
     "name": "Spore Sac",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Summons spores over time that will damage enemies",
     "stats": {
       "Internal ID": "3336",
       "Type": "accessory",
@@ -4394,7 +4504,7 @@
     "id": "item-485",
     "name": "Moon Charm",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Turns the holder into a werewolf at night",
     "stats": {
       "Internal ID": "485",
       "Type": "accessory^crafting material",
@@ -4421,7 +4531,7 @@
     "id": "item-5100",
     "name": "Bone Helm",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Summons shadow hands to attack your foes ; 'I've got a headache just looking at it.'",
     "stats": {
       "Internal ID": "5100",
       "Type": "accessory",
@@ -4447,7 +4557,7 @@
     "id": "item-5139",
     "name": "Fishing Bobber",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases fishing power by 10",
     "stats": {
       "Internal ID": "5139",
       "Type": "accessory^crafting material",
@@ -4466,7 +4576,7 @@
     "id": "item-5140",
     "name": "Glowing Fishing Bobber",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases fishing power by 10 ; Your bobber now glows",
     "stats": {
       "Internal ID": "5140",
       "Type": "accessory^crafting material",
@@ -4491,7 +4601,7 @@
     "id": "item-5141",
     "name": "Lava Moss Fishing Bobber",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases fishing power by 10 ; Your bobber now glows",
     "stats": {
       "Internal ID": "5141",
       "Type": "accessory",
@@ -4516,7 +4626,7 @@
     "id": "item-5142",
     "name": "Krypton Moss Fishing Bobber",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases fishing power by 10 ; Your bobber now glows",
     "stats": {
       "Internal ID": "5142",
       "Type": "accessory",
@@ -4541,7 +4651,7 @@
     "id": "item-5143",
     "name": "Xenon Moss Fishing Bobber",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases fishing power by 10 ; Your bobber now glows",
     "stats": {
       "Internal ID": "5143",
       "Type": "accessory",
@@ -4566,7 +4676,7 @@
     "id": "item-5144",
     "name": "Argon Moss Fishing Bobber",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases fishing power by 10 ; Your bobber now glows",
     "stats": {
       "Internal ID": "5144",
       "Type": "accessory",
@@ -4591,7 +4701,7 @@
     "id": "item-5145",
     "name": "Neon Moss Fishing Bobber",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases fishing power by 10 ; Your bobber now glows",
     "stats": {
       "Internal ID": "5145",
       "Type": "accessory",
@@ -4616,7 +4726,7 @@
     "id": "item-5146",
     "name": "Helium Moss Fishing Bobber",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases fishing power by 10 ; Your bobber now glows",
     "stats": {
       "Internal ID": "5146",
       "Type": "accessory",
@@ -4641,7 +4751,7 @@
     "id": "item-1321",
     "name": "Magic Quiver",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases arrow damage by 10% and greatly increases arrow speed ; 20% chance to not consume arrows",
     "stats": {
       "Internal ID": "1321",
       "Type": "accessory^crafting material",
@@ -4668,7 +4778,7 @@
     "id": "item-863",
     "name": "Water Walking Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Provides the ability to walk on water & honey",
     "stats": {
       "Internal ID": "863",
       "Type": "boots^accessory^crafting material",
@@ -4699,7 +4809,7 @@
     "id": "item-223",
     "name": "Nature's Gift",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "6% reduced mana cost",
     "stats": {
       "Internal ID": "223",
       "Type": "accessory^crafting material",
@@ -4713,7 +4823,7 @@
     "id": "item-2221",
     "name": "Celestial Cuffs",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases pickup range for mana stars ; Increases maximum mana by 40 ; Restores mana when damaged",
     "stats": {
       "Internal ID": "2221",
       "Type": "accessory",
@@ -4740,7 +4850,7 @@
     "id": "item-1595",
     "name": "Magic Cuffs",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases maximum mana by 40 ; Restores mana when damaged",
     "stats": {
       "Internal ID": "1595",
       "Type": "accessory^crafting material",
@@ -4765,7 +4875,7 @@
     "id": "item-2219",
     "name": "Celestial Magnet",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases pickup range for mana stars",
     "stats": {
       "Internal ID": "2219",
       "Type": "accessory^crafting material",
@@ -4802,7 +4912,7 @@
     "id": "item-4001",
     "name": "Mana Cloak",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "8% reduced mana cost ; Automatically use mana potions when needed ; Causes stars to fall after taking damage ; Stars restore mana when collected",
     "stats": {
       "Internal ID": "4001",
       "Type": "accessory",
@@ -4828,7 +4938,7 @@
     "id": "item-3015",
     "name": "Putrid Scent",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Enemies are less likely to target you ; 5% increased damage and critical strike chance",
     "stats": {
       "Internal ID": "3015",
       "Type": "accessory^crafting material",
@@ -4846,7 +4956,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flesh Knuckles",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -4861,7 +4976,7 @@
     "id": "item-890",
     "name": "Megaphone",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Silenced",
     "stats": {
       "Internal ID": "890",
       "Type": "accessory^crafting material",
@@ -4873,7 +4988,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Nazar",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -4903,7 +5023,7 @@
     "id": "item-5484",
     "name": "Cow Bell",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Just the prescription you needed'",
     "stats": {
       "Internal ID": "5484",
       "Type": "accessory^vanity",
@@ -4939,7 +5059,7 @@
     "id": "item-5485",
     "name": "Chicken Charm",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Who you calling chicken?'",
     "stats": {
       "Internal ID": "5485",
       "Type": "accessory^vanity",
@@ -4975,7 +5095,7 @@
     "id": "item-5499",
     "name": "Froggy Neckband",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Ribbit 'til you croak!'",
     "stats": {
       "Internal ID": "5499",
       "Type": "accessory^vanity",
@@ -5011,7 +5131,7 @@
     "id": "item-5500",
     "name": "Goat's Tuft",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Quite the gruff tuft'",
     "stats": {
       "Internal ID": "5500",
       "Type": "accessory^vanity",
@@ -5047,7 +5167,7 @@
     "id": "item-5501",
     "name": "Old Companion Locket",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Otto was here'",
     "stats": {
       "Internal ID": "5501",
       "Type": "accessory^vanity",
@@ -5083,7 +5203,7 @@
     "id": "item-5502",
     "name": "Cat Chime",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "''Don't give a crap' attitude not included'",
     "stats": {
       "Internal ID": "5502",
       "Type": "accessory^vanity",
@@ -5119,7 +5239,7 @@
     "id": "item-5503",
     "name": "Dog Collar",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Bark: not just for trees anymore'",
     "stats": {
       "Internal ID": "5503",
       "Type": "accessory^vanity",
@@ -5155,7 +5275,7 @@
     "id": "item-5504",
     "name": "Turkey Wattle Necklace",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'You have a sudden urge for cranberry sauce'",
     "stats": {
       "Internal ID": "5504",
       "Type": "accessory^vanity",
@@ -5191,7 +5311,7 @@
     "id": "item-5505",
     "name": "Mean Goblin's Spikes",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Oh, where have all the gobbos gone?'",
     "stats": {
       "Internal ID": "5505",
       "Type": "accessory^vanity",
@@ -5227,7 +5347,7 @@
     "id": "item-5506",
     "name": "Crow's Beak",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'You may not be able to quote the raven, but this is pretty close'",
     "stats": {
       "Internal ID": "5506",
       "Type": "accessory^vanity",
@@ -5263,7 +5383,7 @@
     "id": "item-5507",
     "name": "Balloony Beads",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'We all float down here...'",
     "stats": {
       "Internal ID": "5507",
       "Type": "accessory^vanity",
@@ -5299,7 +5419,7 @@
     "id": "item-5508",
     "name": "Grim Old Barb",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Braaiiiinnnssss...'",
     "stats": {
       "Internal ID": "5508",
       "Type": "accessory^vanity",
@@ -5335,7 +5455,7 @@
     "id": "item-5509",
     "name": "Vampire Pendant",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Yes, you do say 'blah blah blah''",
     "stats": {
       "Internal ID": "5509",
       "Type": "accessory^vanity",
@@ -5371,7 +5491,7 @@
     "id": "item-5534",
     "name": "Fairy Choker",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Clap your hands!'",
     "stats": {
       "Internal ID": "5534",
       "Type": "accessory^vanity",
@@ -5407,7 +5527,7 @@
     "id": "item-5543",
     "name": "Stress Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Continuously use some items when not moving ; Not functional when inventory is open",
     "stats": {
       "Internal ID": "5543",
       "Type": "accessory",
@@ -5433,7 +5553,7 @@
     "id": "item-393",
     "name": "Compass",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays horizontal position",
     "stats": {
       "Internal ID": "393",
       "Type": "accessory^crafting material",
@@ -5495,7 +5615,7 @@
     "id": "item-3989",
     "name": "Golf Ball",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "3989",
       "Type": "accessory^crafting material",
@@ -5515,7 +5635,7 @@
     "id": "item-4242",
     "name": "Black Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4242",
       "Type": "accessory",
@@ -5540,7 +5660,7 @@
     "id": "item-4243",
     "name": "Blue Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4243",
       "Type": "accessory",
@@ -5565,7 +5685,7 @@
     "id": "item-4244",
     "name": "Brown Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4244",
       "Type": "accessory",
@@ -5590,7 +5710,7 @@
     "id": "item-4245",
     "name": "Cyan Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4245",
       "Type": "accessory",
@@ -5615,7 +5735,7 @@
     "id": "item-4246",
     "name": "Green Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4246",
       "Type": "accessory",
@@ -5640,7 +5760,7 @@
     "id": "item-4247",
     "name": "Lime Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4247",
       "Type": "accessory",
@@ -5665,7 +5785,7 @@
     "id": "item-4248",
     "name": "Orange Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4248",
       "Type": "accessory",
@@ -5690,7 +5810,7 @@
     "id": "item-4249",
     "name": "Pink Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4249",
       "Type": "accessory",
@@ -5715,7 +5835,7 @@
     "id": "item-4250",
     "name": "Purple Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4250",
       "Type": "accessory",
@@ -5740,7 +5860,7 @@
     "id": "item-4251",
     "name": "Red Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4251",
       "Type": "accessory",
@@ -5765,7 +5885,7 @@
     "id": "item-4252",
     "name": "Sky Blue Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4252",
       "Type": "accessory",
@@ -5790,7 +5910,7 @@
     "id": "item-4253",
     "name": "Teal Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4253",
       "Type": "accessory",
@@ -5815,7 +5935,7 @@
     "id": "item-4254",
     "name": "Violet Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4254",
       "Type": "accessory",
@@ -5840,7 +5960,7 @@
     "id": "item-4255",
     "name": "Yellow Golf Ball",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Can be hit with a golf club",
     "stats": {
       "Internal ID": "4255",
       "Type": "accessory",
@@ -5865,7 +5985,7 @@
     "id": "item-3991",
     "name": "Arcane Flower",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "8% reduced mana cost ; 5% increased magic damage and critical strike chance ; Automatically use mana potions when needed ; Enemies are less likely to target you",
     "stats": {
       "Internal ID": "3991",
       "Type": "accessory",
@@ -5891,7 +6011,7 @@
     "id": "item-5000",
     "name": "Terraspark Boots",
     "category": "accessories",
-    "description": "boots^accessory.",
+    "description": "Allows flight, super fast running, and extra mobility on ice ; 8% increased movement speed ; Provides the ability to walk on water, honey & lava ; Grants immunity to fire blocks and 7 seconds of immunity to lava ; Reduces damage from touching lava",
     "stats": {
       "Internal ID": "5000",
       "Type": "boots^accessory",
@@ -5916,7 +6036,7 @@
     "id": "item-6177",
     "name": "Royal Guard's Harness",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Walk past a sentry to carry it ; Grants immunity to knockback",
     "stats": {
       "Internal ID": "6177",
       "Type": "shield^accessory",
@@ -5943,7 +6063,7 @@
     "id": "item-898",
     "name": "Lightning Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Allows flight, super fast running ; 8% increased movement speed",
     "stats": {
       "Internal ID": "898",
       "Type": "boots^accessory^crafting material",
@@ -5963,7 +6083,7 @@
     "id": "item-156",
     "name": "Cobalt Shield",
     "category": "accessories",
-    "description": "shield^accessory^crafting material.",
+    "description": "Grants immunity to knockback",
     "stats": {
       "Internal ID": "156",
       "Type": "shield^accessory^crafting material",
@@ -5990,7 +6110,7 @@
     "id": "item-405",
     "name": "Spectre Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Allows flight ; The wearer can run super fast",
     "stats": {
       "Internal ID": "405",
       "Type": "boots^accessory^crafting material",
@@ -6022,7 +6142,7 @@
     "id": "item-128",
     "name": "Rocket Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Allows flight",
     "stats": {
       "Internal ID": "128",
       "Type": "boots^accessory^crafting material",
@@ -6037,7 +6157,7 @@
     "id": "item-54",
     "name": "Hermes Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "The wearer can run super fast",
     "stats": {
       "Internal ID": "54",
       "Type": "boots^accessory^crafting material",
@@ -6063,7 +6183,7 @@
     "id": "item-211",
     "name": "Feral Claws",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "12% increased melee speed ; Enables auto swing for melee weapons and whips",
     "stats": {
       "Internal ID": "211",
       "Type": "accessory^crafting material",
@@ -6094,7 +6214,7 @@
     "id": "item-4000",
     "name": "Magnet Flower",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "8% reduced mana cost ; Automatically use mana potions when needed ; Increases pickup range for mana stars",
     "stats": {
       "Internal ID": "4000",
       "Type": "accessory",
@@ -6119,7 +6239,7 @@
     "id": "item-554",
     "name": "Cross Necklace",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases length of invincibility after taking damage",
     "stats": {
       "Internal ID": "554",
       "Type": "accessory^crafting material",
@@ -6141,7 +6261,7 @@
     "id": "item-975",
     "name": "Shoe Spikes",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the ability to slide down walls ; Improved ability if combined with Climbing Claws",
     "stats": {
       "Internal ID": "975",
       "Type": "accessory^crafting material",
@@ -6153,7 +6273,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Climbing Claws",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6173,7 +6298,7 @@
     "id": "item-935",
     "name": "Avenger Emblem",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "12% increased damage",
     "stats": {
       "Internal ID": "935",
       "Type": "accessory^crafting material",
@@ -6210,7 +6335,7 @@
     "id": "item-3123",
     "name": "PDA",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays everything",
     "stats": {
       "Internal ID": "3123",
       "Type": "accessory^crafting material",
@@ -6235,7 +6360,7 @@
     "id": "item-3337",
     "name": "Shiny Stone",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Greatly increases life regen when not moving",
     "stats": {
       "Internal ID": "3337",
       "Type": "accessory",
@@ -6262,7 +6387,7 @@
     "id": "item-111",
     "name": "Band of Starpower",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases maximum mana by 40",
     "stats": {
       "Internal ID": "111",
       "Type": "accessory^crafting material",
@@ -6299,7 +6424,7 @@
     "id": "item-1861",
     "name": "Arctic Diving Gear",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Grants the ability to swim and greatly extends underwater breathing ; Provides extra mobility on ice ; Generates a very subtle glow which becomes more vibrant underwater",
     "stats": {
       "Internal ID": "1861",
       "Type": "accessory",
@@ -6319,7 +6444,7 @@
     "id": "item-3993",
     "name": "Fairy Boots",
     "category": "accessories",
-    "description": "boots^accessory.",
+    "description": "Allows flight ; The wearer can run super fast ; Flowers grow on the grass you walk on",
     "stats": {
       "Internal ID": "3993",
       "Type": "boots^accessory",
@@ -6344,7 +6469,7 @@
     "id": "item-3017",
     "name": "Flower Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "Flowers grow on the grass you walk on",
     "stats": {
       "Internal ID": "3017",
       "Type": "boots^accessory^crafting material",
@@ -6380,7 +6505,7 @@
     "id": "item-5452",
     "name": "FPV Goggles",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows wearer to see through their remote vehicle camera ; 'Chonky Fishron RC Systems'",
     "stats": {
       "Internal ID": "5452",
       "Type": "accessory",
@@ -6401,7 +6526,7 @@
     "id": "item-2217",
     "name": "Portable Cement Mixer",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases wall placement speed",
     "stats": {
       "Internal ID": "2217",
       "Type": "accessory^crafting material",
@@ -6422,7 +6547,7 @@
     "id": "item-6156",
     "name": "Silver Bracer",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases your max number of summon tag effects by 1 ; Significantly increases the duration of your summon tag effects ; 'Tis a silver lining!'",
     "stats": {
       "Internal ID": "6156",
       "Type": "accessory^crafting material",
@@ -6453,7 +6578,7 @@
     "id": "item-6158",
     "name": "Mobius Strip",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases your max number of summon tag effects by 1 ; Increases whip range by 10%",
     "stats": {
       "Internal ID": "6158",
       "Type": "accessory^crafting material",
@@ -6485,7 +6610,7 @@
     "id": "item-6180",
     "name": "Seraph Necklace",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Periodically redirects arrows towards enemies ; Increases length of invincibility after taking damage",
     "stats": {
       "Internal ID": "6180",
       "Type": "accessory",
@@ -6511,7 +6636,7 @@
     "id": "item-6184",
     "name": "Sweet Barb",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Releases bees and douses the user in honey when damaged ; Arrows inflict poison, and hits may release bees!",
     "stats": {
       "Internal ID": "6184",
       "Type": "accessory",
@@ -6536,7 +6661,7 @@
     "id": "item-6170",
     "name": "Enchanted Timer",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Periodically guarantees a critical strike",
     "stats": {
       "Internal ID": "6170",
       "Type": "accessory",
@@ -6574,7 +6699,7 @@
     "id": "item-15",
     "name": "Copper Watch",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Tells the time",
     "stats": {
       "Internal ID": "15",
       "Type": "accessory^crafting material",
@@ -6604,7 +6729,7 @@
     "id": "item-707",
     "name": "Tin Watch",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Tells the time",
     "stats": {
       "Internal ID": "707",
       "Type": "accessory^crafting material",
@@ -6634,7 +6759,7 @@
     "id": "item-16",
     "name": "Silver Watch",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Tells the time",
     "stats": {
       "Internal ID": "16",
       "Type": "accessory^crafting material",
@@ -6664,7 +6789,7 @@
     "id": "item-708",
     "name": "Tungsten Watch",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Tells the time",
     "stats": {
       "Internal ID": "708",
       "Type": "accessory^crafting material",
@@ -6694,7 +6819,7 @@
     "id": "item-17",
     "name": "Gold Watch",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Tells the time",
     "stats": {
       "Internal ID": "17",
       "Type": "accessory^crafting material",
@@ -6724,7 +6849,7 @@
     "id": "item-709",
     "name": "Platinum Watch",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Tells the time",
     "stats": {
       "Internal ID": "709",
       "Type": "accessory^crafting material",
@@ -6754,7 +6879,7 @@
     "id": "item-886",
     "name": "Armor Polish",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Broken Armor",
     "stats": {
       "Internal ID": "886",
       "Type": "accessory^crafting material",
@@ -6767,7 +6892,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vitamins",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6787,7 +6917,7 @@
     "id": "item-1921",
     "name": "Hand Warmer",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Grants immunity to Chilled and Frozen",
     "stats": {
       "Internal ID": "1921",
       "Type": "accessory",
@@ -6814,7 +6944,7 @@
     "id": "item-1290",
     "name": "Panic Necklace",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases movement speed after taking damage",
     "stats": {
       "Internal ID": "1290",
       "Type": "accessory^crafting material",
@@ -6851,7 +6981,7 @@
     "id": "item-6168",
     "name": "Chaos Cylinder",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Weapons use ammo in rotating order ; 8% increased ranged damage ; Right click to switch ammo usage modes",
     "stats": {
       "Internal ID": "6168",
       "Type": "accessory",
@@ -6878,7 +7008,7 @@
     "id": "item-6169",
     "name": "Chaos Cylinder (Full)",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Weapons use ammo in rotating order across your entire inventory ; 8% increased ranged damage ; Right click to switch ammo usage modes",
     "stats": {
       "Internal ID": "6169",
       "Type": "accessory",
@@ -6898,7 +7028,7 @@
     "id": "item-6193",
     "name": "Chaos Cylinder (Random)",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Weapons use ammo randomly ; 8% increased ranged damage ; Right click to switch ammo usage modes",
     "stats": {
       "Internal ID": "6193",
       "Type": "accessory",
@@ -6918,7 +7048,7 @@
     "id": "item-6194",
     "name": "Chaos Cylinder (Simple)",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Weapons use ammo normally! ; 8% increased ranged damage ; Right click to switch ammo usage modes",
     "stats": {
       "Internal ID": "6194",
       "Type": "accessory",
@@ -6938,7 +7068,7 @@
     "id": "item-4881",
     "name": "Lavaproof Fishing Hook",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows fishing in lava",
     "stats": {
       "Internal ID": "4881",
       "Type": "accessory^crafting material",
@@ -6969,7 +7099,7 @@
     "id": "item-2374",
     "name": "Angler Earring",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases fishing power by 10",
     "stats": {
       "Internal ID": "2374",
       "Type": "accessory^crafting material",
@@ -6981,7 +7111,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "High Test Fishing Line",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6989,7 +7124,7 @@
     "id": "item-854",
     "name": "Discount Card",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Lowers shop prices by 20%",
     "stats": {
       "Internal ID": "854",
       "Type": "accessory^crafting material",
@@ -7003,7 +7138,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Ring",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -7043,7 +7183,7 @@
     "id": "item-193",
     "name": "Obsidian Skull",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to fire blocks",
     "stats": {
       "Internal ID": "193",
       "Type": "accessory^crafting material",
@@ -7056,7 +7196,12 @@
     "recipes": [
       {
         "station": "Furnace",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Obsidian",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7064,7 +7209,7 @@
     "id": "item-5105",
     "name": "Gentleman's Long Beard",
     "category": "accessories",
-    "description": "accessory^vanity^crafting material.",
+    "description": "'This is human facial hair.'",
     "stats": {
       "Internal ID": "5105",
       "Type": "accessory^vanity^crafting material",
@@ -7081,7 +7226,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gentleman's Magnificent Beard",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7089,7 +7239,7 @@
     "id": "item-5104",
     "name": "Gentleman's Beard",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'This is human facial hair.'",
     "stats": {
       "Internal ID": "5104",
       "Type": "accessory^vanity",
@@ -7107,11 +7257,21 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gentleman's Long Beard",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gentleman's Magnificent Beard",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7119,7 +7279,7 @@
     "id": "item-5106",
     "name": "Gentleman's Magnificent Beard",
     "category": "accessories",
-    "description": "accessory^vanity^crafting material.",
+    "description": "'This is human facial hair.'",
     "stats": {
       "Internal ID": "5106",
       "Type": "accessory^vanity^crafting material",
@@ -7138,7 +7298,7 @@
     "id": "item-1307",
     "name": "Clothier Voodoo Doll",
     "category": "accessories",
-    "description": "boss summon^accessory.",
+    "description": "'You are a terrible person'",
     "stats": {
       "Internal ID": "1307",
       "Type": "boss summon^accessory",
@@ -7169,7 +7329,7 @@
     "id": "item-4822",
     "name": "Flame Waker Boots",
     "category": "accessories",
-    "description": "boots^accessory^vanity^crafting material.",
+    "description": "Leaves a trail of flames in your wake ; 'Never get cold feet again'",
     "stats": {
       "Internal ID": "4822",
       "Type": "boots^accessory^vanity^crafting material",
@@ -7200,7 +7360,7 @@
     "id": "item-4055",
     "name": "Dunerider Boots",
     "category": "accessories",
-    "description": "boots^accessory^crafting material.",
+    "description": "The wearer can run super fast, and even faster on sand ; 'Walk without rhythm and you won't attract the worm'",
     "stats": {
       "Internal ID": "4055",
       "Type": "boots^accessory^crafting material",
@@ -7236,7 +7396,7 @@
     "id": "item-18",
     "name": "Depth Meter",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays depth",
     "stats": {
       "Internal ID": "18",
       "Type": "accessory^crafting material",
@@ -7298,7 +7458,7 @@
     "id": "item-1253",
     "name": "Frozen Turtle Shell",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Puts a shell around the owner when below 50% life that reduces damage by 25%",
     "stats": {
       "Internal ID": "1253",
       "Type": "accessory^crafting material",
@@ -7320,7 +7480,7 @@
     "id": "item-1613",
     "name": "Ankh Shield",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Grants immunity to knockback and fire blocks ; Grants immunity to most debuffs",
     "stats": {
       "Internal ID": "1613",
       "Type": "shield^accessory",
@@ -7342,7 +7502,7 @@
     "id": "item-536",
     "name": "Titan Glove",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases melee knockback ; Increases the size of melee weapons",
     "stats": {
       "Internal ID": "536",
       "Type": "accessory^crafting material",
@@ -7364,7 +7524,7 @@
     "id": "item-49",
     "name": "Band of Regeneration",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Slowly regenerates life",
     "stats": {
       "Internal ID": "49",
       "Type": "accessory^crafting material",
@@ -7390,7 +7550,7 @@
     "id": "item-1860",
     "name": "Jellyfish Diving Gear",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants the ability to swim and greatly extends underwater breathing ; Generates a very subtle glow which becomes more vibrant underwater",
     "stats": {
       "Internal ID": "1860",
       "Type": "accessory^crafting material",
@@ -7410,7 +7570,7 @@
     "id": "item-982",
     "name": "Mana Regeneration Band",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Slowly regenerates life ; Increases maximum mana by 40 ; Increases mana regeneration rate",
     "stats": {
       "Internal ID": "982",
       "Type": "accessory^crafting material",
@@ -7430,7 +7590,7 @@
     "id": "item-3580",
     "name": "Yoraiz0r's Spell",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall ; Whatever this accessory does to you is not a bug!",
     "stats": {
       "Internal ID": "3580",
       "Type": "accessory",
@@ -7450,7 +7610,7 @@
     "id": "item-1301",
     "name": "Destroyer Emblem",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "10% increased damage ; 8% increased critical strike chance",
     "stats": {
       "Internal ID": "1301",
       "Type": "accessory^crafting material",
@@ -7471,7 +7631,7 @@
     "id": "item-1858",
     "name": "Sniper Scope",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases view range for guns (Right click to zoom out) ; 10% increased ranged damage and critical strike chance",
     "stats": {
       "Internal ID": "1858",
       "Type": "accessory^crafting material",
@@ -7492,7 +7652,7 @@
     "id": "item-6186",
     "name": "Druidic Serpent Cloak",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Every 3 swings, joins and attacks with your second whip ; Causes stars to fall after taking damage",
     "stats": {
       "Internal ID": "6186",
       "Type": "accessory",
@@ -7518,7 +7678,7 @@
     "id": "item-3223",
     "name": "Brain of Confusion",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Has a chance to create illusions and dodge an attack ; Temporarily increase critical chance and minion damage after dodge ; May confuse nearby enemies after being struck",
     "stats": {
       "Internal ID": "3223",
       "Type": "accessory",
@@ -7544,7 +7704,7 @@
     "id": "item-3118",
     "name": "Lifeform Analyzer",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays the name of rare creatures around you",
     "stats": {
       "Internal ID": "3118",
       "Type": "accessory^crafting material",
@@ -7564,7 +7724,7 @@
     "id": "item-2423",
     "name": "Frog Leg",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases jump speed and allows auto-jump ; Increases fall resistance",
     "stats": {
       "Internal ID": "2423",
       "Type": "accessory^crafting material",
@@ -7578,7 +7738,7 @@
     "id": "item-4978",
     "name": "Fledgling Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "4978",
       "Type": "accessory",
@@ -7614,7 +7774,7 @@
     "id": "item-397",
     "name": "Obsidian Shield",
     "category": "accessories",
-    "description": "shield^accessory^crafting material.",
+    "description": "Grants immunity to knockback ; Grants immunity to fire blocks",
     "stats": {
       "Internal ID": "397",
       "Type": "shield^accessory^crafting material",
@@ -7635,7 +7795,7 @@
     "id": "item-555",
     "name": "Mana Flower",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "8% reduced mana cost ; Automatically use mana potions when needed",
     "stats": {
       "Internal ID": "555",
       "Type": "accessory^crafting material",
@@ -7655,7 +7815,7 @@
     "id": "item-3225",
     "name": "Balloon Pufferfish",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases jump height",
     "stats": {
       "Internal ID": "3225",
       "Type": "accessory^crafting material",
@@ -7674,7 +7834,7 @@
     "id": "item-1250",
     "name": "Blue Horseshoe Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump ; Increases jump height and negates fall damage",
     "stats": {
       "Internal ID": "1250",
       "Type": "accessory^crafting material",
@@ -7694,7 +7854,7 @@
     "id": "item-399",
     "name": "Cloud in a Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump ; Increases jump height",
     "stats": {
       "Internal ID": "399",
       "Type": "accessory^crafting material",
@@ -7714,7 +7874,7 @@
     "id": "item-1251",
     "name": "White Horseshoe Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump ; Increases jump height and negates fall damage",
     "stats": {
       "Internal ID": "1251",
       "Type": "accessory^crafting material",
@@ -7734,7 +7894,7 @@
     "id": "item-1164",
     "name": "Bundle of Balloons",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to quadruple jump ; Increases jump height",
     "stats": {
       "Internal ID": "1164",
       "Type": "accessory^crafting material",
@@ -7754,7 +7914,7 @@
     "id": "item-1163",
     "name": "Blizzard in a Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump ; Increases jump height",
     "stats": {
       "Internal ID": "1163",
       "Type": "accessory^crafting material",
@@ -7774,7 +7934,7 @@
     "id": "item-5331",
     "name": "Bundle of Horseshoe Balloons",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows the holder to quadruple jump ; Increases jump height and negates fall damage",
     "stats": {
       "Internal ID": "5331",
       "Type": "accessory",
@@ -7815,7 +7975,7 @@
     "id": "item-1252",
     "name": "Yellow Horseshoe Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to do an improved double jump ; Increases jump height and negates fall damage",
     "stats": {
       "Internal ID": "1252",
       "Type": "accessory^crafting material",
@@ -7835,7 +7995,7 @@
     "id": "item-3250",
     "name": "Green Horseshoe Balloon",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows the holder to double jump ; Increases jump height and negates fall damage",
     "stats": {
       "Internal ID": "3250",
       "Type": "accessory",
@@ -7860,7 +8020,7 @@
     "id": "item-1863",
     "name": "Fart in a Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump ; Increases jump height",
     "stats": {
       "Internal ID": "1863",
       "Type": "accessory^crafting material",
@@ -7887,7 +8047,7 @@
     "id": "item-3252",
     "name": "Pink Horseshoe Balloon",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows the holder to double jump ; Increases jump height and negates fall damage",
     "stats": {
       "Internal ID": "3252",
       "Type": "accessory",
@@ -7912,7 +8072,7 @@
     "id": "item-212",
     "name": "Anklet of the Wind",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "10% increased movement speed",
     "stats": {
       "Internal ID": "212",
       "Type": "accessory^crafting material",
@@ -7943,7 +8103,7 @@
     "id": "item-6159",
     "name": "Wicked Armlet",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases your max number of summon tag effects by 1 ; Increases whip knockback",
     "stats": {
       "Internal ID": "6159",
       "Type": "accessory^crafting material",
@@ -7975,7 +8135,7 @@
     "id": "item-6166",
     "name": "Harpy Charm",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Periodically redirects arrows towards enemies",
     "stats": {
       "Internal ID": "6166",
       "Type": "accessory^crafting material",
@@ -8000,7 +8160,7 @@
     "id": "item-6157",
     "name": "Snake Band",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Every 3 swings, joins and attacks with your second whip ; 'When a problem comes along, you must whip it...'",
     "stats": {
       "Internal ID": "6157",
       "Type": "accessory^crafting material",
@@ -8032,7 +8192,7 @@
     "id": "item-159",
     "name": "Shiny Red Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases jump height",
     "stats": {
       "Internal ID": "159",
       "Type": "accessory^crafting material",
@@ -8044,7 +8204,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Balloon Pufferfish",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -8069,7 +8234,7 @@
     "id": "item-158",
     "name": "Lucky Horseshoe",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Negates fall damage ; 'Said to bring good fortune and keep evil spirits at bay'",
     "stats": {
       "Internal ID": "158",
       "Type": "accessory^crafting material",
@@ -8100,7 +8265,7 @@
     "id": "item-862",
     "name": "Star Veil",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Causes stars to fall and increases length of invincibility after taking damage",
     "stats": {
       "Internal ID": "862",
       "Type": "accessory",
@@ -8121,7 +8286,7 @@
     "id": "item-395",
     "name": "GPS",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Shows position ; Tells the time",
     "stats": {
       "Internal ID": "395",
       "Type": "accessory^crafting material",
@@ -8151,7 +8316,7 @@
     "id": "item-6179",
     "name": "Armlet Of Ruin",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases your max number of summon tag effects by 1 ; Increases whip knockback ; Periodically recharges with faint light ; Minion tag hits discharge ancient power",
     "stats": {
       "Internal ID": "6179",
       "Type": "accessory",
@@ -8177,7 +8342,7 @@
     "id": "item-53",
     "name": "Cloud in a Bottle",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump",
     "stats": {
       "Internal ID": "53",
       "Type": "accessory^crafting material",
@@ -8203,7 +8368,7 @@
     "id": "item-987",
     "name": "Blizzard in a Bottle",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump",
     "stats": {
       "Internal ID": "987",
       "Type": "accessory^crafting material",
@@ -8245,7 +8410,7 @@
     "id": "item-1724",
     "name": "Fart in a Jar",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump",
     "stats": {
       "Internal ID": "1724",
       "Type": "accessory^crafting material",
@@ -8272,7 +8437,7 @@
     "id": "item-3102",
     "name": "Metal Detector",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Displays the most valuable ore around you",
     "stats": {
       "Internal ID": "3102",
       "Type": "accessory^crafting material",
@@ -8303,7 +8468,7 @@
     "id": "item-855",
     "name": "Lucky Coin",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Hitting enemies will sometimes drop extra coins ; 'I found a coin! It's my lucky day!'",
     "stats": {
       "Internal ID": "855",
       "Type": "accessory^crafting material",
@@ -8316,7 +8481,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Discount Card",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -8356,7 +8526,7 @@
     "id": "item-938",
     "name": "Paladin's Shield",
     "category": "accessories",
-    "description": "shield^accessory^crafting material.",
+    "description": "Absorbs 25% of damage done to players on your team when above 25% life ; Grants immunity to knockback",
     "stats": {
       "Internal ID": "938",
       "Type": "shield^accessory^crafting material",
@@ -8379,7 +8549,7 @@
     "id": "item-3068",
     "name": "Guide to Plant Fiber Cordage",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows the collection of Vine Rope from vines",
     "stats": {
       "Internal ID": "3068",
       "Type": "accessory",
@@ -8416,7 +8586,7 @@
     "id": "item-396",
     "name": "Obsidian Horseshoe",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Negates fall damage ; Grants immunity to fire blocks",
     "stats": {
       "Internal ID": "396",
       "Type": "accessory",
@@ -8436,7 +8606,7 @@
     "id": "item-576",
     "name": "Music Box",
     "category": "accessories",
-    "description": "accessory^furniture^mechanism^crafting material.",
+    "description": "Has a chance to record songs",
     "stats": {
       "Internal ID": "576",
       "Type": "accessory^furniture^mechanism^crafting material",
@@ -9643,7 +9813,7 @@
     "id": "item-4237",
     "name": "Music Box (Day Remix)",
     "category": "accessories",
-    "description": "furniture^accessory^vanity.",
+    "description": "Brought to you by Xenon and DJ Sniper",
     "stats": {
       "Internal ID": "4237",
       "Type": "furniture^accessory^vanity",
@@ -10698,7 +10868,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Music Box (Queen Bee)",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10854,7 +11029,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Music Box (Torch God)",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10932,7 +11112,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Music Box",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10940,7 +11125,7 @@
     "id": "item-3201",
     "name": "Tsunami in a Bottle",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to double jump",
     "stats": {
       "Internal ID": "3201",
       "Type": "accessory^crafting material",
@@ -10981,7 +11166,7 @@
     "id": "item-6188",
     "name": "Restoration Shield",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Grants immunity to knockback ; Slowly regenerates life ; Increases maximum mana by 40 ; Increases mana regeneration rate",
     "stats": {
       "Internal ID": "6188",
       "Type": "shield^accessory",
@@ -11007,7 +11192,7 @@
     "id": "item-5107",
     "name": "Magiluminescence",
     "category": "accessories",
-    "description": "light source^accessory.",
+    "description": "Increases movement speed and acceleration ; Provides light when worn ; 'A brief light in my dark life.'",
     "stats": {
       "Internal ID": "5107",
       "Type": "light source^accessory",
@@ -11036,7 +11221,7 @@
     "id": "item-3992",
     "name": "Berserker's Glove",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases melee knockback ; 12% increased melee speed ; Enables auto swing for melee weapons and whips ; Increases the size of melee weapons ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "3992",
       "Type": "accessory",
@@ -11063,7 +11248,7 @@
     "id": "item-6183",
     "name": "Silver Shield",
     "category": "accessories",
-    "description": "shield^accessory.",
+    "description": "Grants immunity to knockback and fire blocks ; Increases your max number of summon tag effects by 1 ; Significantly increases the duration of your summon tag effects",
     "stats": {
       "Internal ID": "6183",
       "Type": "shield^accessory",
@@ -11089,7 +11274,7 @@
     "id": "item-532",
     "name": "Star Cloak",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Causes stars to fall after taking damage",
     "stats": {
       "Internal ID": "532",
       "Type": "accessory^crafting material",
@@ -11111,7 +11296,7 @@
     "id": "item-3990",
     "name": "Amphibian Boots",
     "category": "accessories",
-    "description": "boots^accessory.",
+    "description": "The wearer can run super fast ; Increases jump speed and allows auto-jump ; Increases fall resistance",
     "stats": {
       "Internal ID": "3990",
       "Type": "boots^accessory",
@@ -11136,7 +11321,7 @@
     "id": "item-983",
     "name": "Sandstorm in a Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to do an improved double jump ; Increases jump height",
     "stats": {
       "Internal ID": "983",
       "Type": "accessory^crafting material",
@@ -11156,7 +11341,7 @@
     "id": "item-3241",
     "name": "Sharkron Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases jump height ; Allows the holder to double jump",
     "stats": {
       "Internal ID": "3241",
       "Type": "accessory^crafting material",
@@ -11181,7 +11366,7 @@
     "id": "item-6185",
     "name": "Catalyst Band",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Reduces the cooldown of healing potions by 25% ; Arrows inflict poison ; Increases damage of afflictions on enemies.",
     "stats": {
       "Internal ID": "6185",
       "Type": "accessory",
@@ -11207,7 +11392,7 @@
     "id": "item-953",
     "name": "Climbing Claws",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the ability to slide down walls ; Improved ability if combined with Shoe Spikes",
     "stats": {
       "Internal ID": "953",
       "Type": "accessory^crafting material",
@@ -11220,7 +11405,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shoe Spikes",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -11245,7 +11435,7 @@
     "id": "item-4002",
     "name": "Molten Quiver",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases arrow damage by 10% and greatly increases arrow speed ; 20% chance not to consume arrows ; Lights wooden arrows ablaze ; 'Quiver in fear!'",
     "stats": {
       "Internal ID": "4002",
       "Type": "accessory^crafting material",
@@ -11271,7 +11461,7 @@
     "id": "item-5345",
     "name": "Echo Chamber",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "Enables Echo Sight, showing hidden blocks",
     "stats": {
       "Internal ID": "5345",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11300,7 +11490,7 @@
     "id": "item-4409",
     "name": "Spectre Goggles",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Enables Echo Sight, showing hidden blocks",
     "stats": {
       "Internal ID": "4409",
       "Type": "accessory",
@@ -11328,7 +11518,7 @@
     "id": "item-3536",
     "name": "Vortex Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Wield a small amount of power from the Vortex Tower'",
     "stats": {
       "Internal ID": "3536",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11349,7 +11539,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vortex Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11357,7 +11552,7 @@
     "id": "item-3537",
     "name": "Nebula Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Wield a small amount of power from the Nebula Tower'",
     "stats": {
       "Internal ID": "3537",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11378,7 +11573,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Nebula Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11386,7 +11586,7 @@
     "id": "item-3538",
     "name": "Stardust Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Wield a small amount of power from the Stardust Tower'",
     "stats": {
       "Internal ID": "3538",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11407,7 +11607,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Stardust Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11415,7 +11620,7 @@
     "id": "item-3539",
     "name": "Solar Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Wield a small amount of power from the Solar Tower'",
     "stats": {
       "Internal ID": "3539",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11436,7 +11641,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Solar Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11444,7 +11654,7 @@
     "id": "item-4054",
     "name": "Blood Moon Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Sustain a bloody fraction of the Moon'",
     "stats": {
       "Internal ID": "4054",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11473,7 +11683,7 @@
     "id": "item-4318",
     "name": "Void Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Harness a small amount of power from the Void'",
     "stats": {
       "Internal ID": "4318",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11494,7 +11704,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Luminite",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11502,7 +11717,7 @@
     "id": "item-5113",
     "name": "Radio Thing",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "Allows the user to see the world differently ; 'Forbidden Knowledge echoes from the radio...'",
     "stats": {
       "Internal ID": "5113",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11536,7 +11751,7 @@
     "id": "item-5347",
     "name": "Aether Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Witness a glimpse of the Aether's power.' ; Can be used to manifest or suppress the Aether",
     "stats": {
       "Internal ID": "5347",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11556,7 +11771,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Angel Statue",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11564,7 +11784,7 @@
     "id": "item-5598",
     "name": "CRT Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Behold the ancient power of the CRT Monitorlith'",
     "stats": {
       "Internal ID": "5598",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11588,7 +11808,7 @@
     "id": "item-5599",
     "name": "Retro Monolith",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Witness a fraction of visuals past'",
     "stats": {
       "Internal ID": "5599",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11612,7 +11832,7 @@
     "id": "item-5655",
     "name": "Film Projector",
     "category": "accessories",
-    "description": "furniture^mechanism^accessory^vanity.",
+    "description": "'Projects a view of classic cinema'",
     "stats": {
       "Internal ID": "5655",
       "Type": "furniture^mechanism^accessory^vanity",
@@ -11634,7 +11854,7 @@
     "id": "item-891",
     "name": "Nazar",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Grants immunity to Cursed",
     "stats": {
       "Internal ID": "891",
       "Type": "accessory^crafting material",
@@ -11646,7 +11866,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Megaphone",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -11681,7 +11906,7 @@
     "id": "item-857",
     "name": "Sandstorm in a Bottle",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Allows the holder to do an improved double jump",
     "stats": {
       "Internal ID": "857",
       "Type": "accessory^crafting material",
@@ -11697,7 +11922,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pharaoh's Mask",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -11722,7 +11952,7 @@
     "id": "item-3224",
     "name": "Worm Scarf",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Reduces damage taken by 17%",
     "stats": {
       "Internal ID": "3224",
       "Type": "accessory",
@@ -11748,7 +11978,7 @@
     "id": "item-3251",
     "name": "Amber Horseshoe Balloon",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Releases bees and douses the user in honey when damaged ; Increases jump height and negates fall damage",
     "stats": {
       "Internal ID": "3251",
       "Type": "accessory",
@@ -11773,7 +12003,7 @@
     "id": "item-934",
     "name": "Flying Carpet",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows the owner to float for a few seconds",
     "stats": {
       "Internal ID": "934",
       "Type": "accessory",
@@ -11785,7 +12015,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pharaoh's Robe",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -11800,7 +12035,7 @@
     "id": "item-6172",
     "name": "Heavy Sling",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Walk past a sentry to carry it",
     "stats": {
       "Internal ID": "6172",
       "Type": "accessory^crafting material",
@@ -11832,7 +12067,7 @@
     "id": "item-1303",
     "name": "Jellyfish Necklace",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Generates a very subtle glow which becomes more vibrant underwater (Desktop, Console and Mobile versions) ; Provides light under water (Old-gen console and 3DS versions)",
     "stats": {
       "Internal ID": "1303",
       "Type": "accessory^crafting material",
@@ -11863,7 +12098,7 @@
     "id": "item-535",
     "name": "Philosopher's Stone",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Reduces the cooldown of healing potions by 25%",
     "stats": {
       "Internal ID": "535",
       "Type": "accessory^crafting material",
@@ -11885,7 +12120,7 @@
     "id": "item-3245",
     "name": "Bone Glove",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Shoots crossbones at enemies while you are attacking",
     "stats": {
       "Internal ID": "3245",
       "Type": "accessory",
@@ -11911,7 +12146,7 @@
     "id": "item-6167",
     "name": "Snapping Stone",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Periodically recharges with faint light ; Ranged hits discharge a damaging pulse",
     "stats": {
       "Internal ID": "6167",
       "Type": "accessory^crafting material",
@@ -11942,7 +12177,7 @@
     "id": "item-6178",
     "name": "Pyroclastic Stone",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Melee attacks inflict fire damage ; Periodically recharges with faint light ; Melee and ranged hits discharge an explosive slash",
     "stats": {
       "Internal ID": "6178",
       "Type": "accessory",
@@ -11967,7 +12202,7 @@
     "id": "item-6165",
     "name": "Poison Barb",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Arrows inflict poison",
     "stats": {
       "Internal ID": "6165",
       "Type": "accessory^crafting material",
@@ -12003,7 +12238,7 @@
     "id": "item-6163",
     "name": "Twilight Grasp",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases your max number of summon tag effects by 2 ; Significantly increases the duration of your summon tag effects ; Increases whip knockback",
     "stats": {
       "Internal ID": "6163",
       "Type": "accessory",
@@ -12029,7 +12264,7 @@
     "id": "item-6181",
     "name": "Phoenix Quiver",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Periodically redirects arrows towards enemies ; Increases arrow damage by 10% and greatly increases arrow speed ; 20% chance not to consume arrows ; Lights wooden arrows ablaze ; 'The flame of the phoenix'",
     "stats": {
       "Internal ID": "6181",
       "Type": "accessory",
@@ -12055,7 +12290,7 @@
     "id": "item-6162",
     "name": "Ouroboros Ring",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases your max number of summon tag effects by 1 ; Increases whip range by 10% ; Every 3 swings, joins and attacks with your second whip",
     "stats": {
       "Internal ID": "6162",
       "Type": "accessory",
@@ -12081,7 +12316,7 @@
     "id": "item-6176",
     "name": "Templar's Sling",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Walk past a sentry to carry it ; 10% increased sentry critical strike chance",
     "stats": {
       "Internal ID": "6176",
       "Type": "accessory",
@@ -12107,7 +12342,7 @@
     "id": "item-6175",
     "name": "Scout's Sling",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Walk past a sentry to carry it ; Enemies are less likely to target you ; 5% increased damage",
     "stats": {
       "Internal ID": "6175",
       "Type": "accessory",
@@ -12133,7 +12368,7 @@
     "id": "item-906",
     "name": "Lava Charm",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Provides 7 seconds of immunity to lava",
     "stats": {
       "Internal ID": "906",
       "Type": "accessory^crafting material",
@@ -12145,7 +12380,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Magma Stone",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12170,7 +12410,7 @@
     "id": "item-6182",
     "name": "Wicked Claws",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases your max number of summon tag effects by 1 ; Increases whip knockback ; 12% increased melee speed ; Enables auto swing for melee weapons and whips",
     "stats": {
       "Internal ID": "6182",
       "Type": "accessory",
@@ -12196,7 +12436,7 @@
     "id": "item-6189",
     "name": "Mystic Arts Sash",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Slowly regenerates life ; Increases maximum mana by 40 ; Increases mana regeneration rate ; Gives a chance to dodge attacks",
     "stats": {
       "Internal ID": "6189",
       "Type": "accessory",
@@ -12222,7 +12462,7 @@
     "id": "item-1343",
     "name": "Fire Gauntlet",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Increases melee knockback and melee attacks inflict fire damage ; 12% increased melee damage and speed ; Enables auto swing for melee weapons and whips ; Increases the size of melee weapons",
     "stats": {
       "Internal ID": "1343",
       "Type": "accessory",
@@ -12243,7 +12483,7 @@
     "id": "item-1249",
     "name": "Honey Balloon",
     "category": "accessories",
-    "description": "accessory^crafting material.",
+    "description": "Increases jump height ; Releases bees and douses the user in honey when damaged",
     "stats": {
       "Internal ID": "1249",
       "Type": "accessory^crafting material",
@@ -12263,7 +12503,7 @@
     "id": "item-5628",
     "name": "Chippy's Headband",
     "category": "accessories",
-    "description": "accessory^vanity.",
+    "description": "'Great for impersonating Terraria Enthusiasts!' ; 'The remains of a Red Hat'",
     "stats": {
       "Internal ID": "5628",
       "Type": "accessory^vanity",
@@ -12289,7 +12529,7 @@
     "id": "item-493",
     "name": "Angel Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "493",
       "Type": "accessory",
@@ -12314,7 +12554,7 @@
     "id": "item-492",
     "name": "Demon Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "492",
       "Type": "accessory",
@@ -12339,7 +12579,7 @@
     "id": "item-761",
     "name": "Fairy Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "761",
       "Type": "accessory",
@@ -12364,7 +12604,7 @@
     "id": "item-2494",
     "name": "Fin Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "2494",
       "Type": "accessory",
@@ -12379,7 +12619,7 @@
     "id": "item-822",
     "name": "Frozen Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "822",
       "Type": "accessory",
@@ -12400,7 +12640,7 @@
     "id": "item-785",
     "name": "Harpy Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "785",
       "Type": "accessory",
@@ -12421,7 +12661,7 @@
     "id": "item-5627",
     "name": "Chippy's Cloak",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating Terraria Enthusiasts!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "5627",
       "Type": "accessory",
@@ -12442,7 +12682,7 @@
     "id": "item-5659",
     "name": "Heroicis' Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; 'At every setback, begin again... wiser.'",
     "stats": {
       "Internal ID": "5659",
       "Type": "accessory",
@@ -12463,7 +12703,7 @@
     "id": "item-665",
     "name": "Red's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "665",
       "Type": "accessory",
@@ -12478,7 +12718,7 @@
     "id": "item-1583",
     "name": "D-Town's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "1583",
       "Type": "accessory",
@@ -12493,7 +12733,7 @@
     "id": "item-1584",
     "name": "Will's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "1584",
       "Type": "accessory",
@@ -12508,7 +12748,7 @@
     "id": "item-1585",
     "name": "Crowno's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "1585",
       "Type": "accessory",
@@ -12523,7 +12763,7 @@
     "id": "item-1586",
     "name": "Cenx's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "1586",
       "Type": "accessory",
@@ -12538,7 +12778,7 @@
     "id": "item-3228",
     "name": "Lazure's Barrier Platform",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall ; The Valkyrie Satellite Barrier Platform is totally safe. Most of the time.",
     "stats": {
       "Internal ID": "3228",
       "Type": "accessory",
@@ -12553,7 +12793,7 @@
     "id": "item-3582",
     "name": "Jim's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "3582",
       "Type": "accessory",
@@ -12568,7 +12808,7 @@
     "id": "item-3588",
     "name": "Skiphs' Paws",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "3588",
       "Type": "accessory",
@@ -12583,7 +12823,7 @@
     "id": "item-3592",
     "name": "Loki's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall ; Let your plans be dark and impenetrable as night, and when you move, fall like a thunderbolt.",
     "stats": {
       "Internal ID": "3592",
       "Type": "accessory",
@@ -12598,7 +12838,7 @@
     "id": "item-3924",
     "name": "Arkhalis' Lightwings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; 'I didn't get this from the Grid' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "3924",
       "Type": "accessory",
@@ -12613,7 +12853,7 @@
     "id": "item-3928",
     "name": "Leinfors' Prehensile Cloak",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall ; 'It's full on! What does it mean?!'",
     "stats": {
       "Internal ID": "3928",
       "Type": "accessory",
@@ -12628,7 +12868,7 @@
     "id": "item-4730",
     "name": "Ghostar's Infinity Eight",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall ; 'I am right here'",
     "stats": {
       "Internal ID": "4730",
       "Type": "accessory",
@@ -12643,7 +12883,7 @@
     "id": "item-4746",
     "name": "Safeman's Blanket Cape",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall ; 'Can you help me tie this on?'",
     "stats": {
       "Internal ID": "4746",
       "Type": "accessory",
@@ -12658,7 +12898,7 @@
     "id": "item-4750",
     "name": "FoodBarbarian's Tattered Dragon Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall ; 'The holes cut down on weight.'",
     "stats": {
       "Internal ID": "4750",
       "Type": "accessory",
@@ -12673,7 +12913,7 @@
     "id": "item-4754",
     "name": "Grox The Great's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "4754",
       "Type": "accessory",
@@ -12688,7 +12928,7 @@
     "id": "item-6140",
     "name": "Luna's Runic Pixie Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "6140",
       "Type": "accessory",
@@ -12703,7 +12943,7 @@
     "id": "item-5686",
     "name": "Kazzymodus' Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "5686",
       "Type": "accessory",
@@ -12718,7 +12958,7 @@
     "id": "item-5586",
     "name": "Chicken Bones' Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "'Great for impersonating devs!' ; Allows flight and slow fall",
     "stats": {
       "Internal ID": "5586",
       "Type": "accessory",
@@ -12733,7 +12973,7 @@
     "id": "item-1162",
     "name": "Leaf Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "1162",
       "Type": "accessory",
@@ -12749,7 +12989,7 @@
     "id": "item-1165",
     "name": "Bat Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "1165",
       "Type": "accessory",
@@ -12770,7 +13010,7 @@
     "id": "item-1515",
     "name": "Bee Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "1515",
       "Type": "accessory",
@@ -12791,7 +13031,7 @@
     "id": "item-749",
     "name": "Butterfly Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "749",
       "Type": "accessory",
@@ -12812,7 +13052,7 @@
     "id": "item-821",
     "name": "Flame Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "821",
       "Type": "accessory",
@@ -12833,7 +13073,7 @@
     "id": "item-786",
     "name": "Bone Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "786",
       "Type": "accessory",
@@ -12854,7 +13094,7 @@
     "id": "item-2770",
     "name": "Mothron Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "2770",
       "Type": "accessory",
@@ -12876,7 +13116,7 @@
     "id": "item-823",
     "name": "Spectre Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "823",
       "Type": "accessory",
@@ -12897,7 +13137,7 @@
     "id": "item-2280",
     "name": "Beetle Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "2280",
       "Type": "accessory",
@@ -12918,7 +13158,7 @@
     "id": "item-1871",
     "name": "Festive Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "1871",
       "Type": "accessory",
@@ -12940,7 +13180,7 @@
     "id": "item-1830",
     "name": "Spooky Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "1830",
       "Type": "accessory",
@@ -12961,7 +13201,7 @@
     "id": "item-1797",
     "name": "Tattered Fairy Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "1797",
       "Type": "accessory",
@@ -12982,7 +13222,7 @@
     "id": "item-948",
     "name": "Steampunk Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "948",
       "Type": "accessory",
@@ -12998,7 +13238,7 @@
     "id": "item-3883",
     "name": "Betsy's Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Press Down to toggle hover ; Press Up to deactivate hover",
     "stats": {
       "Internal ID": "3883",
       "Type": "accessory",
@@ -13025,7 +13265,7 @@
     "id": "item-4823",
     "name": "Empress Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Hold Up to boost faster!",
     "stats": {
       "Internal ID": "4823",
       "Type": "accessory",
@@ -13052,7 +13292,7 @@
     "id": "item-2609",
     "name": "Fishron Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Allows quick travel in water",
     "stats": {
       "Internal ID": "2609",
       "Type": "accessory",
@@ -13079,7 +13319,7 @@
     "id": "item-3470",
     "name": "Nebula Mantle",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Press Down to toggle hover ; Press Up to deactivate hover",
     "stats": {
       "Internal ID": "3470",
       "Type": "accessory",
@@ -13100,7 +13340,7 @@
     "id": "item-3469",
     "name": "Vortex Booster",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall ; Press Down to toggle hover ; Press Up to deactivate hover",
     "stats": {
       "Internal ID": "3469",
       "Type": "accessory",
@@ -13121,7 +13361,7 @@
     "id": "item-3468",
     "name": "Solar Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "3468",
       "Type": "accessory",
@@ -13142,7 +13382,7 @@
     "id": "item-3471",
     "name": "Stardust Wings",
     "category": "accessories",
-    "description": "accessory.",
+    "description": "Allows flight and slow fall",
     "stats": {
       "Internal ID": "3471",
       "Type": "accessory",

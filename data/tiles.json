@@ -19,7 +19,7 @@
     "id": "item-1148",
     "name": "Spiky Ball Trap",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Activates when signalled",
     "stats": {
       "Internal ID": "1148",
       "Type": "block^mechanism",
@@ -35,7 +35,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flame Trap",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -43,7 +48,7 @@
     "id": "item-4040",
     "name": "Golf Cup",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Aim to sink your golf ball in the cup ; Lets everyone know how well you did",
     "stats": {
       "Internal ID": "4040",
       "Type": "block^mechanism",
@@ -114,7 +119,12 @@
     "recipes": [
       {
         "station": "Heavy Assembler",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sand Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -150,7 +160,7 @@
     "id": "item-4391",
     "name": "Thin Ice",
     "category": "tiles",
-    "description": "block.",
+    "description": "Breaks when fallen on ; 'Watch your step'",
     "stats": {
       "Internal ID": "4391",
       "Type": "block",
@@ -164,7 +174,12 @@
     "recipes": [
       {
         "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ice Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -629,7 +644,7 @@
     "id": "item-4962",
     "name": "Stone Accent Slab",
     "category": "tiles",
-    "description": "block.",
+    "description": "A Stone Slab variant that merges differently with nearby blocks ; Favored by advanced builders",
     "stats": {
       "Internal ID": "4962",
       "Type": "block",
@@ -648,7 +663,12 @@
     "recipes": [
       {
         "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Stone Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -722,7 +742,7 @@
     "id": "item-1149",
     "name": "Spear Trap",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Activates when signalled",
     "stats": {
       "Internal ID": "1149",
       "Type": "block^mechanism",
@@ -738,7 +758,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spiky Ball Trap",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -746,7 +771,7 @@
     "id": "item-3113",
     "name": "Pink Slime Block",
     "category": "tiles",
-    "description": "block.",
+    "description": "Very bouncy",
     "stats": {
       "Internal ID": "3113",
       "Type": "block",
@@ -765,7 +790,12 @@
     "recipes": [
       {
         "station": "Solidifier",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pink Gel",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -811,7 +841,7 @@
     "id": "item-1146",
     "name": "Super Dart Trap",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Activates when signalled",
     "stats": {
       "Internal ID": "1146",
       "Type": "block^mechanism",
@@ -827,7 +857,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spear Trap",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1052,7 +1087,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Dynasty Shingles",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1082,7 +1122,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Dynasty Shingles",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1090,7 +1135,7 @@
     "id": "item-4422",
     "name": "Grate",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Allows only liquids through ; Closes or opens when signalled ; 'They're grrrreat!'",
     "stats": {
       "Internal ID": "4422",
       "Type": "block^mechanism",
@@ -1117,7 +1162,7 @@
     "id": "item-1147",
     "name": "Flame Trap",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Activates when signalled",
     "stats": {
       "Internal ID": "1147",
       "Type": "block^mechanism",
@@ -1133,7 +1178,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Super Dart Trap",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1163,7 +1213,7 @@
     "id": "item-765",
     "name": "Rain Cloud",
     "category": "tiles",
-    "description": "block.",
+    "description": "Prevents fall damage (Desktop, Console and Mobile versions)",
     "stats": {
       "Internal ID": "765",
       "Type": "block",
@@ -1177,7 +1227,12 @@
     "recipes": [
       {
         "station": "Sky Mill and Water",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cloud",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1185,7 +1240,7 @@
     "id": "item-3756",
     "name": "Snow Cloud",
     "category": "tiles",
-    "description": "block.",
+    "description": "Prevents fall damage",
     "stats": {
       "Internal ID": "3756",
       "Type": "block",
@@ -1204,7 +1259,12 @@
     "recipes": [
       {
         "station": "Sky Mill and Snow Biome",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cloud",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1212,7 +1272,7 @@
     "id": "item-5569",
     "name": "Lava Cloud",
     "category": "tiles",
-    "description": "block.",
+    "description": "Prevents fall damage",
     "stats": {
       "Internal ID": "5569",
       "Type": "block",
@@ -1231,7 +1291,12 @@
     "recipes": [
       {
         "station": "Sky Mill and Lava",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cloud",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1239,7 +1304,7 @@
     "id": "item-5570",
     "name": "Star Cloud",
     "category": "tiles",
-    "description": "block.",
+    "description": "Prevents fall damage",
     "stats": {
       "Internal ID": "5570",
       "Type": "block",
@@ -1266,7 +1331,7 @@
     "id": "item-5571",
     "name": "Rainbow Cloud",
     "category": "tiles",
-    "description": "block.",
+    "description": "Prevents fall damage",
     "stats": {
       "Internal ID": "5571",
       "Type": "block",
@@ -1293,7 +1358,7 @@
     "id": "item-5546",
     "name": "Natural Dirt Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A dangerous clump of dirt wall that will spawn monsters",
     "stats": {
       "Internal ID": "5546",
       "Type": "wall",
@@ -1305,7 +1370,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Dirt Wall",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1313,7 +1383,7 @@
     "id": "item-5363",
     "name": "Infested Spider Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "An egg-infested chunk of Spider wall that will spawn spiders",
     "stats": {
       "Internal ID": "5363",
       "Type": "wall",
@@ -1325,7 +1395,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Wall",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1333,7 +1408,7 @@
     "id": "item-5375",
     "name": "Treacherous Hardened Sand Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A dangerous slab of sand wall that will spawn monsters",
     "stats": {
       "Internal ID": "5375",
       "Type": "wall",
@@ -1350,7 +1425,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hardened Sand Wall",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1358,7 +1438,7 @@
     "id": "item-5374",
     "name": "Treacherous Sandstone Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A dangerous slab of sand wall that will spawn monsters",
     "stats": {
       "Internal ID": "5374",
       "Type": "wall",
@@ -1375,7 +1455,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sandstone Wall",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1383,7 +1468,7 @@
     "id": "item-929",
     "name": "Cannonball",
     "category": "tiles",
-    "description": "block.",
+    "description": "Hammer to change alignment ; Not for use with cannon",
     "stats": {
       "Internal ID": "929",
       "Type": "block",
@@ -1402,7 +1487,7 @@
     "id": "item-5365",
     "name": "Cursed Blue Brick Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5365",
       "Type": "wall",
@@ -1414,7 +1499,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Brick Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1427,7 +1517,7 @@
     "id": "item-5368",
     "name": "Cursed Pink Brick Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5368",
       "Type": "wall",
@@ -1439,7 +1529,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pink Brick Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1452,7 +1547,7 @@
     "id": "item-5371",
     "name": "Cursed Green Brick Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5371",
       "Type": "wall",
@@ -1464,7 +1559,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Green Brick Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1477,7 +1577,7 @@
     "id": "item-5366",
     "name": "Cursed Blue Slab Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5366",
       "Type": "wall",
@@ -1489,7 +1589,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Slab Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1502,7 +1607,7 @@
     "id": "item-5369",
     "name": "Cursed Pink Slab Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5369",
       "Type": "wall",
@@ -1514,7 +1619,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pink Slab Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1527,7 +1637,7 @@
     "id": "item-5372",
     "name": "Cursed Green Slab Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5372",
       "Type": "wall",
@@ -1539,7 +1649,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Green Slab Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1552,7 +1667,7 @@
     "id": "item-5367",
     "name": "Cursed Blue Tiled Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5367",
       "Type": "wall",
@@ -1564,7 +1679,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Tiled Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1577,7 +1697,7 @@
     "id": "item-5370",
     "name": "Cursed Pink Tiled Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5370",
       "Type": "wall",
@@ -1589,7 +1709,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pink Tiled Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1602,7 +1727,7 @@
     "id": "item-5373",
     "name": "Cursed Green Tiled Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A cursed segment of Dungeon wall that will spawn monsters",
     "stats": {
       "Internal ID": "5373",
       "Type": "wall",
@@ -1614,7 +1739,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Green Tiled Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1627,7 +1757,7 @@
     "id": "item-4090",
     "name": "Shell Pile",
     "category": "tiles",
-    "description": "block.",
+    "description": "Can be extractinated",
     "stats": {
       "Internal ID": "4090",
       "Type": "block",
@@ -1647,27 +1777,57 @@
     "recipes": [
       {
         "station": "Heavy Assembler",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Seashell",
+            "amount": "4"
+          }
+        ]
       },
       {
         "station": "Heavy Assembler",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Junonia Shell",
+            "amount": "4"
+          }
+        ]
       },
       {
         "station": "Heavy Assembler",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lightning Whelk Shell",
+            "amount": "4"
+          }
+        ]
       },
       {
         "station": "Heavy Assembler",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tulip Shell",
+            "amount": "4"
+          }
+        ]
       },
       {
         "station": "Heavy Assembler",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Starfish",
+            "amount": "4"
+          }
+        ]
       },
       {
         "station": "Heavy Assembler",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Coral",
+            "amount": "4"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1710,7 +1870,7 @@
     "id": "item-1103",
     "name": "Slush Block",
     "category": "tiles",
-    "description": "block.",
+    "description": "Will suffocate you if it falls on you ; Can be extractinated",
     "stats": {
       "Internal ID": "1103",
       "Type": "block",
@@ -1733,7 +1893,7 @@
     "id": "item-5545",
     "name": "Overgrown Living Wood Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "A dangerous slab of living wood wall that will spawn monsters",
     "stats": {
       "Internal ID": "5545",
       "Type": "wall",
@@ -1745,7 +1905,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Living Wood Wall",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1753,7 +1918,7 @@
     "id": "item-511",
     "name": "Active Stone Block",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Becomes inactive when signalled",
     "stats": {
       "Internal ID": "511",
       "Type": "block^mechanism",
@@ -1776,7 +1941,7 @@
     "id": "item-512",
     "name": "Inactive Stone Block",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Becomes active when signalled",
     "stats": {
       "Internal ID": "512",
       "Type": "block^mechanism",
@@ -1815,7 +1980,7 @@
     "id": "item-775",
     "name": "Asphalt Block",
     "category": "tiles",
-    "description": "block.",
+    "description": "Increases running speed",
     "stats": {
       "Internal ID": "775",
       "Type": "block",
@@ -1838,7 +2003,7 @@
     "id": "item-5135",
     "name": "Venom Dart Trap",
     "category": "tiles",
-    "description": "block^mechanism.",
+    "description": "Activates when signalled",
     "stats": {
       "Internal ID": "5135",
       "Type": "block^mechanism",
@@ -1884,7 +2049,7 @@
     "id": "item-1150",
     "name": "Wooden Spike",
     "category": "tiles",
-    "description": "block.",
+    "description": "Hurts you when touched",
     "stats": {
       "Internal ID": "1150",
       "Type": "block",
@@ -1900,7 +2065,7 @@
     "id": "item-4091",
     "name": "Anti-Portal Block",
     "category": "tiles",
-    "description": "block.",
+    "description": "Portals cannot be created on the surface of these blocks",
     "stats": {
       "Internal ID": "4091",
       "Type": "block",
@@ -1940,7 +2105,7 @@
     "id": "item-5376",
     "name": "Forbidden Lihzahrd Brick Wall",
     "category": "tiles",
-    "description": "wall.",
+    "description": "An ancient segment of Temple wall that will spawn Lihzahrds",
     "stats": {
       "Internal ID": "5376",
       "Type": "wall",
@@ -1953,7 +2118,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lihzahrd Brick Wall",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2125,7 +2295,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Team Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2153,7 +2328,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Green Team Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2181,7 +2361,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Team Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2209,7 +2394,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Yellow Team Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2237,7 +2427,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pink Team Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2265,7 +2460,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "White Team Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   }

@@ -516,8 +516,8 @@
       "Internal ID": "1992",
       "Type": "bait^crafting material",
       "Max stack": "9999",
-      "Rarity": "[[File:Rarity color 1.png|Blue (Rarity level: 1)|link=Category:Items of rarity 1]] [[Category:Items of rarity 1]] (Desktop, Console and Mobile versions) [[File:Rarity color 0.png|White (Rarity level: 0)|link=Category:Items of rarity 0]] [[Category:Items of rarity 0]] (Old-gen console and 3DS versions)",
-      "Sell price": "3 Silver (Desktop, Console and Mobile versions) No value (Old-gen console and 3DS versions)",
+      "Rarity": "[[File:Rarity color 1.png|Blue (Rarity level: 1)|link=Category:Items of rarity 1]] [[Category:Items of rarity 1]] (Desktop, Console and Mobile versions) ; [[File:Rarity color 0.png|White (Rarity level: 0)|link=Category:Items of rarity 0]] [[Category:Items of rarity 0]] (Old-gen console and 3DS versions)",
+      "Sell price": "3 Silver (Desktop, Console and Mobile versions) ; No value (Old-gen console and 3DS versions)",
       "Placeable": "1"
     },
     "source": "Official Terraria Wiki Cargo data"

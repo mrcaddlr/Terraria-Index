@@ -40,7 +40,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palm Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -66,7 +71,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palm Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -92,7 +102,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palm Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -126,7 +141,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pearlwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -146,7 +166,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pearlwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -166,7 +191,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pearlwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -452,7 +482,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cactus",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -473,7 +508,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cactus",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -494,7 +534,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cactus",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -502,7 +547,7 @@
     "id": "item-3109",
     "name": "Night Vision Helmet",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Improves vision",
     "stats": {
       "Internal ID": "3109",
       "Type": "armor^crafting material",
@@ -560,7 +605,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rich Mahogany",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -580,7 +630,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rich Mahogany",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -600,7 +655,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rich Mahogany",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -643,7 +703,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ash Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -668,7 +733,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ash Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -693,7 +763,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ash Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -738,7 +813,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gladiator Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -771,7 +851,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gladiator Leggings",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -804,7 +889,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gladiator Breastplate",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -866,7 +956,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pumpkin",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -886,7 +981,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pumpkin",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -906,7 +1006,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pumpkin",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -939,7 +1044,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadewood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -959,7 +1069,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadewood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -979,7 +1094,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadewood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -994,7 +1114,7 @@
       "Rarity": "5",
       "Sell price": "12 GC (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Ancient Hallowed Headgear.png|link=|Ancient Hallowed Headgear|20x16px]] : 31 / [[File:Ancient Hallowed Helmet.png|link=|Ancient Hallowed Helmet|20x16px]] : 35 / [[File:Ancient Hallowed Mask.png|link=|Ancient Hallowed Mask|20x16px]] : 50 / [[File:Ancient Hallowed Hood.png|link=|Ancient Hallowed Hood|20x16px]] : 27 (set)"
+      "Defense": "[[File:Ancient Hallowed Headgear.png|link=|Ancient Hallowed Headgear|20x16px]] : 31 / [[File:Ancient Hallowed Helmet.png|link=|Ancient Hallowed Helmet|20x16px]] : 35 / [[File:Ancient Hallowed Mask.png|link=|Ancient Hallowed Mask|20x16px]] : 50 / [[File:Ancient Hallowed Hood.png|link=|Ancient Hallowed Hood|20x16px]] : 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1007,7 +1127,7 @@
     "id": "item-4901",
     "name": "Ancient Hallowed Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased damage ; 8% increased movement speed",
     "stats": {
       "Internal ID": "4901",
       "Type": "armor",
@@ -1026,7 +1146,12 @@
     "recipes": [
       {
         "station": "Demon Altar",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1034,7 +1159,7 @@
     "id": "item-4900",
     "name": "Ancient Hallowed Plate Mail",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased critical strike chance",
     "stats": {
       "Internal ID": "4900",
       "Type": "armor",
@@ -1053,7 +1178,12 @@
     "recipes": [
       {
         "station": "Demon Altar",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1061,7 +1191,7 @@
     "id": "item-4897",
     "name": "Ancient Hallowed Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "15% increased ranged damage ; 8% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "4897",
       "Type": "armor",
@@ -1080,7 +1210,12 @@
     "recipes": [
       {
         "station": "Demon Altar",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1088,7 +1223,7 @@
     "id": "item-4896",
     "name": "Ancient Hallowed Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased melee damage and critical strike chance ; 10% increased melee speed",
     "stats": {
       "Internal ID": "4896",
       "Type": "armor",
@@ -1107,7 +1242,12 @@
     "recipes": [
       {
         "station": "Demon Altar",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1115,7 +1255,7 @@
     "id": "item-4898",
     "name": "Ancient Hallowed Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 100 ; 12% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "4898",
       "Type": "armor",
@@ -1134,7 +1274,12 @@
     "recipes": [
       {
         "station": "Demon Altar",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1142,7 +1287,7 @@
     "id": "item-4899",
     "name": "Ancient Hallowed Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "4899",
       "Type": "armor",
@@ -1161,7 +1306,12 @@
     "recipes": [
       {
         "station": "Demon Altar",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1183,7 +1333,7 @@
     "id": "item-957",
     "name": "Ancient Shadow Scalemail",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "957",
       "Type": "armor",
@@ -1196,7 +1346,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadow Scalemail",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1211,7 +1366,7 @@
     "id": "item-956",
     "name": "Ancient Shadow Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "956",
       "Type": "armor",
@@ -1224,7 +1379,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadow Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1239,7 +1399,7 @@
     "id": "item-958",
     "name": "Ancient Shadow Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "958",
       "Type": "armor",
@@ -1252,7 +1412,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadow Greaves",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -1267,7 +1432,7 @@
     "id": "item-5068",
     "name": "Flinx Fur Coat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases summon damage by 5% ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "5068",
       "Type": "armor",
@@ -1313,7 +1478,7 @@
     "id": "item-1160",
     "name": "Tiki Shirt",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "1160",
       "Type": "armor",
@@ -1330,7 +1495,7 @@
     "id": "item-1159",
     "name": "Tiki Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 10% ; Increases whip range by 10%",
     "stats": {
       "Internal ID": "1159",
       "Type": "armor",
@@ -1347,7 +1512,7 @@
     "id": "item-1161",
     "name": "Tiki Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "1161",
       "Type": "armor",
@@ -1401,7 +1566,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Boreal Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1427,7 +1597,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Boreal Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1453,7 +1628,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Boreal Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1475,7 +1655,7 @@
     "id": "item-124",
     "name": "Meteor Suit",
     "category": "armor",
-    "description": "armor.",
+    "description": "9% increased magic damage",
     "stats": {
       "Internal ID": "124",
       "Type": "armor",
@@ -1488,11 +1668,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Meteorite Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Meteorite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1500,7 +1690,7 @@
     "id": "item-123",
     "name": "Meteor Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "9% increased magic damage",
     "stats": {
       "Internal ID": "123",
       "Type": "armor",
@@ -1513,11 +1703,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Meteorite Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Meteorite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1525,7 +1725,7 @@
     "id": "item-125",
     "name": "Meteor Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "9% increased magic damage",
     "stats": {
       "Internal ID": "125",
       "Type": "armor",
@@ -1538,11 +1738,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Meteorite Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Meteorite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1571,7 +1781,7 @@
     "id": "item-2371",
     "name": "Spider Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 5%",
     "stats": {
       "Internal ID": "2371",
       "Type": "armor",
@@ -1591,11 +1801,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1603,7 +1823,7 @@
     "id": "item-2370",
     "name": "Spider Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 5%",
     "stats": {
       "Internal ID": "2370",
       "Type": "armor",
@@ -1623,11 +1843,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1635,7 +1865,7 @@
     "id": "item-2372",
     "name": "Spider Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 6%",
     "stats": {
       "Internal ID": "2372",
       "Type": "armor",
@@ -1655,11 +1885,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1692,7 +1932,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1712,7 +1957,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1731,7 +1981,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1739,7 +1994,7 @@
     "id": "item-2275",
     "name": "Magic Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "6% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2275",
       "Type": "armor",
@@ -1768,7 +2023,7 @@
     "id": "item-4008",
     "name": "Ultrabright Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Improves vision and provides light when worn ; 'The darkness holds no secrets for you'",
     "stats": {
       "Internal ID": "4008",
       "Type": "armor",
@@ -1801,7 +2056,7 @@
     "id": "item-1287",
     "name": "Diamond Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 80 ; 15% reduced mana cost ; Enchants gem-powered magic ; Diamonds shine brilliantly",
     "stats": {
       "Internal ID": "1287",
       "Type": "armor",
@@ -1822,7 +2077,7 @@
     "id": "item-4256",
     "name": "Amber Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 60 ; 13% reduced mana cost ; Enchants gem-powered magic ; Ambers carve a path",
     "stats": {
       "Internal ID": "4256",
       "Type": "armor",
@@ -1848,7 +2103,7 @@
     "id": "item-1286",
     "name": "Ruby Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 60 ; 13% reduced mana cost ; Enchants gem-powered magic ; Rubies flash double",
     "stats": {
       "Internal ID": "1286",
       "Type": "armor",
@@ -1869,7 +2124,7 @@
     "id": "item-1285",
     "name": "Emerald Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 60 ; 11% reduced mana cost ; Enchants gem-powered magic ; Emeralds light the night",
     "stats": {
       "Internal ID": "1285",
       "Type": "armor",
@@ -1890,7 +2145,7 @@
     "id": "item-1284",
     "name": "Sapphire Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 40 ; 9% reduced mana cost ; Enchants gem-powered magic ; Sapphires swirl in pairs",
     "stats": {
       "Internal ID": "1284",
       "Type": "armor",
@@ -1911,7 +2166,7 @@
     "id": "item-1283",
     "name": "Topaz Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 40 ; 7% reduced mana cost ; Enchants gem-powered magic ; Topazes burst brightly",
     "stats": {
       "Internal ID": "1283",
       "Type": "armor",
@@ -1932,7 +2187,7 @@
     "id": "item-1282",
     "name": "Amethyst Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 20 ; 5% reduced mana cost ; Enchants gem-powered magic ; Amethysts find their path",
     "stats": {
       "Internal ID": "1282",
       "Type": "armor",
@@ -1952,7 +2207,7 @@
     "id": "item-2279",
     "name": "Mystic Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "6% increased magic damage and critical strike chance ; 10% reduced mana cost",
     "stats": {
       "Internal ID": "2279",
       "Type": "armor",
@@ -1979,7 +2234,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 1 Gold 30 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 90 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -1992,7 +2247,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 1 Gold 10 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 70 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 2 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 4 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 2 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 4 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2005,7 +2260,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 1 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 1 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 5 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 5 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2018,7 +2273,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 2 Gold 10 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 1 Gold 70 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 5 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 5 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2031,7 +2286,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 2 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 2 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2044,7 +2299,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 Gold 10 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 2 Gold 70 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2057,7 +2312,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 3 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 5 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 7 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 5 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 7 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2070,7 +2325,7 @@
       "Type": "armor^set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 3 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 5 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 7 (set)"
+      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 5 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 7 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2078,7 +2333,7 @@
     "id": "item-268",
     "name": "Diving Helmet",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Greatly extends underwater breathing",
     "stats": {
       "Internal ID": "268",
       "Type": "armor^crafting material",
@@ -2105,7 +2360,7 @@
     "id": "item-238",
     "name": "Wizard Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased magic damage",
     "stats": {
       "Internal ID": "238",
       "Type": "armor",
@@ -2146,7 +2401,7 @@
     "id": "item-232",
     "name": "Molten Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased melee damage",
     "stats": {
       "Internal ID": "232",
       "Type": "armor",
@@ -2159,7 +2414,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hellstone Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2167,7 +2427,7 @@
     "id": "item-231",
     "name": "Molten Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased melee critical strike chance",
     "stats": {
       "Internal ID": "231",
       "Type": "armor",
@@ -2180,7 +2440,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hellstone Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2188,7 +2453,7 @@
     "id": "item-233",
     "name": "Molten Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased melee speed",
     "stats": {
       "Internal ID": "233",
       "Type": "armor",
@@ -2201,7 +2466,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hellstone Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2234,7 +2504,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2254,7 +2529,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2274,7 +2554,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2282,7 +2567,7 @@
     "id": "item-2277",
     "name": "Gi",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased damage and critical strike chance ; 10% increased melee and movement speed",
     "stats": {
       "Internal ID": "2277",
       "Type": "armor",
@@ -2304,7 +2589,7 @@
     "id": "item-5001",
     "name": "Moon Lord Legs",
     "category": "armor",
-    "description": "armor.",
+    "description": "Slightly increases mobility ; 'These might be Steve's'",
     "stats": {
       "Internal ID": "5001",
       "Type": "armor",
@@ -2344,7 +2629,7 @@
     "id": "item-5592",
     "name": "Captain Vest",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "5592",
       "Type": "armor",
@@ -2371,7 +2656,7 @@
     "id": "item-5591",
     "name": "Captain Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases fishing power by 5 ; 'You are the captain now'",
     "stats": {
       "Internal ID": "5591",
       "Type": "armor",
@@ -2398,7 +2683,7 @@
     "id": "item-5593",
     "name": "Captain Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "5593",
       "Type": "armor",
@@ -2439,7 +2724,7 @@
     "id": "item-2367",
     "name": "Angler Hat",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "2367",
       "Type": "armor^crafting material",
@@ -2454,7 +2739,7 @@
     "id": "item-2368",
     "name": "Angler Vest",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "2368",
       "Type": "armor^crafting material",
@@ -2469,7 +2754,7 @@
     "id": "item-2369",
     "name": "Angler Pants",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "2369",
       "Type": "armor^crafting material",
@@ -2511,11 +2796,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2536,11 +2831,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2561,11 +2866,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2600,11 +2915,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2625,11 +2950,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2650,11 +2985,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2689,11 +3034,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2714,11 +3069,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2739,11 +3104,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2778,11 +3153,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2803,11 +3188,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2828,11 +3223,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2867,11 +3272,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2892,11 +3307,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2917,11 +3342,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2943,7 +3378,7 @@
     "id": "item-410",
     "name": "Mining Shirt",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "410",
       "Type": "armor^crafting material",
@@ -2956,7 +3391,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mining Pants",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2971,7 +3411,7 @@
     "id": "item-88",
     "name": "Mining Helmet",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Provides light when worn",
     "stats": {
       "Internal ID": "88",
       "Type": "armor^crafting material",
@@ -2994,7 +3434,7 @@
     "id": "item-411",
     "name": "Mining Pants",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "411",
       "Type": "armor^crafting material",
@@ -3007,7 +3447,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mining Shirt",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -3029,7 +3474,7 @@
       "Rarity": "4",
       "Sell price": "3 Gold 60 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Cobalt Hat.png|link=|Cobalt Hat|20x14px]] : 21 / [[File:Cobalt Helmet.png|link=|Cobalt Helmet|20x16px]] : 32 / [[File:Cobalt Mask.png|link=|Cobalt Mask|20x16px]] : 23 (set)"
+      "Defense": "[[File:Cobalt Hat.png|link=|Cobalt Hat|20x14px]] : 21 / [[File:Cobalt Helmet.png|link=|Cobalt Helmet|20x16px]] : 32 / [[File:Cobalt Mask.png|link=|Cobalt Mask|20x16px]] : 23 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3037,7 +3482,7 @@
     "id": "item-375",
     "name": "Cobalt Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased movement speed and 3% increased damage",
     "stats": {
       "Internal ID": "375",
       "Type": "armor",
@@ -3051,7 +3496,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3059,7 +3509,7 @@
     "id": "item-374",
     "name": "Cobalt Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "374",
       "Type": "armor",
@@ -3073,7 +3523,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3081,7 +3536,7 @@
     "id": "item-373",
     "name": "Cobalt Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased ranged damage ; 10% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "373",
       "Type": "armor",
@@ -3095,7 +3550,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3103,7 +3563,7 @@
     "id": "item-372",
     "name": "Cobalt Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased movement speed ; 15% increased melee damage",
     "stats": {
       "Internal ID": "372",
       "Type": "armor",
@@ -3117,7 +3577,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3125,7 +3590,7 @@
     "id": "item-371",
     "name": "Cobalt Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 40 ; 10% increased magic damage ; 9% increased magic critical strike chance",
     "stats": {
       "Internal ID": "371",
       "Type": "armor",
@@ -3139,7 +3604,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3154,7 +3624,7 @@
       "Rarity": "4",
       "Sell price": "3 Gold 60 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Palladium Mask.png|link=|Palladium Mask|20x16px]] : 32 / [[File:Palladium Helmet.png|link=|Palladium Helmet|20x16px]] : 23 / [[File:Palladium Headgear.png|link=|Palladium Headgear|20x16px]] : 21 (set)"
+      "Defense": "[[File:Palladium Mask.png|link=|Palladium Mask|20x16px]] : 32 / [[File:Palladium Helmet.png|link=|Palladium Helmet|20x16px]] : 23 / [[File:Palladium Headgear.png|link=|Palladium Headgear|20x16px]] : 21 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3162,7 +3632,7 @@
     "id": "item-1209",
     "name": "Palladium Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "2% increased damage ; 1% increased critical strike chance",
     "stats": {
       "Internal ID": "1209",
       "Type": "armor",
@@ -3176,7 +3646,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3184,7 +3659,7 @@
     "id": "item-1208",
     "name": "Palladium Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased damage ; 2% increased critical strike chance",
     "stats": {
       "Internal ID": "1208",
       "Type": "armor",
@@ -3198,7 +3673,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3206,7 +3686,7 @@
     "id": "item-1206",
     "name": "Palladium Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "9% increased ranged damage ; 9% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1206",
       "Type": "armor",
@@ -3220,7 +3700,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3228,7 +3713,7 @@
     "id": "item-1205",
     "name": "Palladium Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "12% increased melee damage ; 12% increased melee speed",
     "stats": {
       "Internal ID": "1205",
       "Type": "armor",
@@ -3242,7 +3727,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3250,7 +3740,7 @@
     "id": "item-1207",
     "name": "Palladium Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "9% increased magic damage and critical strike chance ; Increases maximum mana by 60",
     "stats": {
       "Internal ID": "1207",
       "Type": "armor",
@@ -3264,7 +3754,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3279,7 +3774,7 @@
       "Rarity": "4",
       "Sell price": "5 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Mythril Hood.png|link=|Mythril Hood|20x16px]] : 24 / [[File:Mythril Helmet.png|link=|Mythril Helmet|20x16px]] : 37 / [[File:Mythril Hat.png|link=|Mythril Hat|20x16px]] : 27 (set)"
+      "Defense": "[[File:Mythril Hood.png|link=|Mythril Hood|20x16px]] : 24 / [[File:Mythril Helmet.png|link=|Mythril Helmet|20x16px]] : 37 / [[File:Mythril Hat.png|link=|Mythril Hat|20x16px]] : 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3287,7 +3782,7 @@
     "id": "item-380",
     "name": "Mythril Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased critical strike chance",
     "stats": {
       "Internal ID": "380",
       "Type": "armor",
@@ -3301,7 +3796,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3309,7 +3809,7 @@
     "id": "item-379",
     "name": "Mythril Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased damage",
     "stats": {
       "Internal ID": "379",
       "Type": "armor",
@@ -3323,7 +3823,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3331,7 +3836,7 @@
     "id": "item-377",
     "name": "Mythril Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased melee critical strike chance ; 10% increased melee damage",
     "stats": {
       "Internal ID": "377",
       "Type": "armor",
@@ -3345,7 +3850,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3353,7 +3863,7 @@
     "id": "item-376",
     "name": "Mythril Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 60 ; 15% increased magic damage",
     "stats": {
       "Internal ID": "376",
       "Type": "armor",
@@ -3367,7 +3877,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3375,7 +3890,7 @@
     "id": "item-378",
     "name": "Mythril Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "12% increased ranged damage ; 7% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "378",
       "Type": "armor",
@@ -3389,7 +3904,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3404,7 +3924,7 @@
       "Rarity": "4",
       "Sell price": "5 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Orichalcum Mask.png|link=|Orichalcum Mask|20x16px]] : 42 / [[File:Orichalcum Helmet.png|link=|Orichalcum Helmet|20x16px]] : 30 / [[File:Orichalcum Headgear.png|link=|Orichalcum Headgear|20x16px]] : 27 (set)"
+      "Defense": "[[File:Orichalcum Mask.png|link=|Orichalcum Mask|20x16px]] : 42 / [[File:Orichalcum Helmet.png|link=|Orichalcum Helmet|20x16px]] : 30 / [[File:Orichalcum Headgear.png|link=|Orichalcum Headgear|20x16px]] : 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3412,7 +3932,7 @@
     "id": "item-1214",
     "name": "Orichalcum Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased damage and 11% increased movement speed",
     "stats": {
       "Internal ID": "1214",
       "Type": "armor",
@@ -3426,7 +3946,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3434,7 +3959,7 @@
     "id": "item-1213",
     "name": "Orichalcum Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "6% increased critical strike chance",
     "stats": {
       "Internal ID": "1213",
       "Type": "armor",
@@ -3448,7 +3973,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3456,7 +3986,7 @@
     "id": "item-1210",
     "name": "Orichalcum Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "11% increased melee damage and melee speed ; 7% increased movement speed",
     "stats": {
       "Internal ID": "1210",
       "Type": "armor",
@@ -3470,7 +4000,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3478,7 +4013,7 @@
     "id": "item-1212",
     "name": "Orichalcum Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "18% increased magic critical strike chance ; Increases maximum mana by 80",
     "stats": {
       "Internal ID": "1212",
       "Type": "armor",
@@ -3492,7 +4027,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3500,7 +4040,7 @@
     "id": "item-1211",
     "name": "Orichalcum Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "15% increased ranged critical strike chance ; 8% increased movement speed",
     "stats": {
       "Internal ID": "1211",
       "Type": "armor",
@@ -3514,7 +4054,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3529,7 +4074,7 @@
       "Rarity": "4",
       "Sell price": "7 Gold 20 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Titanium Mask.png|link=|Titanium Mask|20x16px]] : 49 / [[File:Titanium Helmet.png|link=|Titanium Helmet|20x16px]] : 34 / [[File:Titanium Headgear.png|link=|Titanium Headgear|20x16px]] : 30 (set)"
+      "Defense": "[[File:Titanium Mask.png|link=|Titanium Mask|20x16px]] : 49 / [[File:Titanium Helmet.png|link=|Titanium Helmet|20x16px]] : 34 / [[File:Titanium Headgear.png|link=|Titanium Headgear|20x16px]] : 30 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3537,7 +4082,7 @@
     "id": "item-1219",
     "name": "Titanium Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased damage and critical strike chance ; 6% increased movement speed",
     "stats": {
       "Internal ID": "1219",
       "Type": "armor",
@@ -3551,7 +4096,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3559,7 +4109,7 @@
     "id": "item-1218",
     "name": "Titanium Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "4% increased damage ; 3% increased critical strike chance",
     "stats": {
       "Internal ID": "1218",
       "Type": "armor",
@@ -3573,7 +4123,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3581,7 +4136,7 @@
     "id": "item-1216",
     "name": "Titanium Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "16% increased ranged damage ; 7% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1216",
       "Type": "armor",
@@ -3595,7 +4150,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3603,7 +4163,7 @@
     "id": "item-1215",
     "name": "Titanium Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "9% increased melee damage and critical strike chance ; 9% increased melee speed",
     "stats": {
       "Internal ID": "1215",
       "Type": "armor",
@@ -3617,7 +4177,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3625,7 +4190,7 @@
     "id": "item-1217",
     "name": "Titanium Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "16% increased magic damage and 7% increased magic critical strike chance ; Increases maximum mana by 100",
     "stats": {
       "Internal ID": "1217",
       "Type": "armor",
@@ -3639,7 +4204,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3654,7 +4224,7 @@
       "Rarity": "5",
       "Sell price": "12 Gold (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Hallowed Headgear.png|link=|Hallowed Headgear|20x14px]] : 31 / [[File:Hallowed Helmet.png|link=|Hallowed Helmet|20x16px]] : 35 / [[File:Hallowed Mask.png|link=|Hallowed Mask|20x16px]] : 50 / [[File:Hallowed Hood.png|link=|Hallowed Hood|20x16px]] : 27 (set)"
+      "Defense": "[[File:Hallowed Headgear.png|link=|Hallowed Headgear|20x14px]] : 31 / [[File:Hallowed Helmet.png|link=|Hallowed Helmet|20x16px]] : 35 / [[File:Hallowed Mask.png|link=|Hallowed Mask|20x16px]] : 50 / [[File:Hallowed Hood.png|link=|Hallowed Hood|20x16px]] : 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3662,7 +4232,7 @@
     "id": "item-552",
     "name": "Hallowed Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased damage ; 8% increased movement speed",
     "stats": {
       "Internal ID": "552",
       "Type": "armor",
@@ -3676,7 +4246,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3684,7 +4259,7 @@
     "id": "item-551",
     "name": "Hallowed Plate Mail",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased critical strike chance",
     "stats": {
       "Internal ID": "551",
       "Type": "armor",
@@ -3698,7 +4273,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3706,7 +4286,7 @@
     "id": "item-553",
     "name": "Hallowed Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "15% increased ranged damage ; 8% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "553",
       "Type": "armor",
@@ -3720,7 +4300,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3728,7 +4313,7 @@
     "id": "item-559",
     "name": "Hallowed Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased melee damage and critical strike chance ; 10% increased melee speed",
     "stats": {
       "Internal ID": "559",
       "Type": "armor",
@@ -3742,7 +4327,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3750,7 +4340,7 @@
     "id": "item-558",
     "name": "Hallowed Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 100 ; 12% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "558",
       "Type": "armor",
@@ -3764,7 +4354,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3772,7 +4367,7 @@
     "id": "item-4873",
     "name": "Hallowed Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "4873",
       "Type": "armor",
@@ -3786,7 +4381,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3801,7 +4401,7 @@
       "Rarity": "8",
       "Sell price": "18 Gold (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Spectre Hood.png|link=|Spectre Hood|20x16px]] : 30 / [[File:Spectre Mask.png|link=|Spectre Mask|20x16px]] : 42 (set)"
+      "Defense": "[[File:Spectre Hood.png|link=|Spectre Hood|20x16px]] : 30 / [[File:Spectre Mask.png|link=|Spectre Mask|20x16px]] : 42 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3809,7 +4409,7 @@
     "id": "item-1505",
     "name": "Spectre Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased magic damage ; 8% increased movement speed",
     "stats": {
       "Internal ID": "1505",
       "Type": "armor",
@@ -3827,7 +4427,12 @@
       },
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spectre Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3835,7 +4440,7 @@
     "id": "item-1504",
     "name": "Spectre Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "1504",
       "Type": "armor",
@@ -3853,7 +4458,12 @@
       },
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spectre Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3879,7 +4489,12 @@
       },
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spectre Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3887,7 +4502,7 @@
     "id": "item-2189",
     "name": "Spectre Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 60 and 13% reduced mana cost ; 10% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2189",
       "Type": "armor",
@@ -3905,7 +4520,12 @@
       },
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spectre Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3928,7 +4548,7 @@
     "id": "item-1833",
     "name": "Spooky Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 2 ; Increases summon damage by 11%",
     "stats": {
       "Internal ID": "1833",
       "Type": "armor",
@@ -3942,7 +4562,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spooky Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3950,7 +4575,7 @@
     "id": "item-1832",
     "name": "Spooky Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 11%",
     "stats": {
       "Internal ID": "1832",
       "Type": "armor",
@@ -3964,7 +4589,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spooky Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3972,7 +4602,7 @@
     "id": "item-1834",
     "name": "Spooky Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 11% ; 20% increased movement speed",
     "stats": {
       "Internal ID": "1834",
       "Type": "armor",
@@ -3986,7 +4616,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spooky Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4014,7 +4649,7 @@
     "id": "item-2764",
     "name": "Solar Flare Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "29% increased melee damage ; Grants minor life regeneration ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2764",
       "Type": "armor",
@@ -4041,7 +4676,7 @@
     "id": "item-2763",
     "name": "Solar Flare Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "26% increased melee critical strike chance ; Grants minor life regeneration ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2763",
       "Type": "armor",
@@ -4068,7 +4703,7 @@
     "id": "item-2765",
     "name": "Solar Flare Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "15% increased movement and melee speed ; Grants minor life regeneration ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2765",
       "Type": "armor",
@@ -4115,7 +4750,7 @@
     "id": "item-2758",
     "name": "Vortex Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "12% increased ranged damage and critical strike chance ; 25% chance to save ammo",
     "stats": {
       "Internal ID": "2758",
       "Type": "armor",
@@ -4142,7 +4777,7 @@
     "id": "item-2757",
     "name": "Vortex Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "16% increased ranged damage ; 7% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "2757",
       "Type": "armor",
@@ -4169,7 +4804,7 @@
     "id": "item-2759",
     "name": "Vortex Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased ranged damage and critical strike chance ; 10% increased movement speed",
     "stats": {
       "Internal ID": "2759",
       "Type": "armor",
@@ -4217,7 +4852,7 @@
     "id": "item-3801",
     "name": "Squire's Plating",
     "category": "armor",
-    "description": "armor.",
+    "description": "15% increased summon and melee damage",
     "stats": {
       "Internal ID": "3801",
       "Type": "armor",
@@ -4239,7 +4874,7 @@
     "id": "item-3800",
     "name": "Squire's Great Helm",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 1 and increases your life regeneration",
     "stats": {
       "Internal ID": "3800",
       "Type": "armor",
@@ -4261,7 +4896,7 @@
     "id": "item-3802",
     "name": "Squire's Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "15% increased summon damage, 15% increased melee critical strike chance and movement speed",
     "stats": {
       "Internal ID": "3802",
       "Type": "armor",
@@ -4304,7 +4939,7 @@
     "id": "item-3804",
     "name": "Huntress's Jerkin",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased summon and ranged damage and 10% chance to save ammo",
     "stats": {
       "Internal ID": "3804",
       "Type": "armor",
@@ -4326,7 +4961,7 @@
     "id": "item-3803",
     "name": "Huntress's Wig",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 1 and increases ranged critical strike chance by 10%",
     "stats": {
       "Internal ID": "3803",
       "Type": "armor",
@@ -4348,7 +4983,7 @@
     "id": "item-3805",
     "name": "Huntress's Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased summon damage and 20% increased movement speed",
     "stats": {
       "Internal ID": "3805",
       "Type": "armor",
@@ -4391,7 +5026,7 @@
     "id": "item-3798",
     "name": "Apprentice's Robe",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased summon damage and 10% increased magic damage",
     "stats": {
       "Internal ID": "3798",
       "Type": "armor",
@@ -4413,7 +5048,7 @@
     "id": "item-3797",
     "name": "Apprentice's Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 1, 10% increased magic damage and 10% reduced mana cost",
     "stats": {
       "Internal ID": "3797",
       "Type": "armor",
@@ -4435,7 +5070,7 @@
     "id": "item-3799",
     "name": "Apprentice's Trousers",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased summon damage, 20% increased magic critical strike chance and movement speed",
     "stats": {
       "Internal ID": "3799",
       "Type": "armor",
@@ -4478,7 +5113,7 @@
     "id": "item-3872",
     "name": "Valhalla Knight's Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "30% increased summon damage and massively increased life regeneration",
     "stats": {
       "Internal ID": "3872",
       "Type": "armor",
@@ -4500,7 +5135,7 @@
     "id": "item-3871",
     "name": "Valhalla Knight's Helm",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 2 and increases summon and melee damage by 10%",
     "stats": {
       "Internal ID": "3871",
       "Type": "armor",
@@ -4522,7 +5157,7 @@
     "id": "item-3873",
     "name": "Valhalla Knight's Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased summon damage and melee critical strike chance ; 20% increased movement speed",
     "stats": {
       "Internal ID": "3873",
       "Type": "armor",
@@ -4565,7 +5200,7 @@
     "id": "item-3878",
     "name": "Red Riding Dress",
     "category": "armor",
-    "description": "armor.",
+    "description": "25% increased summon & ranged damage and 20% chance to save ammo",
     "stats": {
       "Internal ID": "3878",
       "Type": "armor",
@@ -4587,7 +5222,7 @@
     "id": "item-3877",
     "name": "Red Riding Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 2 ; 10% increased summon damage and ranged critical strike chance",
     "stats": {
       "Internal ID": "3877",
       "Type": "armor",
@@ -4609,7 +5244,7 @@
     "id": "item-3879",
     "name": "Red Riding Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "25% increased summon damage and 10% increased ranged critical strike chance ; 20% increased movement speed",
     "stats": {
       "Internal ID": "3879",
       "Type": "armor",
@@ -4652,7 +5287,7 @@
     "id": "item-3875",
     "name": "Dark Artist's Robes",
     "category": "armor",
-    "description": "armor.",
+    "description": "25% increased summon damage and 10% increased magic damage ; 15% reduced mana cost",
     "stats": {
       "Internal ID": "3875",
       "Type": "armor",
@@ -4674,7 +5309,7 @@
     "id": "item-3874",
     "name": "Dark Artist's Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 2 ; 15% increased summon & magic damage",
     "stats": {
       "Internal ID": "3874",
       "Type": "armor",
@@ -4696,7 +5331,7 @@
     "id": "item-3876",
     "name": "Dark Artist's Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased summon damage and 25% increased magic critical strike chance ; 20% increased movement speed",
     "stats": {
       "Internal ID": "3876",
       "Type": "armor",
@@ -4725,7 +5360,7 @@
       "Rarity": "8",
       "Sell price": "14 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Beetle Scale Mail.png|link=|Beetle Scale Mail|20x16px]] : 61 / [[File:Beetle Shell.png|link=|Beetle Shell|20x16px]] : 73 (set)"
+      "Defense": "[[File:Beetle Scale Mail.png|link=|Beetle Scale Mail|20x16px]] : 61 / [[File:Beetle Shell.png|link=|Beetle Shell|20x16px]] : 73 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -4733,7 +5368,7 @@
     "id": "item-2202",
     "name": "Beetle Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "6% increased movement and melee speed ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2202",
       "Type": "armor",
@@ -4755,7 +5390,7 @@
     "id": "item-2199",
     "name": "Beetle Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "6% increased melee damage ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2199",
       "Type": "armor",
@@ -4777,7 +5412,7 @@
     "id": "item-2201",
     "name": "Beetle Shell",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased melee damage and critical strike chance ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2201",
       "Type": "armor",
@@ -4799,7 +5434,7 @@
     "id": "item-2200",
     "name": "Beetle Scale Mail",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased melee damage and critical strike chance ; 6% increased movement and melee speed",
     "stats": {
       "Internal ID": "2200",
       "Type": "armor",
@@ -4835,7 +5470,7 @@
     "id": "item-793",
     "name": "Crimson Scalemail",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased damage",
     "stats": {
       "Internal ID": "793",
       "Type": "armor",
@@ -4856,7 +5491,7 @@
     "id": "item-792",
     "name": "Crimson Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased damage",
     "stats": {
       "Internal ID": "792",
       "Type": "armor",
@@ -4877,7 +5512,7 @@
     "id": "item-794",
     "name": "Crimson Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased damage",
     "stats": {
       "Internal ID": "794",
       "Type": "armor",
@@ -4919,7 +5554,7 @@
     "id": "item-3807",
     "name": "Monk's Shirt",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased summon and melee damage",
     "stats": {
       "Internal ID": "3807",
       "Type": "armor",
@@ -4941,7 +5576,7 @@
     "id": "item-3806",
     "name": "Monk's Bushy Brow Bald Cap",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 1 and increases melee speed by 20%",
     "stats": {
       "Internal ID": "3806",
       "Type": "armor",
@@ -4963,7 +5598,7 @@
     "id": "item-3808",
     "name": "Monk's Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased summon damage, ; 15% increased melee critical strike chance and 20% increased movement speed",
     "stats": {
       "Internal ID": "3808",
       "Type": "armor",
@@ -4999,7 +5634,7 @@
     "id": "item-959",
     "name": "Ancient Necro Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "959",
       "Type": "armor",
@@ -5012,7 +5647,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Necro Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -5037,7 +5677,7 @@
     "id": "item-151",
     "name": "Necro Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "151",
       "Type": "armor",
@@ -5054,7 +5694,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Necro Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5062,7 +5707,7 @@
     "id": "item-152",
     "name": "Necro Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "152",
       "Type": "armor",
@@ -5083,7 +5728,7 @@
     "id": "item-153",
     "name": "Necro Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "153",
       "Type": "armor",
@@ -5125,7 +5770,7 @@
     "id": "item-3881",
     "name": "Shinobi Infiltrator's Torso",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased summon damage and melee speed ; 5% increased melee critical strike chance",
     "stats": {
       "Internal ID": "3881",
       "Type": "armor",
@@ -5147,7 +5792,7 @@
     "id": "item-3880",
     "name": "Shinobi Infiltrator's Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of sentries by 2 and increases summon & melee damage by 20%",
     "stats": {
       "Internal ID": "3880",
       "Type": "armor",
@@ -5169,7 +5814,7 @@
     "id": "item-3882",
     "name": "Shinobi Infiltrator's Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased summon damage and melee critical strike chance ; 30% increased movement speed",
     "stats": {
       "Internal ID": "3882",
       "Type": "armor",
@@ -5191,7 +5836,7 @@
     "id": "item-205",
     "name": "Empty Bucket",
     "category": "armor",
-    "description": "tool^armor^crafting material.",
+    "description": "Can be used to scoop up a small amount of liquid ; Collects water in the rain",
     "stats": {
       "Internal ID": "205",
       "Type": "tool^armor^crafting material",
@@ -5242,7 +5887,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -5275,15 +5925,30 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Iron Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5304,11 +5969,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5329,11 +6004,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5361,7 +6046,7 @@
     "id": "item-4983",
     "name": "Crystal Assassin Shirt",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased damage ; 10% chance to save ammo",
     "stats": {
       "Internal ID": "4983",
       "Type": "armor",
@@ -5394,7 +6079,7 @@
     "id": "item-4982",
     "name": "Crystal Assassin Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance ; 10% reduced mana cost",
     "stats": {
       "Internal ID": "4982",
       "Type": "armor",
@@ -5427,7 +6112,7 @@
     "id": "item-4984",
     "name": "Crystal Assassin Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "20% increased movement speed ; 10% increased melee speed",
     "stats": {
       "Internal ID": "4984",
       "Type": "armor",
@@ -5467,7 +6152,7 @@
       "Rarity": "4",
       "Sell price": "7 Gold 20 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Adamantite Headgear.png|link=|Adamantite Headgear|20x16px]] : 32 / [[File:Adamantite Helmet.png|link=|Adamantite Helmet|20x16px]] : 50 / [[File:Adamantite Mask.png|link=|Adamantite Mask|20x16px]] : 36 (set)"
+      "Defense": "[[File:Adamantite Headgear.png|link=|Adamantite Headgear|20x16px]] : 32 / [[File:Adamantite Helmet.png|link=|Adamantite Helmet|20x16px]] : 50 / [[File:Adamantite Mask.png|link=|Adamantite Mask|20x16px]] : 36 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -5475,7 +6160,7 @@
     "id": "item-404",
     "name": "Adamantite Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased critical strike chance ; 5% increased movement speed",
     "stats": {
       "Internal ID": "404",
       "Type": "armor",
@@ -5489,7 +6174,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5497,7 +6187,7 @@
     "id": "item-403",
     "name": "Adamantite Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased damage",
     "stats": {
       "Internal ID": "403",
       "Type": "armor",
@@ -5511,7 +6201,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5519,7 +6214,7 @@
     "id": "item-401",
     "name": "Adamantite Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased melee critical strike chance ; 14% increased melee damage",
     "stats": {
       "Internal ID": "401",
       "Type": "armor",
@@ -5533,7 +6228,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5541,7 +6241,7 @@
     "id": "item-400",
     "name": "Adamantite Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 80 ; 12% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "400",
       "Type": "armor",
@@ -5555,7 +6255,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5563,7 +6268,7 @@
     "id": "item-402",
     "name": "Adamantite Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "14% increased ranged damage ; 10% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "402",
       "Type": "armor",
@@ -5577,7 +6282,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5612,11 +6322,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5637,11 +6357,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5662,11 +6392,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5689,7 +6429,7 @@
     "id": "item-685",
     "name": "Frost Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "11% increased melee and ranged critical strike chance",
     "stats": {
       "Internal ID": "685",
       "Type": "armor",
@@ -5715,7 +6455,7 @@
     "id": "item-684",
     "name": "Frost Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "16% increased melee and ranged damage",
     "stats": {
       "Internal ID": "684",
       "Type": "armor",
@@ -5741,7 +6481,7 @@
     "id": "item-686",
     "name": "Frost Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased movement speed ; 10% increased melee speed",
     "stats": {
       "Internal ID": "686",
       "Type": "armor",
@@ -5787,7 +6527,7 @@
     "id": "item-3777",
     "name": "Forbidden Robes",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 40 ; 10% increased summon damage ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "3777",
       "Type": "armor",
@@ -5814,7 +6554,7 @@
     "id": "item-3776",
     "name": "Forbidden Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "15% increased magic and summon damage",
     "stats": {
       "Internal ID": "3776",
       "Type": "armor",
@@ -5841,7 +6581,7 @@
     "id": "item-3778",
     "name": "Forbidden Treads",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 40 ; 10% increased magic damage ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "3778",
       "Type": "armor",
@@ -5887,7 +6627,7 @@
     "id": "item-3375",
     "name": "Fossil Plate",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "3375",
       "Type": "armor",
@@ -5905,7 +6645,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sturdy Fossil",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5913,7 +6658,7 @@
     "id": "item-3374",
     "name": "Fossil Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "4% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "3374",
       "Type": "armor",
@@ -5931,7 +6676,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sturdy Fossil",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5939,7 +6689,7 @@
     "id": "item-3376",
     "name": "Fossil Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "4% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "3376",
       "Type": "armor",
@@ -5957,7 +6707,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sturdy Fossil",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5985,7 +6740,7 @@
     "id": "item-2362",
     "name": "Bee Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases summon damage by 4% ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "2362",
       "Type": "armor",
@@ -6004,7 +6759,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bee Wax",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6012,7 +6772,7 @@
     "id": "item-2361",
     "name": "Bee Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases summon damage by 4% ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "2361",
       "Type": "armor",
@@ -6031,7 +6791,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bee Wax",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6039,7 +6804,7 @@
     "id": "item-2363",
     "name": "Bee Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases summon damage by 5%",
     "stats": {
       "Internal ID": "2363",
       "Type": "armor",
@@ -6058,7 +6823,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bee Wax",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6080,7 +6850,7 @@
     "id": "item-101",
     "name": "Shadow Scalemail",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "101",
       "Type": "armor",
@@ -6097,7 +6867,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Shadow Scalemail",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6105,7 +6880,7 @@
     "id": "item-102",
     "name": "Shadow Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "102",
       "Type": "armor",
@@ -6122,7 +6897,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Shadow Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6130,7 +6910,7 @@
     "id": "item-100",
     "name": "Shadow Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "100",
       "Type": "armor",
@@ -6147,7 +6927,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Shadow Greaves",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6169,7 +6954,7 @@
     "id": "item-961",
     "name": "Ancient Cobalt Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 20 ; 6% increased magic damage",
     "stats": {
       "Internal ID": "961",
       "Type": "armor",
@@ -6182,7 +6967,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Jungle Shirt",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6202,7 +6992,7 @@
     "id": "item-960",
     "name": "Ancient Cobalt Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 40 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "960",
       "Type": "armor",
@@ -6215,7 +7005,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Jungle Hat",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6235,7 +7030,7 @@
     "id": "item-962",
     "name": "Ancient Cobalt Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 20 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "962",
       "Type": "armor",
@@ -6248,7 +7043,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Jungle Pants",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6268,7 +7068,7 @@
     "id": "item-3770",
     "name": "Djinn's Curse",
     "category": "armor",
-    "description": "armor.",
+    "description": "Grants slow fall in exchange for your feet",
     "stats": {
       "Internal ID": "3770",
       "Type": "armor",
@@ -6315,7 +7115,7 @@
     "id": "item-2761",
     "name": "Nebula Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "9% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2761",
       "Type": "armor",
@@ -6342,7 +7142,7 @@
     "id": "item-2760",
     "name": "Nebula Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 60 and 15% reduced mana cost ; 7% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2760",
       "Type": "armor",
@@ -6369,7 +7169,7 @@
     "id": "item-2762",
     "name": "Nebula Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased magic damage ; 10% increased movement speed",
     "stats": {
       "Internal ID": "2762",
       "Type": "armor",
@@ -6409,11 +7209,21 @@
     "recipes": [
       {
         "station": "Work Bench and Chair",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lens",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lens",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6448,7 +7258,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6481,15 +7296,30 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Gold Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6510,11 +7340,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6535,11 +7375,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6562,7 +7412,7 @@
     "id": "item-1550",
     "name": "Shroomite Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "7% increased ranged critical strike chance ; 12% increased movement speed",
     "stats": {
       "Internal ID": "1550",
       "Type": "armor",
@@ -6576,7 +7426,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shroomite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6584,7 +7439,7 @@
     "id": "item-1549",
     "name": "Shroomite Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "13% increased ranged damage & critical strike chance ; 20% chance to save ammo",
     "stats": {
       "Internal ID": "1549",
       "Type": "armor",
@@ -6598,7 +7453,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shroomite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6606,7 +7466,7 @@
     "id": "item-1547",
     "name": "Shroomite Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases gun damage by 12% ; 5% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1547",
       "Type": "armor",
@@ -6620,7 +7480,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shroomite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6628,7 +7493,7 @@
     "id": "item-1546",
     "name": "Shroomite Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases bow damage by 12% ; 5% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1546",
       "Type": "armor",
@@ -6642,7 +7507,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shroomite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6650,7 +7520,7 @@
     "id": "item-1548",
     "name": "Shroomite Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases specialist ranged damage by 12% ; These are launchers, dartguns, or anything else that doesn't shoot arrows/bullets ; 5% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1548",
       "Type": "armor",
@@ -6664,7 +7534,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shroomite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6679,7 +7554,7 @@
       "Rarity": "7",
       "Sell price": "14 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Chlorophyte Mask.png|link=|Chlorophyte Mask|20x16px]] : 51 / [[File:Chlorophyte Visor.png|link=|Chlorophyte Visor|20x16px]] : 33 / [[File:Chlorophyte Headgear.png|link=|Chlorophyte Headgear|20x16px]] : 38 / [[File:Chlorophyte Helmet.png|link=|Chlorophyte Helmet|20x16px]] : 44 (set)"
+      "Defense": "[[File:Chlorophyte Mask.png|link=|Chlorophyte Mask|20x16px]] : 51 / [[File:Chlorophyte Visor.png|link=|Chlorophyte Visor|20x16px]] : 33 / [[File:Chlorophyte Headgear.png|link=|Chlorophyte Headgear|20x16px]] : 38 / [[File:Chlorophyte Helmet.png|link=|Chlorophyte Helmet|20x16px]] : 44 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -6687,7 +7562,7 @@
     "id": "item-1005",
     "name": "Chlorophyte Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "8% increased critical strike chance ; 5% increased movement speed",
     "stats": {
       "Internal ID": "1005",
       "Type": "armor",
@@ -6701,7 +7576,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6709,7 +7589,7 @@
     "id": "item-1004",
     "name": "Chlorophyte Plate Mail",
     "category": "armor",
-    "description": "armor.",
+    "description": "5% increased damage ; 7% increased critical strike chance",
     "stats": {
       "Internal ID": "1004",
       "Type": "armor",
@@ -6723,7 +7603,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6731,7 +7616,7 @@
     "id": "item-1002",
     "name": "Chlorophyte Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "16% increased ranged damage ; 20% chance to save ammo",
     "stats": {
       "Internal ID": "1002",
       "Type": "armor",
@@ -6745,7 +7630,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6753,7 +7643,7 @@
     "id": "item-1001",
     "name": "Chlorophyte Mask",
     "category": "armor",
-    "description": "armor.",
+    "description": "16% increased melee damage ; 6% increased melee critical strike chance",
     "stats": {
       "Internal ID": "1001",
       "Type": "armor",
@@ -6767,7 +7657,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6775,7 +7670,7 @@
     "id": "item-1003",
     "name": "Chlorophyte Headgear",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 80 and 17% reduced mana cost ; 16% increased magic damage",
     "stats": {
       "Internal ID": "1003",
       "Type": "armor",
@@ -6789,7 +7684,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6797,7 +7697,7 @@
     "id": "item-5524",
     "name": "Chlorophyte Visor",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases summon damage by 16%",
     "stats": {
       "Internal ID": "5524",
       "Type": "armor",
@@ -6811,7 +7711,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6839,7 +7744,7 @@
     "id": "item-3382",
     "name": "Stardust Plate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 2 ; Increases summon damage by 22% ; Increases whip range by 15%",
     "stats": {
       "Internal ID": "3382",
       "Type": "armor",
@@ -6866,7 +7771,7 @@
     "id": "item-3381",
     "name": "Stardust Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1 ; Increases your max number of sentries by 1 ; Increases summon damage by 22%",
     "stats": {
       "Internal ID": "3381",
       "Type": "armor",
@@ -6893,7 +7798,7 @@
     "id": "item-3383",
     "name": "Stardust Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 2 ; Increases summon damage by 22% ; Increases whip range by 15%",
     "stats": {
       "Internal ID": "3383",
       "Type": "armor",
@@ -6934,7 +7839,7 @@
     "id": "item-229",
     "name": "Jungle Shirt",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 20 ; 6% increased magic damage",
     "stats": {
       "Internal ID": "229",
       "Type": "armor",
@@ -6955,7 +7860,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Cobalt Breastplate",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6963,7 +7873,7 @@
     "id": "item-228",
     "name": "Jungle Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 40 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "228",
       "Type": "armor",
@@ -6976,11 +7886,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Jungle Spores",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Cobalt Helmet",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6988,7 +7908,7 @@
     "id": "item-230",
     "name": "Jungle Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases maximum mana by 20 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "230",
       "Type": "armor",
@@ -7005,7 +7925,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ancient Cobalt Leggings",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7013,7 +7938,7 @@
     "id": "item-5007",
     "name": "Dead Man's Sweater",
     "category": "armor",
-    "description": "armor.",
+    "description": "50% reduced damage and debuff time from traps",
     "stats": {
       "Internal ID": "5007",
       "Type": "armor",
@@ -7055,7 +7980,7 @@
     "id": "item-1317",
     "name": "Turtle Scale Mail",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "8% increased melee damage and critical strike chance ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "1317",
       "Type": "armor^crafting material",
@@ -7077,7 +8002,7 @@
     "id": "item-1316",
     "name": "Turtle Helmet",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "6% increased melee damage ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "1316",
       "Type": "armor^crafting material",
@@ -7099,7 +8024,7 @@
     "id": "item-1318",
     "name": "Turtle Leggings",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "4% increased melee critical strike chance ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "1318",
       "Type": "armor^crafting material",
@@ -7141,7 +8066,7 @@
     "id": "item-5589",
     "name": "Prospector Shirt",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "5589",
       "Type": "armor",
@@ -7168,7 +8093,7 @@
     "id": "item-5588",
     "name": "Prospector Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Provides light when worn",
     "stats": {
       "Internal ID": "5588",
       "Type": "armor",
@@ -7195,7 +8120,7 @@
     "id": "item-5590",
     "name": "Prospector Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "5590",
       "Type": "armor",
@@ -7241,7 +8166,7 @@
     "id": "item-257",
     "name": "Ninja Shirt",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased critical strike chance",
     "stats": {
       "Internal ID": "257",
       "Type": "armor",
@@ -7273,7 +8198,7 @@
     "id": "item-256",
     "name": "Ninja Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased critical strike chance",
     "stats": {
       "Internal ID": "256",
       "Type": "armor",
@@ -7305,7 +8230,7 @@
     "id": "item-258",
     "name": "Ninja Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "3% increased critical strike chance",
     "stats": {
       "Internal ID": "258",
       "Type": "armor",
@@ -7356,7 +8281,7 @@
     "id": "item-3267",
     "name": "Obsidian Longcoat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "3267",
       "Type": "armor",
@@ -7386,7 +8311,7 @@
     "id": "item-3266",
     "name": "Obsidian Outlaw Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases summon damage by 8%",
     "stats": {
       "Internal ID": "3266",
       "Type": "armor",
@@ -7416,7 +8341,7 @@
     "id": "item-3268",
     "name": "Obsidian Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "Increases summon damage by 8%",
     "stats": {
       "Internal ID": "3268",
       "Type": "armor",

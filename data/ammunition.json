@@ -3,7 +3,7 @@
     "id": "item-283",
     "name": "Seed",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "For use with Blowpipe",
     "stats": {
       "Internal ID": "283",
       "Type": "ammunition",
@@ -37,7 +37,12 @@
     "recipes": [
       {
         "station": "Crystal Ball",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wooden Arrow",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -45,7 +50,7 @@
     "id": "item-4459",
     "name": "Dry Rocket",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "Absorbs liquid on impact",
     "stats": {
       "Internal ID": "4459",
       "Type": "ammunition^crafting material",
@@ -66,15 +71,30 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wet Rocket",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lava Rocket",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Honey Rocket",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -82,7 +102,7 @@
     "id": "item-4447",
     "name": "Wet Rocket",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "Spreads water on impact",
     "stats": {
       "Internal ID": "4447",
       "Type": "ammunition^crafting material",
@@ -102,7 +122,12 @@
     "recipes": [
       {
         "station": "Water",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Dry Rocket",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -110,7 +135,7 @@
     "id": "item-4448",
     "name": "Lava Rocket",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "Spreads lava on impact",
     "stats": {
       "Internal ID": "4448",
       "Type": "ammunition^crafting material",
@@ -130,7 +155,12 @@
     "recipes": [
       {
         "station": "Lava",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Dry Rocket",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -138,7 +168,7 @@
     "id": "item-4449",
     "name": "Honey Rocket",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "Spreads honey on impact",
     "stats": {
       "Internal ID": "4449",
       "Type": "ammunition^crafting material",
@@ -158,7 +188,12 @@
     "recipes": [
       {
         "station": "Honey",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Dry Rocket",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -166,7 +201,7 @@
     "id": "item-1310",
     "name": "Poison Dart",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Inflicts poison on enemies",
     "stats": {
       "Internal ID": "1310",
       "Type": "ammunition",
@@ -179,11 +214,21 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Stinger",
+            "amount": "50"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Stinger",
+            "amount": "100"
+          }
+        ]
       }
     ]
   },
@@ -191,7 +236,7 @@
     "id": "item-4446",
     "name": "Cluster Rocket II",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Will destroy tiles",
     "stats": {
       "Internal ID": "4446",
       "Type": "ammunition",
@@ -214,7 +259,7 @@
     "id": "item-1334",
     "name": "Ichor Arrow",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Decreases target's defense",
     "stats": {
       "Internal ID": "1334",
       "Type": "ammunition",
@@ -241,7 +286,7 @@
     "id": "item-3567",
     "name": "Luminite Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "'Line 'em up and knock 'em down...'",
     "stats": {
       "Internal ID": "3567",
       "Type": "ammunition",
@@ -261,7 +306,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Luminite Bar",
+            "amount": "333"
+          }
+        ]
       }
     ]
   },
@@ -269,7 +319,7 @@
     "id": "item-3009",
     "name": "Crystal Dart",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Bounces between enemies",
     "stats": {
       "Internal ID": "3009",
       "Type": "ammunition",
@@ -289,7 +339,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crystal Shard",
+            "amount": "100"
+          }
+        ]
       }
     ]
   },
@@ -297,7 +352,7 @@
     "id": "item-4445",
     "name": "Cluster Rocket I",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Will not destroy tiles",
     "stats": {
       "Internal ID": "4445",
       "Type": "ammunition",
@@ -320,7 +375,7 @@
     "id": "item-1352",
     "name": "Golden Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Enemies killed will drop more money",
     "stats": {
       "Internal ID": "1352",
       "Type": "ammunition",
@@ -381,7 +436,7 @@
     "id": "item-1235",
     "name": "Chlorophyte Arrow",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Bounces back after hitting a wall",
     "stats": {
       "Internal ID": "1235",
       "Type": "ammunition",
@@ -396,11 +451,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "50"
+          }
+        ]
       },
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "150"
+          }
+        ]
       }
     ]
   },
@@ -408,7 +473,7 @@
     "id": "item-4458",
     "name": "Mini Nuke II",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Huge blast radius. Will destroy tiles",
     "stats": {
       "Internal ID": "4458",
       "Type": "ammunition",
@@ -436,7 +501,7 @@
     "id": "item-4457",
     "name": "Mini Nuke I",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Huge blast radius. Will not destroy tiles",
     "stats": {
       "Internal ID": "4457",
       "Type": "ammunition",
@@ -464,7 +529,7 @@
     "id": "item-1341",
     "name": "Venom Arrow",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Inflicts target with Potent Venom",
     "stats": {
       "Internal ID": "1341",
       "Type": "ammunition",
@@ -487,7 +552,7 @@
     "id": "item-1350",
     "name": "Nano Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Causes confusion and bounces back after hitting a wall ; Deals 25% extra damage",
     "stats": {
       "Internal ID": "1350",
       "Type": "ammunition",
@@ -510,7 +575,7 @@
     "id": "item-1335",
     "name": "Ichor Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Decreases target's defense",
     "stats": {
       "Internal ID": "1335",
       "Type": "ammunition",
@@ -594,7 +659,7 @@
     "id": "item-3010",
     "name": "Cursed Dart",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Drops cursed flames on the ground",
     "stats": {
       "Internal ID": "3010",
       "Type": "ammunition",
@@ -614,7 +679,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cursed Flame",
+            "amount": "100"
+          }
+        ]
       }
     ]
   },
@@ -642,7 +712,12 @@
     "recipes": [
       {
         "station": "Crystal Ball",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Musket Ball",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -677,7 +752,7 @@
     "id": "item-515",
     "name": "Crystal Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Creates crystal shards on impact",
     "stats": {
       "Internal ID": "515",
       "Type": "ammunition",
@@ -704,7 +779,7 @@
     "id": "item-1349",
     "name": "Party Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Explodes into confetti on impact",
     "stats": {
       "Internal ID": "1349",
       "Type": "ammunition",
@@ -733,7 +808,7 @@
     "id": "item-1342",
     "name": "Venom Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Inflicts Potent Venom in an area",
     "stats": {
       "Internal ID": "1342",
       "Type": "ammunition",
@@ -756,7 +831,7 @@
     "id": "item-23",
     "name": "Gel",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "'Both tasty and flammable'",
     "stats": {
       "Internal ID": "23",
       "Type": "ammunition^crafting material",
@@ -957,7 +1032,7 @@
     "id": "item-1261",
     "name": "Stynger Bolt",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Explodes into deadly shrapnel",
     "stats": {
       "Internal ID": "1261",
       "Type": "ammunition",
@@ -985,7 +1060,7 @@
     "id": "item-75",
     "name": "Fallen Star",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "Disappears after the sunrise",
     "stats": {
       "Internal ID": "75",
       "Type": "ammunition^crafting material",
@@ -999,7 +1074,7 @@
     "id": "item-3011",
     "name": "Ichor Dart",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Bursts into multiple darts",
     "stats": {
       "Internal ID": "3011",
       "Type": "ammunition",
@@ -1019,7 +1094,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ichor",
+            "amount": "100"
+          }
+        ]
       }
     ]
   },
@@ -1194,7 +1274,7 @@
     "id": "item-780",
     "name": "Green Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads the Purity",
     "stats": {
       "Internal ID": "780",
       "Type": "ammunition",
@@ -1210,7 +1290,7 @@
     "id": "item-5392",
     "name": "Yellow Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads the Desert",
     "stats": {
       "Internal ID": "5392",
       "Type": "ammunition",
@@ -1226,7 +1306,7 @@
     "id": "item-5393",
     "name": "White Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads the Snow",
     "stats": {
       "Internal ID": "5393",
       "Type": "ammunition",
@@ -1242,7 +1322,7 @@
     "id": "item-5394",
     "name": "Brown Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads the Forest",
     "stats": {
       "Internal ID": "5394",
       "Type": "ammunition",
@@ -1258,7 +1338,7 @@
     "id": "item-781",
     "name": "Blue Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads the Hallow",
     "stats": {
       "Internal ID": "781",
       "Type": "ammunition",
@@ -1274,7 +1354,7 @@
     "id": "item-782",
     "name": "Purple Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads the Corruption",
     "stats": {
       "Internal ID": "782",
       "Type": "ammunition",
@@ -1288,7 +1368,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Solution",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1296,7 +1381,7 @@
     "id": "item-783",
     "name": "Dark Blue Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads Glowing Mushrooms",
     "stats": {
       "Internal ID": "783",
       "Type": "ammunition",
@@ -1312,7 +1397,7 @@
     "id": "item-784",
     "name": "Red Solution",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Used by the Clentaminator ; Spreads the Crimson",
     "stats": {
       "Internal ID": "784",
       "Type": "ammunition",
@@ -1326,7 +1411,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Purple Solution",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1387,7 +1477,7 @@
     "id": "item-5348",
     "name": "Shimmer Arrow",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Falls upwards",
     "stats": {
       "Internal ID": "5348",
       "Type": "ammunition",
@@ -1406,11 +1496,21 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wooden Arrow",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hellfire Arrow",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1418,7 +1518,7 @@
     "id": "item-169",
     "name": "Sand Block",
     "category": "ammunition",
-    "description": "block^ammunition^crafting material.",
+    "description": "Will suffocate you if it falls on you",
     "stats": {
       "Internal ID": "169",
       "Type": "block^ammunition^crafting material",
@@ -1432,23 +1532,48 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sandstone Block",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hardened Sand Block",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Chlorophyte Extractinator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonsand Block",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Chlorophyte Extractinator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crimsand Block",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Chlorophyte Extractinator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pearlsand Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1456,7 +1581,7 @@
     "id": "item-370",
     "name": "Ebonsand Block",
     "category": "ammunition",
-    "description": "block^ammunition^crafting material.",
+    "description": "Will suffocate you if it falls on you",
     "stats": {
       "Internal ID": "370",
       "Type": "block^ammunition^crafting material",
@@ -1470,11 +1595,21 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hardened Ebonsand Block",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonsandstone Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1482,7 +1617,7 @@
     "id": "item-408",
     "name": "Pearlsand Block",
     "category": "ammunition",
-    "description": "block^ammunition^crafting material.",
+    "description": "Will suffocate you if it falls on you",
     "stats": {
       "Internal ID": "408",
       "Type": "block^ammunition^crafting material",
@@ -1496,11 +1631,21 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hardened Pearlsand Block",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pearlsandstone Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1508,7 +1653,7 @@
     "id": "item-1246",
     "name": "Crimsand Block",
     "category": "ammunition",
-    "description": "block^ammunition^crafting material.",
+    "description": "Will suffocate you if it falls on you",
     "stats": {
       "Internal ID": "1246",
       "Type": "block^ammunition^crafting material",
@@ -1522,11 +1667,21 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hardened Crimsand Block",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crimsandstone Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1534,7 +1689,7 @@
     "id": "item-771",
     "name": "Rocket I",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Small blast radius. Will not destroy tiles",
     "stats": {
       "Internal ID": "771",
       "Type": "ammunition",
@@ -1562,7 +1717,7 @@
     "id": "item-772",
     "name": "Rocket II",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Small blast radius. Will destroy tiles",
     "stats": {
       "Internal ID": "772",
       "Type": "ammunition",
@@ -1580,7 +1735,7 @@
     "id": "item-773",
     "name": "Rocket III",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "Large blast radius. Will not destroy tiles",
     "stats": {
       "Internal ID": "773",
       "Type": "ammunition^crafting material",
@@ -1598,7 +1753,7 @@
     "id": "item-774",
     "name": "Rocket IV",
     "category": "ammunition",
-    "description": "ammunition^crafting material.",
+    "description": "Large blast radius. Will destroy tiles",
     "stats": {
       "Internal ID": "774",
       "Type": "ammunition^crafting material",
@@ -1659,7 +1814,7 @@
     "id": "item-1179",
     "name": "Chlorophyte Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Chases after your enemy",
     "stats": {
       "Internal ID": "1179",
       "Type": "ammunition",
@@ -1710,7 +1865,7 @@
     "id": "item-1351",
     "name": "Exploding Bullet",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Explodes on impact",
     "stats": {
       "Internal ID": "1351",
       "Type": "ammunition",
@@ -1825,7 +1980,7 @@
     "id": "item-5377",
     "name": "Spelunker Flare",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Exposes nearby treasure",
     "stats": {
       "Internal ID": "5377",
       "Type": "ammunition",
@@ -1908,11 +2063,21 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flare",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Flare",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1935,11 +2100,21 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bullet",
+            "amount": "70"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bullet",
+            "amount": "70"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -2021,7 +2196,7 @@
     "id": "item-353",
     "name": "Ale",
     "category": "ammunition",
-    "description": "potion^ammunition^crafting material.",
+    "description": "Minor improvements to melee stats & lowered defense ; 'Down the hatch!'",
     "stats": {
       "Internal ID": "353",
       "Type": "potion^ammunition^crafting material",
@@ -2034,11 +2209,21 @@
     "recipes": [
       {
         "station": "Keg",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mug",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mug",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2076,7 +2261,7 @@
     "id": "item-3568",
     "name": "Luminite Arrow",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "'Shooting them down at the speed of sound!'",
     "stats": {
       "Internal ID": "3568",
       "Type": "ammunition",
@@ -2096,7 +2281,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Luminite Bar",
+            "amount": "333"
+          }
+        ]
       }
     ]
   },
@@ -2104,7 +2294,7 @@
     "id": "item-516",
     "name": "Holy Arrow",
     "category": "ammunition",
-    "description": "ammunition.",
+    "description": "Summons falling stars on impact",
     "stats": {
       "Internal ID": "516",
       "Type": "ammunition",

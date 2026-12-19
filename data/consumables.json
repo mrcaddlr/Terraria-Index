@@ -3,7 +3,7 @@
     "id": "item-295",
     "name": "Featherfall Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Slows falling speed",
     "stats": {
       "Internal ID": "295",
       "Type": "potion",
@@ -35,7 +35,7 @@
     "id": "item-2324",
     "name": "Calming Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Decreases enemy spawn rate",
     "stats": {
       "Internal ID": "2324",
       "Type": "potion",
@@ -67,7 +67,7 @@
     "id": "item-297",
     "name": "Invisibility Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Grants invisibility and lowers the spawn rate of enemies",
     "stats": {
       "Internal ID": "297",
       "Type": "potion",
@@ -99,7 +99,7 @@
     "id": "item-4477",
     "name": "Lesser Luck Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases the Luck of the user",
     "stats": {
       "Internal ID": "4477",
       "Type": "potion",
@@ -124,7 +124,7 @@
     "id": "item-4478",
     "name": "Luck Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases the Luck of the user",
     "stats": {
       "Internal ID": "4478",
       "Type": "potion",
@@ -149,7 +149,7 @@
     "id": "item-4479",
     "name": "Greater Luck Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases the Luck of the user",
     "stats": {
       "Internal ID": "4479",
       "Type": "potion",
@@ -174,7 +174,7 @@
     "id": "item-288",
     "name": "Obsidian Skin Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Provides immunity to lava",
     "stats": {
       "Internal ID": "288",
       "Type": "potion",
@@ -336,7 +336,7 @@
     "id": "item-2325",
     "name": "Builder Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases placement speed and range",
     "stats": {
       "Internal ID": "2325",
       "Type": "potion",
@@ -369,7 +369,7 @@
     "id": "item-294",
     "name": "Magic Power Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "20% increased magic damage",
     "stats": {
       "Internal ID": "294",
       "Type": "potion",
@@ -396,7 +396,7 @@
     "id": "item-299",
     "name": "Night Owl Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases night vision",
     "stats": {
       "Internal ID": "299",
       "Type": "potion",
@@ -438,7 +438,7 @@
     "id": "item-291",
     "name": "Gills Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Allows you to breathe in liquids",
     "stats": {
       "Internal ID": "291",
       "Type": "potion",
@@ -475,7 +475,7 @@
     "id": "item-303",
     "name": "Archery Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "10% increased bow damage and 20% increased arrow speed",
     "stats": {
       "Internal ID": "303",
       "Type": "potion",
@@ -502,7 +502,7 @@
     "id": "item-2356",
     "name": "Crate Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases chance to get a crate",
     "stats": {
       "Internal ID": "2356",
       "Type": "potion",
@@ -669,7 +669,7 @@
     "id": "item-305",
     "name": "Gravitation Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Allows the control of gravity",
     "stats": {
       "Internal ID": "305",
       "Type": "potion",
@@ -821,7 +821,7 @@
     "id": "item-302",
     "name": "Water Walking Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Allows the ability to walk on water",
     "stats": {
       "Internal ID": "302",
       "Type": "potion",
@@ -853,7 +853,7 @@
     "id": "item-2354",
     "name": "Fishing Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases fishing power by 15",
     "stats": {
       "Internal ID": "2354",
       "Type": "potion",
@@ -873,7 +873,7 @@
     "id": "item-2355",
     "name": "Sonar Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Detects hooked fish",
     "stats": {
       "Internal ID": "2355",
       "Type": "potion",
@@ -893,7 +893,7 @@
     "id": "item-300",
     "name": "Battle Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases enemy spawn rate",
     "stats": {
       "Internal ID": "300",
       "Type": "potion",
@@ -924,7 +924,7 @@
     "id": "item-2351",
     "name": "Teleportation Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Teleports you to a random location",
     "stats": {
       "Internal ID": "2351",
       "Type": "potion",
@@ -956,7 +956,7 @@
     "id": "item-2425",
     "name": "Cooked Fish",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Where's the chips!?'",
     "stats": {
       "Internal ID": "2425",
       "Type": "food^potion",
@@ -968,27 +968,57 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Salmon",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tuna",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Snapper",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bass",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Trout",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Atlantic Cod",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -996,7 +1026,7 @@
     "id": "item-4614",
     "name": "Apple Juice",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Hungry for Apples?'",
     "stats": {
       "Internal ID": "4614",
       "Type": "food^potion",
@@ -1021,7 +1051,7 @@
     "id": "item-4621",
     "name": "Bloody Moscato",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Not really blood... or is it?'",
     "stats": {
       "Internal ID": "4621",
       "Type": "food^potion",
@@ -1046,7 +1076,7 @@
     "id": "item-4026",
     "name": "Ice Cream",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Eat it before it melts!'",
     "stats": {
       "Internal ID": "4026",
       "Type": "food^potion",
@@ -1082,7 +1112,7 @@
     "id": "item-4615",
     "name": "Grape Juice",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Sugar. Water. Purple.'",
     "stats": {
       "Internal ID": "4615",
       "Type": "food^potion",
@@ -1108,7 +1138,7 @@
     "id": "item-5093",
     "name": "Froggle Bunwich",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Has a bit of a kick to it.'",
     "stats": {
       "Internal ID": "5093",
       "Type": "food^potion",
@@ -1125,7 +1155,12 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Frog",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1133,7 +1168,7 @@
     "id": "item-1911",
     "name": "Christmas Pudding",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'A cozy treat by the fireplace.'",
     "stats": {
       "Internal ID": "1911",
       "Type": "food^potion",
@@ -1160,7 +1195,7 @@
     "id": "item-4015",
     "name": "Burger",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; '...but wait! It was 99 cents.'",
     "stats": {
       "Internal ID": "4015",
       "Type": "food^potion",
@@ -1191,7 +1226,7 @@
     "id": "item-4013",
     "name": "BBQ Ribs",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Grilled to perfection!'",
     "stats": {
       "Internal ID": "4013",
       "Type": "food^potion",
@@ -1233,7 +1268,7 @@
     "id": "item-5042",
     "name": "Coffee",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Hello darkness my old friend'",
     "stats": {
       "Internal ID": "5042",
       "Type": "food^potion",
@@ -1274,7 +1309,7 @@
     "id": "item-357",
     "name": "Bowl of Soup",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Simple, yet refreshing.'",
     "stats": {
       "Internal ID": "357",
       "Type": "food^potion",
@@ -1298,7 +1333,7 @@
     "id": "item-5041",
     "name": "Carton of Milk",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'For strong, healthy bones'",
     "stats": {
       "Internal ID": "5041",
       "Type": "food^potion",
@@ -1329,7 +1364,7 @@
     "id": "item-4018",
     "name": "Cream Soda",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'It's so fizzy!'",
     "stats": {
       "Internal ID": "4018",
       "Type": "food^potion",
@@ -1360,7 +1395,7 @@
     "id": "item-4017",
     "name": "Chocolate Chip Cookie",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Fresh from the oven'",
     "stats": {
       "Internal ID": "4017",
       "Type": "food^potion",
@@ -1387,7 +1422,7 @@
     "id": "item-4025",
     "name": "Hotdog",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Hot diggity!'",
     "stats": {
       "Internal ID": "4025",
       "Type": "food^potion",
@@ -1418,7 +1453,7 @@
     "id": "item-4020",
     "name": "Fried Egg",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Sunny side up!'",
     "stats": {
       "Internal ID": "4020",
       "Type": "food^potion",
@@ -1454,7 +1489,7 @@
     "id": "item-4011",
     "name": "Apple Pie",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Nothing is as Terrarian as apple pie.'",
     "stats": {
       "Internal ID": "4011",
       "Type": "food^potion",
@@ -1491,7 +1526,7 @@
     "id": "item-1919",
     "name": "Sugar Cookie",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'You'll bounce off the walls!'",
     "stats": {
       "Internal ID": "1919",
       "Type": "food^potion",
@@ -1518,7 +1553,7 @@
     "id": "item-4616",
     "name": "Lemonade",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; '...make lemonade!'",
     "stats": {
       "Internal ID": "4616",
       "Type": "food^potion",
@@ -1543,7 +1578,7 @@
     "id": "item-4618",
     "name": "Peach Sangria",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Life's a peach'",
     "stats": {
       "Internal ID": "4618",
       "Type": "food^potion",
@@ -1568,7 +1603,7 @@
     "id": "item-4033",
     "name": "Sauteed Frog Legs",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'The other, other white meat.'",
     "stats": {
       "Internal ID": "4033",
       "Type": "food^potion",
@@ -1585,7 +1620,12 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Frog",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1593,7 +1633,7 @@
     "id": "item-4411",
     "name": "Shucked Oyster",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Aw, shucks!'",
     "stats": {
       "Internal ID": "4411",
       "Type": "food^potion",
@@ -1619,7 +1659,7 @@
     "id": "item-2268",
     "name": "Pho",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Pho sho...'",
     "stats": {
       "Internal ID": "2268",
       "Type": "food^potion",
@@ -1640,7 +1680,7 @@
     "id": "item-4032",
     "name": "Roasted Duck",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Better than chicken from a wall.'",
     "stats": {
       "Internal ID": "4032",
       "Type": "food^potion",
@@ -1657,15 +1697,30 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Duck",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mallard Duck",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Grebe",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1673,7 +1728,7 @@
     "id": "item-4029",
     "name": "Pizza",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'With pepperoni and extra cheese.'",
     "stats": {
       "Internal ID": "4029",
       "Type": "food^potion",
@@ -1704,7 +1759,7 @@
     "id": "item-4027",
     "name": "Milkshake",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'It brings the boys to the yard!'",
     "stats": {
       "Internal ID": "4027",
       "Type": "food^potion",
@@ -1736,7 +1791,7 @@
     "id": "item-4028",
     "name": "Nachos",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'It's nach-yos, it's mine!'",
     "stats": {
       "Internal ID": "4028",
       "Type": "food^potion",
@@ -1782,7 +1837,7 @@
     "id": "item-4030",
     "name": "Potato Chips",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Betcha can't eat just one!'",
     "stats": {
       "Internal ID": "4030",
       "Type": "food^potion",
@@ -1818,7 +1873,7 @@
     "id": "item-4035",
     "name": "Shrimp Po' Boy",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Po' Boy are you in for a treat!'",
     "stats": {
       "Internal ID": "4035",
       "Type": "food^potion",
@@ -1854,7 +1909,7 @@
     "id": "item-4622",
     "name": "Smoothie of Darkness",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Come to the dark side, we have smoothies'",
     "stats": {
       "Internal ID": "4622",
       "Type": "food^potion",
@@ -1879,7 +1934,7 @@
     "id": "item-4036",
     "name": "Spaghetti",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Al dente!'",
     "stats": {
       "Internal ID": "4036",
       "Type": "food^potion",
@@ -1910,7 +1965,7 @@
     "id": "item-4620",
     "name": "Tropical Smoothie",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Real smooth'",
     "stats": {
       "Internal ID": "4620",
       "Type": "food^potion",
@@ -1935,7 +1990,7 @@
     "id": "item-2426",
     "name": "Cooked Shrimp",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Barbecue it, boil it, broil it, bake it...'",
     "stats": {
       "Internal ID": "2426",
       "Type": "food^potion",
@@ -1947,7 +2002,12 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shrimp",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1955,7 +2015,7 @@
     "id": "item-4019",
     "name": "Escargot",
     "category": "consumables",
-    "description": "potion^food.",
+    "description": "Medium improvements to all stats ; 'Look at that S Car Go!'",
     "stats": {
       "Internal ID": "4019",
       "Type": "potion^food",
@@ -1972,7 +2032,12 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Snail",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1980,7 +2045,7 @@
     "id": "item-5275",
     "name": "Joja Cola",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Please Recycle'",
     "stats": {
       "Internal ID": "5275",
       "Type": "food^potion",
@@ -1999,7 +2064,7 @@
     "id": "item-4010",
     "name": "Apple Pie Slice",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Mmmm... pie.'",
     "stats": {
       "Internal ID": "4010",
       "Type": "food^potion",
@@ -2050,7 +2115,7 @@
     "id": "item-2328",
     "name": "Summoning Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "2328",
       "Type": "potion",
@@ -2070,7 +2135,7 @@
     "id": "item-4024",
     "name": "Grilled Squirrel",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'That'll keep you out of my birdfeeders...'",
     "stats": {
       "Internal ID": "4024",
       "Type": "food^potion",
@@ -2087,11 +2152,21 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Squirrel",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Squirrel",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2099,7 +2174,7 @@
     "id": "item-2353",
     "name": "Stink Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Throw this to make someone smell terrible",
     "stats": {
       "Internal ID": "2353",
       "Type": "potion",
@@ -2130,7 +2205,7 @@
     "id": "item-2345",
     "name": "Lifeforce Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases max life by 20%",
     "stats": {
       "Internal ID": "2345",
       "Type": "potion",
@@ -2157,7 +2232,7 @@
     "id": "item-4608",
     "name": "Chum Bucket",
     "category": "consumables",
-    "description": "consumable.",
+    "description": "Toss in water up to 3 times to increase fishing power ; 'Plankton!'",
     "stats": {
       "Internal ID": "4608",
       "Type": "consumable",
@@ -2203,7 +2278,7 @@
     "id": "item-1340",
     "name": "Flask of Venom",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks inflict Potent Venom on enemies",
     "stats": {
       "Internal ID": "1340",
       "Type": "potion",
@@ -2224,7 +2299,7 @@
     "id": "item-5537",
     "name": "Blackened Fish",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "5537",
       "Type": "food^potion",
@@ -2241,35 +2316,75 @@
     "recipes": [
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bass",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Trout",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Atlantic Cod",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flounder",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Neon Tetra",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Salmon",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tuna",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Campfire",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Snapper",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2277,7 +2392,7 @@
     "id": "item-2997",
     "name": "Wormhole Potion",
     "category": "consumables",
-    "description": "potion^crafting material.",
+    "description": "Teleports you to a party member ; Click their head on the fullscreen map",
     "stats": {
       "Internal ID": "2997",
       "Type": "potion^crafting material",
@@ -2349,7 +2464,7 @@
     "id": "item-2359",
     "name": "Warmth Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Reduces effects from cold sources",
     "stats": {
       "Internal ID": "2359",
       "Type": "potion",
@@ -2375,7 +2490,7 @@
     "id": "item-4014",
     "name": "Bunny Stew",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'This one's luck has run out.'",
     "stats": {
       "Internal ID": "4014",
       "Type": "food^potion",
@@ -2392,7 +2507,12 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bunny",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2400,7 +2520,7 @@
     "id": "item-4617",
     "name": "Frozen Banana Daiquiri",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Yellow and mellow'",
     "stats": {
       "Internal ID": "4617",
       "Type": "food^potion",
@@ -2425,7 +2545,7 @@
     "id": "item-304",
     "name": "Hunter Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Shows the location of enemies",
     "stats": {
       "Internal ID": "304",
       "Type": "potion",
@@ -2577,7 +2697,7 @@
     "id": "item-4870",
     "name": "Potion of Return",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Teleports you home and creates a portal ; Use portal to return when you are done ; 'Good for one round trip!'",
     "stats": {
       "Internal ID": "4870",
       "Type": "potion",
@@ -2609,7 +2729,7 @@
     "id": "item-292",
     "name": "Ironskin Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increase defense by 8",
     "stats": {
       "Internal ID": "292",
       "Type": "potion",
@@ -2695,7 +2815,7 @@
     "id": "item-2350",
     "name": "Recall Potion",
     "category": "consumables",
-    "description": "potion^crafting material.",
+    "description": "Teleports you home",
     "stats": {
       "Internal ID": "2350",
       "Type": "potion^crafting material",
@@ -2781,7 +2901,7 @@
     "id": "item-2322",
     "name": "Mining Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases mining speed by 25%",
     "stats": {
       "Internal ID": "2322",
       "Type": "potion",
@@ -3009,15 +3129,30 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mushroom Platform",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mushroom Platform",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mushroom Wall",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3025,7 +3160,7 @@
     "id": "item-5496",
     "name": "Jungle Juice",
     "category": "consumables",
-    "description": "potion.",
+    "description": "'A tropical concoction with hints of Life Fruit and nutmeg'",
     "stats": {
       "Internal ID": "5496",
       "Type": "potion",
@@ -3081,7 +3216,7 @@
     "id": "item-678",
     "name": "Red Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "'Only for those who are worthy'",
     "stats": {
       "Internal ID": "678",
       "Type": "potion",
@@ -3106,7 +3241,7 @@
     "id": "item-4034",
     "name": "Seafood Dinner",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'I sea food, I eat it.'",
     "stats": {
       "Internal ID": "4034",
       "Type": "food^potion",
@@ -3123,71 +3258,156 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Armored Cavefish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chaos Fish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crimson Tigerfish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Damselfish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Double Cod",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonkoi",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flarefin Koi",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Frost Minnow",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hemopiranha",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Honeyfin",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Neon Tetra",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Obsidifish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Princess Fish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Prismite",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Specular Fish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Stinkfish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Variegated Lardfish",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3195,7 +3415,7 @@
     "id": "item-2352",
     "name": "Love Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Throw this to make someone fall in love",
     "stats": {
       "Internal ID": "2352",
       "Type": "potion",
@@ -3222,7 +3442,7 @@
     "id": "item-298",
     "name": "Shine Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Emits an aura of light",
     "stats": {
       "Internal ID": "298",
       "Type": "potion",
@@ -3264,7 +3484,7 @@
     "id": "item-2327",
     "name": "Flipper Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Lets you move swiftly in liquids",
     "stats": {
       "Internal ID": "2327",
       "Type": "potion",
@@ -3302,7 +3522,7 @@
     "id": "item-2346",
     "name": "Endurance Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Reduces damage taken by 10%",
     "stats": {
       "Internal ID": "2346",
       "Type": "potion",
@@ -3347,7 +3567,7 @@
     "id": "item-5211",
     "name": "Biome Sight Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Shows the location of infected blocks",
     "stats": {
       "Internal ID": "5211",
       "Type": "potion",
@@ -3372,7 +3592,7 @@
     "id": "item-289",
     "name": "Regeneration Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Provides life regeneration",
     "stats": {
       "Internal ID": "289",
       "Type": "potion",
@@ -3399,7 +3619,7 @@
     "id": "item-293",
     "name": "Mana Regeneration Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increased mana regeneration",
     "stats": {
       "Internal ID": "293",
       "Type": "potion",
@@ -3426,7 +3646,7 @@
     "id": "item-2347",
     "name": "Rage Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases critical chance by 10%",
     "stats": {
       "Internal ID": "2347",
       "Type": "potion",
@@ -3446,7 +3666,7 @@
     "id": "item-2349",
     "name": "Wrath Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases damage by 10%",
     "stats": {
       "Internal ID": "2349",
       "Type": "potion",
@@ -3466,7 +3686,7 @@
     "id": "item-2323",
     "name": "Heartreach Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases pickup range for life hearts",
     "stats": {
       "Internal ID": "2323",
       "Type": "potion",
@@ -3627,7 +3847,7 @@
     "id": "item-301",
     "name": "Thorns Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Attackers also take damage",
     "stats": {
       "Internal ID": "301",
       "Type": "potion",
@@ -3663,7 +3883,7 @@
     "id": "item-1920",
     "name": "Gingerbread Cookie",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Not the gumdrop buttons!'",
     "stats": {
       "Internal ID": "1920",
       "Type": "food^potion",
@@ -3690,7 +3910,7 @@
     "id": "item-1355",
     "name": "Flask of Gold",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks make enemies drop more gold",
     "stats": {
       "Internal ID": "1355",
       "Type": "potion",
@@ -3711,7 +3931,7 @@
     "id": "item-1358",
     "name": "Flask of Party",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks cause confetti to appear",
     "stats": {
       "Internal ID": "1358",
       "Type": "potion",
@@ -3739,7 +3959,7 @@
     "id": "item-4619",
     "name": "Piña Colada",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'If you like piña coladas and getting caught in the rain'",
     "stats": {
       "Internal ID": "4619",
       "Type": "food^potion",
@@ -3764,7 +3984,7 @@
     "id": "item-967",
     "name": "Marshmallow",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Put it on a stick and roast over a campfire ; Minor improvements to all stats ; 'How many can you fit in your mouth?'",
     "stats": {
       "Internal ID": "967",
       "Type": "food^potion^crafting material",
@@ -3779,7 +3999,7 @@
     "id": "item-985",
     "name": "Rope Coil",
     "category": "consumables",
-    "description": "consumable.",
+    "description": "Throw to create a climbable line of rope",
     "stats": {
       "Internal ID": "985",
       "Type": "consumable",
@@ -3791,7 +4011,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rope",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3799,7 +4024,7 @@
     "id": "item-3079",
     "name": "Silk Rope Coil",
     "category": "consumables",
-    "description": "consumable.",
+    "description": "Throw to create a climbable line of silk rope",
     "stats": {
       "Internal ID": "3079",
       "Type": "consumable",
@@ -3811,7 +4036,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk Rope",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3819,7 +4049,7 @@
     "id": "item-3005",
     "name": "Vine Rope Coil",
     "category": "consumables",
-    "description": "consumable.",
+    "description": "Throw to create a climbable line of vine rope",
     "stats": {
       "Internal ID": "3005",
       "Type": "consumable",
@@ -3830,7 +4060,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vine Rope",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3838,7 +4073,7 @@
     "id": "item-3080",
     "name": "Web Rope Coil",
     "category": "consumables",
-    "description": "consumable.",
+    "description": "Throw to create a climbable line of web rope",
     "stats": {
       "Internal ID": "3080",
       "Type": "consumable",
@@ -3850,7 +4085,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Web Rope",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3858,7 +4098,7 @@
     "id": "item-4021",
     "name": "Fries",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Where's the Ketchup!?'",
     "stats": {
       "Internal ID": "4021",
       "Type": "food^potion",
@@ -3884,7 +4124,7 @@
     "id": "item-4012",
     "name": "Banana Split",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Make like a banana and split!'",
     "stats": {
       "Internal ID": "4012",
       "Type": "food^potion",
@@ -3920,7 +4160,7 @@
     "id": "item-4016",
     "name": "Chicken Nugget",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Caution: may contain harpy.'",
     "stats": {
       "Internal ID": "4016",
       "Type": "food^potion",
@@ -3946,7 +4186,7 @@
     "id": "item-1357",
     "name": "Flask of Nanites",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks confuse enemies and deal 5% extra damage",
     "stats": {
       "Internal ID": "1357",
       "Type": "potion",
@@ -3967,7 +4207,7 @@
     "id": "item-296",
     "name": "Spelunker Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Shows the location of treasure and ore",
     "stats": {
       "Internal ID": "296",
       "Type": "potion",
@@ -4168,7 +4408,7 @@
     "id": "item-969",
     "name": "Cooked Marshmallow",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'How can I have some more of nothing?'",
     "stats": {
       "Internal ID": "969",
       "Type": "food^potion",
@@ -4182,7 +4422,7 @@
     "id": "item-1359",
     "name": "Flask of Poison",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks poison enemies",
     "stats": {
       "Internal ID": "1359",
       "Type": "potion",
@@ -4206,7 +4446,7 @@
     "id": "item-4037",
     "name": "Steak",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Well done with ketchup!'",
     "stats": {
       "Internal ID": "4037",
       "Type": "food^potion",
@@ -4237,7 +4477,7 @@
     "id": "item-2348",
     "name": "Inferno Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Ignites nearby enemies",
     "stats": {
       "Internal ID": "2348",
       "Type": "potion",
@@ -4303,7 +4543,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4350,7 +4595,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orange Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4397,7 +4647,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Yellow Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4444,7 +4699,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lime Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4491,7 +4751,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Green Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4538,7 +4803,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Teal Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4585,7 +4855,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cyan Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4632,7 +4907,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sky Blue Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4679,7 +4959,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4726,7 +5011,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Purple Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4773,7 +5063,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Violet Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4820,7 +5115,12 @@
     "recipes": [
       {
         "station": "Dye Vat",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pink Paint",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4956,7 +5256,7 @@
     "id": "item-4668",
     "name": "Illuminant Coating",
     "category": "consumables",
-    "description": "consumable.",
+    "description": "Fully illuminates the coated object ; Can be combined with any other paint or coating ; 'What a bright idea!'",
     "stats": {
       "Internal ID": "4668",
       "Type": "consumable",
@@ -4977,7 +5277,7 @@
     "id": "item-5344",
     "name": "Echo Coating",
     "category": "consumables",
-    "description": "consumable.",
+    "description": "Renders coated objects visible only with Echo Sight ; Can be combined with any other paint or coating ; 'It's all clear to me now.'",
     "stats": {
       "Internal ID": "5344",
       "Type": "consumable",
@@ -4998,7 +5298,7 @@
     "id": "item-2326",
     "name": "Titan Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Increases knockback",
     "stats": {
       "Internal ID": "2326",
       "Type": "potion",
@@ -5031,7 +5331,7 @@
     "id": "item-4009",
     "name": "Apple",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'An apple a day keeps Doctor Bones away!'",
     "stats": {
       "Internal ID": "4009",
       "Type": "food^potion^crafting material",
@@ -5067,7 +5367,7 @@
     "id": "item-4282",
     "name": "Apricot",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'You'll apricate this!'",
     "stats": {
       "Internal ID": "4282",
       "Type": "food^potion^crafting material",
@@ -5103,7 +5403,7 @@
     "id": "item-4283",
     "name": "Banana",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'Good source of potassium!'",
     "stats": {
       "Internal ID": "4283",
       "Type": "food^potion^crafting material",
@@ -5144,7 +5444,7 @@
     "id": "item-4284",
     "name": "Blackcurrant",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "4284",
       "Type": "food^potion^crafting material",
@@ -5190,7 +5490,7 @@
     "id": "item-4285",
     "name": "Blood Orange",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'A vegan option for vampires'",
     "stats": {
       "Internal ID": "4285",
       "Type": "food^potion^crafting material",
@@ -5236,7 +5536,7 @@
     "id": "item-4286",
     "name": "Cherry",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "4286",
       "Type": "food^potion^crafting material",
@@ -5267,7 +5567,7 @@
     "id": "item-4287",
     "name": "Coconut",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'Are you suggesting that coconuts can migrate?'",
     "stats": {
       "Internal ID": "4287",
       "Type": "food^potion^crafting material",
@@ -5308,7 +5608,7 @@
     "id": "item-4289",
     "name": "Elderberry",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'Smells like your father'",
     "stats": {
       "Internal ID": "4289",
       "Type": "food^potion^crafting material",
@@ -5354,7 +5654,7 @@
     "id": "item-4290",
     "name": "Grapefruit",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "4290",
       "Type": "food^potion^crafting material",
@@ -5390,7 +5690,7 @@
     "id": "item-4291",
     "name": "Lemon",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'When life gives you lemons...'",
     "stats": {
       "Internal ID": "4291",
       "Type": "food^potion^crafting material",
@@ -5426,7 +5726,7 @@
     "id": "item-4292",
     "name": "Mango",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "4292",
       "Type": "food^potion^crafting material",
@@ -5462,7 +5762,7 @@
     "id": "item-4293",
     "name": "Peach",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "4293",
       "Type": "food^potion^crafting material",
@@ -5498,7 +5798,7 @@
     "id": "item-4294",
     "name": "Pineapple",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats ; 'Goes great with pizza'",
     "stats": {
       "Internal ID": "4294",
       "Type": "food^potion^crafting material",
@@ -5534,7 +5834,7 @@
     "id": "item-4295",
     "name": "Plum",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "4295",
       "Type": "food^potion^crafting material",
@@ -5565,7 +5865,7 @@
     "id": "item-5278",
     "name": "Pomegranate",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "5278",
       "Type": "food^potion^crafting material",
@@ -5601,7 +5901,7 @@
     "id": "item-4296",
     "name": "Rambutan",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "4296",
       "Type": "food^potion^crafting material",
@@ -5647,7 +5947,7 @@
     "id": "item-5277",
     "name": "Spicy Pepper",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "5277",
       "Type": "food^potion^crafting material",
@@ -5683,7 +5983,7 @@
     "id": "item-5009",
     "name": "Teacup",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'A must-have for tea parties'",
     "stats": {
       "Internal ID": "5009",
       "Type": "food^potion",
@@ -5700,7 +6000,12 @@
     "recipes": [
       {
         "station": "Teapot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bottled Water",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5708,7 +6013,7 @@
     "id": "item-4288",
     "name": "Dragon Fruit",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Medium improvements to all stats",
     "stats": {
       "Internal ID": "4288",
       "Type": "food^potion^crafting material",
@@ -5760,7 +6065,7 @@
     "id": "item-4297",
     "name": "Star Fruit",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Medium improvements to all stats",
     "stats": {
       "Internal ID": "4297",
       "Type": "food^potion^crafting material",
@@ -5812,7 +6117,7 @@
     "id": "item-85",
     "name": "Chain",
     "category": "consumables",
-    "description": "consumable^crafting material.",
+    "description": "Can be climbed on",
     "stats": {
       "Internal ID": "85",
       "Type": "consumable^crafting material",
@@ -5839,7 +6144,7 @@
     "id": "item-1787",
     "name": "Pumpkin Pie",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Stuff it all up in one bite!'",
     "stats": {
       "Internal ID": "1787",
       "Type": "food^potion",
@@ -5851,11 +6156,21 @@
     "recipes": [
       {
         "station": "Furnace",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pumpkin",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Furnace",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pumpkin",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5863,7 +6178,7 @@
     "id": "item-4031",
     "name": "Roasted Bird",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Serving Size: 1 child.'",
     "stats": {
       "Internal ID": "4031",
       "Type": "food^potion",
@@ -5880,27 +6195,57 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bird",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cardinal",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Blue Jay",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Penguin",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Seagull",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Owl",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5908,7 +6253,7 @@
     "id": "item-5645",
     "name": "Rock Candy",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats",
     "stats": {
       "Internal ID": "5645",
       "Type": "food^potion",
@@ -5933,7 +6278,7 @@
     "id": "item-5092",
     "name": "Monster Lasagna",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Tastes like hairs and meats with noodle.'",
     "stats": {
       "Internal ID": "5092",
       "Type": "food^potion",
@@ -5950,11 +6295,21 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rotten Chunk",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vertebra",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5962,7 +6317,7 @@
     "id": "item-2427",
     "name": "Sashimi",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'It's raw! It's exotic!'",
     "stats": {
       "Internal ID": "2427",
       "Type": "food^potion",
@@ -5974,23 +6329,48 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Trout",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tuna",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Salmon",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Red Snapper",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flounder",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5998,7 +6378,7 @@
     "id": "item-4624",
     "name": "Fruit Juice",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'With 5% real fruit juice!'",
     "stats": {
       "Internal ID": "4624",
       "Type": "food^potion",
@@ -6023,7 +6403,7 @@
     "id": "item-4403",
     "name": "Lobster Tail",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Delicious with a bit of butter'",
     "stats": {
       "Internal ID": "4403",
       "Type": "food^potion",
@@ -6040,7 +6420,12 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rock Lobster",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6048,7 +6433,7 @@
     "id": "item-3195",
     "name": "Grub Soup",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Grub's up!'",
     "stats": {
       "Internal ID": "3195",
       "Type": "food^potion",
@@ -6073,7 +6458,7 @@
     "id": "item-4023",
     "name": "Grapes",
     "category": "consumables",
-    "description": "food^potion^crafting material.",
+    "description": "Medium improvements to all stats ; 'Wrath not included.'",
     "stats": {
       "Internal ID": "4023",
       "Type": "food^potion^crafting material",
@@ -6105,7 +6490,7 @@
     "id": "item-4625",
     "name": "Fruit Salad",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Minor improvements to all stats ; 'Yummy yummy'",
     "stats": {
       "Internal ID": "4625",
       "Type": "food^potion",
@@ -6130,7 +6515,7 @@
     "id": "item-4623",
     "name": "Prismatic Punch",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Feel the rainbow, taste the crystal!'",
     "stats": {
       "Internal ID": "4623",
       "Type": "food^potion",
@@ -6156,7 +6541,7 @@
     "id": "item-3532",
     "name": "Bacon",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; 'Bacon? Bacon.'",
     "stats": {
       "Internal ID": "3532",
       "Type": "food^potion",
@@ -6182,7 +6567,7 @@
     "id": "item-4022",
     "name": "Golden Delight",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Major improvements to all stats ; '(Au)some!'",
     "stats": {
       "Internal ID": "4022",
       "Type": "food^potion",
@@ -6199,59 +6584,129 @@
     "recipes": [
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bird",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bunny",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Frog",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Mouse",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Squirrel",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Grasshopper",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Worm",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Butterfly",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Goldfish",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Dragonfly",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Ladybug",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Seahorse",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Water Strider",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Cooking Pot",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Golden Carp",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6259,7 +6714,7 @@
     "id": "item-5573",
     "name": "Torch God's Flavor",
     "category": "consumables",
-    "description": "potion^crafting material.",
+    "description": "Nearby torches will be converted to match the biome",
     "stats": {
       "Internal ID": "5573",
       "Type": "potion^crafting material",
@@ -6284,7 +6739,7 @@
     "id": "item-1353",
     "name": "Flask of Cursed Flames",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks inflict enemies with cursed flames",
     "stats": {
       "Internal ID": "1353",
       "Type": "potion",
@@ -6309,7 +6764,7 @@
     "id": "item-1356",
     "name": "Flask of Ichor",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks decrease enemies defense",
     "stats": {
       "Internal ID": "1356",
       "Type": "potion",
@@ -6334,7 +6789,7 @@
     "id": "item-2344",
     "name": "Ammo Reservation Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "20% chance to save ammo",
     "stats": {
       "Internal ID": "2344",
       "Type": "potion",
@@ -6354,7 +6809,7 @@
     "id": "item-965",
     "name": "Rope",
     "category": "consumables",
-    "description": "consumable^crafting material.",
+    "description": "Can be climbed on",
     "stats": {
       "Internal ID": "965",
       "Type": "consumable^crafting material",
@@ -6429,7 +6884,7 @@
     "id": "item-2996",
     "name": "Vine Rope",
     "category": "consumables",
-    "description": "consumable^crafting material.",
+    "description": "Can be climbed on",
     "stats": {
       "Internal ID": "2996",
       "Type": "consumable^crafting material",
@@ -6445,7 +6900,7 @@
     "id": "item-3077",
     "name": "Silk Rope",
     "category": "consumables",
-    "description": "consumable^crafting material.",
+    "description": "Can be climbed on",
     "stats": {
       "Internal ID": "3077",
       "Type": "consumable^crafting material",
@@ -6460,7 +6915,12 @@
     "recipes": [
       {
         "station": "Loom",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silk",
+            "amount": "30"
+          }
+        ]
       }
     ]
   },
@@ -6468,7 +6928,7 @@
     "id": "item-3078",
     "name": "Web Rope",
     "category": "consumables",
-    "description": "consumable^crafting material.",
+    "description": "Can be climbed on",
     "stats": {
       "Internal ID": "3078",
       "Type": "consumable^crafting material",
@@ -6483,7 +6943,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobweb",
+            "amount": "3"
+          }
+        ]
       }
     ]
   },
@@ -6491,7 +6956,7 @@
     "id": "item-2266",
     "name": "Sake",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Minor improvements to melee stats & lowered defense ; 'Drink too much of this, and you become karate master.'",
     "stats": {
       "Internal ID": "2266",
       "Type": "potion",
@@ -6512,7 +6977,7 @@
     "id": "item-290",
     "name": "Swiftness Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "25% increased movement speed",
     "stats": {
       "Internal ID": "290",
       "Type": "potion",
@@ -6599,7 +7064,7 @@
     "id": "item-2329",
     "name": "Dangersense Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Allows you to see nearby danger sources",
     "stats": {
       "Internal ID": "2329",
       "Type": "potion",
@@ -6669,7 +7134,7 @@
     "id": "item-1354",
     "name": "Flask of Fire",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Melee and Whip attacks set enemies on fire",
     "stats": {
       "Internal ID": "1354",
       "Type": "potion",
@@ -6693,7 +7158,7 @@
     "id": "item-2267",
     "name": "Pad Thai",
     "category": "consumables",
-    "description": "food^potion.",
+    "description": "Medium improvements to all stats ; 'Spicy level 5!'",
     "stats": {
       "Internal ID": "2267",
       "Type": "food^potion",
@@ -6726,11 +7191,21 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vile Mushroom",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vicious Mushroom",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6738,7 +7213,7 @@
     "id": "item-1134",
     "name": "Bottled Honey",
     "category": "consumables",
-    "description": "potion^crafting material.",
+    "description": "Improves natural healing for a short time",
     "stats": {
       "Internal ID": "1134",
       "Type": "potion^crafting material",
@@ -6750,7 +7225,12 @@
     "recipes": [
       {
         "station": "Honey",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bottle",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6777,7 +7257,12 @@
     "recipes": [
       {
         "station": "Water",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bottle",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6939,7 +7424,7 @@
     "id": "item-227",
     "name": "Restoration Potion",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Reduced potion cooldown",
     "stats": {
       "Internal ID": "227",
       "Type": "potion",
@@ -7044,7 +7529,7 @@
     "id": "item-3001",
     "name": "Strange Brew",
     "category": "consumables",
-    "description": "potion.",
+    "description": "Side Effects May Include: ; -Unpredictable Healing ; -Inconsistent Potion Sickness ; -Brief Periods of Inexplicable Invulnerability ; 'It looks and smells terrible'",
     "stats": {
       "Internal ID": "3001",
       "Type": "potion",

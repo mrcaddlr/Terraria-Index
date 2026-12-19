@@ -17,7 +17,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadewood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -25,7 +30,7 @@
     "id": "item-4788",
     "name": "Jousting Lance",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Build momentum to increase attack power ; 'Have at thee!'",
     "stats": {
       "Internal ID": "4788",
       "Type": "weapon",
@@ -67,7 +72,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sturdy Fossil",
+            "amount": "30"
+          }
+        ]
       }
     ]
   },
@@ -75,7 +85,7 @@
     "id": "item-3210",
     "name": "Toxikarp",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Spits toxic bubbles",
     "stats": {
       "Internal ID": "3210",
       "Type": "weapon",
@@ -112,7 +122,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -134,7 +149,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -172,7 +192,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -195,7 +220,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -203,7 +233,7 @@
     "id": "item-519",
     "name": "Cursed Flames",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons unholy fire balls",
     "stats": {
       "Internal ID": "519",
       "Type": "weapon",
@@ -245,7 +275,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crimtane Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -310,7 +345,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -367,7 +407,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Boreal Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -390,7 +435,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -453,7 +503,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palm Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -476,11 +531,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -502,7 +567,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rich Mahogany",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -510,7 +580,7 @@
     "id": "item-4703",
     "name": "Quad-Barrel Shotgun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'When 2 or 3 just doesn't cut it'",
     "stats": {
       "Internal ID": "4703",
       "Type": "weapon",
@@ -546,7 +616,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -554,7 +629,7 @@
     "id": "item-726",
     "name": "Frost Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a stream of frost",
     "stats": {
       "Internal ID": "726",
       "Type": "weapon",
@@ -584,7 +659,7 @@
     "id": "item-186",
     "name": "Breathing Reed",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "Increases breath time and allows breathing in water",
     "stats": {
       "Internal ID": "186",
       "Type": "weapon^tool",
@@ -632,7 +707,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -640,7 +720,7 @@
     "id": "item-2269",
     "name": "Revolver",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Well-timed shots reduce cooldown and increase critical strike chance",
     "stats": {
       "Internal ID": "2269",
       "Type": "weapon",
@@ -686,7 +766,7 @@
     "id": "item-1802",
     "name": "Raven Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a raven to fight for you",
     "stats": {
       "Internal ID": "1802",
       "Type": "weapon",
@@ -725,7 +805,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -805,7 +890,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Shadewood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -828,7 +918,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pearlwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -851,7 +946,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -874,11 +974,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -901,7 +1011,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -929,7 +1044,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Boreal Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1006,7 +1126,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1028,7 +1153,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cactus",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1036,7 +1166,7 @@
     "id": "item-4789",
     "name": "Shadow Jousting Lance",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Build momentum to increase attack power",
     "stats": {
       "Internal ID": "4789",
       "Type": "weapon",
@@ -1080,11 +1210,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1108,7 +1248,7 @@
     "id": "item-1295",
     "name": "Heat Ray",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a scorching ray of heat ; 'Oolaa!!'",
     "stats": {
       "Internal ID": "1295",
       "Type": "weapon",
@@ -1151,11 +1291,21 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Snow Block",
+            "amount": "10"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Snow Block",
+            "amount": "15"
+          }
+        ]
       }
     ]
   },
@@ -1178,7 +1328,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Orichalcum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1216,7 +1371,7 @@
     "id": "item-3476",
     "name": "Nebula Arcanum",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Conjure masses of astral energy to chase down your foes'",
     "stats": {
       "Internal ID": "3476",
       "Type": "weapon",
@@ -1237,7 +1392,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Nebula Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1245,7 +1405,7 @@
     "id": "item-1930",
     "name": "Razorpine",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots razor sharp pine needles",
     "stats": {
       "Internal ID": "1930",
       "Type": "weapon",
@@ -1284,7 +1444,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1309,7 +1474,7 @@
     "id": "item-5094",
     "name": "Tentacle Spike",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Embeds damaging spikes in enemies ; 'Never grab the pointy end.'",
     "stats": {
       "Internal ID": "5094",
       "Type": "weapon",
@@ -1386,7 +1551,7 @@
     "id": "item-2590",
     "name": "Molotov Cocktail",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that puts enemies on fire ; Lights nearby area on fire for a while",
     "stats": {
       "Internal ID": "2590",
       "Type": "weapon",
@@ -1473,7 +1638,7 @@
     "id": "item-5461",
     "name": "Killing Deck",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'A Dead Man's Hand for your opponents, mon chéri'",
     "stats": {
       "Internal ID": "5461",
       "Type": "weapon",
@@ -1497,7 +1662,7 @@
     "id": "item-5298",
     "name": "Trimarang",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Three Boomerangs are better than one'",
     "stats": {
       "Internal ID": "5298",
       "Type": "weapon",
@@ -1539,7 +1704,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1562,7 +1732,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mythril Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1570,7 +1745,7 @@
     "id": "item-986",
     "name": "Blowgun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Allows the collection of seeds for ammo",
     "stats": {
       "Internal ID": "986",
       "Type": "weapon",
@@ -1587,7 +1762,7 @@
     "id": "item-1297",
     "name": "Golem Fist",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Punches with the force of a golem",
     "stats": {
       "Internal ID": "1297",
       "Type": "weapon",
@@ -1616,7 +1791,7 @@
     "id": "item-2750",
     "name": "Meteor Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Showers meteors",
     "stats": {
       "Internal ID": "2750",
       "Type": "weapon",
@@ -1645,7 +1820,7 @@
     "id": "item-168",
     "name": "Grenade",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will not destroy tiles",
     "stats": {
       "Internal ID": "168",
       "Type": "weapon^crafting material",
@@ -1669,7 +1844,7 @@
     "id": "item-2586",
     "name": "Sticky Grenade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that will not destroy tiles ; 'Tossing may be difficult.'",
     "stats": {
       "Internal ID": "2586",
       "Type": "weapon",
@@ -1697,7 +1872,7 @@
     "id": "item-3349",
     "name": "Exotic Scimitar",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rapid attacks deal more damage",
     "stats": {
       "Internal ID": "3349",
       "Type": "weapon",
@@ -1724,7 +1899,7 @@
     "id": "item-2608",
     "name": "Falcon Blade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rapid attacks deal more damage",
     "stats": {
       "Internal ID": "2608",
       "Type": "weapon",
@@ -1752,7 +1927,7 @@
     "id": "item-672",
     "name": "Cutlass",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rapid attacks deal more damage",
     "stats": {
       "Internal ID": "672",
       "Type": "weapon",
@@ -1821,7 +1996,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palm Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1844,7 +2024,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Pearlwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1852,7 +2037,7 @@
     "id": "item-5011",
     "name": "Mace",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Can be upgraded with torches",
     "stats": {
       "Internal ID": "5011",
       "Type": "weapon^crafting material",
@@ -1952,7 +2137,7 @@
     "id": "item-4715",
     "name": "Stellar Tune",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'These chords are out of this world'",
     "stats": {
       "Internal ID": "4715",
       "Type": "weapon",
@@ -2020,7 +2205,7 @@
     "id": "item-3570",
     "name": "Lunar Flare",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rains down lunar flares",
     "stats": {
       "Internal ID": "3570",
       "Type": "weapon",
@@ -2055,7 +2240,7 @@
     "id": "item-1801",
     "name": "Bat Scepter",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons bats to attack your enemies",
     "stats": {
       "Internal ID": "1801",
       "Type": "weapon",
@@ -2080,7 +2265,7 @@
     "id": "item-3475",
     "name": "Vortex Beater",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "66% chance to save ammo ; 'The catastrophic mixture of pew pew and boom boom.'",
     "stats": {
       "Internal ID": "3475",
       "Type": "weapon",
@@ -2100,7 +2285,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vortex Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2108,7 +2298,7 @@
     "id": "item-5147",
     "name": "Wand of Frosting",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a little frost",
     "stats": {
       "Internal ID": "5147",
       "Type": "weapon",
@@ -2155,7 +2345,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ash Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2182,7 +2377,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ash Wood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2190,7 +2390,7 @@
     "id": "item-1314",
     "name": "KO Cannon",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a boxing glove",
     "stats": {
       "Internal ID": "1314",
       "Type": "weapon",
@@ -2235,7 +2435,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Mud Block",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2324,7 +2529,7 @@
     "id": "item-3211",
     "name": "Bladetongue",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Spits an Ichor stream on contact",
     "stats": {
       "Internal ID": "3211",
       "Type": "weapon",
@@ -2346,7 +2551,7 @@
     "id": "item-1255",
     "name": "Venus Magnum",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a powerful, high velocity bullet",
     "stats": {
       "Internal ID": "1255",
       "Type": "weapon",
@@ -2375,7 +2580,7 @@
     "id": "item-1265",
     "name": "Uzi",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a powerful, high velocity bullet",
     "stats": {
       "Internal ID": "1265",
       "Type": "weapon",
@@ -2399,7 +2604,7 @@
     "id": "item-1553",
     "name": "S.D.M.G.",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "66% chance to save ammo ; 'It came from the edge of space'",
     "stats": {
       "Internal ID": "1553",
       "Type": "weapon",
@@ -2433,7 +2638,7 @@
     "id": "item-1928",
     "name": "Christmas Tree Sword",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots Christmas ornaments",
     "stats": {
       "Internal ID": "1928",
       "Type": "weapon",
@@ -2457,7 +2662,7 @@
     "id": "item-3827",
     "name": "Flying Dragon",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Unleashes the heart's energy forward",
     "stats": {
       "Internal ID": "3827",
       "Type": "weapon",
@@ -2575,7 +2780,7 @@
     "id": "item-1446",
     "name": "Spectre Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a lost soul to chase your foes",
     "stats": {
       "Internal ID": "1446",
       "Type": "weapon",
@@ -2600,7 +2805,7 @@
     "id": "item-3054",
     "name": "Shadowflame Knife",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Inflicts Shadowflame on hit",
     "stats": {
       "Internal ID": "3054",
       "Type": "weapon",
@@ -2652,7 +2857,7 @@
     "id": "item-3209",
     "name": "Crystal Serpent",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots an explosive crystal charge",
     "stats": {
       "Internal ID": "3209",
       "Type": "weapon",
@@ -2691,7 +2896,7 @@
     "id": "item-1155",
     "name": "Wasp Gun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Ignores 10 points of enemy Defense",
     "stats": {
       "Internal ID": "1155",
       "Type": "weapon",
@@ -2721,7 +2926,7 @@
     "id": "item-1929",
     "name": "Chain Gun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "66% chance to save ammo",
     "stats": {
       "Internal ID": "1929",
       "Type": "weapon",
@@ -2774,7 +2979,7 @@
     "id": "item-120",
     "name": "Molten Fury",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Lights wooden arrows ablaze",
     "stats": {
       "Internal ID": "120",
       "Type": "weapon",
@@ -2788,7 +2993,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hellstone Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2796,7 +3006,7 @@
     "id": "item-3854",
     "name": "Phantom Phoenix",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Harnesses the power of undying flames",
     "stats": {
       "Internal ID": "3854",
       "Type": "weapon",
@@ -2845,7 +3055,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Cobalt Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2872,7 +3087,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Demonite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2899,7 +3119,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crimtane Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -2907,7 +3132,7 @@
     "id": "item-112",
     "name": "Flower of Fire",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Throws balls of fire",
     "stats": {
       "Internal ID": "112",
       "Type": "weapon",
@@ -2971,7 +3196,7 @@
     "id": "item-4818",
     "name": "Combat Wrench",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'For fixing things, and breaking them'",
     "stats": {
       "Internal ID": "4818",
       "Type": "weapon",
@@ -3004,7 +3229,7 @@
     "id": "item-4347",
     "name": "Gray Zapinator",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'It might be broken'",
     "stats": {
       "Internal ID": "4347",
       "Type": "weapon",
@@ -3082,7 +3307,7 @@
     "id": "item-281",
     "name": "Blowpipe",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Allows the collection of seeds for ammo",
     "stats": {
       "Internal ID": "281",
       "Type": "weapon",
@@ -3165,7 +3390,7 @@
     "id": "item-1313",
     "name": "Book of Skulls",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a skull",
     "stats": {
       "Internal ID": "1313",
       "Type": "weapon",
@@ -3224,7 +3449,7 @@
     "id": "item-3819",
     "name": "Flameburst Cane",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; An average speed tower that shoots exploding fireballs ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3819",
       "Type": "weapon",
@@ -3245,7 +3470,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lightning Aura Cane",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3253,7 +3483,7 @@
     "id": "item-3818",
     "name": "Flameburst Rod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; An average speed tower that shoots exploding fireballs ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3818",
       "Type": "weapon",
@@ -3273,7 +3503,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lightning Aura Rod",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3281,7 +3516,7 @@
     "id": "item-3820",
     "name": "Flameburst Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; An average speed tower that shoots exploding fireballs ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3820",
       "Type": "weapon",
@@ -3302,7 +3537,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lightning Aura Staff",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3310,7 +3550,7 @@
     "id": "item-2366",
     "name": "Queen Spider Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; Summons a spider queen to spit eggs at your enemies",
     "stats": {
       "Internal ID": "2366",
       "Type": "weapon",
@@ -3331,11 +3571,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3343,7 +3593,7 @@
     "id": "item-2623",
     "name": "Bubble Gun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rapidly shoots forceful bubbles",
     "stats": {
       "Internal ID": "2623",
       "Type": "weapon",
@@ -3371,7 +3621,7 @@
     "id": "item-5577",
     "name": "Pretty Mirror",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'You break it, you buy it - you and all of your friends'",
     "stats": {
       "Internal ID": "5577",
       "Type": "weapon",
@@ -3393,7 +3643,7 @@
     "id": "item-277",
     "name": "Trident",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "Increases mobility in water when held ; Hold Up to descend slower",
     "stats": {
       "Internal ID": "277",
       "Type": "weapon^tool",
@@ -3407,7 +3657,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spear",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -3432,7 +3687,7 @@
     "id": "item-683",
     "name": "Unholy Trident",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons the Devil's trident",
     "stats": {
       "Internal ID": "683",
       "Type": "weapon",
@@ -3466,7 +3721,7 @@
     "id": "item-3830",
     "name": "Lightning Aura Cane",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; An aura that repeatedly zaps enemies that go inside ; Aura damage penetrates enemy defense ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3830",
       "Type": "weapon",
@@ -3487,7 +3742,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Explosive Trap Cane",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3495,7 +3755,7 @@
     "id": "item-3829",
     "name": "Lightning Aura Rod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; An aura that repeatedly zaps enemies that go inside ; Aura damage penetrates enemy defense ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3829",
       "Type": "weapon",
@@ -3515,7 +3775,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Explosive Trap Rod",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3523,7 +3788,7 @@
     "id": "item-3831",
     "name": "Lightning Aura Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; An aura that repeatedly zaps enemies that go inside ; Aura damage penetrates enemy defense ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3831",
       "Type": "weapon",
@@ -3544,7 +3809,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Explosive Trap Staff",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3552,7 +3822,7 @@
     "id": "item-4913",
     "name": "Snapthorn",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "6 summon tag damage ; Your summons will focus struck enemies ; Strike enemies to gain whip attack speed",
     "stats": {
       "Internal ID": "4913",
       "Type": "weapon",
@@ -3579,7 +3849,7 @@
     "id": "item-4679",
     "name": "Morning Star",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "8 summon tag damage ; 10% summon tag critical strike chance ; Your summons will focus struck enemies",
     "stats": {
       "Internal ID": "4679",
       "Type": "weapon",
@@ -3618,7 +3888,7 @@
     "id": "item-4672",
     "name": "Leather Whip",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "4 summon tag damage ; Your summons will focus struck enemies ; 'Die monster!'",
     "stats": {
       "Internal ID": "4672",
       "Type": "weapon",
@@ -3640,7 +3910,7 @@
     "id": "item-5474",
     "name": "Soulscourge",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "5 summon tag damage ; Your summons will focus struck enemies ; 'Lash your enemies with the remnants of evil incarnate'",
     "stats": {
       "Internal ID": "5474",
       "Type": "weapon",
@@ -3659,7 +3929,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Demonite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3667,7 +3942,7 @@
     "id": "item-5475",
     "name": "Vasculash",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "5 summon tag damage ; Your summons will focus struck enemies ; 'Arteries, veins, and sinew!'",
     "stats": {
       "Internal ID": "5475",
       "Type": "weapon",
@@ -3686,7 +3961,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crimtane Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3694,7 +3974,7 @@
     "id": "item-4914",
     "name": "Kaleidoscope",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "20 summon tag damage ; 10% summon tag critical strike chance ; Your summons will focus struck enemies",
     "stats": {
       "Internal ID": "4914",
       "Type": "weapon",
@@ -3728,7 +4008,7 @@
     "id": "item-5097",
     "name": "Bat Bat",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Heals user slightly on hit ; 'Maybe I could bat some bats with this.'",
     "stats": {
       "Internal ID": "5097",
       "Type": "weapon",
@@ -3796,7 +4076,7 @@
     "id": "item-5129",
     "name": "Flymeal",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Best used for pranking townsfolk ; 'Makes others smell like cilantro'",
     "stats": {
       "Internal ID": "5129",
       "Type": "weapon",
@@ -3827,7 +4107,7 @@
     "id": "item-1260",
     "name": "Rainbow Gun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a rainbow that does continuous damage",
     "stats": {
       "Internal ID": "1260",
       "Type": "weapon",
@@ -3877,7 +4157,7 @@
     "id": "item-4678",
     "name": "Durendal",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "9 summon tag damage ; Your summons will focus struck enemies ; Strike enemies with enchanted energy to gain whip attack speed ; The enchantment smites enemies hit by summons",
     "stats": {
       "Internal ID": "4678",
       "Type": "weapon",
@@ -3897,7 +4177,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -3905,7 +4190,7 @@
     "id": "item-1870",
     "name": "Red Ryder",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Don't shoot your eye out!'",
     "stats": {
       "Internal ID": "1870",
       "Type": "weapon",
@@ -3978,7 +4263,7 @@
     "id": "item-517",
     "name": "Magic Dagger",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A magical returning dagger",
     "stats": {
       "Internal ID": "517",
       "Type": "weapon",
@@ -4002,7 +4287,7 @@
     "id": "item-3053",
     "name": "Shadowflame Hex Doll",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons Shadowflame tentacles to strike your foes",
     "stats": {
       "Internal ID": "3053",
       "Type": "weapon",
@@ -4032,7 +4317,7 @@
     "id": "item-2749",
     "name": "Xeno Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a UFO to fight for you",
     "stats": {
       "Internal ID": "2749",
       "Type": "weapon",
@@ -4061,7 +4346,7 @@
     "id": "item-5069",
     "name": "Flinx Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a snow flinx to fight for you",
     "stats": {
       "Internal ID": "5069",
       "Type": "weapon",
@@ -4092,7 +4377,7 @@
     "id": "item-1157",
     "name": "Pygmy Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a Pygmy to fight for you",
     "stats": {
       "Internal ID": "1157",
       "Type": "weapon",
@@ -4121,7 +4406,7 @@
     "id": "item-3474",
     "name": "Stardust Cell Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a stardust cell to fight for you ; 'Cultivate the most beautiful cellular infection'",
     "stats": {
       "Internal ID": "3474",
       "Type": "weapon",
@@ -4141,7 +4426,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Stardust Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4149,7 +4439,7 @@
     "id": "item-3351",
     "name": "Classy Cane",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Enables rapid tax collection",
     "stats": {
       "Internal ID": "3351",
       "Type": "weapon",
@@ -4177,7 +4467,7 @@
     "id": "item-740",
     "name": "Topaz Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Topazes burst brightly ; Its power may be enchanted by other gems",
     "stats": {
       "Internal ID": "740",
       "Type": "weapon",
@@ -4204,7 +4494,7 @@
     "id": "item-741",
     "name": "Sapphire Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Sapphires swirl in pairs ; Its power may be enchanted by other gems",
     "stats": {
       "Internal ID": "741",
       "Type": "weapon",
@@ -4231,7 +4521,7 @@
     "id": "item-742",
     "name": "Emerald Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Emeralds light the night ; Its power may be enchanted by other gems",
     "stats": {
       "Internal ID": "742",
       "Type": "weapon",
@@ -4258,7 +4548,7 @@
     "id": "item-743",
     "name": "Ruby Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rubies flash double ; Its power may be enchanted by other gems",
     "stats": {
       "Internal ID": "743",
       "Type": "weapon",
@@ -4285,7 +4575,7 @@
     "id": "item-4707",
     "name": "Tragic Umbrella",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "You will fall slower while holding this",
     "stats": {
       "Internal ID": "4707",
       "Type": "weapon^tool",
@@ -4307,7 +4597,7 @@
     "id": "item-4912",
     "name": "Firecracker",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Your summons will focus struck enemies ; Strike enemies with blazing energy ; Blazing energy explodes from enemies hit by summons",
     "stats": {
       "Internal ID": "4912",
       "Type": "weapon",
@@ -4341,7 +4631,7 @@
     "id": "item-5476",
     "name": "Starcrash",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "2 summon tag damage ; Your summons will focus struck enemies ; Strike enemies with primed energy ; Meteorites fall on primed enemies hit by summons",
     "stats": {
       "Internal ID": "5476",
       "Type": "weapon",
@@ -4368,7 +4658,7 @@
     "id": "item-1156",
     "name": "Piranha Gun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Latches on to enemies for continuous damage",
     "stats": {
       "Internal ID": "1156",
       "Type": "weapon",
@@ -4392,7 +4682,7 @@
     "id": "item-1228",
     "name": "Chlorophyte Partisan",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a spore cloud",
     "stats": {
       "Internal ID": "1228",
       "Type": "weapon",
@@ -4407,7 +4697,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4415,7 +4710,7 @@
     "id": "item-1327",
     "name": "Death Sickle",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a deathly sickle",
     "stats": {
       "Internal ID": "1327",
       "Type": "weapon",
@@ -4468,7 +4763,7 @@
     "id": "item-5462",
     "name": "Flint",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'A helping hand from a former prison warden, fallen to the Malaise'",
     "stats": {
       "Internal ID": "5462",
       "Type": "weapon",
@@ -4496,7 +4791,7 @@
     "id": "item-1259",
     "name": "Flower Pow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots razor sharp flower petals at nearby enemies",
     "stats": {
       "Internal ID": "1259",
       "Type": "weapon",
@@ -4525,7 +4820,7 @@
     "id": "item-724",
     "name": "Ice Blade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots an icy bolt",
     "stats": {
       "Internal ID": "724",
       "Type": "weapon",
@@ -4539,7 +4834,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Glacier Fang",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -4569,7 +4869,7 @@
     "id": "item-671",
     "name": "Keybrand",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Deals more damage to injured foes",
     "stats": {
       "Internal ID": "671",
       "Type": "weapon",
@@ -4692,7 +4992,7 @@
     "id": "item-3823",
     "name": "Brand of the Inferno",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Right click to guard with a shield",
     "stats": {
       "Internal ID": "3823",
       "Type": "weapon",
@@ -4726,7 +5026,7 @@
     "id": "item-518",
     "name": "Crystal Storm",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons rapid fire crystal shards",
     "stats": {
       "Internal ID": "518",
       "Type": "weapon",
@@ -4801,7 +5101,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4824,7 +5129,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Titanium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4846,7 +5156,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4868,7 +5183,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4890,7 +5210,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4912,7 +5237,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4934,7 +5264,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -4942,7 +5277,7 @@
     "id": "item-561",
     "name": "Light Disc",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Greetings, programs!'",
     "stats": {
       "Internal ID": "561",
       "Type": "weapon",
@@ -4969,7 +5304,7 @@
     "id": "item-3377",
     "name": "Amber Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Ambers carve a path ; Its power may be enchanted by other gems",
     "stats": {
       "Internal ID": "3377",
       "Type": "weapon",
@@ -4997,7 +5332,7 @@
     "id": "item-4381",
     "name": "Blood Rain Bow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rains blood from the sky ; 'Reign in Blood'",
     "stats": {
       "Internal ID": "4381",
       "Type": "weapon",
@@ -5030,7 +5365,7 @@
     "id": "item-5117",
     "name": "Pew-matic Horn",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Converts bullets into random stuff ; 'ALLOWS WIRELESS TRANSFER OF INJURY!'",
     "stats": {
       "Internal ID": "5117",
       "Type": "weapon",
@@ -5093,7 +5428,7 @@
     "id": "item-1264",
     "name": "Flower of Frost",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a ball of frost",
     "stats": {
       "Internal ID": "1264",
       "Type": "weapon",
@@ -5118,7 +5453,7 @@
     "id": "item-3930",
     "name": "Celebration Mk2",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "50% chance to save ammo ; 'All good things end with a bang... or many!'",
     "stats": {
       "Internal ID": "3930",
       "Type": "weapon",
@@ -5152,7 +5487,7 @@
     "id": "item-3368",
     "name": "Arkhalis",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'I didn't get this off of a Schmoo'",
     "stats": {
       "Internal ID": "3368",
       "Type": "weapon",
@@ -5174,7 +5509,7 @@
     "id": "item-1946",
     "name": "Snowman Cannon",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Launches homing missiles",
     "stats": {
       "Internal ID": "1946",
       "Type": "weapon",
@@ -5198,7 +5533,7 @@
     "id": "item-5294",
     "name": "Hive-Five",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons killer bees after striking your foe",
     "stats": {
       "Internal ID": "5294",
       "Type": "weapon",
@@ -5217,7 +5552,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bee Wax",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5225,7 +5565,7 @@
     "id": "item-3282",
     "name": "Cascade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Hits charge a fiery explosion",
     "stats": {
       "Internal ID": "3282",
       "Type": "weapon",
@@ -5346,7 +5686,7 @@
     "id": "item-3052",
     "name": "Shadowflame Bow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots Shadowflame Arrows",
     "stats": {
       "Internal ID": "3052",
       "Type": "weapon",
@@ -5375,7 +5715,7 @@
     "id": "item-725",
     "name": "Ice Bow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots frost arrows",
     "stats": {
       "Internal ID": "725",
       "Type": "weapon",
@@ -5425,7 +5765,7 @@
     "id": "item-4463",
     "name": "Gladius",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Are you not entertained?!'",
     "stats": {
       "Internal ID": "4463",
       "Type": "weapon",
@@ -5453,7 +5793,7 @@
     "id": "item-3833",
     "name": "Explosive Trap Cane",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; A trap that explodes when enemies come near ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3833",
       "Type": "weapon",
@@ -5474,7 +5814,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ballista Cane",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5482,7 +5827,7 @@
     "id": "item-3832",
     "name": "Explosive Trap Rod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; A trap that explodes when enemies come near ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3832",
       "Type": "weapon",
@@ -5502,7 +5847,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ballista Rod",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5510,7 +5860,7 @@
     "id": "item-3834",
     "name": "Explosive Trap Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; A trap that explodes when enemies come near ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3834",
       "Type": "weapon",
@@ -5531,7 +5881,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ballista Staff",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5558,7 +5913,12 @@
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5580,7 +5940,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5602,11 +5967,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5628,7 +6003,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5650,11 +6030,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5676,11 +6066,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5702,11 +6102,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5728,11 +6138,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5754,7 +6174,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5776,11 +6201,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tin Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5802,7 +6237,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5824,7 +6264,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5846,7 +6291,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lead Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5868,7 +6318,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Iron Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5890,7 +6345,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5912,11 +6372,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5924,7 +6394,7 @@
     "id": "item-3473",
     "name": "Solar Eruption",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Strike with the fury of the sun'",
     "stats": {
       "Internal ID": "3473",
       "Type": "weapon",
@@ -5944,7 +6414,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Solar Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5967,7 +6442,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Adamantite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -5975,7 +6455,7 @@
     "id": "item-2270",
     "name": "Gatligator",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "50% chance to save ammo ; Highly inaccurate",
     "stats": {
       "Internal ID": "2270",
       "Type": "weapon",
@@ -5999,7 +6479,7 @@
     "id": "item-3287",
     "name": "Red's Throw",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3287",
       "Type": "weapon",
@@ -6021,7 +6501,7 @@
     "id": "item-3288",
     "name": "Valkyrie Yoyo",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Great for impersonating devs!'",
     "stats": {
       "Internal ID": "3288",
       "Type": "weapon",
@@ -6043,7 +6523,7 @@
     "id": "item-4680",
     "name": "Dark Harvest",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Your summons will focus struck enemies ; Strike enemies with dark energy to gain whip attack speed ; Dark energy jumps from enemies hit by summons",
     "stats": {
       "Internal ID": "4680",
       "Type": "weapon",
@@ -6072,7 +6552,7 @@
     "id": "item-682",
     "name": "Marrow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots fast bone arrows that shatter into shards",
     "stats": {
       "Internal ID": "682",
       "Type": "weapon",
@@ -6096,7 +6576,7 @@
     "id": "item-1258",
     "name": "Stynger",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots an explosive bolt ; Does extra damage on a direct hit",
     "stats": {
       "Internal ID": "1258",
       "Type": "weapon",
@@ -6123,7 +6603,7 @@
     "id": "item-2584",
     "name": "Pirate Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons pirates to fight for you",
     "stats": {
       "Internal ID": "2584",
       "Type": "weapon",
@@ -6179,7 +6659,7 @@
     "id": "item-1227",
     "name": "Chlorophyte Saber",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Enchanted with glowing spores",
     "stats": {
       "Internal ID": "1227",
       "Type": "weapon",
@@ -6194,7 +6674,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6325,15 +6810,30 @@
     "recipes": [
       {
         "station": "Bone Welder",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bone Block Wall",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bone Block Wall",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bone Platform",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -6363,7 +6863,7 @@
     "id": "item-1244",
     "name": "Nimbus Rod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a cloud to rain down on your foes",
     "stats": {
       "Internal ID": "1244",
       "Type": "weapon",
@@ -6388,7 +6888,7 @@
     "id": "item-1256",
     "name": "Crimson Rod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a cloud to rain blood on your foes",
     "stats": {
       "Internal ID": "1256",
       "Type": "weapon",
@@ -6422,7 +6922,7 @@
     "id": "item-5119",
     "name": "Houndius Shootius",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; Summons an arcane construct to shoot optic blasts at your enemies ; 'Oh me oh my, look at that eye!'",
     "stats": {
       "Internal ID": "5119",
       "Type": "weapon",
@@ -6499,7 +6999,7 @@
     "id": "item-5688",
     "name": "Slime Whip",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "3 summon tag damage ; Whip crack can ignite enemies",
     "stats": {
       "Internal ID": "5688",
       "Type": "weapon",
@@ -6518,7 +7018,12 @@
     "recipes": [
       {
         "station": "Solidifier",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gel",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6526,7 +7031,7 @@
     "id": "item-534",
     "name": "Shotgun",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Fires a spread of bullets",
     "stats": {
       "Internal ID": "534",
       "Type": "weapon^crafting material",
@@ -6544,7 +7049,7 @@
     "id": "item-533",
     "name": "Megashark",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "50% chance to save ammo ; 'Minishark's older brother'",
     "stats": {
       "Internal ID": "533",
       "Type": "weapon",
@@ -6614,7 +7119,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Meteorite Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
@@ -6630,7 +7140,7 @@
     "id": "item-98",
     "name": "Minishark",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "33% chance to save ammo ; 'Half shark, half gun, completely awesome.'",
     "stats": {
       "Internal ID": "98",
       "Type": "weapon^crafting material",
@@ -6847,7 +7357,7 @@
     "id": "item-2365",
     "name": "Imp Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons an imp to fight for you",
     "stats": {
       "Internal ID": "2365",
       "Type": "weapon",
@@ -6867,7 +7377,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hellstone Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -6948,7 +7463,7 @@
     "id": "item-218",
     "name": "Flamelash",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a controllable ball of fire",
     "stats": {
       "Internal ID": "218",
       "Type": "weapon",
@@ -6992,7 +7507,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7000,7 +7520,7 @@
     "id": "item-3006",
     "name": "Life Drain",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Drains life from enemies",
     "stats": {
       "Internal ID": "3006",
       "Type": "weapon",
@@ -7030,7 +7550,7 @@
     "id": "item-1786",
     "name": "Sickle",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "Allows the collection of hay from grass",
     "stats": {
       "Internal ID": "1786",
       "Type": "weapon^tool",
@@ -7080,7 +7600,7 @@
     "id": "item-197",
     "name": "Star Cannon",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Shoots fallen stars",
     "stats": {
       "Internal ID": "197",
       "Type": "weapon^crafting material",
@@ -7102,7 +7622,7 @@
     "id": "item-426",
     "name": "Breaker Blade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Deals more damage to unhurt enemies",
     "stats": {
       "Internal ID": "426",
       "Type": "weapon",
@@ -7131,7 +7651,7 @@
     "id": "item-964",
     "name": "Boomstick",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Fires a spread of bullets",
     "stats": {
       "Internal ID": "964",
       "Type": "weapon",
@@ -7205,7 +7725,7 @@
     "id": "item-759",
     "name": "Rocket Launcher",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Does extra damage on a direct hit",
     "stats": {
       "Internal ID": "759",
       "Type": "weapon",
@@ -7301,7 +7821,7 @@
     "id": "item-5463",
     "name": "Barnacle Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; Summons a hanging barnacle to poison enemies",
     "stats": {
       "Internal ID": "5463",
       "Type": "weapon",
@@ -7323,7 +7843,7 @@
     "id": "item-4144",
     "name": "Terragrim",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Unleashes a dicing flurry",
     "stats": {
       "Internal ID": "4144",
       "Type": "weapon",
@@ -7352,7 +7872,7 @@
     "id": "item-2364",
     "name": "Hornet Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a hornet to fight for you",
     "stats": {
       "Internal ID": "2364",
       "Type": "weapon",
@@ -7372,7 +7892,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Bee Wax",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7602,7 +8127,7 @@
     "id": "item-3116",
     "name": "Bouncy Grenade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that will not destroy tiles ; Very bouncy",
     "stats": {
       "Internal ID": "3116",
       "Type": "weapon",
@@ -7629,7 +8154,7 @@
     "id": "item-5074",
     "name": "Spinal Tap",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "7 summon tag damage ; Your summons will focus struck enemies ; Performs better against multiple targets than most whips ; 'This goes to eleven'",
     "stats": {
       "Internal ID": "5074",
       "Type": "weapon",
@@ -7671,7 +8196,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7707,7 +8237,7 @@
     "id": "item-4281",
     "name": "Finch Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a baby finch to fight for you",
     "stats": {
       "Internal ID": "4281",
       "Type": "weapon",
@@ -7726,7 +8256,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Living Wood Wand",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -7741,7 +8276,7 @@
     "id": "item-2551",
     "name": "Spider Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons spiders to fight for you",
     "stats": {
       "Internal ID": "2551",
       "Type": "weapon",
@@ -7762,11 +8297,21 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Spider Fang",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7774,7 +8319,7 @@
     "id": "item-6153",
     "name": "Glacier Fang",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Launches a charged icicle lance",
     "stats": {
       "Internal ID": "6153",
       "Type": "weapon",
@@ -7794,7 +8339,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Snowball Cannon",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -7824,7 +8374,7 @@
     "id": "item-6154",
     "name": "Mystic Bloom",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Blooms mystic petals",
     "stats": {
       "Internal ID": "6154",
       "Type": "weapon",
@@ -7875,7 +8425,7 @@
     "id": "item-496",
     "name": "Ice Rod",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "Summons a block of ice",
     "stats": {
       "Internal ID": "496",
       "Type": "weapon^tool",
@@ -7894,7 +8444,7 @@
     "id": "item-6152",
     "name": "Daybloom Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots small magical pellets ; 'Full of hopes, dreams, and sticky gel!'",
     "stats": {
       "Internal ID": "6152",
       "Type": "weapon",
@@ -7936,7 +8486,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Tungsten Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -7967,7 +8522,7 @@
     "id": "item-1571",
     "name": "Scourge of the Corruptor",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A powerful javelin that unleashes tiny eaters",
     "stats": {
       "Internal ID": "1571",
       "Type": "weapon",
@@ -7991,7 +8546,7 @@
     "id": "item-1569",
     "name": "Vampire Knives",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rapidly throw life stealing daggers",
     "stats": {
       "Internal ID": "1569",
       "Type": "weapon",
@@ -8043,7 +8598,7 @@
     "id": "item-905",
     "name": "Coin Gun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Uses coins for ammo ; Higher valued coins do more damage",
     "stats": {
       "Internal ID": "905",
       "Type": "weapon",
@@ -8092,7 +8647,7 @@
     "id": "item-6173",
     "name": "Arc Surge",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Unleashes powerful lightning to strike your foes ; 'Unlimited POWER!'",
     "stats": {
       "Internal ID": "6173",
       "Type": "weapon",
@@ -8136,7 +8691,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ebonwood",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8144,7 +8704,7 @@
     "id": "item-266",
     "name": "Sandgun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'This is a good idea!'",
     "stats": {
       "Internal ID": "266",
       "Type": "weapon",
@@ -8166,7 +8726,7 @@
     "id": "item-3106",
     "name": "Psycho Knife",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Allows you to go into stealth mode",
     "stats": {
       "Internal ID": "3106",
       "Type": "weapon",
@@ -8214,7 +8774,12 @@
     "recipes": [
       {
         "station": "Solidifier",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gel",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8222,7 +8787,7 @@
     "id": "item-5096",
     "name": "Ham Bat",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Grows more powerful the better fed you are ; Defeating enemies temporarily improves healing ; 'TIS A WEAPON O' PIG BUTT!'",
     "stats": {
       "Internal ID": "5096",
       "Type": "weapon",
@@ -8251,7 +8816,7 @@
     "id": "item-760",
     "name": "Proximity Mine Launcher",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Mines deal triple damage when armed",
     "stats": {
       "Internal ID": "760",
       "Type": "weapon",
@@ -8293,7 +8858,7 @@
     "id": "item-739",
     "name": "Amethyst Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Amethysts find their path ; Its power may be enchanted by other gems",
     "stats": {
       "Internal ID": "739",
       "Type": "weapon",
@@ -8320,7 +8885,7 @@
     "id": "item-5478",
     "name": "Electric Eel",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "12 summon tag damage ; 5% summon tag critical strike chance ; Your summons will focus struck enemies ; Strike enemies with electric energy ; Electric energy resonates between enemies hit by summons",
     "stats": {
       "Internal ID": "5478",
       "Type": "weapon",
@@ -8354,7 +8919,7 @@
     "id": "item-1122",
     "name": "Possessed Hatchet",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Chases after your enemy",
     "stats": {
       "Internal ID": "1122",
       "Type": "weapon",
@@ -8383,7 +8948,7 @@
     "id": "item-723",
     "name": "Beam Sword",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a beam of light",
     "stats": {
       "Internal ID": "723",
       "Type": "weapon",
@@ -8407,7 +8972,7 @@
     "id": "item-5012",
     "name": "Flaming Mace",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'May the fire light your way'",
     "stats": {
       "Internal ID": "5012",
       "Type": "weapon",
@@ -8434,7 +8999,7 @@
     "id": "item-272",
     "name": "Demon Scythe",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Casts a demon scythe",
     "stats": {
       "Internal ID": "272",
       "Type": "weapon",
@@ -8502,7 +9067,7 @@
     "id": "item-422",
     "name": "Holy Water",
     "category": "weapons",
-    "description": "miscellaneous^weapon.",
+    "description": "Spreads the Hallow to some blocks",
     "stats": {
       "Internal ID": "422",
       "Type": "miscellaneous^weapon",
@@ -8529,7 +9094,7 @@
     "id": "item-423",
     "name": "Unholy Water",
     "category": "weapons",
-    "description": "miscellaneous^weapon.",
+    "description": "Spreads the Corruption to some blocks",
     "stats": {
       "Internal ID": "423",
       "Type": "miscellaneous^weapon",
@@ -8555,7 +9120,7 @@
     "id": "item-3477",
     "name": "Blood Water",
     "category": "weapons",
-    "description": "miscellaneous^weapon.",
+    "description": "Spreads the Crimson to some blocks",
     "stats": {
       "Internal ID": "3477",
       "Type": "miscellaneous^weapon",
@@ -8577,7 +9142,7 @@
     "id": "item-1931",
     "name": "Blizzard Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Showers an area with icicles",
     "stats": {
       "Internal ID": "1931",
       "Type": "weapon",
@@ -8602,7 +9167,7 @@
     "id": "item-1306",
     "name": "Ice Sickle",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots an icy sickle",
     "stats": {
       "Internal ID": "1306",
       "Type": "weapon",
@@ -8655,7 +9220,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ice Boomerang",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -8688,7 +9258,7 @@
     "id": "item-121",
     "name": "Volcano",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "'It's made out of fire!'",
     "stats": {
       "Internal ID": "121",
       "Type": "weapon^crafting material",
@@ -8702,7 +9272,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hellstone Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8710,7 +9285,7 @@
     "id": "item-937",
     "name": "Land Mine",
     "category": "weapons",
-    "description": "furniture^mechanism^weapon.",
+    "description": "Explodes when stepped on or signalled",
     "stats": {
       "Internal ID": "937",
       "Type": "furniture^mechanism^weapon",
@@ -8729,7 +9304,7 @@
     "id": "item-5477",
     "name": "Vulgar Display of Flower",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "9 summon tag damage ; Your summons will focus struck enemies ; Strike enemies with volatile energy ; Violent petals bloom from enemies hit by summons ; 'A thorn-barbed whip ripped from the Queen of the Jungle herself? Metal!'",
     "stats": {
       "Internal ID": "5477",
       "Type": "weapon",
@@ -8778,11 +9353,21 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Palladium Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8826,7 +9411,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Crimtane Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8834,7 +9424,7 @@
     "id": "item-946",
     "name": "Umbrella",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "You will fall slower while holding this",
     "stats": {
       "Internal ID": "946",
       "Type": "weapon^tool",
@@ -8872,7 +9462,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Demonite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -8909,7 +9504,7 @@
     "id": "item-2188",
     "name": "Venom Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a venom fang that pierces multiple enemies",
     "stats": {
       "Internal ID": "2188",
       "Type": "weapon",
@@ -8974,7 +9569,7 @@
     "id": "item-3870",
     "name": "Betsy's Wrath",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Splashes defense reducing miasma!",
     "stats": {
       "Internal ID": "3870",
       "Type": "weapon",
@@ -9009,7 +9604,7 @@
     "id": "item-3548",
     "name": "Happy Grenade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that will not destroy tiles",
     "stats": {
       "Internal ID": "3548",
       "Type": "weapon",
@@ -9037,7 +9632,7 @@
     "id": "item-434",
     "name": "Clockwork Assault Rifle",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Three round burst ; Only the first shot consumes ammo",
     "stats": {
       "Internal ID": "434",
       "Type": "weapon",
@@ -9066,7 +9661,7 @@
     "id": "item-4270",
     "name": "Blood Thorn",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons blood thorns from the ground",
     "stats": {
       "Internal ID": "4270",
       "Type": "weapon",
@@ -9152,7 +9747,7 @@
     "id": "item-1308",
     "name": "Poison Staff",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Shoots a poison fang that pierces multiple enemies",
     "stats": {
       "Internal ID": "1308",
       "Type": "weapon^crafting material",
@@ -9194,7 +9789,7 @@
     "id": "item-1254",
     "name": "Sniper Rifle",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a powerful, high velocity bullet ; Right click to zoom out",
     "stats": {
       "Internal ID": "1254",
       "Type": "weapon",
@@ -9218,7 +9813,7 @@
     "id": "item-3542",
     "name": "Nebula Blaze",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'From Orion's belt to the palm of your hand'",
     "stats": {
       "Internal ID": "3542",
       "Type": "weapon",
@@ -9239,7 +9834,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Nebula Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -9247,7 +9847,7 @@
     "id": "item-4760",
     "name": "Sergeant United Shield",
     "category": "weapons",
-    "description": "weapon^shield.",
+    "description": "'I can do this all day'",
     "stats": {
       "Internal ID": "4760",
       "Type": "weapon^shield",
@@ -9291,7 +9891,7 @@
     "id": "item-6164",
     "name": "Ruinous Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons forbidden ruins to fight for you",
     "stats": {
       "Internal ID": "6164",
       "Type": "weapon",
@@ -9319,7 +9919,7 @@
     "id": "item-389",
     "name": "Dao of Pow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Has a chance to confuse ; 'Find your inner pieces'",
     "stats": {
       "Internal ID": "389",
       "Type": "weapon",
@@ -9384,7 +9984,12 @@
     "recipes": [
       {
         "station": "Work Bench",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Rich Mahogany",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -9406,7 +10011,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Ice Blade",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -9436,7 +10046,7 @@
     "id": "item-1309",
     "name": "Slime Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a baby slime to fight for you",
     "stats": {
       "Internal ID": "1309",
       "Type": "weapon",
@@ -9605,7 +10215,7 @@
     "id": "item-3825",
     "name": "Ballista Cane",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; A slow but high damage tower that shoots piercing bolts ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3825",
       "Type": "weapon",
@@ -9626,7 +10236,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flameburst Cane",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -9634,7 +10249,7 @@
     "id": "item-3824",
     "name": "Ballista Rod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; A slow but high damage tower that shoots piercing bolts ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3824",
       "Type": "weapon",
@@ -9654,7 +10269,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flameburst Rod",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -9662,7 +10282,7 @@
     "id": "item-3826",
     "name": "Ballista Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; A slow but high damage tower that shoots piercing bolts ; Costs 10 Etherian Mana per use while defending an Eternia Crystal",
     "stats": {
       "Internal ID": "3826",
       "Type": "weapon",
@@ -9683,7 +10303,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Flameburst Staff",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -9756,7 +10381,7 @@
     "id": "item-2223",
     "name": "Pulse Bow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots a charged arrow",
     "stats": {
       "Internal ID": "2223",
       "Type": "weapon",
@@ -9780,7 +10405,7 @@
     "id": "item-4790",
     "name": "Hallowed Jousting Lance",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Build momentum to increase attack power",
     "stats": {
       "Internal ID": "4790",
       "Type": "weapon",
@@ -9800,7 +10425,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -9808,7 +10438,7 @@
     "id": "item-5460",
     "name": "Barrel Launcher",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Barrels deal more damage when bounced. ; 'Derelict Distillery, 2020 Vintage'",
     "stats": {
       "Internal ID": "5460",
       "Type": "weapon",
@@ -9862,7 +10492,7 @@
     "id": "item-5629",
     "name": "Acorn Slingshot",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "Fires acorns that plant themselves when they land",
     "stats": {
       "Internal ID": "5629",
       "Type": "weapon^tool",
@@ -9910,7 +10540,7 @@
     "id": "item-2622",
     "name": "Razorblade Typhoon",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Casts fast moving razorwheels",
     "stats": {
       "Internal ID": "2622",
       "Type": "weapon",
@@ -9940,7 +10570,7 @@
     "id": "item-1947",
     "name": "North Pole",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots an icy spear that rains snowflakes",
     "stats": {
       "Internal ID": "1947",
       "Type": "weapon",
@@ -9964,7 +10594,7 @@
     "id": "item-1130",
     "name": "Beenade",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Explodes into a swarm of bees",
     "stats": {
       "Internal ID": "1130",
       "Type": "weapon",
@@ -10044,7 +10674,7 @@
     "id": "item-3315",
     "name": "Format:C",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Critical hits deal extra damage",
     "stats": {
       "Internal ID": "3315",
       "Type": "weapon",
@@ -10101,7 +10731,7 @@
     "id": "item-1445",
     "name": "Inferno Fork",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Launches a ball of fire that explodes into a raging inferno",
     "stats": {
       "Internal ID": "1445",
       "Type": "weapon",
@@ -10140,7 +10770,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Demonite Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10148,7 +10783,7 @@
     "id": "item-2611",
     "name": "Flairoon",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Spews homing bubbles ; Right click to toggle modes",
     "stats": {
       "Internal ID": "2611",
       "Type": "weapon",
@@ -10165,7 +10800,7 @@
     "id": "item-5526",
     "name": "Flairon",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Spews homing bubbles ; Right click to toggle modes",
     "stats": {
       "Internal ID": "5526",
       "Type": "weapon",
@@ -10255,7 +10890,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Hallowed Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10263,7 +10903,7 @@
     "id": "item-3014",
     "name": "Clinger Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a wall of cursed flames",
     "stats": {
       "Internal ID": "3014",
       "Type": "weapon",
@@ -10293,7 +10933,7 @@
     "id": "item-3859",
     "name": "Aerial Bane",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots splitting arrows, deals more damage to airborne enemies",
     "stats": {
       "Internal ID": "3859",
       "Type": "weapon",
@@ -10327,7 +10967,7 @@
     "id": "item-1444",
     "name": "Shadowbeam Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Creates a shadow beam that bounces off walls",
     "stats": {
       "Internal ID": "1444",
       "Type": "weapon",
@@ -10380,7 +11020,7 @@
     "id": "item-495",
     "name": "Rainbow Rod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Casts a controllable rainbow",
     "stats": {
       "Internal ID": "495",
       "Type": "weapon",
@@ -10408,7 +11048,7 @@
     "id": "item-1910",
     "name": "Elf Melter",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Uses gel for ammo ; Ignores 15 points of enemy Defense",
     "stats": {
       "Internal ID": "1910",
       "Type": "weapon",
@@ -10432,7 +11072,7 @@
     "id": "item-506",
     "name": "Flamethrower",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Uses gel for ammo ; Ignores 15 points of enemy Defense",
     "stats": {
       "Internal ID": "506",
       "Type": "weapon",
@@ -10455,7 +11095,7 @@
     "id": "item-676",
     "name": "Frostbrand",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots an icy bolt",
     "stats": {
       "Internal ID": "676",
       "Type": "weapon",
@@ -10479,7 +11119,7 @@
     "id": "item-1782",
     "name": "Candy Corn Rifle",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "33% chance to save ammo",
     "stats": {
       "Internal ID": "1782",
       "Type": "weapon",
@@ -10502,7 +11142,7 @@
     "id": "item-1337",
     "name": "Bunny Cannon",
     "category": "weapons",
-    "description": "furniture^weapon^mechanism.",
+    "description": "Right click to adjust trajectory ; Use a torch or wire signal to fire",
     "stats": {
       "Internal ID": "1337",
       "Type": "furniture^weapon^mechanism",
@@ -10521,7 +11161,7 @@
     "id": "item-3569",
     "name": "Lunar Portal Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; Summons a lunar portal to shoot lasers at your enemies",
     "stats": {
       "Internal ID": "3569",
       "Type": "weapon",
@@ -10589,7 +11229,7 @@
     "id": "item-5118",
     "name": "Weather Pain",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Ignores 10 points of enemy Defense ; 'What a pane... heh'",
     "stats": {
       "Internal ID": "5118",
       "Type": "weapon",
@@ -10623,7 +11263,7 @@
     "id": "item-5005",
     "name": "Terraprisma",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons an Enchanted Sword to fight for you",
     "stats": {
       "Internal ID": "5005",
       "Type": "weapon",
@@ -10651,7 +11291,7 @@
     "id": "item-1226",
     "name": "Chlorophyte Claymore",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Emits spore clouds as it is swung ; Smashing the ground unleashes many spore clouds",
     "stats": {
       "Internal ID": "1226",
       "Type": "weapon",
@@ -10666,7 +11306,12 @@
     "recipes": [
       {
         "station": "Mythril Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Chlorophyte Bar",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -10674,7 +11319,7 @@
     "id": "item-3571",
     "name": "Rainbow Crystal Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; Summons a radiant crystal that banishes your enemies ; 'The colors, Duke, the colors!'",
     "stats": {
       "Internal ID": "3571",
       "Type": "weapon",
@@ -10708,7 +11353,7 @@
     "id": "item-3836",
     "name": "Ghastly Glaive",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons ghosts as it hits enemies",
     "stats": {
       "Internal ID": "3836",
       "Type": "weapon",
@@ -10742,7 +11387,7 @@
     "id": "item-1572",
     "name": "Staff of the Frost Hydra",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sentry ; Summons a powerful frost hydra to spit ice at your enemies",
     "stats": {
       "Internal ID": "1572",
       "Type": "weapon",
@@ -10766,7 +11411,7 @@
     "id": "item-4060",
     "name": "Super Star Shooter",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Sure, Brain, but where are you going to get enough stars for this?'",
     "stats": {
       "Internal ID": "4060",
       "Type": "weapon",
@@ -10794,7 +11439,7 @@
     "id": "item-4273",
     "name": "Vampire Frog Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a vampire frog to fight for you",
     "stats": {
       "Internal ID": "4273",
       "Type": "weapon",
@@ -10832,7 +11477,7 @@
     "id": "item-3249",
     "name": "Deadly Sphere Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a deadly sphere to fight for you",
     "stats": {
       "Internal ID": "3249",
       "Type": "weapon",
@@ -10861,7 +11506,7 @@
     "id": "item-1296",
     "name": "Staff of Earth",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a powerful boulder",
     "stats": {
       "Internal ID": "1296",
       "Type": "weapon",
@@ -10891,7 +11536,7 @@
     "id": "item-3541",
     "name": "Last Prism",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Fire a lifeform disintegration rainbow'",
     "stats": {
       "Internal ID": "3541",
       "Type": "weapon",
@@ -10926,7 +11571,7 @@
     "id": "item-6148",
     "name": "Trusty Cattiva",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "Summons Trusty Cattiva to fight for you ; A lovely pal that also helps your mining efforts ; Right click to pet it! ; Its trust empowers it, and improved its 'Punch Flurry'!",
     "stats": {
       "Internal ID": "6148",
       "Type": "weapon^tool",
@@ -10954,7 +11599,7 @@
     "id": "item-5663",
     "name": "Cattiva",
     "category": "weapons",
-    "description": "weapon^tool^crafting material.",
+    "description": "Summons Cattiva to fight for you ; A lovely pal that also helps your mining efforts ; Right click to pet it!",
     "stats": {
       "Internal ID": "5663",
       "Type": "weapon^tool^crafting material",
@@ -11022,7 +11667,12 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Sturdy Fossil",
+            "amount": "20"
+          }
+        ]
       }
     ]
   },
@@ -11030,7 +11680,7 @@
     "id": "item-3543",
     "name": "Daybreak",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'Rend your foes asunder with a spear of light!'",
     "stats": {
       "Internal ID": "3543",
       "Type": "weapon",
@@ -11050,7 +11700,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Solar Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11058,7 +11713,7 @@
     "id": "item-6155",
     "name": "Lightning Strike",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons lightning strikes from the sky",
     "stats": {
       "Internal ID": "6155",
       "Type": "weapon",
@@ -11087,7 +11742,7 @@
     "id": "item-5519",
     "name": "Axearang",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "'Reach out and chop someone'",
     "stats": {
       "Internal ID": "5519",
       "Type": "weapon^tool",
@@ -11107,7 +11762,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Axe of Regrowth",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11115,7 +11775,7 @@
     "id": "item-2888",
     "name": "The Bee's Knees",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Wooden arrows turn into a column of bees",
     "stats": {
       "Internal ID": "2888",
       "Type": "weapon",
@@ -11148,7 +11808,7 @@
     "id": "item-3019",
     "name": "Hellwing Bow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Wooden arrows turn into flaming bats",
     "stats": {
       "Internal ID": "3019",
       "Type": "weapon",
@@ -11181,7 +11841,7 @@
     "id": "item-3540",
     "name": "Phantasm",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "66% chance to save ammo",
     "stats": {
       "Internal ID": "3540",
       "Type": "weapon",
@@ -11201,7 +11861,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Vortex Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11209,7 +11874,7 @@
     "id": "item-2624",
     "name": "Tsunami",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots 5 arrows at a time",
     "stats": {
       "Internal ID": "2624",
       "Type": "weapon",
@@ -11238,7 +11903,7 @@
     "id": "item-2535",
     "name": "Optic Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons twins to fight for you",
     "stats": {
       "Internal ID": "2535",
       "Type": "weapon",
@@ -11267,7 +11932,7 @@
     "id": "item-4269",
     "name": "Sanguine Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a sanguine bat to fight for you",
     "stats": {
       "Internal ID": "4269",
       "Type": "weapon",
@@ -11296,7 +11961,7 @@
     "id": "item-3030",
     "name": "Flying Knife",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Throws a controllable flying knife",
     "stats": {
       "Internal ID": "3030",
       "Type": "weapon",
@@ -11325,7 +11990,7 @@
     "id": "item-3029",
     "name": "Daedalus Stormbow",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots arrows from the sky",
     "stats": {
       "Internal ID": "3029",
       "Type": "weapon",
@@ -11354,7 +12019,7 @@
     "id": "item-5479",
     "name": "Constellation",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "15 summon tag damage ; 15% summon tag critical strike chance ; Your summons will focus struck enemies ; Strike enemies with cosmic energy ; Cosmic energy grows from enemies hit by summons ; Strike again to scatter a constellation of stars",
     "stats": {
       "Internal ID": "5479",
       "Type": "weapon",
@@ -11371,7 +12036,7 @@
     "id": "item-4911",
     "name": "Cool Whip",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "6 summon tag damage ; Your summons will focus struck enemies ; Strike enemies to summon a friendly snowflake ; 'Let me have some of that cool whip'",
     "stats": {
       "Internal ID": "4911",
       "Type": "weapon",
@@ -11399,7 +12064,7 @@
     "id": "item-3821",
     "name": "Ale Tosser",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "69% chance to save ammo",
     "stats": {
       "Internal ID": "3821",
       "Type": "weapon",
@@ -11451,7 +12116,7 @@
     "id": "item-5473",
     "name": "Cobwhip",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "3 summon tag damage ; Your summons will focus struck enemies ; Strike enemies to summon a tiny spider",
     "stats": {
       "Internal ID": "5473",
       "Type": "weapon",
@@ -11478,7 +12143,7 @@
     "id": "item-3051",
     "name": "Crystal Vile Shard",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a massive crystal spike ; Ignores 10 points of enemy Defense",
     "stats": {
       "Internal ID": "3051",
       "Type": "weapon",
@@ -11508,7 +12173,7 @@
     "id": "item-3858",
     "name": "Sky Dragon's Fury",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Right click while holding for an alternate attack!",
     "stats": {
       "Internal ID": "3858",
       "Type": "weapon",
@@ -11542,7 +12207,7 @@
     "id": "item-4607",
     "name": "Desert Tiger Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a white tiger to fight for you",
     "stats": {
       "Internal ID": "4607",
       "Type": "weapon",
@@ -11571,7 +12236,7 @@
     "id": "item-3531",
     "name": "Stardust Dragon Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a stardust dragon to fight for you ; 'Who needs a horde of minions when you have a giant dragon?'",
     "stats": {
       "Internal ID": "3531",
       "Type": "weapon",
@@ -11591,7 +12256,12 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Stardust Fragment",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -11864,7 +12534,7 @@
     "id": "item-1513",
     "name": "Paladin's Hammer",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A powerful returning hammer",
     "stats": {
       "Internal ID": "1513",
       "Type": "weapon",
@@ -11888,7 +12558,7 @@
     "id": "item-744",
     "name": "Diamond Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Diamonds shine brilliantly ; Its power may be enchanted by other gems",
     "stats": {
       "Internal ID": "744",
       "Type": "weapon",
@@ -11915,7 +12585,7 @@
     "id": "item-165",
     "name": "Water Bolt",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Casts a slow moving bolt of water",
     "stats": {
       "Internal ID": "165",
       "Type": "weapon",
@@ -11939,7 +12609,7 @@
     "id": "item-928",
     "name": "Cannon",
     "category": "weapons",
-    "description": "furniture^weapon^mechanism.",
+    "description": "Right click to adjust trajectory ; Use a torch or wire signal to fire",
     "stats": {
       "Internal ID": "928",
       "Type": "furniture^weapon^mechanism",
@@ -11958,7 +12628,7 @@
     "id": "item-3115",
     "name": "Bouncy Bomb",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that will destroy most tiles ; Very bouncy",
     "stats": {
       "Internal ID": "3115",
       "Type": "weapon",
@@ -11985,7 +12655,7 @@
     "id": "item-235",
     "name": "Sticky Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will destroy most tiles ; 'Tossing may be difficult.'",
     "stats": {
       "Internal ID": "235",
       "Type": "weapon^crafting material",
@@ -12007,7 +12677,7 @@
     "id": "item-4423",
     "name": "Scarab Bomb",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A narrow explosion that will destroy most tiles ; Explosion aims away from your position",
     "stats": {
       "Internal ID": "4423",
       "Type": "weapon",
@@ -12046,7 +12716,7 @@
     "id": "item-5594",
     "name": "Power Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A large explosion that will destroy most tiles ; Can destroy hardmode ores",
     "stats": {
       "Internal ID": "5594",
       "Type": "weapon^crafting material",
@@ -12074,14 +12744,14 @@
     "id": "item-5542",
     "name": "Freeze Bomb",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that will freeze water",
     "stats": {
       "Internal ID": "5542",
       "Type": "weapon",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "2 Silver",
-      "Damage": "0 (to enemies) 1 (to user)",
+      "Damage": "0 (to enemies) ; 1 (to user)",
       "Knockback": "12"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -12095,7 +12765,7 @@
     "id": "item-113",
     "name": "Magic Missile",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Casts a controllable missile",
     "stats": {
       "Internal ID": "113",
       "Type": "weapon^crafting material",
@@ -12124,7 +12794,7 @@
     "id": "item-3196",
     "name": "Bomb Fish",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that will destroy most tiles",
     "stats": {
       "Internal ID": "3196",
       "Type": "weapon",
@@ -12145,7 +12815,7 @@
     "id": "item-4827",
     "name": "Dry Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will absorb liquid",
     "stats": {
       "Internal ID": "4827",
       "Type": "weapon^crafting material",
@@ -12165,15 +12835,30 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Wet Bomb",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Lava Bomb",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Honey Bomb",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -12181,7 +12866,7 @@
     "id": "item-4824",
     "name": "Wet Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will spread water",
     "stats": {
       "Internal ID": "4824",
       "Type": "weapon^crafting material",
@@ -12201,7 +12886,12 @@
     "recipes": [
       {
         "station": "Water",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Dry Bomb",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12221,7 +12911,7 @@
     "id": "item-4825",
     "name": "Lava Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will spread lava",
     "stats": {
       "Internal ID": "4825",
       "Type": "weapon^crafting material",
@@ -12241,7 +12931,12 @@
     "recipes": [
       {
         "station": "Lava",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Dry Bomb",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -12249,7 +12944,7 @@
     "id": "item-4826",
     "name": "Honey Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will spread honey",
     "stats": {
       "Internal ID": "4826",
       "Type": "weapon^crafting material",
@@ -12269,7 +12964,12 @@
     "recipes": [
       {
         "station": "Honey",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Dry Bomb",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -12277,7 +12977,7 @@
     "id": "item-4908",
     "name": "Dirt Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will spread dirt",
     "stats": {
       "Internal ID": "4908",
       "Type": "weapon^crafting material",
@@ -12304,7 +13004,7 @@
     "id": "item-4909",
     "name": "Sticky Dirt Bomb",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A small explosion that will spread dirt ; 'Tossing may be difficult.'",
     "stats": {
       "Internal ID": "4909",
       "Type": "weapon",
@@ -12335,7 +13035,7 @@
     "id": "item-5595",
     "name": "Sticky Power Bomb",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A large explosion that will destroy most tiles ; Can destroy hardmode ores ; 'Tossing may be difficult.'",
     "stats": {
       "Internal ID": "5595",
       "Type": "weapon",
@@ -12367,7 +13067,7 @@
     "id": "item-167",
     "name": "Dynamite",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A large explosion that will destroy most tiles",
     "stats": {
       "Internal ID": "167",
       "Type": "weapon^crafting material",
@@ -12396,7 +13096,7 @@
     "id": "item-4923",
     "name": "Starlight",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Stabs with unmatched speed",
     "stats": {
       "Internal ID": "4923",
       "Type": "weapon",
@@ -12430,7 +13130,7 @@
     "id": "item-2896",
     "name": "Sticky Dynamite",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A large explosion that will destroy most tiles ; 'Tossing may be difficult.'",
     "stats": {
       "Internal ID": "2896",
       "Type": "weapon",
@@ -12457,7 +13157,7 @@
     "id": "item-3547",
     "name": "Bouncy Dynamite",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "A large explosion that will destroy most tiles ; 'This will prove to be a terrible idea'",
     "stats": {
       "Internal ID": "3547",
       "Type": "weapon",
@@ -12484,7 +13184,7 @@
     "id": "item-5480",
     "name": "Possession",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "25 summon tag damage ; 10% summon tag critical strike chance ; Your summons will focus struck enemies ; Strike enemies with prophetic energy ; Visions strike enemies hit by summons",
     "stats": {
       "Internal ID": "5480",
       "Type": "weapon",
@@ -12518,7 +13218,7 @@
     "id": "item-6171",
     "name": "Bejeweled Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Draws upon the power of many gems",
     "stats": {
       "Internal ID": "6171",
       "Type": "weapon",
@@ -12568,7 +13268,7 @@
     "id": "item-5456",
     "name": "Mushroom Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a mushroom boi to fight for you ; 'Get Mushed Boi!'",
     "stats": {
       "Internal ID": "5456",
       "Type": "weapon",
@@ -12599,7 +13299,7 @@
     "id": "item-1178",
     "name": "Leaf Blower",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Rapidly shoots razor sharp leaves",
     "stats": {
       "Internal ID": "1178",
       "Type": "weapon",
@@ -12629,7 +13329,7 @@
     "id": "item-190",
     "name": "Blade of Grass",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Has a chance to poison enemies",
     "stats": {
       "Internal ID": "190",
       "Type": "weapon^crafting material",
@@ -12655,7 +13355,7 @@
     "id": "item-64",
     "name": "Vilethorn",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a vile thorn",
     "stats": {
       "Internal ID": "64",
       "Type": "weapon",
@@ -12703,15 +13403,30 @@
     "recipes": [
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Bar",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -12739,7 +13454,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Zenith",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -12747,7 +13467,7 @@
     "id": "item-1123",
     "name": "Bee Keeper",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Summons killer bees after striking your foe ; Causes confusion",
     "stats": {
       "Internal ID": "1123",
       "Type": "weapon^crafting material",
@@ -12761,7 +13481,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12781,7 +13506,7 @@
     "id": "item-989",
     "name": "Enchanted Sword",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Shoots an enchanted sword beam",
     "stats": {
       "Internal ID": "989",
       "Type": "weapon^crafting material",
@@ -12795,7 +13520,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12835,7 +13565,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12870,7 +13605,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12910,7 +13650,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12930,7 +13675,7 @@
     "id": "item-3065",
     "name": "Star Wrath",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Causes stars to rain from the sky",
     "stats": {
       "Internal ID": "3065",
       "Type": "weapon^crafting material",
@@ -12950,7 +13695,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -12970,7 +13720,7 @@
     "id": "item-65",
     "name": "Starfury",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Causes stars to rain from the sky ; 'Forged with the fury of heaven'",
     "stats": {
       "Internal ID": "65",
       "Type": "weapon^crafting material",
@@ -12984,7 +13734,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -13009,7 +13764,7 @@
     "id": "item-951",
     "name": "Snowball Launcher",
     "category": "weapons",
-    "description": "furniture^weapon^mechanism.",
+    "description": "Rapidly launches snowballs",
     "stats": {
       "Internal ID": "951",
       "Type": "furniture^weapon^mechanism",
@@ -13033,7 +13788,7 @@
     "id": "item-3852",
     "name": "Tome of Infinite Wisdom",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Gotta wonder who stuck a tome of infinite wisdom on a stick... ; Right click to cast a powerful tornado",
     "stats": {
       "Internal ID": "3852",
       "Type": "weapon",
@@ -13091,7 +13846,7 @@
     "id": "item-1336",
     "name": "Golden Shower",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Sprays a shower of ichor ; Decreases target's defense",
     "stats": {
       "Internal ID": "1336",
       "Type": "weapon",
@@ -13126,7 +13881,7 @@
     "id": "item-2621",
     "name": "Tempest Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons sharknados to fight for you",
     "stats": {
       "Internal ID": "2621",
       "Type": "weapon",
@@ -13155,7 +13910,7 @@
     "id": "item-4758",
     "name": "Blade Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons an Enchanted Dagger to fight for you ; Ignores 25 points of enemy Defense ; Hits quickly at the expense of 33% tag damage ; 'Don't let their small size fool you'",
     "stats": {
       "Internal ID": "4758",
       "Type": "weapon",
@@ -13189,7 +13944,7 @@
     "id": "item-1826",
     "name": "The Horseman's Blade",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Summons Pumpkin heads to attack your enemies",
     "stats": {
       "Internal ID": "1826",
       "Type": "weapon^crafting material",
@@ -13204,7 +13959,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "True Copper Shortsword",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -13219,7 +13979,7 @@
     "id": "item-6161",
     "name": "Clay Bud Staff",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a clay bud to fight for you",
     "stats": {
       "Internal ID": "6161",
       "Type": "weapon",
@@ -13246,7 +14006,7 @@
     "id": "item-4711",
     "name": "Gravedigger's Shovel",
     "category": "weapons",
-    "description": "weapon^tool.",
+    "description": "Digs in a bigger area than a pickaxe ; Only digs up soft tiles ; 'Can you dig it?'",
     "stats": {
       "Internal ID": "4711",
       "Type": "weapon^tool",
@@ -13280,7 +14040,7 @@
     "id": "item-4348",
     "name": "Orange Zapinator",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'It might be broken'",
     "stats": {
       "Internal ID": "4348",
       "Type": "weapon",
@@ -13304,7 +14064,7 @@
     "id": "item-1121",
     "name": "Bee Gun",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Shoots bees that will chase your enemy",
     "stats": {
       "Internal ID": "1121",
       "Type": "weapon",
@@ -13388,7 +14148,7 @@
     "id": "item-5114",
     "name": "Abigail's Flower",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons a friendly ghost to fight for you ; 'It's hauntingly beautiful.'",
     "stats": {
       "Internal ID": "5114",
       "Type": "weapon",
@@ -13409,7 +14169,7 @@
     "id": "item-788",
     "name": "Nettle Burst",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Ignores 10 points of enemy Defense",
     "stats": {
       "Internal ID": "788",
       "Type": "weapon",
@@ -13439,7 +14199,7 @@
     "id": "item-6149",
     "name": "Trusty Foxparks",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Summons Trusty Foxparks to fight for you ; Left click to use Foxparks' Huggy Fire skill, shooting flames! ; Right click to pet it! ; Its trust empowers it, and it learned 'Spirit Fire'!",
     "stats": {
       "Internal ID": "6149",
       "Type": "weapon",
@@ -13467,7 +14227,7 @@
     "id": "item-5664",
     "name": "Foxparks",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Summons Foxparks to fight for you ; Left click to use Foxparks' Huggy Fire skill, shooting flames! ; Right click to pet it!",
     "stats": {
       "Internal ID": "5664",
       "Type": "weapon^crafting material",
@@ -13488,7 +14248,7 @@
     "id": "item-1809",
     "name": "Rotten Egg",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Best used for pranking townsfolk",
     "stats": {
       "Internal ID": "1809",
       "Type": "weapon",
@@ -13570,7 +14330,7 @@
     "id": "item-157",
     "name": "Aqua Scepter",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Sprays out a shower of water",
     "stats": {
       "Internal ID": "157",
       "Type": "weapon",
@@ -13607,7 +14367,7 @@
     "id": "item-3283",
     "name": "Chik",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Hits charge a crystal explosion",
     "stats": {
       "Internal ID": "3283",
       "Type": "weapon",
@@ -13635,7 +14395,7 @@
     "id": "item-3286",
     "name": "Yelets",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Hits inflict Acid Venom",
     "stats": {
       "Internal ID": "3286",
       "Type": "weapon",
@@ -13657,7 +14417,7 @@
     "id": "item-3291",
     "name": "Kraken",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Enchanted with sunken energy ; Hits charge a powerful wave",
     "stats": {
       "Internal ID": "3291",
       "Type": "weapon",
@@ -13691,7 +14451,7 @@
     "id": "item-3292",
     "name": "The Eye of Cthulhu",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Hits with the power of the Eye of Cthulhu",
     "stats": {
       "Internal ID": "3292",
       "Type": "weapon",
@@ -13720,7 +14480,7 @@
     "id": "item-3835",
     "name": "Sleepy Octopod",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "Charges power as it is swung to smash enemies",
     "stats": {
       "Internal ID": "3835",
       "Type": "weapon",
@@ -13782,7 +14542,7 @@
     "id": "item-3069",
     "name": "Wand of Sparking",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "Shoots a small spark",
     "stats": {
       "Internal ID": "3069",
       "Type": "weapon^crafting material",
@@ -13816,7 +14576,7 @@
     "id": "item-166",
     "name": "Bomb",
     "category": "weapons",
-    "description": "weapon^crafting material.",
+    "description": "A small explosion that will destroy most tiles",
     "stats": {
       "Internal ID": "166",
       "Type": "weapon^crafting material",
@@ -13890,7 +14650,7 @@
     "id": "item-5382",
     "name": "Waffle's Iron",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'It's Waffle Time!'",
     "stats": {
       "Internal ID": "5382",
       "Type": "weapon",
@@ -13919,7 +14679,7 @@
     "id": "item-96",
     "name": "Musket",
     "category": "weapons",
-    "description": "weapon.",
+    "description": "'I have to be ready, said the minuteman'",
     "stats": {
       "Internal ID": "96",
       "Type": "weapon",

@@ -16,7 +16,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Coin",
+            "amount": "100"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -85,11 +90,21 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Copper Coin",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Coin",
+            "amount": "100"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -183,11 +198,21 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Silver Coin",
+            "amount": "1"
+          }
+        ]
       },
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Platinum Coin",
+            "amount": "100"
+          }
+        ]
       }
     ],
     "obtaining": [
@@ -464,7 +489,12 @@
     "recipes": [
       {
         "station": "By Hand",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Gold Coin",
+            "amount": "1"
+          }
+        ]
       }
     ],
     "sourceUrl": "https://terraria.wiki.gg/wiki/Coins"
@@ -473,7 +503,7 @@
     "id": "item-3817",
     "name": "Defender Medal",
     "category": "currency",
-    "description": "Terraria item.",
+    "description": "Currency for trading with the Tavernkeep",
     "stats": {
       "Internal ID": "3817",
       "Max stack": "9999",

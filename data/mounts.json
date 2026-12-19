@@ -3,7 +3,7 @@
     "id": "item-2768",
     "name": "Drill Containment Unit",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Drill mount ; Left click to mine blocks, Right click to mine walls",
     "stats": {
       "Internal ID": "2768",
       "Type": "mount summon",
@@ -29,7 +29,7 @@
     "id": "item-2428",
     "name": "Fuzzy Carrot",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Bunny mount",
     "stats": {
       "Internal ID": "2428",
       "Type": "mount summon",
@@ -49,7 +49,7 @@
     "id": "item-1914",
     "name": "Reindeer Bells",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable reindeer",
     "stats": {
       "Internal ID": "1914",
       "Type": "mount summon",
@@ -70,7 +70,7 @@
     "id": "item-2430",
     "name": "Slimy Saddle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Slime mount",
     "stats": {
       "Internal ID": "2430",
       "Type": "mount summon",
@@ -102,7 +102,7 @@
     "id": "item-4444",
     "name": "Witch's Broom",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "'Grants a witching spark of inspiration!'",
     "stats": {
       "Internal ID": "4444",
       "Type": "mount summon",
@@ -129,7 +129,7 @@
     "id": "item-4716",
     "name": "Mollusk Whistle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable flamingo mount",
     "stats": {
       "Internal ID": "4716",
       "Type": "mount summon",
@@ -149,7 +149,7 @@
     "id": "item-5525",
     "name": "Cursed Piper Flute",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Inflicts the bearer with the nature of the rat",
     "stats": {
       "Internal ID": "5525",
       "Type": "mount summon",
@@ -175,7 +175,7 @@
     "id": "item-4828",
     "name": "Superheated Blood",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable lava shark mount ; 'Bloody hell!'",
     "stats": {
       "Internal ID": "4828",
       "Type": "mount summon",
@@ -206,7 +206,7 @@
     "id": "item-4791",
     "name": "Pogo Stick",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable pogo stick mount ; Press Jump again in mid-air to do tricks!",
     "stats": {
       "Internal ID": "4791",
       "Type": "mount summon",
@@ -226,7 +226,7 @@
     "id": "item-5597",
     "name": "Amulet of the Night",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Inflicts the bearer with the curse of the bat",
     "stats": {
       "Internal ID": "5597",
       "Type": "mount summon",
@@ -262,7 +262,7 @@
     "id": "item-5600",
     "name": "Blue Roller Skates",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Coasting matches placement speed",
     "stats": {
       "Internal ID": "5600",
       "Type": "mount summon",
@@ -282,7 +282,7 @@
     "id": "item-5640",
     "name": "Green Roller Skates",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Coasting matches placement speed",
     "stats": {
       "Internal ID": "5640",
       "Type": "mount summon",
@@ -302,7 +302,7 @@
     "id": "item-5641",
     "name": "Classic Roller Skates",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Coasting matches placement speed",
     "stats": {
       "Internal ID": "5641",
       "Type": "mount summon",
@@ -322,7 +322,7 @@
     "id": "item-5642",
     "name": "Party Roller Skates",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Coasting matches placement speed",
     "stats": {
       "Internal ID": "5642",
       "Type": "mount summon",
@@ -342,7 +342,7 @@
     "id": "item-3260",
     "name": "Blessed Apple",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable unicorn mount",
     "stats": {
       "Internal ID": "3260",
       "Type": "mount summon",
@@ -369,7 +369,7 @@
     "id": "item-3771",
     "name": "Ancient Horn",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable basilisk mount",
     "stats": {
       "Internal ID": "3771",
       "Type": "mount summon",
@@ -396,7 +396,7 @@
     "id": "item-4795",
     "name": "Goat Skull",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable death goat mount ; 'Brutal!'",
     "stats": {
       "Internal ID": "4795",
       "Type": "mount summon",
@@ -423,7 +423,7 @@
     "id": "item-4785",
     "name": "Dusty Rawhide Saddle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable painted horse mount",
     "stats": {
       "Internal ID": "4785",
       "Type": "mount summon",
@@ -443,7 +443,7 @@
     "id": "item-4786",
     "name": "Royal Gilded Saddle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable white horse mount",
     "stats": {
       "Internal ID": "4786",
       "Type": "mount summon",
@@ -463,7 +463,7 @@
     "id": "item-4787",
     "name": "Black Studded Saddle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable dark horse mount",
     "stats": {
       "Internal ID": "4787",
       "Type": "mount summon",
@@ -483,7 +483,7 @@
     "id": "item-2429",
     "name": "Scaly Truffle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Pigron mount",
     "stats": {
       "Internal ID": "2429",
       "Type": "mount summon",
@@ -504,7 +504,7 @@
     "id": "item-4793",
     "name": "Hexxed Branch",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable tree mount ; 'A wand crafted from the branch of a cursed tree.'",
     "stats": {
       "Internal ID": "4793",
       "Type": "mount summon",
@@ -531,7 +531,7 @@
     "id": "item-4792",
     "name": "The Black Spot",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons the Black Spot mount ; 'Arrr! This be mutiny!'",
     "stats": {
       "Internal ID": "4792",
       "Type": "mount summon",
@@ -558,7 +558,7 @@
     "id": "item-2491",
     "name": "Hardy Saddle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Turtle mount",
     "stats": {
       "Internal ID": "2491",
       "Type": "mount summon",
@@ -590,7 +590,7 @@
     "id": "item-5665",
     "name": "Chillet",
     "category": "mounts",
-    "description": "mount summon^crafting material.",
+    "description": "Summons Chillet for a ride! ; Empowers your attacks while mounted. ; Double tap a direction to use Rocket Slam! ; Right click to pet it!",
     "stats": {
       "Internal ID": "5665",
       "Type": "mount summon^crafting material",
@@ -616,7 +616,7 @@
     "id": "item-5666",
     "name": "Chillet Ignis",
     "category": "mounts",
-    "description": "mount summon^crafting material.",
+    "description": "Summons Chillet Ignis for a ride! ; Empowers your attacks while mounted. ; Double tap a direction to use Rocket Slam! ; Right click to pet it!",
     "stats": {
       "Internal ID": "5666",
       "Type": "mount summon^crafting material",
@@ -642,7 +642,7 @@
     "id": "item-6150",
     "name": "Trusty Chillet",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons Trusty Chillet for a ride! ; Empowers your attacks while mounted. ; Double tap a direction to use Rocket Slam! ; Right click to pet it! ; Its trust empowers it, and increases its speed!",
     "stats": {
       "Internal ID": "6150",
       "Type": "mount summon",
@@ -668,7 +668,7 @@
     "id": "item-6151",
     "name": "Trusty Chillet Ignis",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons Trusty Chillet Ignis for a ride! ; Empowers your attacks while mounted. ; Double tap a direction to use Rocket Slam! ; Right click to pet it! ; Its trust empowers it, and increases its speed!",
     "stats": {
       "Internal ID": "6151",
       "Type": "mount summon",
@@ -694,7 +694,7 @@
     "id": "item-2771",
     "name": "Brain Scrambler",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Scutlix mount",
     "stats": {
       "Internal ID": "2771",
       "Type": "mount summon",
@@ -714,7 +714,7 @@
     "id": "item-2769",
     "name": "Cosmic Car Key",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable UFO mount",
     "stats": {
       "Internal ID": "2769",
       "Type": "mount summon",
@@ -741,7 +741,7 @@
     "id": "item-2502",
     "name": "Honeyed Goggles",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Bee mount",
     "stats": {
       "Internal ID": "2502",
       "Type": "mount summon",
@@ -773,7 +773,7 @@
     "id": "item-4796",
     "name": "Dark Mage's Tome",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a magic tome mount ; 'A book said to be at its holder's behest.'",
     "stats": {
       "Internal ID": "4796",
       "Type": "mount summon",
@@ -804,7 +804,7 @@
     "id": "item-4763",
     "name": "Digging Molecart",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Will dig through blocks and lay new track if carrying minecart tracks ; Only digs when underground",
     "stats": {
       "Internal ID": "4763",
       "Type": "mount summon",
@@ -824,7 +824,7 @@
     "id": "item-5510",
     "name": "Slasher's Mysterious Skull",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "'Embrace your inner raptor - complete with nasty, big, pointy teeth!'",
     "stats": {
       "Internal ID": "5510",
       "Type": "mount summon",
@@ -849,7 +849,7 @@
     "id": "item-4794",
     "name": "Toy Tank",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Santank mount ; 'For the REALLY naughty ones.'",
     "stats": {
       "Internal ID": "4794",
       "Type": "mount summon",
@@ -876,7 +876,7 @@
     "id": "item-3367",
     "name": "Shrimpy Truffle",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Attracts a legendary creature which flourishes in water & combat",
     "stats": {
       "Internal ID": "3367",
       "Type": "mount summon",
@@ -903,7 +903,7 @@
     "id": "item-4981",
     "name": "Gelatinous Pillion",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Winged Slime mount",
     "stats": {
       "Internal ID": "4981",
       "Type": "mount summon",
@@ -935,7 +935,7 @@
     "id": "item-2343",
     "name": "Minecart",
     "category": "mounts",
-    "description": "mount summon^crafting material.",
+    "description": "Let's ride the rails",
     "stats": {
       "Internal ID": "2343",
       "Type": "mount summon^crafting material",
@@ -991,7 +991,7 @@
     "id": "item-4067",
     "name": "Minecarp",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Allows quick travel in water ; 'Deal with it'",
     "stats": {
       "Internal ID": "4067",
       "Type": "mount summon",
@@ -1047,7 +1047,7 @@
     "id": "item-4428",
     "name": "Pigron Minecart",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "'Powered by Bacon!'",
     "stats": {
       "Internal ID": "4428",
       "Type": "mount summon",
@@ -1090,7 +1090,7 @@
     "id": "item-4443",
     "name": "Demonic Hellcart",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Provides 7 seconds of immunity to lava",
     "stats": {
       "Internal ID": "4443",
       "Type": "mount summon",
@@ -1121,7 +1121,7 @@
     "id": "item-4450",
     "name": "Shroom Minecart",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "'The shroom goes vroom'",
     "stats": {
       "Internal ID": "4450",
       "Type": "mount summon",
@@ -1302,7 +1302,7 @@
     "id": "item-4469",
     "name": "Meowmere Minecart",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "'brrrrrow'",
     "stats": {
       "Internal ID": "4469",
       "Type": "mount summon",
@@ -1329,7 +1329,7 @@
     "id": "item-4470",
     "name": "Party Wagon",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "'All aboard the party wagon!'",
     "stats": {
       "Internal ID": "4470",
       "Type": "mount summon",
@@ -1366,7 +1366,7 @@
     "id": "item-4472",
     "name": "Steampunk Minecart",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "'Steam powered!'",
     "stats": {
       "Internal ID": "4472",
       "Type": "mount summon",
@@ -1447,7 +1447,7 @@
     "id": "item-5662",
     "name": "Enchanted Pixie Dust",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Grants the user an air of a pixie ; 'Great idea, Sprite! Too bad it’s terrible'",
     "stats": {
       "Internal ID": "5662",
       "Type": "mount summon",
@@ -1472,7 +1472,7 @@
     "id": "item-4264",
     "name": "Golf Cart Keys",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Summons a rideable Golf Cart mount",
     "stats": {
       "Internal ID": "4264",
       "Type": "mount summon",
@@ -1492,7 +1492,7 @@
     "id": "item-5130",
     "name": "Lilith's Necklace",
     "category": "mounts",
-    "description": "mount summon.",
+    "description": "Grants the wearer the power of the wolf",
     "stats": {
       "Internal ID": "5130",
       "Type": "mount summon",
@@ -1518,7 +1518,7 @@
     "id": "item-2340",
     "name": "Minecart Track",
     "category": "mounts",
-    "description": "furniture^mount summon^crafting material.",
+    "description": "Hammer end piece to change bumper style ; Hammer or signal intersections to change direction",
     "stats": {
       "Internal ID": "2340",
       "Type": "furniture^mount summon^crafting material",

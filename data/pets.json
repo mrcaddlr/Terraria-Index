@@ -3,7 +3,7 @@
     "id": "item-669",
     "name": "Fish",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby penguin",
     "stats": {
       "Internal ID": "669",
       "Type": "pet summon",
@@ -17,7 +17,7 @@
     "id": "item-1311",
     "name": "Eye Spring",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons an eyeball spring",
     "stats": {
       "Internal ID": "1311",
       "Type": "pet summon",
@@ -39,7 +39,7 @@
     "id": "item-4960",
     "name": "Regal Delicacy",
     "category": "pets",
-    "description": "pet summon^crafting material.",
+    "description": "Summons a Slime Princess ; 'A dessert fit for a queen!'",
     "stats": {
       "Internal ID": "4960",
       "Type": "pet summon^crafting material",
@@ -66,7 +66,7 @@
     "id": "item-1182",
     "name": "Seedling",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Pet Sapling",
     "stats": {
       "Internal ID": "1182",
       "Type": "pet summon",
@@ -93,7 +93,7 @@
     "id": "item-5048",
     "name": "Shiny Black Slab",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet android",
     "stats": {
       "Internal ID": "5048",
       "Type": "pet summon",
@@ -106,7 +106,7 @@
     "id": "item-4550",
     "name": "Bamboo Leaf",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby red panda",
     "stats": {
       "Internal ID": "4550",
       "Type": "pet summon",
@@ -126,7 +126,7 @@
     "id": "item-4805",
     "name": "Robotic Skull",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a miniature Skeletron Prime ; 'We can rebuild it.'",
     "stats": {
       "Internal ID": "4805",
       "Type": "pet summon",
@@ -153,7 +153,7 @@
     "id": "item-4813",
     "name": "Shrub Star",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons an Everscream sapling ; 'Twinkle, Twinkle!'",
     "stats": {
       "Internal ID": "4813",
       "Type": "pet summon",
@@ -180,7 +180,7 @@
     "id": "item-5088",
     "name": "Bernie's Button",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a cherished teddy bear ; 'My childhood buddy - Bernie!'",
     "stats": {
       "Internal ID": "5088",
       "Type": "pet summon",
@@ -201,7 +201,7 @@
     "id": "item-4803",
     "name": "Deactivated Probe",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a miniature tool of destruction ; 'It's safe to operate this, right?'",
     "stats": {
       "Internal ID": "4803",
       "Type": "pet summon",
@@ -228,7 +228,7 @@
     "id": "item-3628",
     "name": "Companion Cube",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "'Susceptible to lava!'",
     "stats": {
       "Internal ID": "3628",
       "Type": "pet summon",
@@ -248,7 +248,7 @@
     "id": "item-5054",
     "name": "Mysterious Package",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet drone",
     "stats": {
       "Internal ID": "5054",
       "Type": "pet summon",
@@ -261,7 +261,7 @@
     "id": "item-1927",
     "name": "Dog Whistle",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Puppy",
     "stats": {
       "Internal ID": "1927",
       "Type": "pet summon",
@@ -287,7 +287,7 @@
     "id": "item-4809",
     "name": "Tablet Fragment",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby phantasmal dragon ; 'Contains a fragment of Phantasm energy.'",
     "stats": {
       "Internal ID": "4809",
       "Type": "pet summon",
@@ -314,7 +314,7 @@
     "id": "item-4804",
     "name": "Pair of Eyeballs",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons miniature mechanical eyes ; 'Two are better than one.'",
     "stats": {
       "Internal ID": "4804",
       "Type": "pet summon",
@@ -341,7 +341,7 @@
     "id": "item-4366",
     "name": "Eucalyptus Sap",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Pet Sugar Glider",
     "stats": {
       "Internal ID": "4366",
       "Type": "pet summon",
@@ -367,7 +367,7 @@
     "id": "item-5089",
     "name": "Glommer's Flower",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Glommer ; 'The petals shimmer in the light'",
     "stats": {
       "Internal ID": "5089",
       "Type": "pet summon",
@@ -394,7 +394,7 @@
     "id": "item-1799",
     "name": "Magical Pumpkin Seed",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet squashling",
     "stats": {
       "Internal ID": "1799",
       "Type": "pet summon",
@@ -408,7 +408,7 @@
     "id": "item-4777",
     "name": "Lightning Carrot",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a volt bunny",
     "stats": {
       "Internal ID": "4777",
       "Type": "pet summon",
@@ -428,7 +428,7 @@
     "id": "item-4808",
     "name": "Pork of the Sea",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a tiny Fishron ; 'Brined to perfection.'",
     "stats": {
       "Internal ID": "4808",
       "Type": "pet summon",
@@ -455,7 +455,7 @@
     "id": "item-4816",
     "name": "Ogre's Club",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby ogre ; 'No other uses besides smashing.'",
     "stats": {
       "Internal ID": "4816",
       "Type": "pet summon",
@@ -482,7 +482,7 @@
     "id": "item-4603",
     "name": "Birdie Rattle",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby harpy ; 'Not for your everyday cockatiel'",
     "stats": {
       "Internal ID": "4603",
       "Type": "pet summon",
@@ -502,7 +502,7 @@
     "id": "item-1798",
     "name": "Spider Egg",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet spider",
     "stats": {
       "Internal ID": "1798",
       "Type": "pet summon",
@@ -524,7 +524,7 @@
     "id": "item-4798",
     "name": "Suspicious Grinning Eye",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a suspicious eye ; 'Seems to have lost its look.'",
     "stats": {
       "Internal ID": "4798",
       "Type": "pet summon",
@@ -550,7 +550,7 @@
     "id": "item-3855",
     "name": "Gato Egg",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet gato",
     "stats": {
       "Internal ID": "3855",
       "Type": "pet summon",
@@ -581,7 +581,7 @@
     "id": "item-4802",
     "name": "Sparkling Honey",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a honey bee ; 'The secret ingredient for royal bees.'",
     "stats": {
       "Internal ID": "4802",
       "Type": "pet summon",
@@ -620,7 +620,7 @@
     "id": "item-1312",
     "name": "Toy Sled",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby snowman",
     "stats": {
       "Internal ID": "1312",
       "Type": "pet summon",
@@ -647,7 +647,7 @@
     "id": "item-2420",
     "name": "Zephyr Fish",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet Zephyr Fish",
     "stats": {
       "Internal ID": "2420",
       "Type": "pet summon",
@@ -661,7 +661,7 @@
     "id": "item-1183",
     "name": "Wisp in a Bottle",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a Wisp to provide light",
     "stats": {
       "Internal ID": "1183",
       "Type": "light pet",
@@ -693,7 +693,7 @@
     "id": "item-1180",
     "name": "Parrot Cracker",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Pet Parrot",
     "stats": {
       "Internal ID": "1180",
       "Type": "pet summon",
@@ -709,7 +709,7 @@
     "id": "item-4701",
     "name": "Mud Bud",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons little Plantero",
     "stats": {
       "Internal ID": "4701",
       "Type": "pet summon",
@@ -730,7 +730,7 @@
     "id": "item-4806",
     "name": "Plantera Seedling",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a newly sprouted Plantera ; 'Get to the root of the problem.'",
     "stats": {
       "Internal ID": "4806",
       "Type": "pet summon",
@@ -757,7 +757,7 @@
     "id": "item-4817",
     "name": "Betsy's Egg",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons Itsy Betsy ; 'No fire sacrifices required!'",
     "stats": {
       "Internal ID": "4817",
       "Type": "pet summon",
@@ -784,7 +784,7 @@
     "id": "item-3857",
     "name": "Dragon Egg",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet dragon",
     "stats": {
       "Internal ID": "3857",
       "Type": "pet summon",
@@ -815,7 +815,7 @@
     "id": "item-1171",
     "name": "Tiki Totem",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Tiki Spirit",
     "stats": {
       "Internal ID": "1171",
       "Type": "pet summon",
@@ -831,7 +831,7 @@
     "id": "item-4736",
     "name": "Full Moon Squeaky Toy",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby werewolf",
     "stats": {
       "Internal ID": "4736",
       "Type": "pet summon",
@@ -852,7 +852,7 @@
     "id": "item-1181",
     "name": "Strange Glowing Mushroom",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Baby Truffle",
     "stats": {
       "Internal ID": "1181",
       "Type": "pet summon",
@@ -868,7 +868,7 @@
     "id": "item-5090",
     "name": "Deerclops Eyeball",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a tiny Deerclops ; 'You lookin' at me? Are YOU lookin' at ME?'",
     "stats": {
       "Internal ID": "5090",
       "Type": "pet summon",
@@ -894,7 +894,7 @@
     "id": "item-4605",
     "name": "Bedazzled Nectar",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet butterfly ; 'Only the best, most exquisite flower excrement!'",
     "stats": {
       "Internal ID": "4605",
       "Type": "pet summon",
@@ -914,7 +914,7 @@
     "id": "item-4365",
     "name": "Celestial Wand",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons Estee",
     "stats": {
       "Internal ID": "4365",
       "Type": "pet summon",
@@ -934,7 +934,7 @@
     "id": "item-4814",
     "name": "Frozen Crown",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a tiny Ice Queen ; 'Fit for a queen!'",
     "stats": {
       "Internal ID": "4814",
       "Type": "pet summon",
@@ -961,7 +961,7 @@
     "id": "item-1169",
     "name": "Bone Key",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Baby Skeletron Head",
     "stats": {
       "Internal ID": "1169",
       "Type": "pet summon",
@@ -982,7 +982,7 @@
     "id": "item-4815",
     "name": "Cosmic Skateboard",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons an alien skater ; 'Kickflips are a lot easier in Zero-G!'",
     "stats": {
       "Internal ID": "4815",
       "Type": "pet summon",
@@ -1009,7 +1009,7 @@
     "id": "item-1837",
     "name": "Cursed Sapling",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a cursed sapling to follow you",
     "stats": {
       "Internal ID": "1837",
       "Type": "pet summon",
@@ -1031,7 +1031,7 @@
     "id": "item-5131",
     "name": "Resplendent Dessert",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons both Slime Royals ; 'A dessert to celebrate love'",
     "stats": {
       "Internal ID": "5131",
       "Type": "pet summon",
@@ -1057,7 +1057,7 @@
     "id": "item-5332",
     "name": "Spiffo Plush",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons Spiffo the Raccoon!",
     "stats": {
       "Internal ID": "5332",
       "Type": "pet summon",
@@ -1093,7 +1093,7 @@
     "id": "item-5513",
     "name": "Puffer Shrimp",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a friendly pufferfish ; 'The PB&J of the sea'",
     "stats": {
       "Internal ID": "5513",
       "Type": "pet summon",
@@ -1118,7 +1118,7 @@
     "id": "item-4799",
     "name": "Writhing Remains",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons the Eater of Worms ; 'It'll give you worms!'",
     "stats": {
       "Internal ID": "4799",
       "Type": "pet summon",
@@ -1144,7 +1144,7 @@
     "id": "item-4801",
     "name": "Possessed Skull",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a small Skeletron ; 'A skull with unimaginable power dulled.'",
     "stats": {
       "Internal ID": "4801",
       "Type": "pet summon",
@@ -1170,7 +1170,7 @@
     "id": "item-5400",
     "name": "The Dirtiest Block",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "'Now with 20% more dirt!'",
     "stats": {
       "Internal ID": "5400",
       "Type": "pet summon",
@@ -1189,7 +1189,7 @@
     "id": "item-4425",
     "name": "Shark Bait",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Shark Pup ; 'Doo, doo, doo, doo, doo, doo'",
     "stats": {
       "Internal ID": "4425",
       "Type": "pet summon",
@@ -1225,7 +1225,7 @@
     "id": "item-4737",
     "name": "Ornate Shadow Key",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet shadow mimic",
     "stats": {
       "Internal ID": "4737",
       "Type": "pet summon",
@@ -1261,7 +1261,7 @@
     "id": "item-5276",
     "name": "Stardrop",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Junimo ; 'A mysterious fruit from another world. The flavor is like a dream...'",
     "stats": {
       "Internal ID": "5276",
       "Type": "pet summon",
@@ -1280,7 +1280,7 @@
     "id": "item-1959",
     "name": "Baby Grinch's Mischief Whistle",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Baby Grinch",
     "stats": {
       "Internal ID": "1959",
       "Type": "pet summon",
@@ -1302,7 +1302,7 @@
     "id": "item-5333",
     "name": "Glow Tulip",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Caveling Gardener ; 'Ancient energy in full bloom.'",
     "stats": {
       "Internal ID": "5333",
       "Type": "pet summon",
@@ -1321,7 +1321,7 @@
     "id": "item-994",
     "name": "Eater's Bone",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Baby Eater of Souls",
     "stats": {
       "Internal ID": "994",
       "Type": "pet summon",
@@ -1347,7 +1347,7 @@
     "id": "item-3060",
     "name": "Bone Rattle",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Baby Face Monster",
     "stats": {
       "Internal ID": "3060",
       "Type": "pet summon",
@@ -1378,7 +1378,7 @@
     "id": "item-603",
     "name": "Carrot",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet bunny",
     "stats": {
       "Internal ID": "603",
       "Type": "pet summon",
@@ -1395,7 +1395,7 @@
     "id": "item-1242",
     "name": "Amber Mosquito",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Baby Dinosaur",
     "stats": {
       "Internal ID": "1242",
       "Type": "pet summon",
@@ -1409,7 +1409,7 @@
     "id": "item-4811",
     "name": "Jewel of Light",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a fairy princess to provide light ; 'A glowing gemstone that houses a powerful fairy.'",
     "stats": {
       "Internal ID": "4811",
       "Type": "light pet",
@@ -1436,7 +1436,7 @@
     "id": "item-4604",
     "name": "Exotic Chew Toy",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a fennec fox ; 'It squeaks at a glorious 96kHz!'",
     "stats": {
       "Internal ID": "4604",
       "Type": "pet summon",
@@ -1456,7 +1456,7 @@
     "id": "item-1172",
     "name": "Lizard Egg",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Pet Lizard",
     "stats": {
       "Internal ID": "1172",
       "Type": "pet summon",
@@ -1483,7 +1483,7 @@
     "id": "item-753",
     "name": "Seaweed",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet turtle",
     "stats": {
       "Internal ID": "753",
       "Type": "pet summon",
@@ -1497,7 +1497,7 @@
     "id": "item-1810",
     "name": "Unlucky Yarn",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a black kitty",
     "stats": {
       "Internal ID": "1810",
       "Type": "pet summon",
@@ -1518,7 +1518,7 @@
     "id": "item-4810",
     "name": "Piece of Moon Squid",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Moonling ; 'The forbidden calamari.'",
     "stats": {
       "Internal ID": "4810",
       "Type": "pet summon",
@@ -1545,7 +1545,7 @@
     "id": "item-5297",
     "name": "Blue Chicken Egg",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a blue chicken ; 'A regular blue chicken egg'",
     "stats": {
       "Internal ID": "5297",
       "Type": "pet summon",
@@ -1565,7 +1565,7 @@
     "id": "item-1170",
     "name": "Nectar",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a Baby Hornet",
     "stats": {
       "Internal ID": "1170",
       "Type": "pet summon",
@@ -1591,7 +1591,7 @@
     "id": "item-4735",
     "name": "Ball O' Fuse Wire",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a dynamite kitten ; 'It's like yarn, but more exciting!'",
     "stats": {
       "Internal ID": "4735",
       "Type": "pet summon",
@@ -1612,7 +1612,7 @@
     "id": "item-115",
     "name": "Shadow Orb",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Creates a magical shadow orb",
     "stats": {
       "Internal ID": "115",
       "Type": "light pet",
@@ -1626,7 +1626,7 @@
     "id": "item-3062",
     "name": "Crimson Heart",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a heart to provide light",
     "stats": {
       "Internal ID": "3062",
       "Type": "light pet",
@@ -1645,7 +1645,7 @@
     "id": "item-4807",
     "name": "Guardian Golem",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a toy golem to light your way ; 'Power cells not included.'",
     "stats": {
       "Internal ID": "4807",
       "Type": "light pet",
@@ -1672,7 +1672,7 @@
     "id": "item-5523",
     "name": "Friendly Boulder",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a friendly boulder to roll after you ; 'Let's rock n' roll!'",
     "stats": {
       "Internal ID": "5523",
       "Type": "pet summon",
@@ -1689,7 +1689,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Friendly Rainbow Boulder",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1697,7 +1702,7 @@
     "id": "item-5654",
     "name": "Friendly Rainbow Boulder",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a friendly rainbow boulder to roll after you ; 'This rock is poppin'!'",
     "stats": {
       "Internal ID": "5654",
       "Type": "pet summon",
@@ -1714,7 +1719,12 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
+        "ingredients": [
+          {
+            "name": "Friendly Boulder",
+            "amount": "1"
+          }
+        ]
       }
     ]
   },
@@ -1722,7 +1732,7 @@
     "id": "item-3856",
     "name": "Creeper Egg",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a pet flickerwick to provide light",
     "stats": {
       "Internal ID": "3856",
       "Type": "light pet",
@@ -1754,7 +1764,7 @@
     "id": "item-4797",
     "name": "Royal Delight",
     "category": "pets",
-    "description": "pet summon^crafting material.",
+    "description": "Summons a Slime Prince ; 'A dessert fit for a king!'",
     "stats": {
       "Internal ID": "4797",
       "Type": "pet summon^crafting material",
@@ -1780,7 +1790,7 @@
     "id": "item-4800",
     "name": "Brain in a Jar",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a spider brain ; 'Pickled and shrunken, this brain can no longer hurt you.'",
     "stats": {
       "Internal ID": "4800",
       "Type": "pet summon",
@@ -1806,7 +1816,7 @@
     "id": "item-3043",
     "name": "Magic Lantern",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a magic lantern that exposes nearby treasure",
     "stats": {
       "Internal ID": "3043",
       "Type": "light pet",
@@ -1833,7 +1843,7 @@
     "id": "item-3577",
     "name": "Suspicious Looking Tentacle",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Calls upon a suspicious looking eye to provide light ; 'I know what you're thinking....'",
     "stats": {
       "Internal ID": "3577",
       "Type": "light pet",
@@ -1860,7 +1870,7 @@
     "id": "item-4551",
     "name": "Slice of Hell Cake",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a baby imp ; 'He hasn't learned how to teleport yet!'",
     "stats": {
       "Internal ID": "4551",
       "Type": "pet summon",
@@ -1896,7 +1906,7 @@
     "id": "item-425",
     "name": "Fairy Bell",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a magical fairy",
     "stats": {
       "Internal ID": "425",
       "Type": "light pet",
@@ -1921,7 +1931,7 @@
     "id": "item-5517",
     "name": "Faecorn",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons Cenaxe ; 'Bears a striking resemblance to a certain someone...'",
     "stats": {
       "Internal ID": "5517",
       "Type": "pet summon",
@@ -1947,7 +1957,7 @@
     "id": "item-2587",
     "name": "Beguiling Lyre",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet faun",
     "stats": {
       "Internal ID": "2587",
       "Type": "pet summon",
@@ -1973,7 +1983,7 @@
     "id": "item-5098",
     "name": "Eye Bone",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a living chest ; Can be used to store your items ; Stored items can only be accessed by you ; Stored coins can be used in shops ; 'It's looking into my soul.'",
     "stats": {
       "Internal ID": "5098",
       "Type": "pet summon",
@@ -2004,7 +2014,7 @@
     "id": "item-4812",
     "name": "Pumpkin Scented Candle",
     "category": "pets",
-    "description": "light pet.",
+    "description": "Summons a possessed Jack O' Lantern ; 'The flame cannot be put out!'",
     "stats": {
       "Internal ID": "4812",
       "Type": "light pet",
@@ -2031,7 +2041,7 @@
     "id": "item-5091",
     "name": "Monster Meat",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a small Pig Man ; 'Gross. It's full of hairs.'",
     "stats": {
       "Internal ID": "5091",
       "Type": "pet summon",
@@ -2132,7 +2142,7 @@
     "id": "item-5466",
     "name": "Swarm Grenade",
     "category": "pets",
-    "description": "pet summon.",
+    "description": "Summons a pet swarm biter ; 'Careful, I hear they bite!'",
     "stats": {
       "Internal ID": "5466",
       "Type": "pet summon",
