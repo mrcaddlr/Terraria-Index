@@ -16,7 +16,7 @@ function render(){const rows=filtered(),shown=rows.slice(0,180);$("#crumb").text
 function linkedText(value){
  const source=plain(value), lower=source.toLowerCase();
  const entries=new Map();
- for(const x of state.data){const n=plain(x.name);if(n)entries.set(n.toLowerCase(),{name:n,id:String(x.id)});}
+ for(const x of state.data){const n=plain(x.name);if(n){entries.set(n.toLowerCase(),{name:n,id:String(x.id)});if(!/[sx]$/i.test(n))entries.set((n+'s').toLowerCase(),{name:n+'s',id:String(x.id)});}}
  const crimson=state.data.find(x=>categoryOf(x)==='biomes'&&plain(x.name).toLowerCase().includes('crimson'));
  if(crimson)entries.set('crimson',{name:'Crimson',id:String(crimson.id)});
  const names=[...entries.values()].sort((a,b)=>b.name.length-a.name.length);
@@ -32,7 +32,7 @@ function linkedText(value){
  return result;
 }
 function showEmptyDetail(){$("#details").innerHTML='<div class="detail-empty"><button class="back-button" id="detail-back" type="button" hidden>← Back to results</button><p class="eyebrow">ENTRY DETAILS</p><h2>Select an entry</h2><p>Stats, recipes, drops, and other reference data appear here.</p></div>'}
-function statSection(stats,extra=[]){const rows=[...Object.entries(stats||{}).filter(([k,v])=>v!==""&&v!=null),...extra];if(!rows.length)return "";return '<section class="detail-section"><h3>STATS</h3>'+rows.map(([k,v])=>'<div class="stat-row"><span>'+esc(k.replaceAll("_"," "))+'</span><b>'+linkedText(v)+'</b></div>').join("")+'</section>'}
+function statSection(stats,extra=[]){const rows=[...Object.entries(stats||{}).filter(([k,v])=>v!==""&&v!=null),...extra];if(!rows.length)return "";return '<section class="detail-section"><h3>STATS</h3>'+rows.map(([k,v])=>'<div class="stat-row"><span>'+linkedText(k.replaceAll("_"," "))+'</span><b>'+linkedText(v)+'</b></div>').join("")+'</section>'}
 function listSection(title,items){if(!items.length)return "";return '<section class="detail-section"><h3>'+esc(title)+'</h3><div class="detail-list">'+items.map(v=>'<div class="detail-item">'+(v.html||linkedText(v.title||v.name||v.method||""))+(v.meta?'<small>'+linkedText(v.meta)+'</small>':"")+'</div>').join("")+'</div></section>'}
 function recipeSection(x){const recipes=x.recipes||[];if(!recipes.length)return "";return '<section class="detail-section"><h3>CRAFTING</h3>'+recipes.map(r=>{const ingredients=(r.ingredients||[]).map(i=>'<span class="ingredient"><b>'+esc(i.amount||1)+' ×</b> '+linkedText(i.name)+'</span>').join("");return '<div class="recipe-card"><div class="recipe-label">INGREDIENTS</div><div class="ingredient-list">'+(ingredients||'<span class="missing-data">Ingredient data unavailable</span>')+'</div><div class="recipe-station">Crafted at <b>'+linkedText(r.station||"Not recorded")+'</b></div></div>'}).join("")+'</section>'}
 function usesLines(x){const name=plain(x.name).toLowerCase(),found=[];for(const item of state.data){for(const r of item.recipes||[]){if((r.ingredients||[]).some(i=>plain(i.name).toLowerCase()===name)){found.push({title:plain(item.name),meta:r.station||"Crafting station",id:item.id})}}}return found.slice(0,40).map(v=>({title:v.title,meta:v.meta,html:'<button class="inline-entry-link" data-entry-link="'+esc(v.id)+'">'+esc(v.title)+'</button>'}))}
