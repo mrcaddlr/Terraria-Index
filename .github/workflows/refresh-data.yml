@@ -56,7 +56,22 @@ jobs:
               raise SystemExit("Database validation failed: item, weapon or town NPC data is incomplete")
           if len(recipes) < 1000 or len(enemies) < 500 or len(bosses) < 10 or len(biomes) < 10:
               raise SystemExit("Database validation failed: recipe, enemy, boss or biome data is incomplete")
-          print(f"Validated {len(items)} items, {len(weapons)} weapons, {len(npcs)} town NPCs, {len(recipes)} recipes, {len(enemies)} enemies, {len(bosses)} bosses, {len(biomes)} biomes")
+          recipe_rows = [recipe for entry in recipes for recipe in entry.get("recipes", [])]
+          empty_rows = [recipe for recipe in recipe_rows if not recipe.get("ingredients")]
+          if not recipe_rows or len(empty_rows) / len(recipe_rows) > 0.10:
+              raise SystemExit(
+                  f"Recipe validation failed: {len(empty_rows)} of {len(recipe_rows)} recipes "
+                  "have no ingredients. Refusing to publish incomplete recipe data."
+              )
+          recipe_ids = [entry.get("id") for entry in recipes]
+          if len(recipe_ids) != len(set(recipe_ids)):
+              raise SystemExit("Recipe validation failed: duplicate recipe entry IDs detected")
+          print(
+              f"Validated {len(items)} items, {len(weapons)} weapons, {len(npcs)} town NPCs, "
+              f"{len(recipes)} recipe entries ({len(recipe_rows)} recipes, "
+              f"{len(empty_rows)} missing ingredient lists), {len(enemies)} enemies, "
+              f"{len(bosses)} bosses, {len(biomes)} biomes"
+          )
           PY
 
       - name: Commit generated database to repository
