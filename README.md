@@ -6,7 +6,7 @@ A searchable, data-first reference for **Terraria**. Look up item statistics, cr
 
 ## What is indexed
 
-- **Items:** weapons, armor, accessories, tools, materials, blocks, furniture, consumables, ammunition, vanity, fishing, pets, mounts, and currency
+- **Items:** armor, accessories, tools, materials, blocks, furniture, consumables, vanity, fishing, pets, mounts, and currency
 - **Crafting:** recipe ingredients, quantities, and crafting stations
 - **Creatures:** town NPCs, enemies, and bosses
 - **World data:** biomes, events, progression milestones, buffs, and debuffs
