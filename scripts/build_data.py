@@ -200,7 +200,7 @@ def clean_wiki_value(value, *, type_value: bool = False) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     text = text.replace("\xa0", " ")
     if type_value:
-        text = re.sub(r"\\s*\\^\\s*", " · ", text)
+        text = re.sub(r"\s*\^\s*", " · ", text)
         text = re.sub(r"\s+", " ", text).strip(" ·")
     return text
 
