@@ -507,8 +507,18 @@ def build():
         {"id": "item-74", "name": "Platinum Coin", "category": "currency", "description": "The highest standard coin denomination, worth 100 Gold Coins.", "stats": {"Internal ID": "74", "Type": "Currency · Ammunition", "Max stack": "9999", "Value": "1,000,000 Copper"}, "platforms": ["desktop", "console", "mobile"], "sourceUrl": wiki_url("Coins"), "source": "Official Terraria Wiki"},
         {"id": "item-3817", "name": "Defender Medal", "category": "currency", "description": "A special currency used to trade with the Tavernkeep.", "stats": {"Internal ID": "3817", "Type": "Currency", "Max stack": "9999"}, "platforms": ["desktop", "console", "mobile"], "sourceUrl": wiki_url("Defender Medal"), "source": "Official Terraria Wiki"},
     ]
-    existing_ids = {str(item.get("id")) for item in items}
-    items.extend(row for row in currency_rows if row["id"] not in existing_ids)
+    by_id = {str(item.get("id")): item for item in items}
+    for row in currency_rows:
+        existing = by_id.get(row["id"])
+        if existing:
+            # These items already exist in Cargo, but the general classifier files
+            # them under Ammunition or Items. Currency is the more useful index category.
+            existing["category"] = "currency"
+            existing.setdefault("description", row["description"])
+            existing.setdefault("sourceUrl", row["sourceUrl"])
+            existing.setdefault("source", row["source"])
+        else:
+            items.append(row)
 
     write_json("items", items)
     for category in ("weapons", "ammunition", "armor", "accessories", "tools", "tiles",
