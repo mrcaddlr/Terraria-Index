@@ -205,12 +205,12 @@ def clean_wiki_value(value, *, type_value: bool = False) -> str:
         text = " ".join(parser.parts)
     except Exception:
         text = re.sub(r"<[^>]*>", " ", str(value))
-    text = text.replace("\\xa0", " ")
-    text = re.sub(r"\\s*;\\s*", "; ", text)
-    text = re.sub(r"\\s+", " ", text).strip(" ;")
+    text = text.replace("\\xa0", " ").replace("\\u00a0", " ")
+    text = re.sub(r"\s*;\s*", "; ", text)
+    text = re.sub(r"\s+", " ", text).strip(" ;")
     if type_value:
-        text = re.sub(r"\\s*\\^\\s*", " · ", text)
-        text = re.sub(r"\\s+", " ", text).strip(" ·")
+        text = re.sub(r"\s*\^\s*", " · ", text)
+        text = re.sub(r"\s+", " ", text).strip(" ·")
     return text
 
 def truthy(value) -> bool:
@@ -235,6 +235,49 @@ def rust_table(path: str) -> str:
 
 def normalized_name(value: str) -> str:
     return re.sub(r"[^a-z0-9]", "", clean_wiki_value(value).lower())
+
+
+def parse_cargo_recipe_ingredients(row: dict, by_name: dict[str, dict]) -> list[dict]:
+    """Parse the Recipes Cargo table's canonical args field.
+
+    Cargo stores args as item-name¦amount pairs separated by ^. Ingredient
+    names may include #i: and #n: display metadata, which is not part of the
+    actual item name. Keep unmatched source names rather than silently
+    dropping them from the reference database.
+    """
+    normalized_items = {normalized_name(name): name for name in by_name}
+    ingredients = []
+
+    def add(raw_name: str, raw_amount: str = "1") -> None:
+        name = clean_wiki_value(raw_name)
+        name = re.sub(r"#(?:i|n):[^#]*", "", name).strip(" ¦;")
+        if not name:
+            return
+        canonical = normalized_items.get(normalized_name(name), name)
+        amount = clean_wiki_value(raw_amount).strip() or "1"
+        key = (canonical.casefold(), amount)
+        if not any((item["name"].casefold(), item["amount"]) == key for item in ingredients):
+            ingredients.append({"name": canonical, "amount": amount})
+
+    args_value = row.get("args")
+    if args_value:
+        for part in str(args_value).split("^"):
+            if "¦" not in part:
+                continue
+            raw_name, raw_amount = part.rsplit("¦", 1)
+            add(raw_name, raw_amount)
+        if ingredients:
+            return ingredients
+
+    # Fallback for older or incomplete Cargo rows. The ingredients column
+    # stores ingredient names separated by ^ and surrounded by ¦ markers.
+    raw_ingredients = row.get("ingredients")
+    if raw_ingredients:
+        for part in str(raw_ingredients).split("^"):
+            names = [name.strip() for name in part.strip(" ¦").split("¦") if name.strip()]
+            if names:
+                add(" / ".join(names), "1")
+    return ingredients
 
 
 def import_terrustia_npc_data(items: list[dict], records: list[dict]) -> int:
@@ -466,49 +509,19 @@ def build():
                     if result not in by_name:
                         continue
                     station = row.get("station") or row.get("craftingstation") or ""
-                    ingredients = []
-                    ingredient_fields = [f for f in fields if "ingredient" in f.lower()]
-                    amount_fields = [f for f in fields if "amount" in f.lower()]
-                    normalized_items = {normalized_name(name): name for name in by_name}
-
-                    def parse_ingredient(value: str) -> tuple[str, str]:
-                        value = clean_wiki_value(value).strip()
-                        amount = "1"
-                        match = re.match(r"^(.*?)\\s*(?:\\(|x|×)\\s*(\\d+)\\)?$", value, re.I)
-                        if match:
-                            value, amount = match.group(1).strip(), match.group(2)
-                        else:
-                            match = re.match(r"^(\\d+)\\s*(?:x|×)?\\s+(.+)$", value, re.I)
-                            if match:
-                                amount, value = match.group(1), match.group(2).strip()
-                        return value.strip(" ;"), amount
-
-                    for field in ingredient_fields:
-                        raw_value = row.get(field)
-                        if not raw_value:
-                            continue
-                        cleaned = clean_wiki_value(raw_value)
-                        for part in re.split(r"[;,|]+", cleaned):
-                            candidate, amount = parse_ingredient(part)
-                            matched_name = normalized_items.get(normalized_name(candidate))
-                            if matched_name and not any(i["name"] == matched_name for i in ingredients):
-                                ingredients.append({"name": matched_name, "amount": amount})
-
-                    # Cargo sometimes supplies quantities in separate amount columns.
-                    for index, ingredient in enumerate(ingredients):
-                        if index < len(amount_fields):
-                            raw_amount = row.get(amount_fields[index])
-                            if raw_amount not in (None, ""):
-                                amounts = [v.strip() for v in clean_wiki_value(raw_amount).split(";") if v.strip()]
-                                if amounts:
-                                    ingredient["amount"] = amounts[0]
+                    ingredients = parse_cargo_recipe_ingredients(row, by_name)
                     recipe = {
                         "id": "recipe-" + re.sub(r"[^a-z0-9]+", "-", result.lower()).strip("-") + "-" + str(len(recipes) + 1),
                         "name": result,
                         "category": "recipes",
                         "description": "Crafting recipe",
                         "stats": {"Crafting station": station or "See source"},
-                        "recipes": [{"station": station or "See source", "ingredients": ingredients}],
+                        "recipes": [{
+                            "station": station or "See source",
+                            "ingredients": ingredients,
+                            **({"amount": clean_wiki_value(row.get("amount"))} if row.get("amount") else {}),
+                            **({"version": clean_wiki_value(row.get("version"))} if row.get("version") else {}),
+                        }],
                     }
                     recipes.append(recipe)
                     by_name[result].setdefault("recipes", []).append(recipe["recipes"][0])
