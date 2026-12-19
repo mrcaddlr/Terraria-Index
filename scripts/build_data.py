@@ -25,9 +25,8 @@ PAGE_SIZE = 500
 DELAY = 0.15
 
 # Classify every item returned by the wiki, rather than filtering out combat equipment.
-WEAPON_TYPE_TOKENS = ("melee weapon", "ranged weapon", "magic weapon", "summon weapon", "whip", "weapon")
-
 TYPE_RULES = [
+    ("weapons", ("melee weapon", "ranged weapon", "magic weapon", "summon weapon", "whip", "weapon")),
     ("ammunition", ("ammunition", "ammo")),
     ("armor", ("armor", "armour", "helmet", "breastplate", "greaves")),
     ("accessories", ("accessory", "accessories")),
@@ -180,8 +179,6 @@ def truthy(value) -> bool:
 
 def type_category(item_type: str) -> str | None:
     value = (item_type or "").lower()
-    if any(token in value for token in WEAPON_TYPE_TOKENS):
-        return None
     for category, tokens in TYPE_RULES:
         if any(token in value for token in tokens):
             return category
@@ -423,6 +420,18 @@ def build():
                 enemies.append(record)
     except Exception as exc:
         log(f"  NPC data skipped: {exc}")
+
+    # The wiki's NPC table does not consistently expose town-NPC flags, so preserve the known town roster.
+    known_town_npcs = [["Guide","Provides crafting recipes and progression advice."],["Merchant","Sells basic supplies."],["Nurse","Provides healing services."],["Demolitionist","Sells explosives."],["Dye Trader","Trades dyes and dye-related items."],["Angler","Gives fishing quests and rewards."],["Zoologist","Sells animal and creature-related items."],["Dryad","Provides world-status information and nature items."],["Painter","Sells paints and painting tools."],["Golfer","Sells golf equipment."],["Arms Dealer","Sells guns and ammunition."],["Tavernkeep","Trades items used for the Old One's Army event."],["Stylist","Changes player hairstyles."],["Goblin Tinkerer","Provides reforging and sells engineering items."],["Witch Doctor","Sells summoning and jungle-related items."],["Clothier","Sells vanity clothing."],["Mechanic","Sells wiring tools and mechanisms."],["Party Girl","Sells party-themed items."],["Wizard","Sells magical items."],["Tax Collector","Collects taxes from housed town NPCs."],["Truffle","Sells mushroom-themed items."],["Pirate","Sells pirate-themed items."],["Steampunker","Sells mechanical and steampunk items."],["Cyborg","Sells rockets and futuristic items."],["Santa Claus","Sells seasonal items during the Christmas season."],["Princess","Sells royal-themed items."],["Old Man","Guards the Dungeon and summons Skeletron."],["Traveling Merchant","Visits periodically with a rotating inventory."],["Skeleton Merchant","A traveling merchant found underground."]]
+    existing_town_names = {entry["name"] for entry in npcs}
+    for town_name, town_description in known_town_npcs:
+        if town_name not in existing_town_names:
+            npcs.append({
+                "id": "npc-" + re.sub(r"[^a-z0-9]+", "-", town_name.lower()).strip("-"),
+                "name": town_name, "category": "npcs",
+                "description": town_description,
+                "source": "Official Terraria Wiki"
+            })
 
     # Add encounter pages even when the NPC table represents a multi-part encounter separately.
     existing_bosses = {entry["name"] for entry in bosses}
