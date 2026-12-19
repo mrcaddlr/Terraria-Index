@@ -1,5 +1,5 @@
 const categories=[
- ["overview","Overview","compass"],["items","All items","package"],
+ ["overview","Overview","compass"],["items","All items","package"],["weapons","Weapons","sword"],
  ["armor","Armor","shield"],["accessories","Accessories","sparkles"],["tools","Tools","pickaxe"],
  ["ammunition","Ammunition","target"],["tiles","Blocks & tiles","blocks"],["furniture","Furniture","chair"],
  ["materials","Materials","gem"],["consumables","Consumables","flask"],["currency","Currency","coins"],
@@ -34,7 +34,7 @@ const iconPaths={
  route:'<circle cx="6" cy="18" r="3"/><circle cx="18" cy="6" r="3"/><path d="M9 18h2a4 4 0 0 0 4-4v-4a4 4 0 0 1 4-4"/>'
 };
 function iconSvg(name){const aliases={items:"package",weapons:"sword",armor:"shield",accessories:"sparkles",tools:"pickaxe",ammunition:"target",tiles:"blocks",furniture:"chair",materials:"gem",consumables:"flask",currency:"coins",vanity:"palette",fishing:"fish",pets:"paw",mounts:"horse",npcs:"users",enemies:"skull",bosses:"crown",recipes:"hammer",biomes:"trees",events:"calendar",progression:"route"};name=aliases[name]||name;return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+(iconPaths[name]||iconPaths.package)+'</svg>';}
-const itemCategories=new Set(["armor","accessories","tools","ammunition","tiles","furniture","materials","consumables","currency","vanity","fishing","pets","mounts","items"]);
+const itemCategories=new Set(["weapons","armor","accessories","tools","ammunition","tiles","furniture","materials","consumables","currency","vanity","fishing","pets","mounts","items"]);
 const files=["items","npcs","enemies","bosses","recipes","biomes","events","progression"];
 const state={data:[],category:"overview",query:"",selected:null,platform:"all",version:"all",sort:"name"};
 const $=s=>document.querySelector(s);
