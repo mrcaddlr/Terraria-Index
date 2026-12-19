@@ -4,125 +4,708 @@
     "name": "King Slime",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Slime Crown, or encounter it during a qualifying Slime Rain."
+    "summon": "Use a Slime Crown, or encounter it during a qualifying Slime Rain.",
+    "stats": {
+      "NPC ID": "50",
+      "Contact damage": "40",
+      "Defense": "10",
+      "Life": "2000",
+      "AI style": "15",
+      "Size": "98 × 92 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "10000.0",
+      "NPC slots": "5.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "King Slime Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Royal Delight",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-eye-of-cthulhu",
     "name": "Eye of Cthulhu",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Suspicious Looking Eye at night. It can also spawn naturally when world conditions are met."
+    "summon": "Use a Suspicious Looking Eye at night. It can also spawn naturally when world conditions are met.",
+    "stats": {
+      "NPC ID": "4",
+      "Contact damage": "15",
+      "Defense": "12",
+      "Life": "2800",
+      "AI style": "4",
+      "Size": "100 × 110 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "30000.0",
+      "NPC slots": "5.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Eye of Cthulhu Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "0x33's Aviators",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Suspicious Grinning Eye",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-eater-of-worlds",
     "name": "Eater of Worlds",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Break three Shadow Orbs, or use Worm Food in the Corruption."
+    "summon": "Break three Shadow Orbs, or use Worm Food in the Corruption.",
+    "stats": {
+      "NPC ID": "13",
+      "Contact damage": "22",
+      "Defense": "2",
+      "Life": "150",
+      "AI style": "6",
+      "Size": "38 × 38 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "800.0",
+      "NPC slots": "5.0",
+      "Boss": "No",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Eater of Worlds Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Writhing Remains",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-brain-of-cthulhu",
     "name": "Brain of Cthulhu",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Break three Crimson Hearts, or use a Bloody Spine in the Crimson."
+    "summon": "Break three Crimson Hearts, or use a Bloody Spine in the Crimson.",
+    "stats": {
+      "NPC ID": "266",
+      "Contact damage": "30",
+      "Defense": "14",
+      "Life": "1250",
+      "AI style": "54",
+      "Size": "160 × 110 px",
+      "Knockback resistance": "0.45",
+      "Coin value (copper)": "50000.0",
+      "NPC slots": "6.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Brain of Cthulhu Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Brain in a Jar",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-queen-bee",
     "name": "Queen Bee",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Destroy a Larva inside a Bee Hive, or use Abeemination in the Jungle."
+    "summon": "Destroy a Larva inside a Bee Hive, or use Abeemination in the Jungle.",
+    "stats": {
+      "NPC ID": "222",
+      "Contact damage": "30",
+      "Defense": "8",
+      "Life": "3400",
+      "AI style": "43",
+      "Size": "66 × 66 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "50000.0",
+      "NPC slots": "7.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Queen Bee Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Sparkling Honey",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-skeletron",
     "name": "Skeletron",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Speak to the Old Man at the Dungeon entrance at night and choose the curse option."
+    "summon": "Speak to the Old Man at the Dungeon entrance at night and choose the curse option.",
+    "stats": {
+      "NPC ID": "35",
+      "Contact damage": "32",
+      "Defense": "10",
+      "Life": "4400",
+      "AI style": "11",
+      "Size": "80 × 102 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "50000.0",
+      "NPC slots": "6.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Skeletron Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Possessed Skull",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-deerclops",
     "name": "Deerclops",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Deer Thing in the Snow biome, or meet its natural blizzard spawn conditions."
+    "summon": "Use a Deer Thing in the Snow biome, or meet its natural blizzard spawn conditions.",
+    "stats": {
+      "NPC ID": "668",
+      "Contact damage": "20",
+      "Defense": "10",
+      "Life": "7000",
+      "AI style": "123",
+      "Size": "60 × 154 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "10.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Deerclops Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Deerclops Eyeball",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-wall-of-flesh",
     "name": "Wall of Flesh",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Drop a Guide Voodoo Doll into lava in the Underworld while the Guide is alive."
+    "summon": "Drop a Guide Voodoo Doll into lava in the Underworld while the Guide is alive.",
+    "stats": {
+      "NPC ID": "113",
+      "Contact damage": "50",
+      "Defense": "12",
+      "Life": "8000",
+      "AI style": "27",
+      "Size": "100 × 100 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "80000.0",
+      "NPC slots": "10.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Wall of Flesh Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Goat Skull",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-queen-slime",
     "name": "Queen Slime",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Gelatin Crystal in the Underground Hallow."
+    "summon": "Use a Gelatin Crystal in the Underground Hallow.",
+    "stats": {
+      "NPC ID": "657",
+      "Contact damage": "60",
+      "Defense": "26",
+      "Life": "18000",
+      "AI style": "121",
+      "Size": "114 × 100 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "60000.0",
+      "NPC slots": "5.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Queen Slime Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Regal Delicacy",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-the-twins",
     "name": "The Twins",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Mechanical Eye at night, or meet its natural spawn conditions."
+    "summon": "Use a Mechanical Eye at night, or meet its natural spawn conditions.",
+    "stats": {
+      "NPC ID": "125",
+      "Contact damage": "45",
+      "Defense": "10",
+      "Life": "20000",
+      "AI style": "30",
+      "Size": "100 × 110 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "120000.0",
+      "NPC slots": "5.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Twins Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Pair of Eyeballs",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-the-destroyer",
     "name": "The Destroyer",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Mechanical Worm at night, or meet its natural spawn conditions."
+    "summon": "Use a Mechanical Worm at night, or meet its natural spawn conditions.",
+    "stats": {
+      "NPC ID": "134",
+      "Contact damage": "70",
+      "Defense": "0",
+      "Life": "80000",
+      "AI style": "37",
+      "Size": "38 × 38 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "120000.0",
+      "NPC slots": "5.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Destroyer Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Deactivated Probe",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-skeletron-prime",
     "name": "Skeletron Prime",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Mechanical Skull at night, or meet its natural spawn conditions."
+    "summon": "Use a Mechanical Skull at night, or meet its natural spawn conditions.",
+    "stats": {
+      "NPC ID": "127",
+      "Contact damage": "47",
+      "Defense": "24",
+      "Life": "28000",
+      "AI style": "32",
+      "Size": "80 × 102 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "120000.0",
+      "NPC slots": "6.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Skeletron Prime Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Robotic Skull",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-plantera",
     "name": "Plantera",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Break a Plantera's Bulb in the Underground Jungle after the mechanical bosses are defeated."
+    "summon": "Break a Plantera's Bulb in the Underground Jungle after the mechanical bosses are defeated.",
+    "stats": {
+      "NPC ID": "262",
+      "Contact damage": "50",
+      "Defense": "14",
+      "Life": "30000",
+      "AI style": "51",
+      "Size": "86 × 86 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "16.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Plantera Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Plantera Seedling",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-golem",
     "name": "Golem",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Lihzahrd Power Cell at the Lihzahrd Altar in the Jungle Temple."
+    "summon": "Use a Lihzahrd Power Cell at the Lihzahrd Altar in the Jungle Temple.",
+    "stats": {
+      "NPC ID": "245",
+      "Contact damage": "72",
+      "Defense": "26",
+      "Life": "15000",
+      "AI style": "45",
+      "Size": "140 × 140 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "5.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Golem Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Guardian Golem",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-duke-fishron",
     "name": "Duke Fishron",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Fish in the Ocean using a Truffle Worm as bait."
+    "summon": "Fish in the Ocean using a Truffle Worm as bait.",
+    "stats": {
+      "NPC ID": "370",
+      "Contact damage": "100",
+      "Defense": "50",
+      "Life": "60000",
+      "AI style": "69",
+      "Size": "150 × 100 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "250000.0",
+      "NPC slots": "10.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Duke Fishron Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Pork of the Sea",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-empress-of-light",
     "name": "Empress of Light",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Defeat a Prismatic Lacewing in the Hallow at night."
+    "summon": "Defeat a Prismatic Lacewing in the Hallow at night.",
+    "stats": {
+      "NPC ID": "636",
+      "Contact damage": "80",
+      "Defense": "50",
+      "Life": "70000",
+      "AI style": "120",
+      "Size": "100 × 100 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "250000.0",
+      "NPC slots": "16.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Empress of Light Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Jewel of Light",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-lunatic-cultist",
     "name": "Lunatic Cultist",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Defeat the four Cultists at the Dungeon entrance after Golem has been defeated."
+    "summon": "Defeat the four Cultists at the Dungeon entrance after Golem has been defeated.",
+    "stats": {
+      "NPC ID": "439",
+      "Contact damage": "50",
+      "Defense": "42",
+      "Life": "32000",
+      "AI style": "84",
+      "Size": "24 × 50 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "100000.0",
+      "NPC slots": "10.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Lunatic Cultist Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Tablet Fragment",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "boss-moon-lord",
     "name": "Moon Lord",
     "category": "bosses",
     "description": "Boss encounter.",
-    "summon": "Use a Celestial Sigil, or defeat the four Celestial Pillars."
+    "summon": "Use a Celestial Sigil, or defeat the four Celestial Pillars.",
+    "stats": {
+      "NPC ID": "398",
+      "Contact damage": "0",
+      "Defense": "70",
+      "Life": "50000",
+      "AI style": "77",
+      "Size": "46 × 66 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "1e+06",
+      "NPC slots": "6.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Moon Lord Relic",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      },
+      {
+        "name": "Piece of Moon Squid",
+        "chance": "1 in 4",
+        "quantity": "1",
+        "chain": 1,
+        "source": "1 in 4 · Qty 1 · luck: none"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   }
 ]

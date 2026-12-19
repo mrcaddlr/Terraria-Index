@@ -4,202 +4,605 @@
     "name": "Guide",
     "category": "npcs",
     "description": "Provides crafting recipes and progression advice.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "22",
+      "Contact damage": "10",
+      "Defense": "30",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-merchant",
     "name": "Merchant",
     "category": "npcs",
     "description": "Sells basic supplies.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "17",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-nurse",
     "name": "Nurse",
     "category": "npcs",
     "description": "Provides healing services.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "18",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-demolitionist",
     "name": "Demolitionist",
     "category": "npcs",
     "description": "Sells explosives.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "38",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-dye-trader",
     "name": "Dye Trader",
     "category": "npcs",
     "description": "Trades dyes and dye-related items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "207",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-angler",
     "name": "Angler",
     "category": "npcs",
     "description": "Gives fishing quests and rewards.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "369",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-zoologist",
     "name": "Zoologist",
     "category": "npcs",
     "description": "Sells animal and creature-related items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {}
   },
   {
     "id": "npc-dryad",
     "name": "Dryad",
     "category": "npcs",
     "description": "Provides world-status information and nature items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "20",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-painter",
     "name": "Painter",
     "category": "npcs",
     "description": "Sells paints and painting tools.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "227",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-golfer",
     "name": "Golfer",
     "category": "npcs",
     "description": "Sells golf equipment.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "588",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-arms-dealer",
     "name": "Arms Dealer",
     "category": "npcs",
     "description": "Sells guns and ammunition.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "19",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-tavernkeep",
     "name": "Tavernkeep",
     "category": "npcs",
     "description": "Trades items used for the Old One's Army event.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {}
   },
   {
     "id": "npc-stylist",
     "name": "Stylist",
     "category": "npcs",
     "description": "Changes player hairstyles.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "353",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-goblin-tinkerer",
     "name": "Goblin Tinkerer",
     "category": "npcs",
     "description": "Provides reforging and sells engineering items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "107",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-witch-doctor",
     "name": "Witch Doctor",
     "category": "npcs",
     "description": "Sells summoning and jungle-related items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "228",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-clothier",
     "name": "Clothier",
     "category": "npcs",
     "description": "Sells vanity clothing.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "54",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "drops": [
+      {
+        "name": "Red Hat",
+        "chance": "Guaranteed",
+        "quantity": "1",
+        "chain": 1,
+        "source": "Guaranteed · Qty 1"
+      }
+    ],
+    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
   },
   {
     "id": "npc-mechanic",
     "name": "Mechanic",
     "category": "npcs",
     "description": "Sells wiring tools and mechanisms.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "124",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-party-girl",
     "name": "Party Girl",
     "category": "npcs",
     "description": "Sells party-themed items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "208",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-wizard",
     "name": "Wizard",
     "category": "npcs",
     "description": "Sells magical items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "108",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-tax-collector",
     "name": "Tax Collector",
     "category": "npcs",
     "description": "Collects taxes from housed town NPCs.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "441",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-truffle",
     "name": "Truffle",
     "category": "npcs",
     "description": "Sells mushroom-themed items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "160",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-pirate",
     "name": "Pirate",
     "category": "npcs",
     "description": "Sells pirate-themed items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "229",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-steampunker",
     "name": "Steampunker",
     "category": "npcs",
     "description": "Sells mechanical and steampunk items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "178",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-cyborg",
     "name": "Cyborg",
     "category": "npcs",
     "description": "Sells rockets and futuristic items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "209",
+      "Contact damage": "10",
+      "Defense": "30",
+      "Life": "500",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.25",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-santa-claus",
     "name": "Santa Claus",
     "category": "npcs",
     "description": "Sells seasonal items during the Christmas season.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "142",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-princess",
     "name": "Princess",
     "category": "npcs",
     "description": "Sells royal-themed items.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "663",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-old-man",
     "name": "Old Man",
     "category": "npcs",
     "description": "Guards the Dungeon and summons Skeletron.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "37",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-traveling-merchant",
     "name": "Traveling Merchant",
     "category": "npcs",
     "description": "Visits periodically with a rotating inventory.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {}
   },
   {
     "id": "npc-skeleton-merchant",
     "name": "Skeleton Merchant",
     "category": "npcs",
     "description": "A traveling merchant found underground.",
-    "source": "Official Terraria Wiki"
+    "source": "Official Terraria Wiki",
+    "stats": {
+      "NPC ID": "453",
+      "Contact damage": "10",
+      "Defense": "30",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "7.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   }
 ]
