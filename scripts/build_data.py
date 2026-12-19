@@ -369,6 +369,7 @@ def import_terrustia_npc_data(items: list[dict], records: list[dict]) -> int:
 
 
 def build():
+    """Refresh the non-combat catalogue and its connected reference data."""
     DATA.mkdir(parents=True, exist_ok=True)
     wiki = Wiki()
     log("Terraria Index: querying the official wiki's all item categories…")
