@@ -49,8 +49,8 @@ async function load(){
 function filtered(){
  let a=state.category==="overview"&&!state.query?[]:state.data.filter(x=>state.category==="overview"||belongs(x,state.category));
  if(state.query){const q=state.query.toLowerCase();a=a.filter(x=>[x.name,x.description,x.category,...(x.aliases||[])].join(" ").toLowerCase().includes(q))}
- if(state.platform!=="all")a=a.filter(x=>!x.platforms||x.platforms.includes(state.platform));
- if(state.version!=="all")a=a.filter(x=>!x.versions||x.versions.some(v=>String(v).startsWith(state.version)));
+ if(state.platform!=="all")a=a.filter(x=>Array.isArray(x.platforms)&&x.platforms.includes(state.platform));
+ if(state.version!=="all")a=a.filter(x=>Array.isArray(x.versions)&&x.versions.some(v=>String(v).startsWith(state.version)));
  return a.sort((x,y)=>state.sort==="category"?x.category.localeCompare(y.category)||x.name.localeCompare(y.name):x.name.localeCompare(y.name));
 }
 function render(){
@@ -81,7 +81,11 @@ function show(id){
  for(const [key,title] of [["obtaining","HOW TO OBTAIN"],["recipes","CRAFTING"],["drops","DROPS"]])if((x[key]||[]).length)sections.push('<section class="detail-section"><h4>'+title+'</h4>'+(x[key]||[]).map(v=>'<div class="stat"><span>'+esc(v.method||v.name||(v.ingredients||[]).map(i=>(i.amount||1)+'× '+i.name).join(", "))+'</span><b>'+esc(v.source||v.chance||v.station||"")+'</b></div>').join("")+'</section>');
  const rel=(x.related||[]).map(id=>{const t=state.data.find(v=>String(v.id)===String(id));return t?'<button class="related" data-related="'+esc(id)+'">'+esc(t.name)+' ↗</button>':""}).join("");
  const source=x.sourceUrl?'<section class="detail-section"><h4>REFERENCE</h4><a class="source-link" href="'+esc(x.sourceUrl)+'" target="_blank" rel="noopener noreferrer">Open Terraria Wiki entry ↗</a></section>':"";
- $("#details").innerHTML='<div class="detail-type">'+esc(label(x.category))+'</div><div class="detail-visual">'+iconSvg(x.category)+'</div><h2 class="detail-title">'+esc(x.name)+'</h2><p class="detail-desc">'+esc(x.description||"No description has been added yet.")+'</p>'+sections.join("")+(rel?'<section class="detail-section"><h4>RELATED ENTRIES</h4>'+rel+'</section>':"")+'<section class="detail-section"><h4>GAME AVAILABILITY</h4><div class="stat"><span>Platforms</span><b>'+esc((x.platforms||["Not specified"]).join(", "))+'</b></div><div class="stat"><span>Versions</span><b>'+esc((x.versions||["Not specified"]).join(", "))+'</b></div></section>'+source;
+ const platformLabels={desktop:"Desktop",console:"Modern console",oldgen:"Old-gen console",mobile:"Mobile","3ds":"Nintendo 3DS",japanese:"Japanese editions"};
+ const platformTags=Array.isArray(x.platforms)&&x.platforms.length?x.platforms.map(p=>'<span class="availability-chip">'+esc(platformLabels[p]||p)+'</span>').join(""):'<span class="availability-empty">'+(x.availabilityStatus==="unavailable"?"Not available on listed platforms":"Platform data not recorded")+"</span>";
+ const versionTags=Array.isArray(x.versions)&&x.versions.length?x.versions.map(v=>'<span class="availability-chip version-chip">'+esc(v)+'</span>').join(""):'<span class="availability-empty">Version history not recorded</span>";
+ const availability='<section class="detail-section availability-section"><h4>GAME AVAILABILITY</h4><div class="availability-label">PLATFORMS</div><div class="availability-tags">'+platformTags+'</div><div class="availability-label">VERSION HISTORY</div><div class="availability-tags">'+versionTags+'</div><p class="availability-note">Only confirmed wiki records are shown. Missing data is not treated as platform support.</p></section>';
+ $("#details").innerHTML='<div class="detail-type">'+esc(label(x.category))+'</div><div class="detail-visual">'+iconSvg(x.category)+'</div><h2 class="detail-title">'+esc(x.name)+'</h2><p class="detail-desc">'+esc(x.description||"No description has been added yet.")+"</p>"+sections.join("")+(rel?'<section class="detail-section"><h4>RELATED ENTRIES</h4>'+rel+"</section>":"")+availability+source;
  document.querySelectorAll("[data-related]").forEach(b=>b.onclick=()=>show(b.dataset.related));document.querySelectorAll("[data-entry]").forEach(b=>b.classList.toggle("selected",b.dataset.entry===String(id)));
 }
 $("#search").addEventListener("input",e=>{state.query=e.target.value;render()});
