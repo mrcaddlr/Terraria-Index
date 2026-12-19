@@ -322,7 +322,7 @@ def build():
     item_fields = ["_pageName", "name", "type", "itemid", "stack", "rare", "buy", "sell", "allversions",
                    "use", "useanimation", "damage", "knockback", "crit", "mana", "defense",
                    "shootspeed", "speed", "pick", "axe", "hammer", "placeable",
-                   "placedwidth", "placedheight", "hardmode", "introduced", "version"]
+                   "placedwidth", "placedheight", "hardmode", "introduced", "version", "tooltip", "description", "research", "ammo", "shoot", "material"]
     item_fields = [field for field in item_fields if field == "_pageName" or field in item_schema]
     raw_items = wiki.query("Items", item_fields)
 
@@ -355,7 +355,7 @@ def build():
             "id": f"item-{row.get('itemid') or re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')}",
             "name": name,
             "category": category,
-            "description": f"{item_type or 'Terraria item'}.",
+            "description": clean_wiki_value(row.get("tooltip") or row.get("description")) or f"{item_type or 'Terraria item'}.",
             "stats": stats,
             "source": "Official Terraria Wiki Cargo data",
         }
