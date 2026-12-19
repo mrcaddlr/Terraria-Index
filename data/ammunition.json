@@ -266,33 +266,6 @@
     ]
   },
   {
-    "id": "item-516",
-    "name": "Holy Arrow",
-    "category": "ammunition",
-    "description": "ammunition.",
-    "stats": {
-      "Internal ID": "516",
-      "Type": "ammunition",
-      "Max stack": "9999",
-      "Rarity": "3",
-      "Sell price": "<span class=\"coin\" title=\"16 Copper&#32;Coins\" data-sort-value=\"16\"><span class=\"cc\">16<i> CC</i></span></span>",
-      "Hardmode": "1",
-      "Damage": "13",
-      "Knockback": "2"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      },
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-3009",
     "name": "Crystal Dart",
     "category": "ammunition",
@@ -875,16 +848,6 @@
       },
       {
         "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "1–2"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "1–2"
-      },
-      {
-        "method": "Dropped by",
         "chance": "97.78%",
         "quantity": "2–6"
       },
@@ -957,6 +920,16 @@
         "method": "Dropped by",
         "chance": "100%",
         "quantity": "2–4"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1–2"
       },
       {
         "method": "Dropped by",
@@ -2319,10 +2292,6 @@
       },
       {
         "method": "Dropped by",
-        "chance": "100%"
-      },
-      {
-        "method": "Dropped by",
         "chance": "1/12 * 0.2262190625",
         "quantity": "1–2"
       },
@@ -2346,14 +2315,6 @@
       },
       {
         "method": "Dropped by",
-        "chance": "100%"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "100%"
-      },
-      {
-        "method": "Dropped by",
         "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
         "quantity": "5–12"
       },
@@ -2365,6 +2326,18 @@
         "method": "Dropped by",
         "chance": "<span class=\"chance\" data-sort-value=\"25\">1/4 (25%)</span>",
         "quantity": "5–12"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
       },
       {
         "method": "Dropped by",
@@ -2589,6 +2562,33 @@
     "recipes": [
       {
         "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-516",
+    "name": "Holy Arrow",
+    "category": "ammunition",
+    "description": "ammunition.",
+    "stats": {
+      "Internal ID": "516",
+      "Type": "ammunition",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"16\" title=\"16 Copper&#32;Coins\"><span class=\"cc\">16<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Hardmode": "1",
+      "Damage": "13",
+      "Knockback": "2"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
         "ingredients": []
       }
     ]

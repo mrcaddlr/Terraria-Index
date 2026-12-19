@@ -5916,31 +5916,6 @@
     ]
   },
   {
-    "id": "item-5644",
-    "name": "Scrying Orb",
-    "category": "tools",
-    "description": "tool^miscellaneous.",
-    "stats": {
-      "Internal ID": "5644",
-      "Type": "tool^miscellaneous",
-      "Max stack": "9999",
-      "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Work Bench",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-6174",
     "name": "Trusty Digtoise",
     "category": "tools",
@@ -6149,6 +6124,31 @@
         "method": "Dropped by",
         "chance": "<span class=\"chance\">[[I am error#chest loot|More info]] <div class=\"note-text \">(In [[I am error]] worlds)</div></span>",
         "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5644",
+    "name": "Scrying Orb",
+    "category": "tools",
+    "description": "tool^miscellaneous.",
+    "stats": {
+      "Internal ID": "5644",
+      "Type": "tool^miscellaneous",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
       }
     ]
   }

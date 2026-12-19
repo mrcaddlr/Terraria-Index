@@ -210,20 +210,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span",
-    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">32</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-dolphin-dolphin-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
     "name": "<span class=\" eil\"><span>[[Dolphin|Dolphin]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
     "description": "critter^aquatic",
@@ -233,48 +219,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
       "Environment": "Ocean"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span-div-class-note-text-spike-shield-hell-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span><div class=\"note-text \">(Spike Shield Hell Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal\">450</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">900</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1350</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">48</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">65</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">130</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">195</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span-div-class-note-text-mace-hell-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span><div class=\"note-text \">(Mace Hell Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">54</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">40</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">80</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">120</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span-div-class-note-text-sword-hell-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span><div class=\"note-text \">(Sword Hell Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">34</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">75</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">150</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">225</span></span></span>",
-      "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -693,20 +637,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">100</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">150</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">225</span></span></span>",
       "Environment": "Ocean"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-mysterious-tablet-mysterious-tablet-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
-    "name": "<span class=\" eil\"><span>[[Mysterious Tablet|Mysterious Tablet]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
-    "description": "enemy^invincible",
-    "stats": {
-      "Type": "enemy^invincible",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">400</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -1446,20 +1376,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">32</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">80</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">160</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">240</span></span></span>&#32;<span class=\"note-text small\">(melee)</span><br/><span class=\"mode-content\"><span class=\"m-normal\">80</span><span class=\"m-expert\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">160</abbr>]]</span><span class=\"m-master\">[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">240</abbr>]]</span></span> <span class=\"note-text small\">(explosion)</span>",
       "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-giant-cursed-skull-giant-cursed-skull-span-span",
-    "name": "<span class=\" eil\"><span>[[Giant Cursed Skull|Giant Cursed Skull]]</span></span>",
-    "description": "undead Enemy^flying Enemy",
-    "stats": {
-      "Type": "undead Enemy^flying Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">60</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">120</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">180</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal\">50</span><span class=\"m-expert\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">100</abbr>]]</span><span class=\"m-master\">[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">150</abbr>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Shadowflames</span>)</span>",
-      "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -2417,62 +2333,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span",
-    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">45</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">90</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">135</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span-div-class-note-text-mace-blue-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span><div class=\"note-text \">(Mace Blue Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">350</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">700</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1050</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">34</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">65</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">130</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">195</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span-div-class-note-text-no-pants-blue-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span><div class=\"note-text \">(No Pants Blue Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">550</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1100</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1650</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">45</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">90</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">135</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span-div-class-note-text-sword-blue-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span><div class=\"note-text \">(Sword Blue Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">54</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">85</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">170</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">255</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-pirate-corsair-pirate-corsair-span-span",
     "name": "<span class=\" eil\"><span>[[Pirate Corsair|Pirate Corsair]]</span></span>",
     "description": "enemy",
@@ -2767,20 +2627,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-skeleton-commando-skeleton-commando-span-span",
-    "name": "<span class=\" eil\"><span>[[Skeleton Commando|Skeleton Commando]]</span></span>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">28</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">120</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">180</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">120</span><span class=\"m-expert\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">240</abbr>]]</span><span class=\"m-master\">[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">360</abbr>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Rocket</span>)</span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-butcher-butcher-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
     "name": "<span class=\" eil\"><span>[[Butcher|Butcher]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
     "description": "enemy",
@@ -2790,20 +2636,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">30</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>&#32;<span class=\"note-text small\">(contact)</span> <br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">94</span><span class=\"m-expert\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">189</abbr>]]</span><span class=\"m-master\">[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">283</abbr>]]</span></span>  <span class=\"note-text small\">(chainsaw)</span>",
       "Environment": "Solar Eclipse"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-tactical-skeleton-tactical-skeleton-span-span",
-    "name": "<span class=\" eil\"><span>[[Tactical Skeleton|Tactical Skeleton]]</span></span>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">28</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">120</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">180</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">200</abbr>]]</span><span class=\"m-master\">[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">300</abbr>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Bullet</span>)</span>",
-      "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -2831,20 +2663,6 @@
       "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">450</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">900</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1350</span></span></span>",
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">26</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>",
-      "Environment": "Solar Eclipse"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-frankenstein-frankenstein-span-span",
-    "name": "<span class=\" eil\"><span>[[Frankenstein|Frankenstein]]</span></span>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">350</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">700</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1050</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">18</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">65</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">130</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">195</span></span></span>",
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
@@ -2943,20 +2761,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">8</span><span class=\"ssep\">/</span><span class=\"m-expert-master mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">8</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">8</span><span class=\"sep\">›</span><span class=\"s\" title=\"Post-Plantera\">16</span></span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">20</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">40</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">36</span><span class=\"sep\">›</span><span class=\"s\" title=\"Post-Plantera\">72</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">60</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">54</span><span class=\"sep\">›</span><span class=\"s\" title=\"Post-Plantera\">108</span></span></span>",
       "Environment": "Glowing Mushroom biome"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-martian-probe-martian-probe-span-span-class-eico-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
-    "name": "<span class=\" eil\"><span>[[Martian Probe|Martian Probe]]</span><span class=\"eico i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">5</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">10</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">15</span></span></span>",
-      "Environment": "Surface/Space"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -5748,34 +5552,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-lunatic-cultist-lunatic-cultist-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-ancient-cultist-div",
-    "name": "<span class=\" eil\"><span>[[Lunatic Cultist|Lunatic Cultist]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Ancient Cultist)</div>",
-    "description": "enemy^invincible",
-    "stats": {
-      "Type": "enemy^invincible",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">10000</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">35</span></span>&#32;/ 22 <span class=\"note-text small\">(≤50% health)</span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">36</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >72</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >108</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Shadow Fireball</span>)</span>",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-lunatic-cultist-lunatic-cultist-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
-    "name": "<span class=\" eil\"><span>[[Lunatic Cultist|Lunatic Cultist]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">32000</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">48000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">61200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">42</span></span>&#32;/ 27 <span class=\"note-text small\">(≤50% health)</span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">50</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">75</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">112</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">36</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >72</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >108</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Shadow Fireball</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">70</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >100</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >150</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Ice Mist</span>)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">60</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >80</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >120</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Fireball</span>)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">90</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >120</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >180</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Lightning Orb</span>)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">120</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >180</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >270</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Ancient Light</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >45</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Ancient Doom</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/></span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >67</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Ancient Doom</span>)</span><br/></span></span><span class=\"mode-content\"><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >180</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Prophecy's End</span>)</span></span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >402</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Prophecy's End</span>)</span></span></span>",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-spiked-slime-spiked-slime-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
     "name": "<span class=\" eil\"><span>[[Spiked Slime|Spiked Slime]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
     "description": "slime",
@@ -5785,34 +5561,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-expert-master mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">5</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">10</span><span class=\"sep\">›</span><span class=\"s\" title=\"Post-Plantera\">15</span></span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">28</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">50</span><span class=\"sep\">›</span><span class=\"s\" title=\"Post-Plantera\">74</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">42</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">75</span><span class=\"sep\">›</span><span class=\"s\" title=\"Post-Plantera\">111</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >36</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >54</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Slime Spike</span>)</span>",
       "Environment": "Forest/Slime Rain"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-bouncy-slime-bouncy-slime-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
-    "name": "<span class=\" eil\"><span>[[Bouncy Slime|Bouncy Slime]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">150</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">225</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">287</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">35</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">40</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">80</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">120</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">30</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >68</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >120</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Bouncy Gel</span>)</span>",
-      "Environment": "The Hallow"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-crystal-slime-crystal-slime-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
-    "name": "<span class=\" eil\"><span>[[Crystal Slime|Crystal Slime]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">150</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">225</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">287</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">35</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">40</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">80</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">120</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">30</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >68</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >120</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Crystal Spike</span>)</span>",
-      "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -6022,62 +5770,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">26</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">80</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">160</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">240</span></span></span>",
       "Environment": "Goblin Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-bunny-bunny-span-span",
-    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span>",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Environment": "Forest"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-bunny-bunny-span-span-div-class-note-text-slimed-bunny-div",
-    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span><div class=\"note-text \">(Slimed Bunny)</div>",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Environment": "Surface"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-bunny-bunny-span-span-div-class-note-text-xmas-bunny-div",
-    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span><div class=\"note-text \">(Xmas Bunny)</div>",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Environment": "Surface+Day+Christmas"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-bunny-bunny-span-span-div-class-note-text-party-bunny-div",
-    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span><div class=\"note-text \">(Party Bunny)</div>",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -7018,20 +6710,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-creeper-creeper-span-span",
-    "name": "<span class=\" eil\"><span>[[Creeper|Creeper]]</span></span>",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">100</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">170</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">217</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">20</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">36</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">54</span></span></span>",
-      "Environment": "The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-leech-leech-span-span-div-class-note-text-leech-head-div",
     "name": "<span class=\" eil\"><span>[[Leech|Leech]]</span></span><div class=\"note-text \">(Leech Head)</div>",
     "description": "enemy",
@@ -7466,20 +7144,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-duke-fishron-duke-fishron-span-span",
-    "name": "<span class=\" eil\"><span>[[Duke Fishron|Duke Fishron]]</span></span>",
-    "description": "boss^aquatic",
-    "stats": {
-      "Type": "boss^aquatic",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60000</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">78000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">99450</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span><br/>100 <span class=\"note-text small\">(when enraged)</span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">100</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">200</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >280</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >420</span>]]</span></span> <span class=\"note-text small\">(contact when enraged)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">80</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >100</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >150</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Sharknado</span>)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >150</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >225</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Detonating Bubble</span>)</span>",
-      "Environment": "Ocean"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-umbrella-slime-umbrella-slime-span-span",
     "name": "<span class=\" eil\"><span>[[Umbrella Slime|Umbrella Slime]]</span></span>",
     "description": "slime",
@@ -7517,20 +7181,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">18</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">50</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">100</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">150</span></span></span>",
       "Environment": "Underground"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-orca-orca-span-span",
-    "name": "<span class=\" eil\"><span>[[Orca|Orca]]</span></span>",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">50</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">100</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">150</span></span></span>",
-      "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -7900,20 +7550,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-eye-of-cthulhu-eye-of-cthulhu-span-span",
-    "name": "<span class=\" eil\"><span>[[Eye of Cthulhu|Eye of Cthulhu]]</span></span>",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">2800</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">3640</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">4641</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">12</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">15</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">30</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">45</span></span></span>",
-      "Environment": "Surface+Night/Space+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-antlion-antlion-span-span",
     "name": "<span class=\" eil\"><span>[[Antlion|Antlion]]</span></span>",
     "description": "enemy",
@@ -8096,76 +7732,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-axe-rusty-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Axe Rusty Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">550</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1100</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1650</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">34</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-flail-rusty-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Flail Rusty Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">55</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">110</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">165</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-sword-rusty-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Sword Rusty Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">450</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">900</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1350</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">40</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-sword-no-armor-rusty-armored-bones-div",
-    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Sword No Armor Rusty Armored Bones)</div>",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">28</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">75</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">150</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">225</span></span></span>",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-brain-of-cthulhu-brain-of-cthulhu-span-span",
-    "name": "<span class=\" eil\"><span>[[Brain of Cthulhu|Brain of Cthulhu]]</span></span>",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">1250</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">2125</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">2709</span></span></span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">3250</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >5525</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >7049</span>]]</span></span> <span class=\"note-text small\">(with Creepers)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]][[Category:Pages with information based on outdated versions of Terraria's source code]]",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">14</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">30</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">54</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">81</span></span></span>",
-      "Environment": "The Crimson/Underground Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-dryad-dryad-span-span",
     "name": "<span class=\" eil\"><span>[[Dryad|Dryad]]</span></span>",
     "description": "nPC",
@@ -8175,110 +7741,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
       "Contact damage": "0&#32;[[Category:Pages with information based on outdated versions of Terraria's source code]]",
       "Environment": "Valid house"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-squire-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Squire Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-clumsy-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Clumsy Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-nerdy-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Nerdy Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-surly-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Surly Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-mystic-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Mystic Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-elder-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Elder Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-cool-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Cool Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-npcs-diva-slime-span-span",
-    "name": "<span class=\" eil\"><span>[[NPCs|Diva Slime]]</span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -8314,18 +7776,6 @@
   {
     "id": "npc-span-class-eil-span-cattiva-cattiva-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-cattiva-distressed-div",
     "name": "<span class=\" eil\"><span>[[Cattiva|Cattiva]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Cattiva Distressed)</div>",
-    "description": "Terraria creature or town NPC",
-    "stats": {
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-foxparks-foxparks-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-foxparks-distressed-div",
-    "name": "<span class=\" eil\"><span>[[Foxparks|Foxparks]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Foxparks Distressed)</div>",
     "description": "Terraria creature or town NPC",
     "stats": {
       "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
@@ -8961,76 +8411,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">26</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">65</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">130</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">195</span></span></span>",
       "Environment": "The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-jellyfish-pink-jellyfish-span-span",
-    "name": "<span class=\" eil\"><span>[[Jellyfish|Pink Jellyfish]]</span></span>",
-    "description": "aquatic",
-    "stats": {
-      "Type": "aquatic",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">140</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">154</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">210</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">231</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">6</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">30</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">60</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">54</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">90</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">81</span></span></span>",
-      "Environment": "Ocean"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-jellyfish-blue-jellyfish-span-span",
-    "name": "<span class=\" eil\"><span>[[Jellyfish|Blue Jellyfish]]</span></span>",
-    "description": "aquatic",
-    "stats": {
-      "Type": "aquatic",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">34</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">68</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">148</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">102</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">222</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">4</span><span class=\"ssep\">/</span><span class=\"m-expert-master mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">4</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">8</span></span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">25</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">50</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">90</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">75</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">135</span></span></span>",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-jellyfish-blood-jelly-span-span",
-    "name": "<span class=\" eil\"><span>[[Jellyfish|Blood Jelly]]</span></span>",
-    "description": "aquatic",
-    "stats": {
-      "Type": "aquatic",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">150</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">300</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">450</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">75</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">150</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">225</span></span></span>",
-      "Environment": "Underground Crimson/Ocean+The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-jellyfish-green-jellyfish-span-span",
-    "name": "<span class=\" eil\"><span>[[Jellyfish|Green Jellyfish]]</span></span>",
-    "description": "aquatic",
-    "stats": {
-      "Type": "aquatic",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">120</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">240</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">360</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">30</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">80</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">160</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">240</span></span></span>",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-jellyfish-fungo-fish-span-span",
-    "name": "<span class=\" eil\"><span>[[Jellyfish|Fungo Fish]]</span></span>",
-    "description": "aquatic",
-    "stats": {
-      "Type": "aquatic",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">140</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">280</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">420</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">90</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">180</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">270</span></span></span>",
-      "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -10588,34 +9968,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-skeletron-skeletron-span-span-div-class-note-text-skeletron-head-div",
-    "name": "<span class=\" eil\"><span>[[Skeletron|Skeletron]]</span></span><div class=\"note-text \">(Skeletron Head)</div>",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">4400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">8800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">11220</span></span></span>",
-      "Defense": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">10</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >10+25 per hand alive</span>]]</span></span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">0</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >0+25 per hand alive</span>]]</span></span> <span class=\"note-text small\">(while spinning)</span><br/>9999 <span class=\"note-text small\">(during day)</span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">32</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">70</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">106</span></span></span><span class=\"note-text small\">(contact)</span><span class=\"mode-content\"><span class=\"m-expert\"><br/>[[Expert Mode|<span class=\"mode-exclusive expert\" >68</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Skull</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/>[[Expert Mode|<span class=\"mode-exclusive expert\" >91</span>]] <span class=\"note-text small\">(while spinning)</span></span><span class=\"m-master\"><br/>[[Master Mode|<span class=\"mode-exclusive master\" >102</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Skull</span>)</span><br/>[[Master Mode|<span class=\"mode-exclusive master\" >137</span>]] <span class=\"note-text small\">(while spinning)</span></span></span><br/>9999 <span class=\"note-text small\">(during [[day]])</span>",
-      "Environment": "Dungeon entrance+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-skeletron-skeletron-span-span-div-class-note-text-skeletron-hand-div",
-    "name": "<span class=\" eil\"><span>[[Skeletron|Skeletron]]</span></span><div class=\"note-text \">(Skeletron Hand)</div>",
-    "description": "boss Part",
-    "stats": {
-      "Type": "boss Part",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">600</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1560</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1989</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">14</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">20</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">44</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">66</span></span></span>",
-      "Environment": "Dungeon entrance+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-prismatic-lacewing-prismatic-lacewing-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
     "name": "<span class=\" eil\"><span>[[Prismatic Lacewing|Prismatic Lacewing]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
     "description": "critter",
@@ -10653,19 +10005,6 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>",
       "Environment": "Underground Desert"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-the-torch-god-the-torch-god-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-dummy-div",
-    "name": "<span class=\" eil\"><span>[[The Torch God|The Torch God]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(dummy)</div>",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"
@@ -10750,6 +10089,667 @@
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span>",
       "Contact damage": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">80</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >110</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >248</span>]]</span></span> <span class=\"note-text small\">(contact)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">120</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >165</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >372</span>]]</span></span> <span class=\"note-text small\">(dash)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">90</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >120</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >180</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Prismatic Bolt</span> 1)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >140</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >210</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Sun Dance</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">90</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >120</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >180</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Everlasting Rainbow</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >120</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >180</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Ethereal Lance</span> 1)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]",
       "Environment": "The Hallow"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-foxparks-foxparks-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-foxparks-distressed-div",
+    "name": "<span class=\" eil\"><span>[[Foxparks|Foxparks]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Foxparks Distressed)</div>",
+    "description": "Terraria creature or town NPC",
+    "stats": {
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-giant-cursed-skull-giant-cursed-skull-span-span",
+    "name": "<span class=\" eil\"><span>[[Giant Cursed Skull|Giant Cursed Skull]]</span></span>",
+    "description": "undead Enemy^flying Enemy",
+    "stats": {
+      "Type": "undead Enemy^flying Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">120</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">180</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">50</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >100</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >150</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Shadowflames</span>)</span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-bunny-bunny-span-span",
+    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span>",
+    "description": "critter",
+    "stats": {
+      "Type": "critter",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Environment": "Forest"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-bunny-bunny-span-span-div-class-note-text-slimed-bunny-div",
+    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span><div class=\"note-text \">(Slimed Bunny)</div>",
+    "description": "critter",
+    "stats": {
+      "Type": "critter",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Environment": "Surface"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-bunny-bunny-span-span-div-class-note-text-xmas-bunny-div",
+    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span><div class=\"note-text \">(Xmas Bunny)</div>",
+    "description": "critter",
+    "stats": {
+      "Type": "critter",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Environment": "Surface+Day+Christmas"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-bunny-bunny-span-span-div-class-note-text-party-bunny-div",
+    "name": "<span class=\" eil\"><span>[[Bunny|Bunny]]</span></span><div class=\"note-text \">(Party Bunny)</div>",
+    "description": "critter",
+    "stats": {
+      "Type": "critter",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Environment": "Surface"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-lunatic-cultist-lunatic-cultist-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-ancient-cultist-div",
+    "name": "<span class=\" eil\"><span>[[Lunatic Cultist|Lunatic Cultist]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Ancient Cultist)</div>",
+    "description": "enemy^invincible",
+    "stats": {
+      "Type": "enemy^invincible",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">10000</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">35</span></span>&#32;/ 22 <span class=\"note-text small\">(≤50% health)</span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">36</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >72</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >108</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Shadow Fireball</span>)</span>",
+      "Environment": "Dungeon entrance"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-lunatic-cultist-lunatic-cultist-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
+    "name": "<span class=\" eil\"><span>[[Lunatic Cultist|Lunatic Cultist]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
+    "description": "boss",
+    "stats": {
+      "Type": "boss",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">32000</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">48000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">61200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">42</span></span>&#32;/ 27 <span class=\"note-text small\">(≤50% health)</span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">50</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">75</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">112</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">36</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >72</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >108</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Shadow Fireball</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">70</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >100</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >150</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Ice Mist</span>)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">60</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >80</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >120</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Fireball</span>)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">90</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >120</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >180</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Lightning Orb</span>)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">120</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >180</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >270</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Ancient Light</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >45</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Ancient Doom</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/></span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >67</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Ancient Doom</span>)</span><br/></span></span><span class=\"mode-content\"><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >180</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Prophecy's End</span>)</span></span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >402</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Prophecy's End</span>)</span></span></span>",
+      "Environment": "Dungeon entrance"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-the-torch-god-the-torch-god-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-dummy-div",
+    "name": "<span class=\" eil\"><span>[[The Torch God|The Torch God]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(dummy)</div>",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-martian-probe-martian-probe-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
+    "name": "<span class=\" eil\"><span>[[Martian Probe|Martian Probe]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
+    "description": "flying Enemy",
+    "stats": {
+      "Type": "flying Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">5</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">5</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">10</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">15</span></span></span>",
+      "Environment": "Surface/Space"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span",
+    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">45</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">90</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">135</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span-div-class-note-text-mace-blue-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span><div class=\"note-text \">(Mace Blue Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">350</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">700</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1050</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">34</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">65</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">130</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">195</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span-div-class-note-text-no-pants-blue-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span><div class=\"note-text \">(No Pants Blue Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">550</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1100</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1650</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">45</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">90</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">135</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-blue-armored-bones-blue-armored-bones-span-span-div-class-note-text-sword-blue-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Blue Armored Bones|Blue Armored Bones]]</span></span><div class=\"note-text \">(Sword Blue Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">54</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">85</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">170</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">255</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-axe-rusty-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Axe Rusty Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">550</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1100</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1650</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">34</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-flail-rusty-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Flail Rusty Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">55</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">110</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">165</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-sword-rusty-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Sword Rusty Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">450</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">900</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1350</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">40</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-rusty-armored-bones-rusty-armored-bones-span-span-div-class-note-text-sword-no-armor-rusty-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Rusty Armored Bones|Rusty Armored Bones]]</span></span><div class=\"note-text \">(Sword No Armor Rusty Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">28</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">75</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">150</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">225</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span",
+    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">32</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span-div-class-note-text-spike-shield-hell-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span><div class=\"note-text \">(Spike Shield Hell Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">450</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">900</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1350</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">48</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">65</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">130</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">195</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span-div-class-note-text-mace-hell-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span><div class=\"note-text \">(Mace Hell Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">54</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">40</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">80</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">120</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-hell-armored-bones-hell-armored-bones-span-span-div-class-note-text-sword-hell-armored-bones-div",
+    "name": "<span class=\" eil\"><span>[[Hell Armored Bones|Hell Armored Bones]]</span></span><div class=\"note-text \">(Sword Hell Armored Bones)</div>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">500</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1500</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">34</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">75</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">150</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">225</span></span></span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-skeleton-commando-skeleton-commando-span-span",
+    "name": "<span class=\" eil\"><span>[[Skeleton Commando|Skeleton Commando]]</span></span>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">28</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">120</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">180</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">120</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >240</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >360</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Rocket</span>)</span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-tactical-skeleton-tactical-skeleton-span-span",
+    "name": "<span class=\" eil\"><span>[[Tactical Skeleton|Tactical Skeleton]]</span></span>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">28</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">120</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">180</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >200</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >300</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Bullet</span>)</span>",
+      "Environment": "Dungeon"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-crystal-slime-crystal-slime-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
+    "name": "<span class=\" eil\"><span>[[Crystal Slime|Crystal Slime]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
+    "description": "slime",
+    "stats": {
+      "Type": "slime",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">150</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">225</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">287</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">35</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">40</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">80</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">120</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">30</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >68</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >120</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Crystal Spike</span>)</span>",
+      "Environment": "The Hallow"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-bouncy-slime-bouncy-slime-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
+    "name": "<span class=\" eil\"><span>[[Bouncy Slime|Bouncy Slime]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
+    "description": "slime",
+    "stats": {
+      "Type": "slime",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">150</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">225</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">287</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">35</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">40</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">80</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">120</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">30</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >68</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >120</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Bouncy Gel</span>)</span>",
+      "Environment": "The Hallow"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-frankenstein-frankenstein-span-span",
+    "name": "<span class=\" eil\"><span>[[Frankenstein|Frankenstein]]</span></span>",
+    "description": "undead Enemy",
+    "stats": {
+      "Type": "undead Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">350</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">700</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1050</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">18</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">65</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">130</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">195</span></span></span>",
+      "Environment": "Solar Eclipse"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-orca-orca-span-span",
+    "name": "<span class=\" eil\"><span>[[Orca|Orca]]</span></span>",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1200</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">50</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">100</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">150</span></span></span>",
+      "Environment": "Ocean"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-mysterious-tablet-mysterious-tablet-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
+    "name": "<span class=\" eil\"><span>[[Mysterious Tablet|Mysterious Tablet]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
+    "description": "enemy^invincible",
+    "stats": {
+      "Type": "enemy^invincible",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">400</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
+      "Environment": "Dungeon entrance"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-jellyfish-pink-jellyfish-span-span",
+    "name": "<span class=\" eil\"><span>[[Jellyfish|Pink Jellyfish]]</span></span>",
+    "description": "aquatic",
+    "stats": {
+      "Type": "aquatic",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">70</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">140</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">154</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">210</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">231</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">6</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">30</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">60</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">54</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">90</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">81</span></span></span>",
+      "Environment": "Ocean"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-jellyfish-blue-jellyfish-span-span",
+    "name": "<span class=\" eil\"><span>[[Jellyfish|Blue Jellyfish]]</span></span>",
+    "description": "aquatic",
+    "stats": {
+      "Type": "aquatic",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">34</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">68</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">148</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">102</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">222</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">4</span><span class=\"ssep\">/</span><span class=\"m-expert-master mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">4</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">8</span></span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">25</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\" title=\"Pre-Hardmode\">50</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">90</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\" title=\"Pre-Hardmode\">75</span><span class=\"sep\">›</span><span class=\"s\" title=\"Hardmode\">135</span></span></span>",
+      "Environment": "Underground/Cavern"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-jellyfish-blood-jelly-span-span",
+    "name": "<span class=\" eil\"><span>[[Jellyfish|Blood Jelly]]</span></span>",
+    "description": "aquatic",
+    "stats": {
+      "Type": "aquatic",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">150</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">300</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">450</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">75</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">150</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">225</span></span></span>",
+      "Environment": "Underground Crimson/Ocean+The Crimson"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-jellyfish-green-jellyfish-span-span",
+    "name": "<span class=\" eil\"><span>[[Jellyfish|Green Jellyfish]]</span></span>",
+    "description": "aquatic",
+    "stats": {
+      "Type": "aquatic",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">120</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">240</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">360</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">30</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">80</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">160</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">240</span></span></span>",
+      "Environment": "Underground/Cavern"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-jellyfish-fungo-fish-span-span",
+    "name": "<span class=\" eil\"><span>[[Jellyfish|Fungo Fish]]</span></span>",
+    "description": "aquatic",
+    "stats": {
+      "Type": "aquatic",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">140</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">280</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">420</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">20</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">90</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">180</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">270</span></span></span>",
+      "Environment": "Glowing Mushroom biome"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-brain-of-cthulhu-brain-of-cthulhu-span-span",
+    "name": "<span class=\" eil\"><span>[[Brain of Cthulhu|Brain of Cthulhu]]</span></span>",
+    "description": "boss",
+    "stats": {
+      "Type": "boss",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">1250</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">2125</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">2709</span></span></span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">3250</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >5525</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >7049</span>]]</span></span> <span class=\"note-text small\">(with Creepers)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]][[Category:Pages with information based on outdated versions of Terraria's source code]]",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">14</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">30</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">54</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">81</span></span></span>",
+      "Environment": "The Crimson/Underground Crimson"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-creeper-creeper-span-span",
+    "name": "<span class=\" eil\"><span>[[Creeper|Creeper]]</span></span>",
+    "description": "flying Enemy",
+    "stats": {
+      "Type": "flying Enemy",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">100</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">170</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">217</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">20</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">36</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">54</span></span></span>",
+      "Environment": "The Crimson"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-squire-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Squire Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-clumsy-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Clumsy Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-nerdy-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Nerdy Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-surly-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Surly Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-mystic-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Mystic Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-elder-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Elder Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-cool-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Cool Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-npcs-diva-slime-span-span",
+    "name": "<span class=\" eil\"><span>[[NPCs|Diva Slime]]</span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-eye-of-cthulhu-eye-of-cthulhu-span-span",
+    "name": "<span class=\" eil\"><span>[[Eye of Cthulhu|Eye of Cthulhu]]</span></span>",
+    "description": "boss",
+    "stats": {
+      "Type": "boss",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">2800</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">3640</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">4641</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">12</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">15</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">30</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">45</span></span></span>",
+      "Environment": "Surface+Night/Space+Night"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-duke-fishron-duke-fishron-span-span",
+    "name": "<span class=\" eil\"><span>[[Duke Fishron|Duke Fishron]]</span></span>",
+    "description": "boss^aquatic",
+    "stats": {
+      "Type": "boss^aquatic",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60000</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">78000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">99450</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span><br/>100 <span class=\"note-text small\">(when enraged)</span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">100</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">200</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >280</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >420</span>]]</span></span> <span class=\"note-text small\">(contact when enraged)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">80</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >100</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >150</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Sharknado</span>)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >150</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >225</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Detonating Bubble</span>)</span>",
+      "Environment": "Ocean"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-skeletron-skeletron-span-span-div-class-note-text-skeletron-head-div",
+    "name": "<span class=\" eil\"><span>[[Skeletron|Skeletron]]</span></span><div class=\"note-text \">(Skeletron Head)</div>",
+    "description": "boss",
+    "stats": {
+      "Type": "boss",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">4400</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">8800</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">11220</span></span></span>",
+      "Defense": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">10</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >10+25 per hand alive</span>]]</span></span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">0</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >0+25 per hand alive</span>]]</span></span> <span class=\"note-text small\">(while spinning)</span><br/>9999 <span class=\"note-text small\">(during day)</span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">32</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">70</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">106</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><span class=\"mode-content\"><span class=\"m-expert\"><br/>[[Expert Mode|<span class=\"mode-exclusive expert\" >68</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Skull</span>)</span>[[Category:Pages with information based on outdated versions of Terraria's source code]]<br/>[[Expert Mode|<span class=\"mode-exclusive expert\" >91</span>]] <span class=\"note-text small\">(while spinning)</span></span><span class=\"m-master\"><br/>[[Master Mode|<span class=\"mode-exclusive master\" >102</span>]] <span class=\"note-text small\">(<span class=\"gameText\">Skull</span>)</span><br/>[[Master Mode|<span class=\"mode-exclusive master\" >137</span>]] <span class=\"note-text small\">(while spinning)</span></span></span><br/>9999 <span class=\"note-text small\">(during [[day]])</span>",
+      "Environment": "Dungeon entrance+Night"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-skeletron-skeletron-span-span-div-class-note-text-skeletron-hand-div",
+    "name": "<span class=\" eil\"><span>[[Skeletron|Skeletron]]</span></span><div class=\"note-text \">(Skeletron Hand)</div>",
+    "description": "boss Part",
+    "stats": {
+      "Type": "boss Part",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">600</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">1560</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">1989</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">14</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">20</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">44</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">66</span></span></span>",
+      "Environment": "Dungeon entrance+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
     "category": "enemies"

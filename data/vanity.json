@@ -2082,32 +2082,6 @@
     ]
   },
   {
-    "id": "item-3763",
-    "name": "0x33's Aviators",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "3763",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >100%</span>]]",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-3040",
     "name": "Acid Dye",
     "category": "vanity",
@@ -3723,117 +3697,6 @@
       "Sell price": "<span class=\"coin\" title=\"1 Gold&#32;Coin\" data-sort-value=\"10000\"><span class=\"gc\">1<i> GC</i></span></span>"
     },
     "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-pedguin-s-set",
-    "name": "Pedguin's set",
-    "category": "vanity",
-    "description": "vanity^set.",
-    "stats": {
-      "Type": "vanity^set",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" title=\"90 Silver&#32;Coins\" data-sort-value=\"9000\"><span class=\"sc\">90<i> SC</i></span></span><span class=\"note-text \">&#32;(set)</span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ]
-  },
-  {
-    "id": "item-3758",
-    "name": "Pedguin's Jacket",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "3758",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" title=\"30 Silver&#32;Coins\" data-sort-value=\"3000\"><span class=\"sc\">30<i> SC</i></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "0.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "0.67%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-3757",
-    "name": "Pedguin's Hood",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "3757",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" title=\"30 Silver&#32;Coins\" data-sort-value=\"3000\"><span class=\"sc\">30<i> SC</i></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "0.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "0.67%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-3759",
-    "name": "Pedguin's Trousers",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "3759",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" title=\"30 Silver&#32;Coins\" data-sort-value=\"3000\"><span class=\"sc\">30<i> SC</i></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "0.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "0.67%",
-        "quantity": "1"
-      }
-    ]
   },
   {
     "id": "item-silly-sunflower-set",
@@ -6011,37 +5874,6 @@
     ]
   },
   {
-    "id": "item-5385",
-    "name": "Dizzy's Rare Gecko Chester",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "5385",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "1",
-      "Sell price": "<span class=\"coin\" title=\"50 Silver&#32;Coins\" data-sort-value=\"5000\"><span class=\"sc\">50<i> SC</i></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "7.14%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "7.14%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-raynbro-s-set",
     "name": "Raynbro's set",
     "category": "vanity",
@@ -7864,36 +7696,6 @@
         "method": "Dropped by",
         "chance": "<span class=\"chance\">1.08%<br/>1.01% <span class=\"note-text \">(Hardmode)</span></span>",
         "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-5004",
-    "name": "Badger's Hat",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "5004",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "100%"
       }
     ]
   },
@@ -12798,7 +12600,7 @@
     "obtaining": [
       {
         "method": "Dropped by",
-        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">8.33%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">15.97%</abbr>]]</span></span>",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">8.33%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >15.97%</span>]]</span></span>",
         "quantity": "1"
       }
     ]
@@ -13460,102 +13262,6 @@
     "source": "Official Terraria Wiki Cargo data"
   },
   {
-    "id": "item-chippy-s-set",
-    "name": "Chippy's set",
-    "category": "vanity",
-    "description": "vanity^set.",
-    "stats": {
-      "Type": "vanity^set",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"150000\" title=\"15 Gold&#32;Coins\"><span class=\"gc\">15<span class=\"t\">&nbsp;Gold</span></span></span><span class=\"note-text \">&#32;(set)</span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ]
-  },
-  {
-    "id": "item-5625",
-    "name": "Chippy's Chestplate",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "5625",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-5624",
-    "name": "Chippy's Helmet",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "5624",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-5626",
-    "name": "Chippy's Greaves",
-    "category": "vanity",
-    "description": "vanity.",
-    "stats": {
-      "Internal ID": "5626",
-      "Type": "vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-5515",
     "name": "Moon Lord Torso",
     "category": "vanity",
@@ -13915,6 +13621,300 @@
       "desktop",
       "console",
       "mobile"
+    ]
+  },
+  {
+    "id": "item-pedguin-s-set",
+    "name": "Pedguin's set",
+    "category": "vanity",
+    "description": "vanity^set.",
+    "stats": {
+      "Type": "vanity^set",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"9000\" title=\"90 Silver&#32;Coins\"><span class=\"sc\">90<span class=\"t\">&nbsp;Silver</span></span></span><span class=\"note-text \">&#32;(set)</span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3758",
+    "name": "Pedguin's Jacket",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "3758",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.67%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3757",
+    "name": "Pedguin's Hood",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "3757",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.67%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3759",
+    "name": "Pedguin's Trousers",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "3759",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "0.67%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-chippy-s-set",
+    "name": "Chippy's set",
+    "category": "vanity",
+    "description": "vanity^set.",
+    "stats": {
+      "Type": "vanity^set",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"150000\" title=\"15 Gold&#32;Coins\"><span class=\"gc\">15<span class=\"t\">&nbsp;Gold</span></span></span><span class=\"note-text \">&#32;(set)</span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5625",
+    "name": "Chippy's Chestplate",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "5625",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5624",
+    "name": "Chippy's Helmet",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "5624",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5626",
+    "name": "Chippy's Greaves",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "5626",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3763",
+    "name": "0x33's Aviators",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "3763",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >100%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-5004",
+    "name": "Badger's Hat",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "5004",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"3000\" title=\"30 Silver&#32;Coins\"><span class=\"sc\">30<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%"
+      }
+    ]
+  },
+  {
+    "id": "item-5385",
+    "name": "Dizzy's Rare Gecko Chester",
+    "category": "vanity",
+    "description": "vanity.",
+    "stats": {
+      "Internal ID": "5385",
+      "Type": "vanity",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"5000\" title=\"50 Silver&#32;Coins\"><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "7.14%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "7.14%",
+        "quantity": "1"
+      }
     ]
   }
 ]

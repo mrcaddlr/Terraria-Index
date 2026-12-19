@@ -4040,32 +4040,6 @@
     ]
   },
   {
-    "id": "item-6176",
-    "name": "Templar's Sling",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6176",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"37500\" title=\"3 Gold&#32;75 Silver&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">75<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-6187",
     "name": "Crossed Heart Necklace",
     "category": "accessories",
@@ -4390,32 +4364,6 @@
     ]
   },
   {
-    "id": "item-6162",
-    "name": "Ouroboros Ring",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6162",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"35000\" title=\"3 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-3336",
     "name": "Spore Sac",
     "category": "accessories",
@@ -4690,32 +4638,6 @@
     ]
   },
   {
-    "id": "item-6182",
-    "name": "Wicked Claws",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6182",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "4",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-1321",
     "name": "Magic Quiver",
     "category": "accessories",
@@ -4895,27 +4817,6 @@
       "console",
       "mobile"
     ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1343",
-    "name": "Fire Gauntlet",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1343",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "7",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
     "recipes": [
       {
         "station": "Tinkerer's Workshop",
@@ -6872,7 +6773,7 @@
     "obtaining": [
       {
         "method": "Dropped by",
-        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">1%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">1.99%</abbr>]]</span></span>",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">1%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >1.99%</span>]]</span></span>",
         "quantity": "1"
       },
       {
@@ -7080,32 +6981,6 @@
     "recipes": [
       {
         "station": "Shimmer",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6189",
-    "name": "Mystic Arts Sash",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6189",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
         "ingredients": []
       }
     ]
@@ -7796,32 +7671,6 @@
     ]
   },
   {
-    "id": "item-6181",
-    "name": "Phoenix Quiver",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6181",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "6",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"45000\" title=\"4 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-1250",
     "name": "Blue Horseshoe Balloon",
     "category": "accessories",
@@ -8320,880 +8169,6 @@
     "recipes": [
       {
         "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-493",
-    "name": "Angel Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "493",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      },
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-492",
-    "name": "Demon Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "492",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      },
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-761",
-    "name": "Fairy Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "761",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      },
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2494",
-    "name": "Fin Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "2494",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "4",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-822",
-    "name": "Frozen Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "822",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-785",
-    "name": "Harpy Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "785",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5627",
-    "name": "Chippy's Cloak",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "5627",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5659",
-    "name": "Heroicis' Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "5659",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-665",
-    "name": "Red's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "665",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-1583",
-    "name": "D-Town's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1583",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-1584",
-    "name": "Will's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1584",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-1585",
-    "name": "Crowno's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1585",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-1586",
-    "name": "Cenx's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1586",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-3228",
-    "name": "Lazure's Barrier Platform",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3228",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-3582",
-    "name": "Jim's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3582",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-3588",
-    "name": "Skiphs' Paws",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3588",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-3592",
-    "name": "Loki's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3592",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-3924",
-    "name": "Arkhalis' Lightwings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3924",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-3928",
-    "name": "Leinfors' Prehensile Cloak",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3928",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-4730",
-    "name": "Ghostar's Infinity Eight",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "4730",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-4746",
-    "name": "Safeman's Blanket Cape",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "4746",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-4750",
-    "name": "FoodBarbarian's Tattered Dragon Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "4750",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-4754",
-    "name": "Grox The Great's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "4754",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-6140",
-    "name": "Luna's Runic Pixie Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6140",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-5686",
-    "name": "Kazzymodus' Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "5686",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-5586",
-    "name": "Chicken Bones' Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "5586",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-1162",
-    "name": "Leaf Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1162",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"1500000\" title=\"1 Platinum&#32;50 Gold&#32;Coins\"><span class=\"pc\">1<span class=\"t\">&nbsp;Platinum&#32;</span></span><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"300000\" title=\"30 Gold&#32;Coins\"><span class=\"gc\">30<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-1165",
-    "name": "Bat Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1165",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1515",
-    "name": "Bee Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1515",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-749",
-    "name": "Butterfly Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "749",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-821",
-    "name": "Flame Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "821",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-786",
-    "name": "Bone Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "786",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2770",
-    "name": "Mothron Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "2770",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"125000\" title=\"12 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">12<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">5%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >9.75%</span>]]</span></span>",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-823",
-    "name": "Spectre Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "823",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2280",
-    "name": "Beetle Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "2280",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "7",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1871",
-    "name": "Festive Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1871",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">0.74–2.22%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >1.33–6.67%</span>]]</span></span>",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-1830",
-    "name": "Spooky Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1830",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "7",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1797",
-    "name": "Tattered Fairy Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "1797",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "7",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Mythril Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-948",
-    "name": "Steampunk Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "948",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"3000000\" title=\"3 Platinum&#32;Coins\"><span class=\"pc\">3<span class=\"t\">&nbsp;Platinum</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"600000\" title=\"60 Gold&#32;Coins\"><span class=\"gc\">60<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-3883",
-    "name": "Betsy's Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3883",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "25%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "25%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-4823",
-    "name": "Empress Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "4823",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "6.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >10%</span>]]",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-2609",
-    "name": "Fishron Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "2609",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "6.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >10%</span>]]",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-3470",
-    "name": "Nebula Mantle",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3470",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "10",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Ancient Manipulator",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3469",
-    "name": "Vortex Booster",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3469",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "10",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Ancient Manipulator",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3468",
-    "name": "Solar Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3468",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "10",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Ancient Manipulator",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3471",
-    "name": "Stardust Wings",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "3471",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "10",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Ancient Manipulator",
         "ingredients": []
       }
     ]
@@ -12029,43 +11004,6 @@
     ]
   },
   {
-    "id": "item-906",
-    "name": "Lava Charm",
-    "category": "accessories",
-    "description": "accessory^crafting material.",
-    "stats": {
-      "Internal ID": "906",
-      "Type": "accessory^crafting material",
-      "Max stack": "9999",
-      "Rarity": "3",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      }
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span> <span class=\"note-text \">(\"lava layer\")</span></span>",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-5107",
     "name": "Magiluminescence",
     "category": "accessories",
@@ -12090,32 +11028,6 @@
       },
       {
         "station": "Iron Anvil",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6163",
-    "name": "Twilight Grasp",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6163",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"22500\" title=\"2 Gold&#32;25 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
         "ingredients": []
       }
     ]
@@ -12174,32 +11086,6 @@
     ]
   },
   {
-    "id": "item-5628",
-    "name": "Chippy's Headband",
-    "category": "accessories",
-    "description": "accessory^vanity.",
-    "stats": {
-      "Internal ID": "5628",
-      "Type": "accessory^vanity",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-532",
     "name": "Star Cloak",
     "category": "accessories",
@@ -12239,26 +11125,6 @@
       "console",
       "mobile"
     ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1249",
-    "name": "Honey Balloon",
-    "category": "accessories",
-    "description": "accessory^crafting material.",
-    "stats": {
-      "Internal ID": "1249",
-      "Type": "accessory^crafting material",
-      "Max stack": "9999",
-      "Rarity": "2",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
     "recipes": [
       {
         "station": "Tinkerer's Workshop",
@@ -12786,11 +11652,6 @@
     "obtaining": [
       {
         "method": "Dropped by",
-        "chance": "<span class=\"mode-content\"><span class=\"m-normal\">1%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">1.99%</abbr>]]</span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span>",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
         "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">1%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">1.99%</abbr>]]</span></span>",
         "quantity": "1"
       },
@@ -12807,6 +11668,11 @@
       {
         "method": "Dropped by",
         "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">1%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >1.99%</span>]]</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">1%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >1.99%</span>]]</span></span> <span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span>",
         "quantity": "1"
       }
     ]
@@ -13042,32 +11908,6 @@
     ]
   },
   {
-    "id": "item-6175",
-    "name": "Scout's Sling",
-    "category": "accessories",
-    "description": "accessory.",
-    "stats": {
-      "Internal ID": "6175",
-      "Type": "accessory",
-      "Max stack": "9999",
-      "Rarity": "7",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"42500\" title=\"4 Gold&#32;25 Silver&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Tinkerer's Workshop",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-6167",
     "name": "Snapping Stone",
     "category": "accessories",
@@ -13156,6 +11996,1166 @@
         "method": "Dropped by",
         "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"9.09\">1/11 (9.09%)</span></span>",
         "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-6163",
+    "name": "Twilight Grasp",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6163",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"22500\" title=\"2 Gold&#32;25 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6181",
+    "name": "Phoenix Quiver",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6181",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "6",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"45000\" title=\"4 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6162",
+    "name": "Ouroboros Ring",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6162",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"35000\" title=\"3 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6176",
+    "name": "Templar's Sling",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6176",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"37500\" title=\"3 Gold&#32;75 Silver&#32;Coins\"><span class=\"gc\">3<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">75<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6175",
+    "name": "Scout's Sling",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6175",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"42500\" title=\"4 Gold&#32;25 Silver&#32;Coins\"><span class=\"gc\">4<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">25<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-906",
+    "name": "Lava Charm",
+    "category": "accessories",
+    "description": "accessory^crafting material.",
+    "stats": {
+      "Internal ID": "906",
+      "Type": "accessory^crafting material",
+      "Max stack": "9999",
+      "Rarity": "3",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\"><span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span> <span class=\"note-text \">(\"lava layer\")</span></span>",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"5\">1/20 (5%)</span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-6182",
+    "name": "Wicked Claws",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6182",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"15000\" title=\"1 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6189",
+    "name": "Mystic Arts Sash",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6189",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1343",
+    "name": "Fire Gauntlet",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1343",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"60000\" title=\"6 Gold&#32;Coins\"><span class=\"gc\">6<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1249",
+    "name": "Honey Balloon",
+    "category": "accessories",
+    "description": "accessory^crafting material.",
+    "stats": {
+      "Internal ID": "1249",
+      "Type": "accessory^crafting material",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20000\" title=\"2 Gold&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Tinkerer's Workshop",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5628",
+    "name": "Chippy's Headband",
+    "category": "accessories",
+    "description": "accessory^vanity.",
+    "stats": {
+      "Internal ID": "5628",
+      "Type": "accessory^vanity",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-493",
+    "name": "Angel Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "493",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-492",
+    "name": "Demon Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "492",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-761",
+    "name": "Fairy Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "761",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      },
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2494",
+    "name": "Fin Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "2494",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "4",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-822",
+    "name": "Frozen Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "822",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-785",
+    "name": "Harpy Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "785",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5627",
+    "name": "Chippy's Cloak",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "5627",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5659",
+    "name": "Heroicis' Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "5659",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-665",
+    "name": "Red's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "665",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1583",
+    "name": "D-Town's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1583",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1584",
+    "name": "Will's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1584",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1585",
+    "name": "Crowno's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1585",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1586",
+    "name": "Cenx's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1586",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3228",
+    "name": "Lazure's Barrier Platform",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3228",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3582",
+    "name": "Jim's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3582",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3588",
+    "name": "Skiphs' Paws",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3588",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3592",
+    "name": "Loki's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3592",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3924",
+    "name": "Arkhalis' Lightwings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3924",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3928",
+    "name": "Leinfors' Prehensile Cloak",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3928",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4730",
+    "name": "Ghostar's Infinity Eight",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "4730",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4746",
+    "name": "Safeman's Blanket Cape",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "4746",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4750",
+    "name": "FoodBarbarian's Tattered Dragon Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "4750",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-4754",
+    "name": "Grox The Great's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "4754",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-6140",
+    "name": "Luna's Runic Pixie Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "6140",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5686",
+    "name": "Kazzymodus' Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "5686",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-5586",
+    "name": "Chicken Bones' Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "5586",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1162",
+    "name": "Leaf Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1162",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"1500000\" title=\"1 Platinum&#32;50 Gold&#32;Coins\"><span class=\"pc\">1<span class=\"t\">&nbsp;Platinum&#32;</span></span><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"300000\" title=\"30 Gold&#32;Coins\"><span class=\"gc\">30<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-1165",
+    "name": "Bat Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1165",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1515",
+    "name": "Bee Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1515",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-749",
+    "name": "Butterfly Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "749",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-821",
+    "name": "Flame Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "821",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-786",
+    "name": "Bone Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "786",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2770",
+    "name": "Mothron Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "2770",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"125000\" title=\"12 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">12<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">5%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >9.75%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-823",
+    "name": "Spectre Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "823",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2280",
+    "name": "Beetle Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "2280",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1871",
+    "name": "Festive Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1871",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">0.74–2.22%</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >1.33–6.67%</span>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-1830",
+    "name": "Spooky Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1830",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1797",
+    "name": "Tattered Fairy Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "1797",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Mythril Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-948",
+    "name": "Steampunk Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "948",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"3000000\" title=\"3 Platinum&#32;Coins\"><span class=\"pc\">3<span class=\"t\">&nbsp;Platinum</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"600000\" title=\"60 Gold&#32;Coins\"><span class=\"gc\">60<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3883",
+    "name": "Betsy's Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3883",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "25%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "25%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-4823",
+    "name": "Empress Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "4823",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "6.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >10%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2609",
+    "name": "Fishron Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "2609",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "6.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "[[Expert Mode|<span class=\"mode-exclusive expert\" >10%</span>]]",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-3470",
+    "name": "Nebula Mantle",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3470",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3469",
+    "name": "Vortex Booster",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3469",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3468",
+    "name": "Solar Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3468",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3471",
+    "name": "Stardust Wings",
+    "category": "accessories",
+    "description": "accessory.",
+    "stats": {
+      "Internal ID": "3471",
+      "Type": "accessory",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"80000\" title=\"8 Gold&#32;Coins\"><span class=\"gc\">8<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
       }
     ]
   }

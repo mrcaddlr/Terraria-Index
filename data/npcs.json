@@ -1,1 +1,205 @@
-[]
+[
+  {
+    "id": "npc-guide",
+    "name": "Guide",
+    "category": "npcs",
+    "description": "Provides crafting recipes and progression advice.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-merchant",
+    "name": "Merchant",
+    "category": "npcs",
+    "description": "Sells basic supplies.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-nurse",
+    "name": "Nurse",
+    "category": "npcs",
+    "description": "Provides healing services.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-demolitionist",
+    "name": "Demolitionist",
+    "category": "npcs",
+    "description": "Sells explosives.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-dye-trader",
+    "name": "Dye Trader",
+    "category": "npcs",
+    "description": "Trades dyes and dye-related items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-angler",
+    "name": "Angler",
+    "category": "npcs",
+    "description": "Gives fishing quests and rewards.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-zoologist",
+    "name": "Zoologist",
+    "category": "npcs",
+    "description": "Sells animal and creature-related items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-dryad",
+    "name": "Dryad",
+    "category": "npcs",
+    "description": "Provides world-status information and nature items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-painter",
+    "name": "Painter",
+    "category": "npcs",
+    "description": "Sells paints and painting tools.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-golfer",
+    "name": "Golfer",
+    "category": "npcs",
+    "description": "Sells golf equipment.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-arms-dealer",
+    "name": "Arms Dealer",
+    "category": "npcs",
+    "description": "Sells guns and ammunition.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-tavernkeep",
+    "name": "Tavernkeep",
+    "category": "npcs",
+    "description": "Trades items used for the Old One's Army event.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-stylist",
+    "name": "Stylist",
+    "category": "npcs",
+    "description": "Changes player hairstyles.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-goblin-tinkerer",
+    "name": "Goblin Tinkerer",
+    "category": "npcs",
+    "description": "Provides reforging and sells engineering items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-witch-doctor",
+    "name": "Witch Doctor",
+    "category": "npcs",
+    "description": "Sells summoning and jungle-related items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-clothier",
+    "name": "Clothier",
+    "category": "npcs",
+    "description": "Sells vanity clothing.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-mechanic",
+    "name": "Mechanic",
+    "category": "npcs",
+    "description": "Sells wiring tools and mechanisms.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-party-girl",
+    "name": "Party Girl",
+    "category": "npcs",
+    "description": "Sells party-themed items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-wizard",
+    "name": "Wizard",
+    "category": "npcs",
+    "description": "Sells magical items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-tax-collector",
+    "name": "Tax Collector",
+    "category": "npcs",
+    "description": "Collects taxes from housed town NPCs.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-truffle",
+    "name": "Truffle",
+    "category": "npcs",
+    "description": "Sells mushroom-themed items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-pirate",
+    "name": "Pirate",
+    "category": "npcs",
+    "description": "Sells pirate-themed items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-steampunker",
+    "name": "Steampunker",
+    "category": "npcs",
+    "description": "Sells mechanical and steampunk items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-cyborg",
+    "name": "Cyborg",
+    "category": "npcs",
+    "description": "Sells rockets and futuristic items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-santa-claus",
+    "name": "Santa Claus",
+    "category": "npcs",
+    "description": "Sells seasonal items during the Christmas season.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-princess",
+    "name": "Princess",
+    "category": "npcs",
+    "description": "Sells royal-themed items.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-old-man",
+    "name": "Old Man",
+    "category": "npcs",
+    "description": "Guards the Dungeon and summons Skeletron.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-traveling-merchant",
+    "name": "Traveling Merchant",
+    "category": "npcs",
+    "description": "Visits periodically with a rotating inventory.",
+    "source": "Official Terraria Wiki"
+  },
+  {
+    "id": "npc-skeleton-merchant",
+    "name": "Skeleton Merchant",
+    "category": "npcs",
+    "description": "A traveling merchant found underground.",
+    "source": "Official Terraria Wiki"
+  }
+]

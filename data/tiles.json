@@ -1962,5 +1962,311 @@
         "chance": "100%"
       }
     ]
+  },
+  {
+    "id": "item-3621",
+    "name": "Red Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3621",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3633",
+    "name": "Green Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3633",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3634",
+    "name": "Blue Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3634",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3635",
+    "name": "Yellow Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3635",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3636",
+    "name": "Pink Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3636",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-3637",
+    "name": "White Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "3637",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5674",
+    "name": "Dull Red Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5674",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5675",
+    "name": "Dull Green Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5675",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5676",
+    "name": "Dull Blue Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5676",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5677",
+    "name": "Dull Yellow Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5677",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5678",
+    "name": "Dull Pink Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5678",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5679",
+    "name": "Dull White Team Block",
+    "category": "tiles",
+    "description": "block.",
+    "stats": {
+      "Internal ID": "5679",
+      "Type": "block",
+      "Max stack": "9999",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ]
   }
 ]

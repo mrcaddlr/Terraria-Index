@@ -2453,12 +2453,12 @@
     "obtaining": [
       {
         "method": "Dropped by",
-        "chance": "<span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span> 0.33%<br/><span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span> 0.22%",
+        "chance": "0.33%",
         "quantity": "1"
       },
       {
         "method": "Dropped by",
-        "chance": "0.33%",
+        "chance": "<span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span> 0.33%<br/><span class=\"eico s i3 i5\" title=\"Old-gen console and 3DS versions\"><b></b><i></i><span>(Old-gen console and 3DS versions)</span></span> 0.22%",
         "quantity": "1"
       },
       {
@@ -2784,13 +2784,13 @@
     "obtaining": [
       {
         "method": "Dropped by",
-        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">66.67%</span><span class=\"m-expert\">66.67%</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >50%</span>]]</span></span>",
-        "quantity": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2–5</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >1–3</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >1–2</span>]]</span></span>"
+        "chance": "100%",
+        "quantity": "<span class=\"mode-content\"><span class=\"m-expert\">20–40</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >30–50</span>]]</span></span>"
       },
       {
         "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "<span class=\"mode-content\"><span class=\"m-expert\">20–40</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >30–50</span>]]</span></span>"
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">66.67%</span><span class=\"m-expert\">66.67%</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >50%</span>]]</span></span>",
+        "quantity": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">2–5</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >1–3</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >1–2</span>]]</span></span>"
       }
     ]
   },
@@ -9355,192 +9355,6 @@
     "source": "Official Terraria Wiki Cargo data"
   },
   {
-    "id": "item-134",
-    "name": "Blue Brick",
-    "category": "materials",
-    "description": "brick^crafting material.",
-    "stats": {
-      "Internal ID": "134",
-      "Type": "brick^crafting material",
-      "Max stack": "9999",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      },
-      {
-        "station": "Chlorophyte Extractinator",
-        "ingredients": []
-      }
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
-        "quantity": "25–50"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "33%"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
-        "quantity": "25–50"
-      }
-    ]
-  },
-  {
-    "id": "item-137",
-    "name": "Green Brick",
-    "category": "materials",
-    "description": "brick^crafting material.",
-    "stats": {
-      "Internal ID": "137",
-      "Type": "brick^crafting material",
-      "Max stack": "9999",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      },
-      {
-        "station": "Chlorophyte Extractinator",
-        "ingredients": []
-      }
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
-        "quantity": "25–50"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "33%"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
-        "quantity": "25–50"
-      }
-    ]
-  },
-  {
-    "id": "item-139",
-    "name": "Pink Brick",
-    "category": "materials",
-    "description": "brick^crafting material.",
-    "stats": {
-      "Internal ID": "139",
-      "Type": "brick^crafting material",
-      "Max stack": "9999",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
-      },
-      {
-        "station": "Heavy Assembler and Ecto Mist",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      },
-      {
-        "station": "Chlorophyte Extractinator",
-        "ingredients": []
-      }
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
-        "quantity": "25–50"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "33%"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
-        "quantity": "25–50"
-      }
-    ]
-  },
-  {
     "id": "item-1344",
     "name": "Cog",
     "category": "materials",
@@ -9599,34 +9413,6 @@
       },
       {
         "station": "Work Bench",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1006",
-    "name": "Chlorophyte Bar",
-    "category": "materials",
-    "description": "bar^crafting material.",
-    "stats": {
-      "Internal ID": "1006",
-      "Type": "bar^crafting material",
-      "Max stack": "9999",
-      "Rarity": "7",
-      "Sell price": "<span class=\"coin\" title=\"90 Silver&#32;Coins\" data-sort-value=\"9000\"><span class=\"sc\">90<i> SC</i></span></span>",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Adamantite Forge",
-        "ingredients": []
-      },
-      {
-        "station": "Adamantite Forge",
         "ingredients": []
       }
     ]
@@ -11424,32 +11210,6 @@
     ]
   },
   {
-    "id": "item-5737",
-    "name": "Chippy's Cloak (Inactive)",
-    "category": "materials",
-    "description": "crafting material.",
-    "stats": {
-      "Internal ID": "5737",
-      "Type": "crafting material",
-      "Max stack": "9999",
-      "Rarity": "9",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"25000\" title=\"2 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-1725",
     "name": "Pumpkin",
     "category": "materials",
@@ -11634,6 +11394,16 @@
     "obtaining": [
       {
         "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "40–90"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "<span class=\"mode-content\"><span class=\"m-expert\">80–110</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >110–135</span>]]</span></span>"
+      },
+      {
+        "method": "Dropped by",
         "chance": "66.67%",
         "quantity": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">5–12</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >5–7</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >2–4</span>]]</span></span>"
       },
@@ -11646,16 +11416,6 @@
         "method": "Dropped by",
         "chance": "100%",
         "quantity": "30–90"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "40–90"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "<span class=\"mode-content\"><span class=\"m-expert\">80–110</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >110–135</span>]]</span></span>"
       }
     ]
   },
@@ -12252,35 +12012,6 @@
     "recipes": [
       {
         "station": "Furnace",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3467",
-    "name": "Luminite Bar",
-    "category": "materials",
-    "description": "bar^crafting material.",
-    "stats": {
-      "Internal ID": "3467",
-      "Type": "bar^crafting material",
-      "Max stack": "9999",
-      "Rarity": "10",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"12000\" title=\"1 Gold&#32;20 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Ancient Manipulator",
         "ingredients": []
       }
     ]
@@ -18425,1553 +18156,6 @@
     ]
   },
   {
-    "id": "item-5562",
-    "name": "Aetherium Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5562",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6103",
-    "name": "Aquarium Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "6103",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5204",
-    "name": "Ash Wood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5204",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5183",
-    "name": "Balloon Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5183",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-4580",
-    "name": "Bamboo Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "4580",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1384",
-    "name": "Blue Brick Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1384",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-634",
-    "name": "Bone Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "634",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2566",
-    "name": "Boreal Wood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2566",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6125",
-    "name": "Boulder Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "6125",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1388",
-    "name": "Brass Shelf",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1388",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Bone Welder and Ecto Mist",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2744",
-    "name": "Cactus Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2744",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Work Bench",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5544",
-    "name": "Cloud Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5544",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5791",
-    "name": "Crimtane Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5791",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3903",
-    "name": "Crystal Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3903",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5770",
-    "name": "Demonite Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5770",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1418",
-    "name": "Dungeon Shelf",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1418",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Bone Welder and Ecto Mist",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5989",
-    "name": "Duskware Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5989",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3905",
-    "name": "Dynasty Wood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3905",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5872",
-    "name": "Easter Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5872",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-631",
-    "name": "Ebonwood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "631",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5292",
-    "name": "Echo Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5292",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "1",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5615",
-    "name": "Fallen Star Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5615",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5703",
-    "name": "Feywood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5703",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3907",
-    "name": "Flesh Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3907",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5833",
-    "name": "Flinx Fur Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5833",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6081",
-    "name": "Forbidden Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "6081",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3908",
-    "name": "Frozen Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3908",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1702",
-    "name": "Glass Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1702",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5751",
-    "name": "Gothic Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5751",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3146",
-    "name": "Granite Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3146",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1386",
-    "name": "Green Brick Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1386",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5726",
-    "name": "Hallowed Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5726",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5946",
-    "name": "Harpy Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5946",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2630",
-    "name": "Honey Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2630",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Honey Dispenser",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5912",
-    "name": "Jellyfish Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5912",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3957",
-    "name": "Lesion Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3957",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6012",
-    "name": "Librarian Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "6012",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3906",
-    "name": "Lihzahrd Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3906",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2629",
-    "name": "Living Wood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2629",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Living Loom",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3145",
-    "name": "Marble Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3145",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2822",
-    "name": "Martian Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2822",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1387",
-    "name": "Metal Shelf",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1387",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Bone Welder and Ecto Mist",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3144",
-    "name": "Meteorite Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3144",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2549",
-    "name": "Mushroom Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2549",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Work Bench",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-4201",
-    "name": "Nebula Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "4201",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1457",
-    "name": "Obsidian Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1457",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6058",
-    "name": "Office Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "6058",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2518",
-    "name": "Palm Wood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2518",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-633",
-    "name": "Pearlwood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "633",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5852",
-    "name": "Pine Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5852",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1385",
-    "name": "Pink Brick Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1385",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1796",
-    "name": "Pumpkin Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1796",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Work Bench",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5162",
-    "name": "Reef Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5162",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-632",
-    "name": "Rich Mahogany Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "632",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-4311",
-    "name": "Sandstone Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "4311",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-913",
-    "name": "Shadewood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "913",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2628",
-    "name": "Skyware Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2628",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Sky Mill",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2581",
-    "name": "Slime Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2581",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-5812",
-    "name": "Snow Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "5812",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-4159",
-    "name": "Solar Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "4159",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-3945",
-    "name": "Spider Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "3945",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-6035",
-    "name": "Spike Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "6035",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1818",
-    "name": "Spooky Wood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1818",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-4222",
-    "name": "Stardust Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "4222",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-2627",
-    "name": "Steampunk Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "2627",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Steampunk Boiler",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-4416",
-    "name": "Stone Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "4416",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-4180",
-    "name": "Vortex Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "4180",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-94",
-    "name": "Wood Platform",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "94",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "By Hand",
-        "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-1389",
-    "name": "Wood Shelf",
-    "category": "materials",
-    "description": "block^furniture^crafting material.",
-    "stats": {
-      "Internal ID": "1389",
-      "Type": "block^furniture^crafting material",
-      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Bone Welder and Ecto Mist",
-        "ingredients": []
-      }
-    ]
-  },
-  {
     "id": "item-306",
     "name": "Gold Chest",
     "category": "materials",
@@ -20025,20 +18209,6 @@
         "ingredients": []
       }
     ]
-  },
-  {
-    "id": "item-331",
-    "name": "Jungle Spores",
-    "category": "materials",
-    "description": "crafting material.",
-    "stats": {
-      "Internal ID": "331",
-      "Type": "crafting material",
-      "Max stack": "9999",
-      "Rarity": "0",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data"
   },
   {
     "id": "item-5418",
@@ -20363,21 +18533,6 @@
         "ingredients": []
       }
     ]
-  },
-  {
-    "id": "item-2019",
-    "name": "Bunny",
-    "category": "materials",
-    "description": "crafting material.",
-    "stats": {
-      "Internal ID": "2019",
-      "Type": "crafting material",
-      "Max stack": "9999",
-      "Rarity": "0",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"500\" title=\"5 Silver&#32;Coins\"><span class=\"sc\">5<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Placeable": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data"
   },
   {
     "id": "item-5350",
@@ -21795,38 +19950,6 @@
     ]
   },
   {
-    "id": "item-528",
-    "name": "Light Shard",
-    "category": "materials",
-    "description": "crafting material.",
-    "stats": {
-      "Internal ID": "528",
-      "Type": "crafting material",
-      "Max stack": "9999",
-      "Rarity": "2",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"900\" title=\"9 Silver&#32;Coins\"><span class=\"sc\">9<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "6.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "10%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "4%",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-392",
     "name": "Glass Wall",
     "category": "materials",
@@ -21859,32 +19982,6 @@
       "Sell price": "<span class=\"coin\" data-sort-value=\"750\" title=\"7 Silver&#32;50 Copper&#32;Coins\"><span class=\"sc\">7<span class=\"t\">&nbsp;Silver&#32;</span></span><span class=\"cc\">50<span class=\"t\">&nbsp;Copper</span></span></span>"
     },
     "source": "Official Terraria Wiki Cargo data"
-  },
-  {
-    "id": "item-548",
-    "name": "Soul of Might",
-    "category": "materials",
-    "description": "crafting material.",
-    "stats": {
-      "Internal ID": "548",
-      "Type": "crafting material",
-      "Max stack": "9999",
-      "Rarity": "5",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"8000\" title=\"80 Silver&#32;Coins\"><span class=\"sc\">80<span class=\"t\">&nbsp;Silver</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "25–40"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "25–40"
-      }
-    ]
   },
   {
     "id": "item-143",
@@ -21975,53 +20072,6 @@
       {
         "station": "Chlorophyte Extractinator",
         "ingredients": []
-      }
-    ]
-  },
-  {
-    "id": "item-527",
-    "name": "Dark Shard",
-    "category": "materials",
-    "description": "crafting material.",
-    "stats": {
-      "Internal ID": "527",
-      "Type": "crafting material",
-      "Max stack": "9999",
-      "Rarity": "2",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"900\" title=\"9 Silver&#32;Coins\"><span class=\"sc\">9<span class=\"t\">&nbsp;Silver</span></span></span>",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "6.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "6.67%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "10%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "10%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "4%",
-        "quantity": "1"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "4%",
-        "quantity": "1"
       }
     ]
   },
@@ -22612,35 +20662,6 @@
         "method": "Dropped by",
         "chance": "100%",
         "quantity": "<span class=\"mode-content\"><span class=\"m-normal m-journey\">12–60</span><span class=\"m-expert-master\">[[Expert Mode|<span class=\"mode-exclusive expert\" >24–100</span>]]</span></span>"
-      }
-    ]
-  },
-  {
-    "id": "item-3261",
-    "name": "Spectre Bar",
-    "category": "materials",
-    "description": "bar^crafting material.",
-    "stats": {
-      "Internal ID": "3261",
-      "Type": "bar^crafting material",
-      "Max stack": "9999",
-      "Rarity": "7",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1",
-      "Hardmode": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "recipes": [
-      {
-        "station": "Adamantite Forge",
-        "ingredients": []
       }
     ]
   },
@@ -25291,112 +23312,6 @@
     ]
   },
   {
-    "id": "item-9",
-    "name": "Wood",
-    "category": "materials",
-    "description": "block^crafting material.",
-    "stats": {
-      "Internal ID": "9",
-      "Type": "block^crafting material",
-      "Max stack": "9999",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Living Loom",
-        "ingredients": []
-      },
-      {
-        "station": "Living Loom",
-        "ingredients": []
-      },
-      {
-        "station": "Living Loom",
-        "ingredients": []
-      },
-      {
-        "station": "Bone Welder",
-        "ingredients": []
-      },
-      {
-        "station": "Bone Welder",
-        "ingredients": []
-      },
-      {
-        "station": "By Hand",
-        "ingredients": []
-      },
-      {
-        "station": "Work Bench",
-        "ingredients": []
-      },
-      {
-        "station": "Work Bench",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      },
-      {
-        "station": "Shimmer",
-        "ingredients": []
-      }
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "100%",
-        "quantity": "10–25"
-      },
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span>",
-        "quantity": "50–99"
-      }
-    ]
-  },
-  {
     "id": "item-4961",
     "name": "Prismatic Lacewing",
     "category": "materials",
@@ -25854,6 +23769,2092 @@
       {
         "method": "Dropped by",
         "chance": "100%"
+      }
+    ]
+  },
+  {
+    "id": "item-331",
+    "name": "Jungle Spores",
+    "category": "materials",
+    "description": "crafting material.",
+    "stats": {
+      "Internal ID": "331",
+      "Type": "crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"20\" title=\"20 Copper&#32;Coins\"><span class=\"cc\">20<span class=\"t\">&nbsp;Copper</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-3261",
+    "name": "Spectre Bar",
+    "category": "materials",
+    "description": "bar^crafting material.",
+    "stats": {
+      "Internal ID": "3261",
+      "Type": "bar^crafting material",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Adamantite Forge",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-527",
+    "name": "Dark Shard",
+    "category": "materials",
+    "description": "crafting material.",
+    "stats": {
+      "Internal ID": "527",
+      "Type": "crafting material",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"900\" title=\"9 Silver&#32;Coins\"><span class=\"sc\">9<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "6.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "6.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "10%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "10%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "4%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "4%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-528",
+    "name": "Light Shard",
+    "category": "materials",
+    "description": "crafting material.",
+    "stats": {
+      "Internal ID": "528",
+      "Type": "crafting material",
+      "Max stack": "9999",
+      "Rarity": "2",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"900\" title=\"9 Silver&#32;Coins\"><span class=\"sc\">9<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "6.67%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "10%",
+        "quantity": "1"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "4%",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-9",
+    "name": "Wood",
+    "category": "materials",
+    "description": "block^crafting material.",
+    "stats": {
+      "Internal ID": "9",
+      "Type": "block^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Living Loom",
+        "ingredients": []
+      },
+      {
+        "station": "Living Loom",
+        "ingredients": []
+      },
+      {
+        "station": "Living Loom",
+        "ingredients": []
+      },
+      {
+        "station": "Bone Welder",
+        "ingredients": []
+      },
+      {
+        "station": "Bone Welder",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      },
+      {
+        "station": "Shimmer",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "10–25"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span>",
+        "quantity": "50–99"
+      }
+    ]
+  },
+  {
+    "id": "item-2019",
+    "name": "Bunny",
+    "category": "materials",
+    "description": "crafting material.",
+    "stats": {
+      "Internal ID": "2019",
+      "Type": "crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"500\" title=\"5 Silver&#32;Coins\"><span class=\"sc\">5<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data"
+  },
+  {
+    "id": "item-548",
+    "name": "Soul of Might",
+    "category": "materials",
+    "description": "crafting material.",
+    "stats": {
+      "Internal ID": "548",
+      "Type": "crafting material",
+      "Max stack": "9999",
+      "Rarity": "5",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"8000\" title=\"80 Silver&#32;Coins\"><span class=\"sc\">80<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "25–40"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "25–40"
+      }
+    ]
+  },
+  {
+    "id": "item-134",
+    "name": "Blue Brick",
+    "category": "materials",
+    "description": "brick^crafting material.",
+    "stats": {
+      "Internal ID": "134",
+      "Type": "brick^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "Chlorophyte Extractinator",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
+        "quantity": "25–50"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "33%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
+        "quantity": "25–50"
+      }
+    ]
+  },
+  {
+    "id": "item-137",
+    "name": "Green Brick",
+    "category": "materials",
+    "description": "brick^crafting material.",
+    "stats": {
+      "Internal ID": "137",
+      "Type": "brick^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "Chlorophyte Extractinator",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
+        "quantity": "25–50"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "33%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
+        "quantity": "25–50"
+      }
+    ]
+  },
+  {
+    "id": "item-139",
+    "name": "Pink Brick",
+    "category": "materials",
+    "description": "brick^crafting material.",
+    "stats": {
+      "Internal ID": "139",
+      "Type": "brick^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      },
+      {
+        "station": "Heavy Assembler and Ecto Mist",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "Chlorophyte Extractinator",
+        "ingredients": []
+      }
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
+        "quantity": "25–50"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "33%"
+      },
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"chance\" data-sort-value=\"16.67\">1/6 (16.67%)</span>",
+        "quantity": "25–50"
+      }
+    ]
+  },
+  {
+    "id": "item-5562",
+    "name": "Aetherium Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5562",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6103",
+    "name": "Aquarium Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "6103",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5204",
+    "name": "Ash Wood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5204",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5183",
+    "name": "Balloon Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5183",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4580",
+    "name": "Bamboo Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "4580",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1384",
+    "name": "Blue Brick Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1384",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-634",
+    "name": "Bone Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "634",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2566",
+    "name": "Boreal Wood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2566",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6125",
+    "name": "Boulder Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "6125",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1388",
+    "name": "Brass Shelf",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1388",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Bone Welder and Ecto Mist",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2744",
+    "name": "Cactus Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2744",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5544",
+    "name": "Cloud Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5544",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5791",
+    "name": "Crimtane Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5791",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3903",
+    "name": "Crystal Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3903",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5770",
+    "name": "Demonite Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5770",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1418",
+    "name": "Dungeon Shelf",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1418",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Bone Welder and Ecto Mist",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5989",
+    "name": "Duskware Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5989",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3905",
+    "name": "Dynasty Wood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3905",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5872",
+    "name": "Easter Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5872",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-631",
+    "name": "Ebonwood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "631",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5292",
+    "name": "Echo Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5292",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "1",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100\" title=\"1 Silver&#32;Coin\"><span class=\"sc\">1<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5615",
+    "name": "Fallen Star Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5615",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5703",
+    "name": "Feywood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5703",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3907",
+    "name": "Flesh Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3907",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5833",
+    "name": "Flinx Fur Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5833",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6081",
+    "name": "Forbidden Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "6081",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3908",
+    "name": "Frozen Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3908",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1702",
+    "name": "Glass Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1702",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5751",
+    "name": "Gothic Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5751",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3146",
+    "name": "Granite Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3146",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1386",
+    "name": "Green Brick Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1386",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5726",
+    "name": "Hallowed Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5726",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5946",
+    "name": "Harpy Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5946",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2630",
+    "name": "Honey Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2630",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Honey Dispenser",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5912",
+    "name": "Jellyfish Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5912",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3957",
+    "name": "Lesion Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3957",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6012",
+    "name": "Librarian Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "6012",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3906",
+    "name": "Lihzahrd Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3906",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2629",
+    "name": "Living Wood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2629",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Living Loom",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3145",
+    "name": "Marble Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3145",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2822",
+    "name": "Martian Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2822",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1387",
+    "name": "Metal Shelf",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1387",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Bone Welder and Ecto Mist",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3144",
+    "name": "Meteorite Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3144",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2549",
+    "name": "Mushroom Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2549",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4201",
+    "name": "Nebula Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "4201",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1457",
+    "name": "Obsidian Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1457",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6058",
+    "name": "Office Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "6058",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2518",
+    "name": "Palm Wood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2518",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-633",
+    "name": "Pearlwood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "633",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5852",
+    "name": "Pine Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5852",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1385",
+    "name": "Pink Brick Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1385",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1796",
+    "name": "Pumpkin Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1796",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Work Bench",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5162",
+    "name": "Reef Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5162",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-632",
+    "name": "Rich Mahogany Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "632",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4311",
+    "name": "Sandstone Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "4311",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-913",
+    "name": "Shadewood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "913",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2628",
+    "name": "Skyware Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2628",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Sky Mill",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2581",
+    "name": "Slime Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2581",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5812",
+    "name": "Snow Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "5812",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4159",
+    "name": "Solar Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "4159",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3945",
+    "name": "Spider Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "3945",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-6035",
+    "name": "Spike Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "6035",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1818",
+    "name": "Spooky Wood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1818",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4222",
+    "name": "Stardust Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "4222",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-2627",
+    "name": "Steampunk Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "2627",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Steampunk Boiler",
+        "ingredients": []
+      },
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4416",
+    "name": "Stone Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "4416",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-4180",
+    "name": "Vortex Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "4180",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-94",
+    "name": "Wood Platform",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "94",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "By Hand",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1389",
+    "name": "Wood Shelf",
+    "category": "materials",
+    "description": "block^furniture^crafting material.",
+    "stats": {
+      "Internal ID": "1389",
+      "Type": "block^furniture^crafting material",
+      "Max stack": "9999 <span class=\"eico s i1 i2 i3 i4\" title=\"Desktop, Console, Old-gen console and Mobile versions\"><b></b><i></i><span>(Desktop, Console, Old-gen console and Mobile versions)</span></span> / 99 <span class=\"eico s i5\" title=\"3DS version\"><b></b><i></i><span>(3DS version)</span></span>",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Bone Welder and Ecto Mist",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-1006",
+    "name": "Chlorophyte Bar",
+    "category": "materials",
+    "description": "bar^crafting material.",
+    "stats": {
+      "Internal ID": "1006",
+      "Type": "bar^crafting material",
+      "Max stack": "9999",
+      "Rarity": "7",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"9000\" title=\"90 Silver&#32;Coins\"><span class=\"sc\">90<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Adamantite Forge",
+        "ingredients": []
+      },
+      {
+        "station": "Adamantite Forge",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-3467",
+    "name": "Luminite Bar",
+    "category": "materials",
+    "description": "bar^crafting material.",
+    "stats": {
+      "Internal ID": "3467",
+      "Type": "bar^crafting material",
+      "Max stack": "9999",
+      "Rarity": "10",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"12000\" title=\"1 Gold&#32;20 Silver&#32;Coins\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">20<span class=\"t\">&nbsp;Silver</span></span></span>",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1",
+      "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "recipes": [
+      {
+        "station": "Ancient Manipulator",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5737",
+    "name": "Chippy's Cloak (Inactive)",
+    "category": "materials",
+    "description": "crafting material.",
+    "stats": {
+      "Internal ID": "5737",
+      "Type": "crafting material",
+      "Max stack": "9999",
+      "Rarity": "9",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"25000\" title=\"2 Gold&#32;50 Silver&#32;Coins\"><span class=\"gc\">2<span class=\"t\">&nbsp;Gold&#32;</span></span><span class=\"sc\">50<span class=\"t\">&nbsp;Silver</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "100%",
+        "quantity": "1"
       }
     ]
   }

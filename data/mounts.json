@@ -172,32 +172,6 @@
     ]
   },
   {
-    "id": "item-5130",
-    "name": "Lilith's Necklace",
-    "category": "mounts",
-    "description": "mount summon.",
-    "stats": {
-      "Internal ID": "5130",
-      "Type": "mount summon",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "<span class=\"mode-content\"><span class=\"m-normal\">3.33%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">4%</abbr>]]</span></span>",
-        "quantity": "1"
-      }
-    ]
-  },
-  {
     "id": "item-4828",
     "name": "Superheated Blood",
     "category": "mounts",
@@ -506,26 +480,6 @@
     ]
   },
   {
-    "id": "item-4264",
-    "name": "Golf Cart Keys",
-    "category": "mounts",
-    "description": "mount summon.",
-    "stats": {
-      "Internal ID": "4264",
-      "Type": "mount summon",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Buy price": "<span class=\"coin\" data-sort-value=\"500000\" title=\"50 Gold&#32;Coins\"><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ]
-  },
-  {
     "id": "item-2429",
     "name": "Scaly Truffle",
     "category": "mounts",
@@ -629,28 +583,6 @@
         "method": "Dropped by",
         "chance": "<span class=\"chance\" data-sort-value=\"8.31\">133/1600 (8.31%)</span>",
         "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-2340",
-    "name": "Minecart Track",
-    "category": "mounts",
-    "description": "furniture^mount summon^crafting material.",
-    "stats": {
-      "Internal ID": "2340",
-      "Type": "furniture^mount summon^crafting material",
-      "Max stack": "9999",
-      "Rarity": "0",
-      "Placeable": "1",
-      "Width": "1",
-      "Height": "1"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "recipes": [
-      {
-        "station": "Iron Anvil",
-        "ingredients": []
       }
     ]
   },
@@ -865,31 +797,6 @@
         "method": "Dropped by",
         "chance": "[[Master Mode|<span class=\"mode-exclusive master\" >25%</span>]]",
         "quantity": "1"
-      }
-    ]
-  },
-  {
-    "id": "item-5662",
-    "name": "Enchanted Pixie Dust",
-    "category": "mounts",
-    "description": "mount summon.",
-    "stats": {
-      "Internal ID": "5662",
-      "Type": "mount summon",
-      "Max stack": "9999",
-      "Rarity": "8",
-      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
-    "obtaining": [
-      {
-        "method": "Dropped by",
-        "chance": "0.5%"
       }
     ]
   },
@@ -1527,6 +1434,99 @@
       "Rarity": "8",
       "Sell price": "<span class=\"coin\" data-sort-value=\"10000\" title=\"1 Gold&#32;Coin\"><span class=\"gc\">1<span class=\"t\">&nbsp;Gold</span></span></span>",
       "Hardmode": "1"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "recipes": [
+      {
+        "station": "Iron Anvil",
+        "ingredients": []
+      }
+    ]
+  },
+  {
+    "id": "item-5662",
+    "name": "Enchanted Pixie Dust",
+    "category": "mounts",
+    "description": "mount summon.",
+    "stats": {
+      "Internal ID": "5662",
+      "Type": "mount summon",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "0.5%"
+      }
+    ]
+  },
+  {
+    "id": "item-4264",
+    "name": "Golf Cart Keys",
+    "category": "mounts",
+    "description": "mount summon.",
+    "stats": {
+      "Internal ID": "4264",
+      "Type": "mount summon",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Buy price": "<span class=\"coin\" data-sort-value=\"500000\" title=\"50 Gold&#32;Coins\"><span class=\"gc\">50<span class=\"t\">&nbsp;Gold</span></span></span>",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"100000\" title=\"10 Gold&#32;Coins\"><span class=\"gc\">10<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ]
+  },
+  {
+    "id": "item-5130",
+    "name": "Lilith's Necklace",
+    "category": "mounts",
+    "description": "mount summon.",
+    "stats": {
+      "Internal ID": "5130",
+      "Type": "mount summon",
+      "Max stack": "9999",
+      "Rarity": "8",
+      "Sell price": "<span class=\"coin\" data-sort-value=\"50000\" title=\"5 Gold&#32;Coins\"><span class=\"gc\">5<span class=\"t\">&nbsp;Gold</span></span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "platforms": [
+      "desktop",
+      "console",
+      "mobile"
+    ],
+    "obtaining": [
+      {
+        "method": "Dropped by",
+        "chance": "<span class=\"mode-content\"><span class=\"m-normal\">3.33%</span><span class=\"m-expert-master\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">4%</abbr>]]</span></span>",
+        "quantity": "1"
+      }
+    ]
+  },
+  {
+    "id": "item-2340",
+    "name": "Minecart Track",
+    "category": "mounts",
+    "description": "furniture^mount summon^crafting material.",
+    "stats": {
+      "Internal ID": "2340",
+      "Type": "furniture^mount summon^crafting material",
+      "Max stack": "9999",
+      "Rarity": "0",
+      "Placeable": "1",
+      "Width": "1",
+      "Height": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
     "recipes": [
