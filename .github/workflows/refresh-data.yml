@@ -45,15 +45,14 @@ jobs:
           data = Path("data")
           def load(name):
               return json.loads((data / f"{name}.json").read_text())
-          items = load("items")
-          weapons = load("weapons")
+          items = load("items-refresh")
           npcs = load("npcs")
           enemies = load("enemies")
           bosses = load("bosses")
           biomes = load("biomes")
           recipes = load("recipes")
-          if len(items) < 1000 or len(weapons) < 400 or len(npcs) < 20:
-              raise SystemExit("Database validation failed: item, weapon or town NPC data is incomplete")
+          if len(items) < 5000 or len(npcs) < 20:
+              raise SystemExit("Database validation failed: non-combat item or town NPC data is incomplete")
           if len(recipes) < 1000 or len(enemies) < 500 or len(bosses) < 10 or len(biomes) < 10:
               raise SystemExit("Database validation failed: recipe, enemy, boss or biome data is incomplete")
           recipe_rows = [recipe for entry in recipes for recipe in entry.get("recipes", [])]
@@ -63,11 +62,22 @@ jobs:
                   f"Recipe validation failed: {len(empty_rows)} of {len(recipe_rows)} recipes "
                   "have no ingredients. Refusing to publish incomplete recipe data."
               )
+          for entry in recipes:
+              for recipe in entry.get("recipes", []):
+                  if any(not str(ingredient.get("name") or "").strip() for ingredient in recipe.get("ingredients", [])):
+                      raise SystemExit(f"Recipe validation failed: blank ingredient name in {entry.get('name')}")
+          item_ids = [entry.get("id") for entry in items]
           recipe_ids = [entry.get("id") for entry in recipes]
+          if len(item_ids) != len(set(item_ids)):
+              raise SystemExit("Item validation failed: duplicate item IDs detected")
           if len(recipe_ids) != len(set(recipe_ids)):
               raise SystemExit("Recipe validation failed: duplicate recipe entry IDs detected")
+          missing_descriptions = sum(not entry.get("description") for entry in items)
+          missing_stats = sum(not entry.get("stats") for entry in items)
+          missing_npc_stats = sum(not entry.get("stats") for entry in npcs)
           print(
-              f"Validated {len(items)} items, {len(weapons)} weapons, {len(npcs)} town NPCs, "
+              f"Validated {len(items)} refreshed items ({missing_descriptions} without source descriptions, "
+              f"{missing_stats} without stats), {len(npcs)} town NPCs ({missing_npc_stats} without stats), "
               f"{len(recipes)} recipe entries ({len(recipe_rows)} recipes, "
               f"{len(empty_rows)} missing ingredient lists), {len(enemies)} enemies, "
               f"{len(bosses)} bosses, {len(biomes)} biomes"
@@ -78,7 +88,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/*.json
+          git add data/items-refresh.json data/recipes.json data/npcs.json data/enemies.json data/bosses.json data/biomes.json data/events.json data/buffs.json data/progression.json data/meta.json
           if git diff --cached --quiet; then
             echo "Database is already up to date."
           else
