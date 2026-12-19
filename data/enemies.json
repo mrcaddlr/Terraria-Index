@@ -11,6 +11,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hellhound",
     "category": "enemies"
   },
   {
@@ -25,6 +26,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mushi_Ladybug",
     "category": "enemies"
   },
   {
@@ -39,6 +41,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold_Glider",
     "category": "enemies"
   },
   {
@@ -53,6 +56,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Dragonfly",
     "category": "enemies"
   },
   {
@@ -67,6 +71,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold_Glider",
     "category": "enemies"
   },
   {
@@ -81,6 +86,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scutlix",
     "category": "enemies"
   },
   {
@@ -95,6 +101,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Squid",
     "category": "enemies"
   },
   {
@@ -109,6 +116,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scutlix",
     "category": "enemies"
   },
   {
@@ -123,6 +131,7 @@
       "Environment": "Snow biome+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wolf",
     "category": "enemies"
   },
   {
@@ -137,6 +146,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Deadly_Sphere",
     "category": "enemies"
   },
   {
@@ -151,6 +161,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
     "category": "enemies"
   },
   {
@@ -165,6 +176,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sea_Turtle",
     "category": "enemies"
   },
   {
@@ -179,6 +191,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
     "category": "enemies"
   },
   {
@@ -193,6 +206,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
     "category": "enemies"
   },
   {
@@ -207,6 +221,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ray_Gunner",
     "category": "enemies"
   },
   {
@@ -221,6 +236,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dolphin",
     "category": "enemies"
   },
   {
@@ -235,6 +251,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Engineer",
     "category": "enemies"
   },
   {
@@ -249,6 +266,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gigazapper",
     "category": "enemies"
   },
   {
@@ -263,6 +281,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sroller",
     "category": "enemies"
   },
   {
@@ -277,6 +296,7 @@
       "Environment": "Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Arapaima",
     "category": "enemies"
   },
   {
@@ -291,6 +311,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vulture",
     "category": "enemies"
   },
   {
@@ -305,6 +326,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Present_Mimic",
     "category": "enemies"
   },
   {
@@ -319,6 +341,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Lightning_Bug",
     "category": "enemies"
   },
   {
@@ -331,6 +354,7 @@
       "Contact damage": "80"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mythical_Wyvern",
     "category": "enemies"
   },
   {
@@ -345,6 +369,7 @@
       "Environment": "Snow biome+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ice_Slime",
     "category": "enemies"
   },
   {
@@ -359,6 +384,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gingerbread_Man",
     "category": "enemies"
   },
   {
@@ -373,6 +399,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle_Turtle",
     "category": "enemies"
   },
   {
@@ -387,6 +414,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Krampus",
     "category": "enemies"
   },
   {
@@ -401,6 +429,7 @@
       "Environment": "Cavern/Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Piranha",
     "category": "enemies"
   },
   {
@@ -415,6 +444,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Yeti",
     "category": "enemies"
   },
   {
@@ -429,6 +459,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Alien_Hornet",
     "category": "enemies"
   },
   {
@@ -443,6 +474,7 @@
       "Environment": "Surface+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Water_Strider",
     "category": "enemies"
   },
   {
@@ -457,6 +489,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Mouse",
     "category": "enemies"
   },
   {
@@ -471,6 +504,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf",
     "category": "enemies"
   },
   {
@@ -485,6 +519,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf",
     "category": "enemies"
   },
   {
@@ -499,6 +534,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf",
     "category": "enemies"
   },
   {
@@ -513,6 +549,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Star_Cell",
     "category": "enemies"
   },
   {
@@ -527,6 +564,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Star_Cell",
     "category": "enemies"
   },
   {
@@ -541,6 +579,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber",
     "category": "enemies"
   },
   {
@@ -555,6 +594,7 @@
       "Environment": "Windy Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Dandelion",
     "category": "enemies"
   },
   {
@@ -569,6 +609,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber",
     "category": "enemies"
   },
   {
@@ -583,6 +624,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber",
     "category": "enemies"
   },
   {
@@ -597,6 +639,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Butterfly",
     "category": "enemies"
   },
   {
@@ -611,6 +654,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wandering_Eye_Fish",
     "category": "enemies"
   },
   {
@@ -625,6 +669,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Frog",
     "category": "enemies"
   },
   {
@@ -639,6 +684,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Detonating_Bubble",
     "category": "enemies"
   },
   {
@@ -653,6 +699,7 @@
       "Environment": "Surface/Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Bunny",
     "category": "enemies"
   },
   {
@@ -667,6 +714,7 @@
       "Environment": "Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Antlion_Larva",
     "category": "enemies"
   },
   {
@@ -681,6 +729,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Burning_Sphere",
     "category": "enemies"
   },
   {
@@ -695,6 +744,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Seahorse",
     "category": "enemies"
   },
   {
@@ -709,6 +759,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Brain_Suckler",
     "category": "enemies"
   },
   {
@@ -723,6 +774,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Flocko",
     "category": "enemies"
   },
   {
@@ -737,6 +789,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Corite",
     "category": "enemies"
   },
   {
@@ -751,6 +804,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Snail",
     "category": "enemies"
   },
   {
@@ -765,6 +819,7 @@
       "Environment": "Forest+Day/Underground/Slime Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Slime",
     "category": "enemies"
   },
   {
@@ -779,6 +834,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spike_Ball",
     "category": "enemies"
   },
   {
@@ -793,6 +849,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mouse",
     "category": "enemies"
   },
   {
@@ -807,6 +864,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakin",
     "category": "enemies"
   },
   {
@@ -821,6 +879,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakin",
     "category": "enemies"
   },
   {
@@ -835,6 +894,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Shadowflame_Apparition",
     "category": "enemies"
   },
   {
@@ -849,6 +909,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Alien_Larva",
     "category": "enemies"
   },
   {
@@ -863,6 +924,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crab",
     "category": "enemies"
   },
   {
@@ -877,6 +939,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Seahorse",
     "category": "enemies"
   },
   {
@@ -891,6 +954,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakomire_Rider",
     "category": "enemies"
   },
   {
@@ -905,6 +969,7 @@
       "Environment": "Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Nimbus",
     "category": "enemies"
   },
   {
@@ -919,6 +984,7 @@
       "Environment": "Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Poacher",
     "category": "enemies"
   },
   {
@@ -933,6 +999,7 @@
       "Environment": "Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Poacher",
     "category": "enemies"
   },
   {
@@ -947,6 +1014,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scorpions",
     "category": "enemies"
   },
   {
@@ -961,6 +1029,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scorpions",
     "category": "enemies"
   },
   {
@@ -974,6 +1043,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Clumsy_Balloon_Slime",
     "category": "enemies"
   },
   {
@@ -988,6 +1058,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Grubby",
     "category": "enemies"
   },
   {
@@ -1002,6 +1073,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Buggy",
     "category": "enemies"
   },
   {
@@ -1016,6 +1088,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sluggy",
     "category": "enemies"
   },
   {
@@ -1030,6 +1103,7 @@
       "Environment": "Marble Cave"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hoplite",
     "category": "enemies"
   },
   {
@@ -1043,6 +1117,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Target_Dummy",
     "category": "enemies"
   },
   {
@@ -1057,6 +1132,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spiked_Ice_Slime",
     "category": "enemies"
   },
   {
@@ -1071,6 +1147,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer",
     "category": "enemies"
   },
   {
@@ -1085,6 +1162,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer",
     "category": "enemies"
   },
   {
@@ -1099,6 +1177,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer",
     "category": "enemies"
   },
   {
@@ -1113,6 +1192,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Chaos_Ball",
     "category": "enemies"
   },
   {
@@ -1127,6 +1207,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Chaos_Ball",
     "category": "enemies"
   },
   {
@@ -1141,6 +1222,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Warrior",
     "category": "enemies"
   },
   {
@@ -1155,6 +1237,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Anomura_Fungus",
     "category": "enemies"
   },
   {
@@ -1169,6 +1252,7 @@
       "Environment": "Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Doctor_Bones",
     "category": "enemies"
   },
   {
@@ -1183,6 +1267,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dr._Man_Fly",
     "category": "enemies"
   },
   {
@@ -1197,6 +1282,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakanian",
     "category": "enemies"
   },
   {
@@ -1211,6 +1297,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Elf_Archer",
     "category": "enemies"
   },
   {
@@ -1225,6 +1312,7 @@
       "Environment": "Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Maggot_Zombie",
     "category": "enemies"
   },
   {
@@ -1239,6 +1327,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Paladin",
     "category": "enemies"
   },
   {
@@ -1253,6 +1342,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sea_Snail",
     "category": "enemies"
   },
   {
@@ -1266,6 +1356,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal\">45</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">90</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">135</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal\">80</span><span class=\"m-expert\">[[Expert Mode|<abbr class=\"mode-exclusive expert\" title=\"Expert Mode \">160</abbr>]]</span><span class=\"m-master\">[[Master Mode|<abbr class=\"mode-exclusive master\" title=\"Master Mode \">240</abbr>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Wooden Arrow</span>)</span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/White_Cultist_Archer",
     "category": "enemies"
   },
   {
@@ -1280,6 +1371,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Antlion_Swarmer",
     "category": "enemies"
   },
   {
@@ -1294,6 +1386,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Antlion_Swarmer",
     "category": "enemies"
   },
   {
@@ -1308,6 +1401,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_Shaking_Chest",
     "category": "enemies"
   },
   {
@@ -1322,6 +1416,7 @@
       "Environment": "The Hallow/Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lightning_Bug",
     "category": "enemies"
   },
   {
@@ -1336,6 +1431,7 @@
       "Environment": "Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Maggot",
     "category": "enemies"
   },
   {
@@ -1350,6 +1446,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Water_Sphere",
     "category": "enemies"
   },
   {
@@ -1364,6 +1461,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold",
     "category": "enemies"
   },
   {
@@ -1378,6 +1476,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold",
     "category": "enemies"
   },
   {
@@ -1392,6 +1491,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Fungi_Bulb",
     "category": "enemies"
   },
   {
@@ -1406,6 +1506,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Fungi_Bulb",
     "category": "enemies"
   },
   {
@@ -1420,6 +1521,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cursed_Skull",
     "category": "enemies"
   },
   {
@@ -1434,6 +1536,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pupfish",
     "category": "enemies"
   },
   {
@@ -1448,6 +1551,7 @@
       "Environment": "Underground Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Illuminant_Slime",
     "category": "enemies"
   },
   {
@@ -1462,6 +1566,7 @@
       "Environment": "Underground Desert+Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ghouls",
     "category": "enemies"
   },
   {
@@ -1476,6 +1581,7 @@
       "Environment": "Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ghouls",
     "category": "enemies"
   },
   {
@@ -1490,6 +1596,7 @@
       "Environment": "Underground Desert+Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ghouls",
     "category": "enemies"
   },
   {
@@ -1504,6 +1611,7 @@
       "Environment": "Underground Desert+Underground Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ghouls",
     "category": "enemies"
   },
   {
@@ -1518,6 +1626,7 @@
       "Environment": "Surface/Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Squirrel",
     "category": "enemies"
   },
   {
@@ -1532,6 +1641,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
     "category": "enemies"
   },
   {
@@ -1546,6 +1656,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
     "category": "enemies"
   },
   {
@@ -1560,6 +1671,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
     "category": "enemies"
   },
   {
@@ -1574,6 +1686,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
     "category": "enemies"
   },
   {
@@ -1588,6 +1701,7 @@
       "Environment": "Forest/Snow biome/The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Bird",
     "category": "enemies"
   },
   {
@@ -1602,6 +1716,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Grebe",
     "category": "enemies"
   },
   {
@@ -1616,6 +1731,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Grebe",
     "category": "enemies"
   },
   {
@@ -1630,6 +1746,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Macaws",
     "category": "enemies"
   },
   {
@@ -1644,6 +1761,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Macaws",
     "category": "enemies"
   },
   {
@@ -1658,6 +1776,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Toucan",
     "category": "enemies"
   },
   {
@@ -1672,6 +1791,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cockatiels",
     "category": "enemies"
   },
   {
@@ -1686,6 +1806,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cockatiels",
     "category": "enemies"
   },
   {
@@ -1700,6 +1821,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
     "category": "enemies"
   },
   {
@@ -1714,6 +1836,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
     "category": "enemies"
   },
   {
@@ -1728,6 +1851,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
     "category": "enemies"
   },
   {
@@ -1742,6 +1866,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
     "category": "enemies"
   },
   {
@@ -1756,6 +1881,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
     "category": "enemies"
   },
   {
@@ -1770,6 +1896,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
     "category": "enemies"
   },
   {
@@ -1784,6 +1911,7 @@
       "Environment": "Underground Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Illuminant_Bat",
     "category": "enemies"
   },
   {
@@ -1798,6 +1926,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Elf_Copter",
     "category": "enemies"
   },
   {
@@ -1812,6 +1941,7 @@
       "Environment": "Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Tumbler",
     "category": "enemies"
   },
   {
@@ -1826,6 +1956,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ancient_Light",
     "category": "enemies"
   },
   {
@@ -1840,6 +1971,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Poltergeist",
     "category": "enemies"
   },
   {
@@ -1854,6 +1986,7 @@
       "Environment": "Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Shadow_Hammer",
     "category": "enemies"
   },
   {
@@ -1868,6 +2001,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Grasshopper",
     "category": "enemies"
   },
   {
@@ -1882,6 +2016,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Seagull",
     "category": "enemies"
   },
   {
@@ -1896,6 +2031,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Seagull",
     "category": "enemies"
   },
   {
@@ -1910,6 +2046,7 @@
       "Environment": "Forest+Day/Slime Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Green_Slime",
     "category": "enemies"
   },
   {
@@ -1924,6 +2061,7 @@
       "Environment": "Forest+Day/Slime Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Purple_Slime",
     "category": "enemies"
   },
   {
@@ -1938,6 +2076,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Yellow_Slime",
     "category": "enemies"
   },
   {
@@ -1952,6 +2091,7 @@
       "Environment": "Jungle+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle_Slime",
     "category": "enemies"
   },
   {
@@ -1966,6 +2106,7 @@
       "Environment": "Starfall"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Enchanted_Nightcrawler",
     "category": "enemies"
   },
   {
@@ -1980,6 +2121,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Glowing_Snail",
     "category": "enemies"
   },
   {
@@ -1994,6 +2136,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2008,6 +2151,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2022,6 +2166,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2036,6 +2181,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2050,6 +2196,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2064,6 +2211,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2078,6 +2226,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2092,6 +2241,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2106,6 +2256,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2120,6 +2271,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
     "category": "enemies"
   },
   {
@@ -2134,6 +2286,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Officer",
     "category": "enemies"
   },
   {
@@ -2148,6 +2301,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Officer",
     "category": "enemies"
   },
   {
@@ -2162,6 +2316,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ragged_Caster",
     "category": "enemies"
   },
   {
@@ -2176,6 +2331,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ragged_Caster",
     "category": "enemies"
   },
   {
@@ -2190,6 +2346,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_Man",
     "category": "enemies"
   },
   {
@@ -2204,6 +2361,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Baby_Slime",
     "category": "enemies"
   },
   {
@@ -2218,6 +2376,7 @@
       "Environment": "Snow biome+Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Corrupt_Penguin",
     "category": "enemies"
   },
   {
@@ -2232,6 +2391,7 @@
       "Environment": "Snow biome+Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vicious_Penguin",
     "category": "enemies"
   },
   {
@@ -2246,6 +2406,7 @@
       "Environment": "The Corruption/Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Corrupt_Goldfish",
     "category": "enemies"
   },
   {
@@ -2260,6 +2421,7 @@
       "Environment": "The Crimson/Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vicious_Goldfish",
     "category": "enemies"
   },
   {
@@ -2274,6 +2436,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gray_Grunt",
     "category": "enemies"
   },
   {
@@ -2288,6 +2451,7 @@
       "Environment": "Rain+Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Raincoat_Zombie",
     "category": "enemies"
   },
   {
@@ -2302,6 +2466,7 @@
       "Environment": "Rain+Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Raincoat_Zombie",
     "category": "enemies"
   },
   {
@@ -2316,6 +2481,7 @@
       "Environment": "Rain+Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Raincoat_Zombie",
     "category": "enemies"
   },
   {
@@ -2330,6 +2496,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Icy_Merman",
     "category": "enemies"
   },
   {
@@ -2344,6 +2511,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate_Corsair",
     "category": "enemies"
   },
   {
@@ -2358,6 +2526,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate_Deckhand",
     "category": "enemies"
   },
   {
@@ -2372,6 +2541,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate_Deadeye",
     "category": "enemies"
   },
   {
@@ -2386,6 +2556,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Water_Bolt_Mimic",
     "category": "enemies"
   },
   {
@@ -2400,6 +2571,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Solar_Flare",
     "category": "enemies"
   },
   {
@@ -2414,6 +2586,7 @@
       "Environment": "Snow biome+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Frozen_Zombie",
     "category": "enemies"
   },
   {
@@ -2428,6 +2601,7 @@
       "Environment": "Snow biome+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Frozen_Zombie",
     "category": "enemies"
   },
   {
@@ -2442,6 +2616,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ice_Queen",
     "category": "enemies"
   },
   {
@@ -2456,6 +2631,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Sorcerer",
     "category": "enemies"
   },
   {
@@ -2470,6 +2646,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Twinkle_Popper",
     "category": "enemies"
   },
   {
@@ -2484,6 +2661,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Twinkle_Popper",
     "category": "enemies"
   },
   {
@@ -2498,6 +2676,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver",
     "category": "enemies"
   },
   {
@@ -2512,6 +2691,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver",
     "category": "enemies"
   },
   {
@@ -2526,6 +2706,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver",
     "category": "enemies"
   },
   {
@@ -2540,6 +2721,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Predictor",
     "category": "enemies"
   },
   {
@@ -2554,6 +2736,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nebula_Floater",
     "category": "enemies"
   },
   {
@@ -2568,6 +2751,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vortexian",
     "category": "enemies"
   },
   {
@@ -2582,6 +2766,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Zombie",
     "category": "enemies"
   },
   {
@@ -2596,6 +2781,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nutcracker",
     "category": "enemies"
   },
   {
@@ -2610,6 +2796,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nutcracker",
     "category": "enemies"
   },
   {
@@ -2624,6 +2811,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Walker",
     "category": "enemies"
   },
   {
@@ -2638,6 +2826,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Butcher",
     "category": "enemies"
   },
   {
@@ -2652,6 +2841,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Fritz",
     "category": "enemies"
   },
   {
@@ -2666,6 +2856,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Swamp_Thing",
     "category": "enemies"
   },
   {
@@ -2680,6 +2871,7 @@
       "Environment": "Bee Hive (biome)/Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bee",
     "category": "enemies"
   },
   {
@@ -2694,6 +2886,7 @@
       "Environment": "Bee Hive (biome)/Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bee",
     "category": "enemies"
   },
   {
@@ -2708,6 +2901,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate_Crossbower",
     "category": "enemies"
   },
   {
@@ -2721,6 +2915,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">120</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">240</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">360</span></span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Chattering_Teeth_Bomb",
     "category": "enemies"
   },
   {
@@ -2735,6 +2930,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Squirrels",
     "category": "enemies"
   },
   {
@@ -2749,6 +2945,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Squirrels",
     "category": "enemies"
   },
   {
@@ -2763,6 +2960,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Skeleton",
     "category": "enemies"
   },
   {
@@ -2777,6 +2975,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern",
     "category": "enemies"
   },
   {
@@ -2791,6 +2990,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern",
     "category": "enemies"
   },
   {
@@ -2805,6 +3005,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern",
     "category": "enemies"
   },
   {
@@ -2819,6 +3020,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Drone",
     "category": "enemies"
   },
   {
@@ -2833,6 +3035,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton_Archer",
     "category": "enemies"
   },
   {
@@ -2847,6 +3050,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler",
     "category": "enemies"
   },
   {
@@ -2861,6 +3065,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler",
     "category": "enemies"
   },
   {
@@ -2875,6 +3080,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler",
     "category": "enemies"
   },
   {
@@ -2889,6 +3095,7 @@
       "Environment": "Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Flying_Fish",
     "category": "enemies"
   },
   {
@@ -2903,6 +3110,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moon_Leech_Clot",
     "category": "enemies"
   },
   {
@@ -2917,6 +3125,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Alien_Queen",
     "category": "enemies"
   },
   {
@@ -2931,6 +3140,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Shelly",
     "category": "enemies"
   },
   {
@@ -2945,6 +3155,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Shelly",
     "category": "enemies"
   },
   {
@@ -2959,6 +3170,7 @@
       "Environment": "Corrupted Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mummies",
     "category": "enemies"
   },
   {
@@ -2973,6 +3185,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mummies",
     "category": "enemies"
   },
   {
@@ -2987,6 +3200,7 @@
       "Environment": "Crimson Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mummies",
     "category": "enemies"
   },
   {
@@ -3001,6 +3215,7 @@
       "Environment": "Hallowed Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mummies",
     "category": "enemies"
   },
   {
@@ -3015,6 +3230,7 @@
       "Environment": "Forest+Night/Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hoppin'_Jack",
     "category": "enemies"
   },
   {
@@ -3029,6 +3245,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ice_Tortoise",
     "category": "enemies"
   },
   {
@@ -3043,6 +3260,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Red_Slime",
     "category": "enemies"
   },
   {
@@ -3057,6 +3275,7 @@
       "Environment": "Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Slime",
     "category": "enemies"
   },
   {
@@ -3071,6 +3290,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Creature_from_the_Deep",
     "category": "enemies"
   },
   {
@@ -3085,6 +3305,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Merman",
     "category": "enemies"
   },
   {
@@ -3099,6 +3320,7 @@
       "Environment": "Surface+Night/Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Possessed_Armor",
     "category": "enemies"
   },
   {
@@ -3113,6 +3335,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Splinterling",
     "category": "enemies"
   },
   {
@@ -3127,6 +3350,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Reaper",
     "category": "enemies"
   },
   {
@@ -3141,6 +3365,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Thief",
     "category": "enemies"
   },
   {
@@ -3155,6 +3380,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre",
     "category": "enemies"
   },
   {
@@ -3169,6 +3395,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre",
     "category": "enemies"
   },
   {
@@ -3183,6 +3410,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm",
     "category": "enemies"
   },
   {
@@ -3197,6 +3425,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm",
     "category": "enemies"
   },
   {
@@ -3211,6 +3440,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm",
     "category": "enemies"
   },
   {
@@ -3225,6 +3455,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Digger",
     "category": "enemies"
   },
   {
@@ -3239,6 +3470,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Digger",
     "category": "enemies"
   },
   {
@@ -3253,6 +3485,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Digger",
     "category": "enemies"
   },
   {
@@ -3267,6 +3500,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Worm",
     "category": "enemies"
   },
   {
@@ -3281,6 +3515,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sharkron",
     "category": "enemies"
   },
   {
@@ -3295,6 +3530,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sharkron",
     "category": "enemies"
   },
   {
@@ -3309,6 +3545,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Skeleton",
     "category": "enemies"
   },
   {
@@ -3323,6 +3560,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Skeleton",
     "category": "enemies"
   },
   {
@@ -3337,6 +3575,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ancient_Doom",
     "category": "enemies"
   },
   {
@@ -3351,6 +3590,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Probe",
     "category": "enemies"
   },
   {
@@ -3365,6 +3605,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wither_Beast",
     "category": "enemies"
   },
   {
@@ -3379,6 +3620,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wither_Beast",
     "category": "enemies"
   },
   {
@@ -3393,6 +3635,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
     "category": "enemies"
   },
   {
@@ -3407,6 +3650,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
     "category": "enemies"
   },
   {
@@ -3421,6 +3665,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
     "category": "enemies"
   },
   {
@@ -3435,6 +3680,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
     "category": "enemies"
   },
   {
@@ -3449,6 +3695,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
     "category": "enemies"
   },
   {
@@ -3463,6 +3710,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eyezor",
     "category": "enemies"
   },
   {
@@ -3477,6 +3725,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Fairies",
     "category": "enemies"
   },
   {
@@ -3491,6 +3740,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Fairies",
     "category": "enemies"
   },
   {
@@ -3505,6 +3755,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Fairies",
     "category": "enemies"
   },
   {
@@ -3519,6 +3770,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate_Captain",
     "category": "enemies"
   },
   {
@@ -3533,6 +3785,7 @@
       "Environment": "Meteorite (biome)"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Meteor_Head",
     "category": "enemies"
   },
   {
@@ -3547,6 +3800,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dungeon_Spirit",
     "category": "enemies"
   },
   {
@@ -3561,6 +3815,7 @@
       "Environment": "Underground Desert+The Corruption/Underground Desert+The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lamia",
     "category": "enemies"
   },
   {
@@ -3575,6 +3830,7 @@
       "Environment": "Underground Desert/Underground Desert+The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lamia",
     "category": "enemies"
   },
   {
@@ -3589,6 +3845,7 @@
       "Environment": "Forest+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Turtle",
     "category": "enemies"
   },
   {
@@ -3603,6 +3860,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Grasshopper",
     "category": "enemies"
   },
   {
@@ -3617,6 +3875,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Santa-NK1",
     "category": "enemies"
   },
   {
@@ -3631,6 +3890,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle_Creeper",
     "category": "enemies"
   },
   {
@@ -3645,6 +3905,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle_Creeper",
     "category": "enemies"
   },
   {
@@ -3659,6 +3920,7 @@
       "Environment": "Spider Nest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Black_Recluse",
     "category": "enemies"
   },
   {
@@ -3673,6 +3935,7 @@
       "Environment": "Spider Nest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Black_Recluse",
     "category": "enemies"
   },
   {
@@ -3687,6 +3950,7 @@
       "Environment": "Frost Legion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Snow_Balla",
     "category": "enemies"
   },
   {
@@ -3701,6 +3965,7 @@
       "Environment": "Frost Legion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Snowman_Gangsta",
     "category": "enemies"
   },
   {
@@ -3715,6 +3980,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Evolution_Beast",
     "category": "enemies"
   },
   {
@@ -3729,6 +3995,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Red_Devil",
     "category": "enemies"
   },
   {
@@ -3743,6 +4010,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eternia_Crystal_(NPC)",
     "category": "enemies"
   },
   {
@@ -3757,6 +4025,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3771,6 +4040,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3785,6 +4055,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3799,6 +4070,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3813,6 +4085,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3827,6 +4100,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3841,6 +4115,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3855,6 +4130,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3869,6 +4145,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3883,6 +4160,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3897,6 +4175,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3911,6 +4190,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3925,6 +4205,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3939,6 +4220,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3953,6 +4235,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3967,6 +4250,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3981,6 +4265,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -3995,6 +4280,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies"
   },
   {
@@ -4009,6 +4295,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimeling",
     "category": "enemies"
   },
   {
@@ -4023,6 +4310,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Stargazer",
     "category": "enemies"
   },
   {
@@ -4037,6 +4325,7 @@
       "Environment": "Forest/Snow biome/The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Birds",
     "category": "enemies"
   },
   {
@@ -4051,6 +4340,7 @@
       "Environment": "Forest/Snow biome/The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Birds",
     "category": "enemies"
   },
   {
@@ -4065,6 +4355,7 @@
       "Environment": "Forest/Snow biome/The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Birds",
     "category": "enemies"
   },
   {
@@ -4079,6 +4370,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tesla_Turret",
     "category": "enemies"
   },
   {
@@ -4093,6 +4385,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dungeon_Guardian",
     "category": "enemies"
   },
   {
@@ -4107,6 +4400,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4121,6 +4415,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4135,6 +4430,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4149,6 +4445,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4163,6 +4460,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4177,6 +4475,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4191,6 +4490,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4205,6 +4505,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4219,6 +4520,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies"
   },
   {
@@ -4233,6 +4535,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Storm_Diver",
     "category": "enemies"
   },
   {
@@ -4247,6 +4550,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ancient_Vision",
     "category": "enemies"
   },
   {
@@ -4261,6 +4565,7 @@
       "Environment": "Underground Desert+Underground Corruption/Underground Desert+Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Desert_Spirit",
     "category": "enemies"
   },
   {
@@ -4275,6 +4580,7 @@
       "Environment": "Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rat",
     "category": "enemies"
   },
   {
@@ -4289,6 +4595,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Archer",
     "category": "enemies"
   },
   {
@@ -4303,6 +4610,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Bat",
     "category": "enemies"
   },
   {
@@ -4317,6 +4625,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ice_Bat",
     "category": "enemies"
   },
   {
@@ -4331,6 +4640,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cave_Bat",
     "category": "enemies"
   },
   {
@@ -4345,6 +4655,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Fire_Imp",
     "category": "enemies"
   },
   {
@@ -4359,6 +4670,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower",
     "category": "enemies"
   },
   {
@@ -4373,6 +4685,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower",
     "category": "enemies"
   },
   {
@@ -4387,6 +4700,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower",
     "category": "enemies"
   },
   {
@@ -4401,6 +4715,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mystic_Frog",
     "category": "enemies"
   },
   {
@@ -4415,6 +4730,7 @@
       "Environment": "Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cursed_Hammer",
     "category": "enemies"
   },
   {
@@ -4429,6 +4745,7 @@
       "Environment": "Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Harpy",
     "category": "enemies"
   },
   {
@@ -4443,6 +4760,7 @@
       "Environment": "Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimson_Axe",
     "category": "enemies"
   },
   {
@@ -4457,6 +4775,7 @@
       "Environment": "Granite Cave"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Granite_Elemental",
     "category": "enemies"
   },
   {
@@ -4471,6 +4790,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawdad",
     "category": "enemies"
   },
   {
@@ -4485,6 +4805,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawdad",
     "category": "enemies"
   },
   {
@@ -4499,6 +4820,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
     "category": "enemies"
   },
   {
@@ -4513,6 +4835,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
     "category": "enemies"
   },
   {
@@ -4527,6 +4850,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
     "category": "enemies"
   },
   {
@@ -4541,6 +4865,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
     "category": "enemies"
   },
   {
@@ -4555,6 +4880,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
     "category": "enemies"
   },
   {
@@ -4569,6 +4895,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
     "category": "enemies"
   },
   {
@@ -4583,6 +4910,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede",
     "category": "enemies"
   },
   {
@@ -4597,6 +4925,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede",
     "category": "enemies"
   },
   {
@@ -4611,6 +4940,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede",
     "category": "enemies"
   },
   {
@@ -4625,6 +4955,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent",
     "category": "enemies"
   },
   {
@@ -4639,6 +4970,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent",
     "category": "enemies"
   },
   {
@@ -4653,6 +4985,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent",
     "category": "enemies"
   },
   {
@@ -4667,6 +5000,7 @@
       "Environment": "Sandstorm+The Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Sharks",
     "category": "enemies"
   },
   {
@@ -4681,6 +5015,7 @@
       "Environment": "Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Sharks",
     "category": "enemies"
   },
   {
@@ -4695,6 +5030,7 @@
       "Environment": "Sandstorm+The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Sharks",
     "category": "enemies"
   },
   {
@@ -4709,6 +5045,7 @@
       "Environment": "Sandstorm+The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Sharks",
     "category": "enemies"
   },
   {
@@ -4723,6 +5060,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dragonflies",
     "category": "enemies"
   },
   {
@@ -4737,6 +5075,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dragonflies",
     "category": "enemies"
   },
   {
@@ -4751,6 +5090,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dragonflies",
     "category": "enemies"
   },
   {
@@ -4765,6 +5105,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dragonflies",
     "category": "enemies"
   },
   {
@@ -4779,6 +5120,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dragonflies",
     "category": "enemies"
   },
   {
@@ -4793,6 +5135,7 @@
       "Environment": "Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dragonflies",
     "category": "enemies"
   },
   {
@@ -4807,6 +5150,7 @@
       "Environment": "Forest+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Ladybug",
     "category": "enemies"
   },
   {
@@ -4821,6 +5165,7 @@
       "Environment": "Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ghost_(enemy)",
     "category": "enemies"
   },
   {
@@ -4835,6 +5180,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lihzahrd",
     "category": "enemies"
   },
   {
@@ -4849,6 +5195,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lihzahrd",
     "category": "enemies"
   },
   {
@@ -4863,6 +5210,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Flying_Snake",
     "category": "enemies"
   },
   {
@@ -4877,6 +5225,7 @@
       "Environment": "Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Trapper",
     "category": "enemies"
   },
   {
@@ -4891,6 +5240,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Fungi_Bulb",
     "category": "enemies"
   },
   {
@@ -4905,6 +5255,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Parrot",
     "category": "enemies"
   },
   {
@@ -4919,6 +5270,7 @@
       "Environment": "Underground Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Chaos_Elemental",
     "category": "enemies"
   },
   {
@@ -4933,6 +5285,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Worm",
     "category": "enemies"
   },
   {
@@ -4947,6 +5300,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nailhead",
     "category": "enemies"
   },
   {
@@ -4961,6 +5315,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron_Prime",
     "category": "enemies"
   },
   {
@@ -4975,6 +5330,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron_Prime",
     "category": "enemies"
   },
   {
@@ -4989,6 +5345,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron_Prime",
     "category": "enemies"
   },
   {
@@ -5003,6 +5360,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron_Prime",
     "category": "enemies"
   },
   {
@@ -5017,6 +5375,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron_Prime",
     "category": "enemies"
   },
   {
@@ -5031,6 +5390,7 @@
       "Environment": "Forest/Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golden_Slime",
     "category": "enemies"
   },
   {
@@ -5045,6 +5405,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Voodoo_Demon",
     "category": "enemies"
   },
   {
@@ -5059,6 +5420,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Clown",
     "category": "enemies"
   },
   {
@@ -5073,6 +5435,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rune_Wizard",
     "category": "enemies"
   },
   {
@@ -5087,6 +5450,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moth",
     "category": "enemies"
   },
   {
@@ -5101,6 +5465,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lac_Beetle",
     "category": "enemies"
   },
   {
@@ -5115,6 +5480,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cyan_Beetle",
     "category": "enemies"
   },
   {
@@ -5129,6 +5495,7 @@
       "Environment": "Snow biome+Blizzard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ice_Golem",
     "category": "enemies"
   },
   {
@@ -5143,6 +5510,7 @@
       "Environment": "The Hallow+Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rainbow_Slime",
     "category": "enemies"
   },
   {
@@ -5157,6 +5525,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Lee",
     "category": "enemies"
   },
   {
@@ -5171,6 +5540,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Undead_Miner",
     "category": "enemies"
   },
   {
@@ -5185,6 +5555,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Scout",
     "category": "enemies"
   },
   {
@@ -5199,6 +5570,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cochineal_Beetle",
     "category": "enemies"
   },
   {
@@ -5213,6 +5585,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nymph",
     "category": "enemies"
   },
   {
@@ -5227,6 +5600,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nymph",
     "category": "enemies"
   },
   {
@@ -5241,6 +5615,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Undead_Viking",
     "category": "enemies"
   },
   {
@@ -5255,6 +5630,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pufferfish",
     "category": "enemies"
   },
   {
@@ -5269,6 +5645,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Frog",
     "category": "enemies"
   },
   {
@@ -5283,6 +5660,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cultists",
     "category": "enemies"
   },
   {
@@ -5297,6 +5675,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cultists",
     "category": "enemies"
   },
   {
@@ -5311,6 +5690,7 @@
       "Environment": "Frost Legion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mister_Stabby",
     "category": "enemies"
   },
   {
@@ -5325,6 +5705,7 @@
       "Environment": "Frost Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Everscream",
     "category": "enemies"
   },
   {
@@ -5339,6 +5720,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Truffle_Worm",
     "category": "enemies"
   },
   {
@@ -5353,6 +5735,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Truffle_Worm",
     "category": "enemies"
   },
   {
@@ -5367,6 +5750,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blazing_Wheel",
     "category": "enemies"
   },
   {
@@ -5381,6 +5765,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate's_Curse",
     "category": "enemies"
   },
   {
@@ -5395,6 +5780,7 @@
       "Environment": "Snow biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Penguin",
     "category": "enemies"
   },
   {
@@ -5409,6 +5795,7 @@
       "Environment": "Snow biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Penguin",
     "category": "enemies"
   },
   {
@@ -5423,6 +5810,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Stinkbug",
     "category": "enemies"
   },
   {
@@ -5437,6 +5825,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Firefly",
     "category": "enemies"
   },
   {
@@ -5451,6 +5840,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tim",
     "category": "enemies"
   },
   {
@@ -5465,6 +5855,7 @@
       "Environment": "Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Basilisk",
     "category": "enemies"
   },
   {
@@ -5479,6 +5870,7 @@
       "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Unicorn",
     "category": "enemies"
   },
   {
@@ -5493,6 +5885,7 @@
       "Environment": "Living Tree"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gnome",
     "category": "enemies"
   },
   {
@@ -5507,6 +5900,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lava_Bat",
     "category": "enemies"
   },
   {
@@ -5521,6 +5915,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lava_Slime",
     "category": "enemies"
   },
   {
@@ -5535,6 +5930,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lava_Slime",
     "category": "enemies"
   },
   {
@@ -5549,6 +5945,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hellbat",
     "category": "enemies"
   },
   {
@@ -5563,6 +5960,7 @@
       "Environment": "Forest/Slime Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spiked_Slime",
     "category": "enemies"
   },
   {
@@ -5577,6 +5975,7 @@
       "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Heavenly_Slime",
     "category": "enemies"
   },
   {
@@ -5591,6 +5990,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer",
     "category": "enemies"
   },
   {
@@ -5605,6 +6005,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer",
     "category": "enemies"
   },
   {
@@ -5619,6 +6020,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer",
     "category": "enemies"
   },
   {
@@ -5633,6 +6035,7 @@
       "Environment": "Ice biome+Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron",
     "category": "enemies"
   },
   {
@@ -5647,6 +6050,7 @@
       "Environment": "Ice biome+Underground Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron",
     "category": "enemies"
   },
   {
@@ -5661,6 +6065,7 @@
       "Environment": "Ice biome+Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron",
     "category": "enemies"
   },
   {
@@ -5675,6 +6080,7 @@
       "Environment": "Snow biome+Night/Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ice_Elemental",
     "category": "enemies"
   },
   {
@@ -5689,6 +6095,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mourning_Wood",
     "category": "enemies"
   },
   {
@@ -5703,6 +6110,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zoologist",
     "category": "enemies"
   },
   {
@@ -5717,6 +6125,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Bat",
     "category": "enemies"
   },
   {
@@ -5730,6 +6139,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mc_MoneyPants",
     "category": "enemies"
   },
   {
@@ -5744,6 +6154,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Servant_of_Cthulhu",
     "category": "enemies"
   },
   {
@@ -5758,6 +6169,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Peon",
     "category": "enemies"
   },
   {
@@ -5772,6 +6184,7 @@
       "Environment": "Goblin Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Warlock",
     "category": "enemies"
   },
   {
@@ -5786,6 +6199,7 @@
       "Environment": "Aether"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Faeling",
     "category": "enemies"
   },
   {
@@ -5800,6 +6214,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Brain_Scrambler",
     "category": "enemies"
   },
   {
@@ -5814,6 +6229,7 @@
       "Environment": "Underground Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Enchanted_Sword_(NPC)",
     "category": "enemies"
   },
   {
@@ -5828,6 +6244,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Bunnies",
     "category": "enemies"
   },
   {
@@ -5842,6 +6259,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Bunnies",
     "category": "enemies"
   },
   {
@@ -5856,6 +6274,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Bunnies",
     "category": "enemies"
   },
   {
@@ -5870,6 +6289,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Bunnies",
     "category": "enemies"
   },
   {
@@ -5884,6 +6304,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Bunnies",
     "category": "enemies"
   },
   {
@@ -5898,6 +6319,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Bunnies",
     "category": "enemies"
   },
   {
@@ -5912,6 +6334,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Bunnies",
     "category": "enemies"
   },
   {
@@ -5926,6 +6349,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Squirrels",
     "category": "enemies"
   },
   {
@@ -5940,6 +6364,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Squirrels",
     "category": "enemies"
   },
   {
@@ -5954,6 +6379,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Squirrels",
     "category": "enemies"
   },
   {
@@ -5968,6 +6394,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Squirrels",
     "category": "enemies"
   },
   {
@@ -5982,6 +6409,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Squirrels",
     "category": "enemies"
   },
   {
@@ -5996,6 +6424,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Squirrels",
     "category": "enemies"
   },
   {
@@ -6010,6 +6439,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gem_Squirrels",
     "category": "enemies"
   },
   {
@@ -6024,6 +6454,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Man_Eater",
     "category": "enemies"
   },
   {
@@ -6038,6 +6469,7 @@
       "Environment": "Forest+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Owl",
     "category": "enemies"
   },
   {
@@ -6052,6 +6484,7 @@
       "Environment": "Forest+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Owl",
     "category": "enemies"
   },
   {
@@ -6066,6 +6499,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rock_Golem",
     "category": "enemies"
   },
   {
@@ -6080,6 +6514,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Snatcher",
     "category": "enemies"
   },
   {
@@ -6094,6 +6529,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Snow_Flinx",
     "category": "enemies"
   },
   {
@@ -6108,6 +6544,7 @@
       "Environment": "Blood Moon/Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Bride",
     "category": "enemies"
   },
   {
@@ -6122,6 +6559,7 @@
       "Environment": "Blood Moon/Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Groom",
     "category": "enemies"
   },
   {
@@ -6136,6 +6574,7 @@
       "Environment": "Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
     "category": "enemies"
   },
   {
@@ -6150,6 +6589,7 @@
       "Environment": "Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
     "category": "enemies"
   },
   {
@@ -6164,6 +6604,7 @@
       "Environment": "Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
     "category": "enemies"
   },
   {
@@ -6178,6 +6619,7 @@
       "Environment": "Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
     "category": "enemies"
   },
   {
@@ -6192,6 +6634,7 @@
       "Environment": "Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
     "category": "enemies"
   },
   {
@@ -6206,6 +6649,7 @@
       "Environment": "Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
     "category": "enemies"
   },
   {
@@ -6220,6 +6664,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Caster",
     "category": "enemies"
   },
   {
@@ -6234,6 +6679,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Librarian_Skeleton",
     "category": "enemies"
   },
   {
@@ -6247,6 +6693,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goldfish",
     "category": "enemies"
   },
   {
@@ -6261,6 +6708,7 @@
       "Environment": "Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goldfish",
     "category": "enemies"
   },
   {
@@ -6275,6 +6723,7 @@
       "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pixie",
     "category": "enemies"
   },
   {
@@ -6288,6 +6737,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Goldfish",
     "category": "enemies"
   },
   {
@@ -6302,6 +6752,7 @@
       "Environment": "Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Goldfish",
     "category": "enemies"
   },
   {
@@ -6315,6 +6766,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Explosive_Bunny",
     "category": "enemies"
   },
   {
@@ -6329,6 +6781,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/True_Eye_of_Cthulhu",
     "category": "enemies"
   },
   {
@@ -6343,6 +6796,7 @@
       "Environment": "Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Elemental",
     "category": "enemies"
   },
   {
@@ -6357,6 +6811,7 @@
       "Environment": "Marble Cave"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Medusa",
     "category": "enemies"
   },
   {
@@ -6371,6 +6826,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tortured_Soul",
     "category": "enemies"
   },
   {
@@ -6385,6 +6841,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Celestial_Pillars",
     "category": "enemies"
   },
   {
@@ -6399,6 +6856,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Celestial_Pillars",
     "category": "enemies"
   },
   {
@@ -6413,6 +6871,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Celestial_Pillars",
     "category": "enemies"
   },
   {
@@ -6427,6 +6886,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Celestial_Pillars",
     "category": "enemies"
   },
   {
@@ -6441,6 +6901,7 @@
       "Environment": "Surface/Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Raven",
     "category": "enemies"
   },
   {
@@ -6455,6 +6916,7 @@
       "Environment": "Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle_Bat",
     "category": "enemies"
   },
   {
@@ -6469,6 +6931,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Solar_Fragment_(NPC)",
     "category": "enemies"
   },
   {
@@ -6483,6 +6946,7 @@
       "Environment": "Cavern/Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angler_Fish",
     "category": "enemies"
   },
   {
@@ -6497,6 +6961,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spiked_Jungle_Slime",
     "category": "enemies"
   },
   {
@@ -6511,6 +6976,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakomire",
     "category": "enemies"
   },
   {
@@ -6525,6 +6991,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Diabolist",
     "category": "enemies"
   },
   {
@@ -6539,6 +7006,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Diabolist",
     "category": "enemies"
   },
   {
@@ -6553,6 +7021,7 @@
       "Environment": "Snow biome+Blizzard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Deerclops",
     "category": "enemies"
   },
   {
@@ -6567,6 +7036,7 @@
       "Environment": "Jungle+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Flying_Fox",
     "category": "enemies"
   },
   {
@@ -6581,6 +7051,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Psycho",
     "category": "enemies"
   },
   {
@@ -6595,6 +7066,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mothron",
     "category": "enemies"
   },
   {
@@ -6609,6 +7081,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mothron",
     "category": "enemies"
   },
   {
@@ -6623,6 +7096,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mothron",
     "category": "enemies"
   },
   {
@@ -6637,6 +7111,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Antlion_Charger",
     "category": "enemies"
   },
   {
@@ -6651,6 +7126,7 @@
       "Environment": "Underground Desert/Sandstorm"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Antlion_Charger",
     "category": "enemies"
   },
   {
@@ -6665,6 +7141,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Armored_Viking",
     "category": "enemies"
   },
   {
@@ -6679,6 +7156,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon",
     "category": "enemies"
   },
   {
@@ -6693,6 +7171,7 @@
       "Environment": "Spider Nest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_Creeper",
     "category": "enemies"
   },
   {
@@ -6707,6 +7186,7 @@
       "Environment": "Spider Nest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_Creeper",
     "category": "enemies"
   },
   {
@@ -6721,6 +7201,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Leech",
     "category": "enemies"
   },
   {
@@ -6735,6 +7216,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Leech",
     "category": "enemies"
   },
   {
@@ -6749,6 +7231,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Leech",
     "category": "enemies"
   },
   {
@@ -6763,6 +7246,7 @@
       "Environment": "Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Tortoise",
     "category": "enemies"
   },
   {
@@ -6777,6 +7261,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6791,6 +7276,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6805,6 +7291,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6819,6 +7306,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6833,6 +7321,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6847,6 +7336,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6861,6 +7351,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6875,6 +7366,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6889,6 +7381,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6903,6 +7396,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6917,6 +7411,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6931,6 +7426,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6945,6 +7441,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6959,6 +7456,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6973,6 +7471,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -6987,6 +7486,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -7001,6 +7501,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -7015,6 +7516,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -7029,6 +7531,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies"
   },
   {
@@ -7043,6 +7546,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Selenian",
     "category": "enemies"
   },
   {
@@ -7057,6 +7561,7 @@
       "Environment": "The Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
     "category": "enemies"
   },
   {
@@ -7071,6 +7576,7 @@
       "Environment": "The Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
     "category": "enemies"
   },
   {
@@ -7085,6 +7591,7 @@
       "Environment": "The Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
     "category": "enemies"
   },
   {
@@ -7099,6 +7606,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Shark",
     "category": "enemies"
   },
   {
@@ -7113,6 +7621,7 @@
       "Environment": "Bee Hive (biome)/Jungle/Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Queen_Bee",
     "category": "enemies"
   },
   {
@@ -7127,6 +7636,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hemogoblin_Shark",
     "category": "enemies"
   },
   {
@@ -7141,6 +7651,7 @@
       "Environment": "Forest/Slime Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/King_Slime",
     "category": "enemies"
   },
   {
@@ -7155,6 +7666,7 @@
       "Environment": "Rain+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Umbrella_Slime",
     "category": "enemies"
   },
   {
@@ -7169,6 +7681,7 @@
       "Environment": "The Hallow+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Gastropod",
     "category": "enemies"
   },
   {
@@ -7183,6 +7696,7 @@
       "Environment": "Underground"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Toxic_Sludge",
     "category": "enemies"
   },
   {
@@ -7197,6 +7711,7 @@
       "Environment": "Surface+Day+Halloween"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
     "category": "enemies"
   },
   {
@@ -7211,6 +7726,7 @@
       "Environment": "Surface+Day+Christmas"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
     "category": "enemies"
   },
   {
@@ -7225,6 +7741,7 @@
       "Environment": "Surface+Day+Christmas"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
     "category": "enemies"
   },
   {
@@ -7239,6 +7756,7 @@
       "Environment": "Surface+Day+Christmas"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
     "category": "enemies"
   },
   {
@@ -7253,6 +7771,7 @@
       "Environment": "Surface+Day+Christmas"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
     "category": "enemies"
   },
   {
@@ -7267,6 +7786,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Black_Slime",
     "category": "enemies"
   },
   {
@@ -7281,6 +7801,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Necromancer",
     "category": "enemies"
   },
   {
@@ -7295,6 +7816,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Necromancer",
     "category": "enemies"
   },
   {
@@ -7309,6 +7831,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Zombie",
     "category": "enemies"
   },
   {
@@ -7323,6 +7846,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Zombie",
     "category": "enemies"
   },
   {
@@ -7337,6 +7861,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Flow_Invader",
     "category": "enemies"
   },
   {
@@ -7351,6 +7876,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vile_Spit",
     "category": "enemies"
   },
   {
@@ -7365,6 +7891,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vile_Spit",
     "category": "enemies"
   },
   {
@@ -7379,6 +7906,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wraith",
     "category": "enemies"
   },
   {
@@ -7393,6 +7921,7 @@
       "Environment": "Aether"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Shimmer_Slime",
     "category": "enemies"
   },
   {
@@ -7407,6 +7936,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mysterious_Portal",
     "category": "enemies"
   },
   {
@@ -7421,6 +7951,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mother_Slime",
     "category": "enemies"
   },
   {
@@ -7435,6 +7966,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Drippler",
     "category": "enemies"
   },
   {
@@ -7449,6 +7981,7 @@
       "Environment": "Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Derpling",
     "category": "enemies"
   },
   {
@@ -7463,6 +7996,7 @@
       "Environment": "Forest/Underground/Cavern/Jungle/Slime Rain"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pinky",
     "category": "enemies"
   },
   {
@@ -7477,6 +8011,7 @@
       "Environment": "Granite Cave"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Granite_Golem",
     "category": "enemies"
   },
   {
@@ -7491,6 +8026,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Flying_Dutchman",
     "category": "enemies"
   },
   {
@@ -7505,6 +8041,7 @@
       "Environment": "Pirate Invasion"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Flying_Dutchman",
     "category": "enemies"
   },
   {
@@ -7519,6 +8056,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dungeon_Slime",
     "category": "enemies"
   },
   {
@@ -7533,6 +8071,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton_Sniper",
     "category": "enemies"
   },
   {
@@ -7547,6 +8086,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wandering_Eye",
     "category": "enemies"
   },
   {
@@ -7561,6 +8101,7 @@
       "Environment": "Desert/Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Antlion",
     "category": "enemies"
   },
   {
@@ -7575,6 +8116,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
     "category": "enemies"
   },
   {
@@ -7589,6 +8131,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
     "category": "enemies"
   },
   {
@@ -7603,6 +8146,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
     "category": "enemies"
   },
   {
@@ -7617,6 +8161,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
     "category": "enemies"
   },
   {
@@ -7631,6 +8176,7 @@
       "Environment": "Jungle Temple"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
     "category": "enemies"
   },
   {
@@ -7645,6 +8191,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer",
     "category": "enemies"
   },
   {
@@ -7659,6 +8206,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer",
     "category": "enemies"
   },
   {
@@ -7673,6 +8221,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer",
     "category": "enemies"
   },
   {
@@ -7687,6 +8236,7 @@
       "Environment": "Martian Madness"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer",
     "category": "enemies"
   },
   {
@@ -7701,6 +8251,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vampire",
     "category": "enemies"
   },
   {
@@ -7715,6 +8266,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vampire",
     "category": "enemies"
   },
   {
@@ -7729,6 +8281,7 @@
       "Environment": "Surface+Night+Full Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Werewolf",
     "category": "enemies"
   },
   {
@@ -7743,6 +8296,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dryad",
     "category": "enemies"
   },
   {
@@ -7757,6 +8311,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Armored_Skeleton",
     "category": "enemies"
   },
   {
@@ -7771,18 +8326,20 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Armored_Skeleton",
     "category": "enemies"
   },
   {
     "id": "npc-span-class-eil-span-cattiva-cattiva-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-cattiva-distressed-div",
     "name": "<span class=\" eil\"><span>[[Cattiva|Cattiva]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Cattiva Distressed)</div>",
-    "description": "Terraria creature or town NPC",
+    "description": "",
     "stats": {
       "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cattiva",
     "category": "enemies"
   },
   {
@@ -7797,6 +8354,7 @@
       "Environment": "The Underworld/Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tax_Collector",
     "category": "enemies"
   },
   {
@@ -7811,6 +8369,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7825,6 +8384,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7839,6 +8399,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7853,6 +8414,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7867,6 +8429,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7881,6 +8444,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7895,6 +8459,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7909,6 +8474,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7923,6 +8489,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7937,6 +8504,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7951,6 +8519,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7965,6 +8534,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7979,6 +8549,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -7993,6 +8564,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies"
   },
   {
@@ -8007,6 +8579,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Mage",
     "category": "enemies"
   },
   {
@@ -8021,6 +8594,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Mage",
     "category": "enemies"
   },
   {
@@ -8035,6 +8609,7 @@
       "Environment": "Surface+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Water_Strider",
     "category": "enemies"
   },
   {
@@ -8049,6 +8624,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Possessed",
     "category": "enemies"
   },
   {
@@ -8063,6 +8639,7 @@
       "Environment": "Old One's Army"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Betsy",
     "category": "enemies"
   },
   {
@@ -8077,6 +8654,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dreadnautilus",
     "category": "enemies"
   },
   {
@@ -8091,6 +8669,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel",
     "category": "enemies"
   },
   {
@@ -8105,6 +8684,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel",
     "category": "enemies"
   },
   {
@@ -8119,6 +8699,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel",
     "category": "enemies"
   },
   {
@@ -8133,6 +8714,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Crawler",
     "category": "enemies"
   },
   {
@@ -8147,6 +8729,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Crawler",
     "category": "enemies"
   },
   {
@@ -8161,6 +8744,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Feeder",
     "category": "enemies"
   },
   {
@@ -8175,6 +8759,7 @@
       "Environment": "Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Clinger",
     "category": "enemies"
   },
   {
@@ -8189,6 +8774,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Corrupt_Slime",
     "category": "enemies"
   },
   {
@@ -8203,6 +8789,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Corruptor",
     "category": "enemies"
   },
   {
@@ -8217,6 +8804,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera",
     "category": "enemies"
   },
   {
@@ -8231,6 +8819,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera",
     "category": "enemies"
   },
   {
@@ -8245,6 +8834,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera",
     "category": "enemies"
   },
   {
@@ -8259,6 +8849,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime",
     "category": "enemies"
   },
   {
@@ -8273,6 +8864,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime",
     "category": "enemies"
   },
   {
@@ -8287,6 +8879,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime",
     "category": "enemies"
   },
   {
@@ -8301,6 +8894,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer",
     "category": "enemies"
   },
   {
@@ -8315,6 +8909,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer",
     "category": "enemies"
   },
   {
@@ -8329,6 +8924,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer",
     "category": "enemies"
   },
   {
@@ -8343,6 +8939,7 @@
       "Environment": "The Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls",
     "category": "enemies"
   },
   {
@@ -8357,6 +8954,7 @@
       "Environment": "The Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls",
     "category": "enemies"
   },
   {
@@ -8371,6 +8969,7 @@
       "Environment": "The Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls",
     "category": "enemies"
   },
   {
@@ -8385,6 +8984,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Face_Monster",
     "category": "enemies"
   },
   {
@@ -8399,6 +8999,7 @@
       "Environment": "Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Floaty_Gross",
     "category": "enemies"
   },
   {
@@ -8413,6 +9014,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Herpling",
     "category": "enemies"
   },
   {
@@ -8427,6 +9029,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimer",
     "category": "enemies"
   },
   {
@@ -8441,6 +9044,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimer",
     "category": "enemies"
   },
   {
@@ -8455,6 +9059,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder",
     "category": "enemies"
   },
   {
@@ -8469,6 +9074,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder",
     "category": "enemies"
   },
   {
@@ -8483,6 +9089,7 @@
       "Environment": "The Corruption/Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder",
     "category": "enemies"
   },
   {
@@ -8497,6 +9104,7 @@
       "Environment": "Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ichor_Sticker",
     "category": "enemies"
   },
   {
@@ -8511,6 +9119,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lavafly",
     "category": "enemies"
   },
   {
@@ -8525,6 +9134,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Magma_Snail",
     "category": "enemies"
   },
   {
@@ -8539,6 +9149,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Butterflies",
     "category": "enemies"
   },
   {
@@ -8553,6 +9164,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Butterflies",
     "category": "enemies"
   },
   {
@@ -8567,6 +9179,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Butterflies",
     "category": "enemies"
   },
   {
@@ -8581,6 +9194,7 @@
       "Environment": "Windy Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Windy_Balloon",
     "category": "enemies"
   },
   {
@@ -8595,6 +9209,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Plantera",
     "category": "enemies"
   },
   {
@@ -8609,6 +9224,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Plantera",
     "category": "enemies"
   },
   {
@@ -8623,6 +9239,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Plantera",
     "category": "enemies"
   },
   {
@@ -8637,6 +9254,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Plantera",
     "category": "enemies"
   },
   {
@@ -8651,6 +9269,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8665,6 +9284,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8679,6 +9299,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8693,6 +9314,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8707,6 +9329,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8721,6 +9344,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8735,6 +9359,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8749,6 +9374,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8763,6 +9389,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8777,6 +9404,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8791,6 +9419,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8805,6 +9434,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8819,6 +9449,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8833,6 +9464,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8847,6 +9479,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8861,6 +9494,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8875,6 +9509,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8889,6 +9524,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8903,6 +9539,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8917,6 +9554,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8931,6 +9569,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8945,6 +9584,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8959,6 +9599,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8973,6 +9614,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -8987,6 +9629,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9001,6 +9644,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9015,6 +9659,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9029,6 +9674,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9043,6 +9689,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9057,6 +9704,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9071,6 +9719,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9085,6 +9734,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9099,6 +9749,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9113,6 +9764,7 @@
       "Environment": "Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies"
   },
   {
@@ -9127,6 +9779,7 @@
       "Environment": "Ice biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mimics",
     "category": "enemies"
   },
   {
@@ -9141,6 +9794,7 @@
       "Environment": "Surface/Underground/Cavern/The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mimics",
     "category": "enemies"
   },
   {
@@ -9155,6 +9809,7 @@
       "Environment": "Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mimics",
     "category": "enemies"
   },
   {
@@ -9169,6 +9824,7 @@
       "Environment": "Underground Corruption"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mimics",
     "category": "enemies"
   },
   {
@@ -9183,6 +9839,7 @@
       "Environment": "Underground Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mimics",
     "category": "enemies"
   },
   {
@@ -9197,6 +9854,7 @@
       "Environment": "Underground Jungle"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mimics",
     "category": "enemies"
   },
   {
@@ -9211,6 +9869,7 @@
       "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Queen_Slime",
     "category": "enemies"
   },
   {
@@ -9224,6 +9883,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Dog",
     "category": "enemies"
   },
   {
@@ -9237,6 +9897,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Bunny",
     "category": "enemies"
   },
   {
@@ -9250,6 +9911,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Cat",
     "category": "enemies"
   },
   {
@@ -9264,6 +9926,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Vicious_Bunny",
     "category": "enemies"
   },
   {
@@ -9277,6 +9940,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9290,6 +9954,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9303,6 +9968,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9316,6 +9982,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9329,6 +9996,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9342,6 +10010,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9355,6 +10024,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9368,6 +10038,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Slimes",
     "category": "enemies"
   },
   {
@@ -9381,6 +10052,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Traveling_Merchant",
     "category": "enemies"
   },
   {
@@ -9395,6 +10067,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Steampunker",
     "category": "enemies"
   },
   {
@@ -9409,6 +10082,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Princess",
     "category": "enemies"
   },
   {
@@ -9423,6 +10097,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Painter",
     "category": "enemies"
   },
   {
@@ -9437,6 +10112,7 @@
       "Environment": "Surface/Valid house/Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Guide",
     "category": "enemies"
   },
   {
@@ -9451,6 +10127,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Witch_Doctor",
     "category": "enemies"
   },
   {
@@ -9465,6 +10142,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Party_Girl",
     "category": "enemies"
   },
   {
@@ -9479,6 +10157,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Merchant",
     "category": "enemies"
   },
   {
@@ -9493,6 +10172,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Santa_Claus",
     "category": "enemies"
   },
   {
@@ -9507,6 +10187,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demolitionist",
     "category": "enemies"
   },
   {
@@ -9521,6 +10202,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton_Merchant",
     "category": "enemies"
   },
   {
@@ -9535,6 +10217,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nurse",
     "category": "enemies"
   },
   {
@@ -9549,6 +10232,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dye_Trader",
     "category": "enemies"
   },
   {
@@ -9562,6 +10246,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angler",
     "category": "enemies"
   },
   {
@@ -9576,6 +10261,7 @@
       "Environment": "Ocean/Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angler",
     "category": "enemies"
   },
   {
@@ -9590,6 +10276,7 @@
       "Environment": "Spider Nest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Stylist",
     "category": "enemies"
   },
   {
@@ -9604,6 +10291,7 @@
       "Environment": "Spider Nest/Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Stylist",
     "category": "enemies"
   },
   {
@@ -9618,6 +10306,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tavernkeep",
     "category": "enemies"
   },
   {
@@ -9631,6 +10320,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tavernkeep",
     "category": "enemies"
   },
   {
@@ -9645,6 +10335,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Tinkerer",
     "category": "enemies"
   },
   {
@@ -9659,6 +10350,7 @@
       "Environment": "Cavern/Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Tinkerer",
     "category": "enemies"
   },
   {
@@ -9673,6 +10365,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Clothier",
     "category": "enemies"
   },
   {
@@ -9687,6 +10380,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mechanic",
     "category": "enemies"
   },
   {
@@ -9701,6 +10395,7 @@
       "Environment": "Dungeon/Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mechanic",
     "category": "enemies"
   },
   {
@@ -9715,6 +10410,7 @@
       "Environment": "Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wizard",
     "category": "enemies"
   },
   {
@@ -9729,6 +10425,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wizard",
     "category": "enemies"
   },
   {
@@ -9743,6 +10440,7 @@
       "Environment": "Glowing Mushroom biome/Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Truffle",
     "category": "enemies"
   },
   {
@@ -9757,6 +10455,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate",
     "category": "enemies"
   },
   {
@@ -9771,6 +10470,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cyborg",
     "category": "enemies"
   },
   {
@@ -9783,6 +10483,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
     "category": "enemies"
   },
   {
@@ -9797,6 +10498,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
     "category": "enemies"
   },
   {
@@ -9811,6 +10513,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
     "category": "enemies"
   },
   {
@@ -9825,6 +10528,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
     "category": "enemies"
   },
   {
@@ -9839,6 +10543,7 @@
       "Environment": "The Underworld"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
     "category": "enemies"
   },
   {
@@ -9853,6 +10558,7 @@
       "Environment": "Blood Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Corrupt_Bunny",
     "category": "enemies"
   },
   {
@@ -9867,6 +10573,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Headless_Horseman",
     "category": "enemies"
   },
   {
@@ -9881,6 +10588,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Twins",
     "category": "enemies"
   },
   {
@@ -9895,6 +10603,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Twins",
     "category": "enemies"
   },
   {
@@ -9909,6 +10618,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Arms_Dealer",
     "category": "enemies"
   },
   {
@@ -9923,6 +10633,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pumpking",
     "category": "enemies"
   },
   {
@@ -9937,6 +10648,7 @@
       "Environment": "Pumpkin Moon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pumpking",
     "category": "enemies"
   },
   {
@@ -9951,6 +10663,7 @@
       "Environment": "Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Zombie",
     "category": "enemies"
   },
   {
@@ -9965,6 +10678,7 @@
       "Environment": "Graveyard"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Statue_(enemy)",
     "category": "enemies"
   },
   {
@@ -9979,6 +10693,7 @@
       "Environment": "The Hallow+Surface+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Prismatic_Lacewing",
     "category": "enemies"
   },
   {
@@ -9993,6 +10708,7 @@
       "Environment": "Valid house"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golfer",
     "category": "enemies"
   },
   {
@@ -10007,6 +10723,7 @@
       "Environment": "Underground Desert"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golfer",
     "category": "enemies"
   },
   {
@@ -10021,6 +10738,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moon_Lord",
     "category": "enemies"
   },
   {
@@ -10035,6 +10753,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moon_Lord",
     "category": "enemies"
   },
   {
@@ -10049,6 +10768,7 @@
       "Environment": "Lunar Events"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Moon_Lord",
     "category": "enemies"
   },
   {
@@ -10063,6 +10783,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Squid",
     "category": "enemies"
   },
   {
@@ -10077,6 +10798,7 @@
       "Environment": "Forest+Day"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ladybug",
     "category": "enemies"
   },
   {
@@ -10091,18 +10813,20 @@
       "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Empress_of_Light",
     "category": "enemies"
   },
   {
     "id": "npc-span-class-eil-span-foxparks-foxparks-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-foxparks-distressed-div",
     "name": "<span class=\" eil\"><span>[[Foxparks|Foxparks]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Foxparks Distressed)</div>",
-    "description": "Terraria creature or town NPC",
+    "description": "",
     "stats": {
       "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Foxparks",
     "category": "enemies"
   },
   {
@@ -10117,6 +10841,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Cursed_Skull",
     "category": "enemies"
   },
   {
@@ -10131,6 +10856,7 @@
       "Environment": "Forest"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
     "category": "enemies"
   },
   {
@@ -10145,6 +10871,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
     "category": "enemies"
   },
   {
@@ -10159,6 +10886,7 @@
       "Environment": "Surface+Day+Christmas"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
     "category": "enemies"
   },
   {
@@ -10173,6 +10901,7 @@
       "Environment": "Surface"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
     "category": "enemies"
   },
   {
@@ -10187,6 +10916,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lunatic_Cultist",
     "category": "enemies"
   },
   {
@@ -10201,6 +10931,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lunatic_Cultist",
     "category": "enemies"
   },
   {
@@ -10214,6 +10945,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Torch_God",
     "category": "enemies"
   },
   {
@@ -10228,6 +10960,7 @@
       "Environment": "Surface/Space"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Probe",
     "category": "enemies"
   },
   {
@@ -10242,6 +10975,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10256,6 +10990,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10270,6 +11005,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10284,6 +11020,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10298,6 +11035,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10312,6 +11050,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10326,6 +11065,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10340,6 +11080,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10354,6 +11095,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10368,6 +11110,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10382,6 +11125,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10396,6 +11140,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
     "category": "enemies"
   },
   {
@@ -10410,6 +11155,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton_Commando",
     "category": "enemies"
   },
   {
@@ -10424,6 +11170,7 @@
       "Environment": "Dungeon"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tactical_Skeleton",
     "category": "enemies"
   },
   {
@@ -10438,6 +11185,7 @@
       "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crystal_Slime",
     "category": "enemies"
   },
   {
@@ -10452,6 +11200,7 @@
       "Environment": "The Hallow"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bouncy_Slime",
     "category": "enemies"
   },
   {
@@ -10466,6 +11215,7 @@
       "Environment": "Solar Eclipse"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Frankenstein",
     "category": "enemies"
   },
   {
@@ -10480,6 +11230,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Orca",
     "category": "enemies"
   },
   {
@@ -10494,6 +11245,7 @@
       "Environment": "Dungeon entrance"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mysterious_Tablet",
     "category": "enemies"
   },
   {
@@ -10508,6 +11260,7 @@
       "Environment": "Ocean"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jellyfish",
     "category": "enemies"
   },
   {
@@ -10522,6 +11275,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jellyfish",
     "category": "enemies"
   },
   {
@@ -10536,6 +11290,7 @@
       "Environment": "Underground Crimson/Ocean+The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jellyfish",
     "category": "enemies"
   },
   {
@@ -10550,6 +11305,7 @@
       "Environment": "Underground/Cavern"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jellyfish",
     "category": "enemies"
   },
   {
@@ -10564,6 +11320,7 @@
       "Environment": "Glowing Mushroom biome"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jellyfish",
     "category": "enemies"
   },
   {
@@ -10578,6 +11335,7 @@
       "Environment": "The Crimson/Underground Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Brain_of_Cthulhu",
     "category": "enemies"
   },
   {
@@ -10592,6 +11350,7 @@
       "Environment": "The Crimson"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Creeper",
     "category": "enemies"
   },
   {
@@ -10605,6 +11364,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10618,6 +11378,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10631,6 +11392,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10644,6 +11406,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10657,6 +11420,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10670,6 +11434,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10683,6 +11448,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10696,6 +11462,7 @@
       "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/NPCs",
     "category": "enemies"
   },
   {
@@ -10710,20 +11477,7 @@
       "Environment": "Surface+Night/Space+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-span-class-eil-span-duke-fishron-duke-fishron-span-span",
-    "name": "<span class=\" eil\"><span>[[Duke Fishron|Duke Fishron]]</span></span>",
-    "description": "boss^aquatic",
-    "stats": {
-      "Type": "boss^aquatic",
-      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60000</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">78000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">99450</span></span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span><br/>100 <span class=\"note-text small\">(when enraged)</span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">100</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">200</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >280</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >420</span>]]</span></span> <span class=\"note-text small\">(contact when enraged)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">80</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >100</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >150</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Sharknado</span>)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >150</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >225</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Detonating Bubble</span>)</span>",
-      "Environment": "Ocean"
-    },
-    "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Eye_of_Cthulhu",
     "category": "enemies"
   },
   {
@@ -10738,6 +11492,7 @@
       "Environment": "Dungeon entrance+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron",
     "category": "enemies"
   },
   {
@@ -10752,6 +11507,22 @@
       "Environment": "Dungeon entrance+Night"
     },
     "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-duke-fishron-duke-fishron-span-span",
+    "name": "<span class=\" eil\"><span>[[Duke Fishron|Duke Fishron]]</span></span>",
+    "description": "boss^aquatic",
+    "stats": {
+      "Type": "boss^aquatic",
+      "Life": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">60000</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">78000</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">99450</span></span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">50</span></span><br/>100 <span class=\"note-text small\">(when enraged)</span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-normal m-journey\">100</span><span class=\"ssep\">/</span><span class=\"m-expert mode-exclusive expert\"><span class=\"s\">140</span></span><span class=\"ssep\">/</span><span class=\"m-master mode-exclusive master\"><span class=\"s\">210</span></span></span>&#32;<span class=\"note-text small\">(contact)</span><br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">200</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >280</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >420</span>]]</span></span> <span class=\"note-text small\">(contact when enraged)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">80</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >100</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >150</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Sharknado</span>)</span> [[Category:Pages with information based on outdated versions of Terraria's source code]]<br/><span class=\"mode-content\"><span class=\"m-normal m-journey\">100</span><span class=\"m-expert\">[[Expert Mode|<span class=\"mode-exclusive expert\" >150</span>]]</span><span class=\"m-master\">[[Master Mode|<span class=\"mode-exclusive master\" >225</span>]]</span></span> <span class=\"note-text small\">(<span class=\"gameText\">Detonating Bubble</span>)</span>",
+      "Environment": "Ocean"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Duke_Fishron",
     "category": "enemies"
   }
 ]

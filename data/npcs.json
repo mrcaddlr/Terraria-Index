@@ -5,6 +5,7 @@
     "category": "npcs",
     "description": "Provides crafting recipes and progression advice.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Guide",
     "stats": {
       "NPC ID": "22",
       "Contact damage": "10",
@@ -27,6 +28,7 @@
     "category": "npcs",
     "description": "Sells basic supplies.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Merchant",
     "stats": {
       "NPC ID": "17",
       "Contact damage": "10",
@@ -49,6 +51,7 @@
     "category": "npcs",
     "description": "Provides healing services.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Nurse",
     "stats": {
       "NPC ID": "18",
       "Contact damage": "10",
@@ -71,6 +74,7 @@
     "category": "npcs",
     "description": "Sells explosives.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Demolitionist",
     "stats": {
       "NPC ID": "38",
       "Contact damage": "10",
@@ -93,6 +97,7 @@
     "category": "npcs",
     "description": "Trades dyes and dye-related items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dye_Trader",
     "stats": {
       "NPC ID": "207",
       "Contact damage": "10",
@@ -115,6 +120,7 @@
     "category": "npcs",
     "description": "Gives fishing quests and rewards.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Angler",
     "stats": {
       "NPC ID": "369",
       "Contact damage": "10",
@@ -137,6 +143,7 @@
     "category": "npcs",
     "description": "Sells animal and creature-related items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Zoologist",
     "stats": {}
   },
   {
@@ -145,6 +152,7 @@
     "category": "npcs",
     "description": "Provides world-status information and nature items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dryad",
     "stats": {
       "NPC ID": "20",
       "Contact damage": "10",
@@ -167,6 +175,7 @@
     "category": "npcs",
     "description": "Sells paints and painting tools.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Painter",
     "stats": {
       "NPC ID": "227",
       "Contact damage": "10",
@@ -189,6 +198,7 @@
     "category": "npcs",
     "description": "Sells golf equipment.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golfer",
     "stats": {
       "NPC ID": "588",
       "Contact damage": "10",
@@ -211,6 +221,7 @@
     "category": "npcs",
     "description": "Sells guns and ammunition.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Arms_Dealer",
     "stats": {
       "NPC ID": "19",
       "Contact damage": "10",
@@ -233,6 +244,7 @@
     "category": "npcs",
     "description": "Trades items used for the Old One's Army event.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tavernkeep",
     "stats": {}
   },
   {
@@ -241,6 +253,7 @@
     "category": "npcs",
     "description": "Changes player hairstyles.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Stylist",
     "stats": {
       "NPC ID": "353",
       "Contact damage": "10",
@@ -263,6 +276,7 @@
     "category": "npcs",
     "description": "Provides reforging and sells engineering items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Tinkerer",
     "stats": {
       "NPC ID": "107",
       "Contact damage": "10",
@@ -285,6 +299,7 @@
     "category": "npcs",
     "description": "Sells summoning and jungle-related items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Witch_Doctor",
     "stats": {
       "NPC ID": "228",
       "Contact damage": "10",
@@ -307,6 +322,7 @@
     "category": "npcs",
     "description": "Sells vanity clothing.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Clothier",
     "stats": {
       "NPC ID": "54",
       "Contact damage": "10",
@@ -329,6 +345,7 @@
     "category": "npcs",
     "description": "Sells wiring tools and mechanisms.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mechanic",
     "stats": {
       "NPC ID": "124",
       "Contact damage": "10",
@@ -351,6 +368,7 @@
     "category": "npcs",
     "description": "Sells party-themed items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Party_Girl",
     "stats": {
       "NPC ID": "208",
       "Contact damage": "10",
@@ -373,6 +391,7 @@
     "category": "npcs",
     "description": "Sells magical items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wizard",
     "stats": {
       "NPC ID": "108",
       "Contact damage": "10",
@@ -395,6 +414,7 @@
     "category": "npcs",
     "description": "Collects taxes from housed town NPCs.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tax_Collector",
     "stats": {
       "NPC ID": "441",
       "Contact damage": "10",
@@ -417,6 +437,7 @@
     "category": "npcs",
     "description": "Sells mushroom-themed items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Truffle",
     "stats": {
       "NPC ID": "160",
       "Contact damage": "10",
@@ -439,6 +460,7 @@
     "category": "npcs",
     "description": "Sells pirate-themed items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate",
     "stats": {
       "NPC ID": "229",
       "Contact damage": "10",
@@ -461,6 +483,7 @@
     "category": "npcs",
     "description": "Sells mechanical and steampunk items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Steampunker",
     "stats": {
       "NPC ID": "178",
       "Contact damage": "10",
@@ -483,6 +506,7 @@
     "category": "npcs",
     "description": "Sells rockets and futuristic items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cyborg",
     "stats": {
       "NPC ID": "209",
       "Contact damage": "10",
@@ -505,6 +529,7 @@
     "category": "npcs",
     "description": "Sells seasonal items during the Christmas season.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Santa_Claus",
     "stats": {
       "NPC ID": "142",
       "Contact damage": "10",
@@ -527,6 +552,7 @@
     "category": "npcs",
     "description": "Sells royal-themed items.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Princess",
     "stats": {
       "NPC ID": "663",
       "Contact damage": "10",
@@ -549,6 +575,7 @@
     "category": "npcs",
     "description": "Guards the Dungeon and summons Skeletron.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_Man",
     "stats": {
       "NPC ID": "37",
       "Contact damage": "10",
@@ -571,6 +598,7 @@
     "category": "npcs",
     "description": "Visits periodically with a rotating inventory.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Traveling_Merchant",
     "stats": {}
   },
   {
@@ -579,6 +607,7 @@
     "category": "npcs",
     "description": "A traveling merchant found underground.",
     "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton_Merchant",
     "stats": {
       "NPC ID": "453",
       "Contact damage": "10",

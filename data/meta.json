@@ -1,14 +1,21 @@
 [
   {
-    "generatedAt": "2026-12-19T12:21:36Z",
+    "generatedAt": "2026-12-19T15:30:41Z",
     "source": "Official Terraria Wiki Cargo API",
-    "itemEntries": 6394,
-    "recipeEntries": 4238,
+    "itemEntries": 5826,
+    "itemMissingDescriptions": 3356,
+    "itemMissingStats": 0,
+    "recipeEntries": 3863,
+    "recipeRows": 3863,
+    "recipesMissingIngredients": 0,
     "npcEntries": 29,
+    "npcsMissingStats": 3,
     "enemyEntries": 771,
+    "enemiesMissingStats": 0,
     "bossEntries": 18,
+    "bossesMissingSummonInfo": 0,
     "terrustiaNpcStatRecords": 44,
     "terrustiaSourceCommit": "70c8ab328a0f87671c885083b382f127e3dbaf88",
-    "note": "All item categories are imported. Some legacy platform/version records may be incomplete."
+    "note": "Item descriptions are left blank when the source has no description; placeholder text is not substituted."
   }
 ]
