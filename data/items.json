@@ -5721,12 +5721,7 @@
       "Max stack": "9999",
       "Rarity": "0"
     },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ]
+    "source": "Official Terraria Wiki Cargo data"
   },
   {
     "id": "item-2170",
@@ -89405,11 +89400,6 @@
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
     "obtaining": [
       {
         "method": "Dropped by",
@@ -121250,12 +121240,7 @@
       "Damage": "130",
       "Knockback": "4"
     },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ]
+    "source": "Official Terraria Wiki Cargo data"
   },
   {
     "id": "item-4911",
@@ -129241,11 +129226,6 @@
       "Height": "4"
     },
     "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
     "recipes": [
       {
         "station": "Ancient Manipulator",

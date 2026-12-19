@@ -10109,11 +10109,6 @@
       "Hardmode": "1"
     },
     "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
     "obtaining": [
       {
         "method": "Dropped by",

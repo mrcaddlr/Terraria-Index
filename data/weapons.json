@@ -11365,12 +11365,7 @@
       "Damage": "130",
       "Knockback": "4"
     },
-    "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ]
+    "source": "Official Terraria Wiki Cargo data"
   },
   {
     "id": "item-4911",

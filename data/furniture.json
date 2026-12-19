@@ -41923,11 +41923,6 @@
       "Height": "4"
     },
     "source": "Official Terraria Wiki Cargo data",
-    "platforms": [
-      "desktop",
-      "console",
-      "mobile"
-    ],
     "recipes": [
       {
         "station": "Ancient Manipulator",
