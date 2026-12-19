@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.build_data import parse_cargo_recipe_ingredients
+from scripts.build_data import deduplicate_item_ids, parse_cargo_recipe_ingredients
 
 
 class RecipeIngredientParserTests(unittest.TestCase):
@@ -55,6 +55,28 @@ class RecipeIngredientParserTests(unittest.TestCase):
             parse_cargo_recipe_ingredients(row, self.items),
             [{"name": "Unindexed Source Ingredient", "amount": "3"}],
         )
+
+
+class ItemIdDeduplicationTests(unittest.TestCase):
+    def test_merges_repeated_rows_for_the_same_item(self):
+        rows = [
+            {"id": "item-100", "name": "Example Item", "description": "", "stats": {"Rarity": "1"}},
+            {"id": "item-100", "name": "Example Item", "description": "A source description.", "stats": {"Max stack": "99"}},
+        ]
+        result = deduplicate_item_ids(rows)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["description"], "A source description.")
+        self.assertEqual(result[0]["stats"], {"Rarity": "1", "Max stack": "99"})
+
+    def test_keeps_different_names_with_colliding_source_ids(self):
+        rows = [
+            {"id": "item-100", "name": "Example Item"},
+            {"id": "item-100", "name": "Another Item"},
+        ]
+        result = deduplicate_item_ids(rows)
+        self.assertEqual(len(result), 2)
+        self.assertEqual(len({row["id"] for row in result}), 2)
+        self.assertEqual(result[1]["id"], "item-100-another-item")
 
 
 if __name__ == "__main__":
