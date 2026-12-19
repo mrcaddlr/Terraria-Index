@@ -508,6 +508,10 @@ def build():
                     result = str(row.get(result_field) or "")
                     if result not in by_name:
                         continue
+                    # Keep this data pass focused on general reference content.
+                    # Do not expand combat-equipment recipe records.
+                    if by_name[result].get("category") in {"weapons", "ammunition"}:
+                        continue
                     station = row.get("station") or row.get("craftingstation") or ""
                     ingredients = parse_cargo_recipe_ingredients(row, by_name)
                     recipe = {
