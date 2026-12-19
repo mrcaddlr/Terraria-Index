@@ -265,14 +265,13 @@ def parse_cargo_recipe_ingredients(row: dict, by_name: dict[str, dict]) -> list[
         raw_value = row.get(field)
         if not raw_value:
             continue
-        parsed = []
         for part in str(raw_value).split("^"):
             if "¦" not in part:
                 continue
             raw_name, raw_amount = part.rsplit("¦", 1)
             add(raw_name, raw_amount)
-        if ingredients:
-            return ingredients
+    if ingredients:
+        return ingredients
 
     # Last-resort compatibility for older rows that only contain ingredients.
     raw_ingredients = row.get("ingredients")
