@@ -259,9 +259,14 @@ def parse_cargo_recipe_ingredients(row: dict, by_name: dict[str, dict]) -> list[
         if not any((item["name"].casefold(), item["amount"]) == key for item in ingredients):
             ingredients.append({"name": canonical, "amount": amount})
 
-    args_value = row.get("args")
-    if args_value:
-        for part in str(args_value).split("^"):
+    # args is the canonical display field. ings is the normalized legacy
+    # field and preserves quantities, so try it before the names-only field.
+    for field in ("args", "ings"):
+        raw_value = row.get(field)
+        if not raw_value:
+            continue
+        parsed = []
+        for part in str(raw_value).split("^"):
             if "¦" not in part:
                 continue
             raw_name, raw_amount = part.rsplit("¦", 1)
@@ -269,8 +274,7 @@ def parse_cargo_recipe_ingredients(row: dict, by_name: dict[str, dict]) -> list[
         if ingredients:
             return ingredients
 
-    # Fallback for older or incomplete Cargo rows. The ingredients column
-    # stores ingredient names separated by ^ and surrounded by ¦ markers.
+    # Last-resort compatibility for older rows that only contain ingredients.
     raw_ingredients = row.get("ingredients")
     if raw_ingredients:
         for part in str(raw_ingredients).split("^"):
@@ -407,8 +411,9 @@ def build():
             "id": f"item-{row.get('itemid') or re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')}",
             "name": name,
             "category": category,
-            "description": clean_wiki_value(row.get("tooltip") or row.get("description")) or f"{item_type or 'Terraria item'}.",
+            "description": clean_wiki_value(row.get("tooltip") or row.get("description")),
             "stats": stats,
+            "recipes": [],
             "source": "Official Terraria Wiki Cargo data",
         }
         introduced = row.get("introduced") or row.get("version")
@@ -674,7 +679,10 @@ def build():
     except Exception as exc:
         log(f"  terrustia-proto data skipped: {exc}")
 
+    # Keep the refreshed non-combat item catalogue separate so the deployment
+    # can update it without overwriting the existing legacy catalogue.
     write_json("items", items)
+    write_json("items-refresh", items)
     for category in ("weapons", "ammunition", "armor", "accessories", "tools", "tiles",
                      "furniture", "materials", "consumables", "currency", "vanity",
                      "fishing", "pets", "mounts"):
@@ -736,17 +744,25 @@ def build():
         {"id": "progression-empress", "name": "Empress of Light", "category": "progression", "order": 16, "stage": "Optional", "description": "An optional Hallow boss with a demanding encounter.", "sourceUrl": wiki_url("Empress_of_Light")},
         {"id": "progression-events", "name": "Events and invasions", "category": "progression", "order": 17, "stage": "Optional", "description": "Optional world events provide additional challenges, materials and rewards.", "sourceUrl": wiki_url("Events")}
     ])
+    recipe_rows = [recipe for entry in recipes for recipe in entry.get("recipes", [])]
     write_json("meta", [{
         "generatedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "source": "Official Terraria Wiki Cargo API",
         "itemEntries": len(items),
+        "itemMissingDescriptions": sum(not item.get("description") for item in items),
+        "itemMissingStats": sum(not item.get("stats") for item in items),
         "recipeEntries": len(recipes),
+        "recipeRows": len(recipe_rows),
+        "recipesMissingIngredients": sum(not recipe.get("ingredients") for recipe in recipe_rows),
         "npcEntries": len(npcs),
+        "npcsMissingStats": sum(not npc.get("stats") for npc in npcs),
         "enemyEntries": len(enemies),
+        "enemiesMissingStats": sum(not enemy.get("stats") for enemy in enemies),
         "bossEntries": len(bosses),
+        "bossesMissingSummonInfo": sum(not boss.get("summon") for boss in bosses),
         "terrustiaNpcStatRecords": terrustia_stats,
         "terrustiaSourceCommit": TERRUSTIA_COMMIT,
-        "note": "All item categories are imported. Some legacy platform/version records may be incomplete."
+        "note": "Item descriptions are left blank when the source has no description; placeholder text is not substituted."
     }])
     log("Terraria Index data build finished.")
 
