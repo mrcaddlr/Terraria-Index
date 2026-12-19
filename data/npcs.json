@@ -321,17 +321,7 @@
       "Town NPC": "Yes",
       "Friendly": "Yes"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Red Hat",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-mechanic",

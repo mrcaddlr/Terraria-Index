@@ -19,24 +19,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "King Slime Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Royal Delight",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-eye-of-cthulhu",
@@ -58,31 +41,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Eye of Cthulhu Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "0x33's Aviators",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Suspicious Grinning Eye",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-eater-of-worlds",
@@ -104,24 +63,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Eater of Worlds Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Writhing Remains",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-brain-of-cthulhu",
@@ -143,24 +85,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Brain of Cthulhu Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Brain in a Jar",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-queen-bee",
@@ -182,24 +107,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Queen Bee Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Sparkling Honey",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-skeletron",
@@ -221,24 +129,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Skeletron Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Possessed Skull",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-deerclops",
@@ -260,24 +151,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Deerclops Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Deerclops Eyeball",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-wall-of-flesh",
@@ -299,24 +173,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Wall of Flesh Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Goat Skull",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-queen-slime",
@@ -338,24 +195,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Queen Slime Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Regal Delicacy",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-the-twins",
@@ -377,24 +217,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Twins Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Pair of Eyeballs",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-the-destroyer",
@@ -416,24 +239,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Destroyer Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Deactivated Probe",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-skeletron-prime",
@@ -455,24 +261,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Skeletron Prime Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Robotic Skull",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-plantera",
@@ -494,24 +283,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Plantera Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Plantera Seedling",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-golem",
@@ -533,24 +305,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Golem Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Guardian Golem",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-duke-fishron",
@@ -572,24 +327,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Duke Fishron Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Pork of the Sea",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-empress-of-light",
@@ -611,24 +349,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Empress of Light Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Jewel of Light",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-lunatic-cultist",
@@ -650,24 +371,7 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Lunatic Cultist Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Tablet Fragment",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "boss-moon-lord",
@@ -689,23 +393,6 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table",
-    "drops": [
-      {
-        "name": "Moon Lord Relic",
-        "chance": "Guaranteed",
-        "quantity": "1",
-        "chain": 1,
-        "source": "Guaranteed · Qty 1"
-      },
-      {
-        "name": "Piece of Moon Squid",
-        "chance": "1 in 4",
-        "quantity": "1",
-        "chain": 1,
-        "source": "1 in 4 · Qty 1 · luck: none"
-      }
-    ],
-    "dropNotes": "Unconditional base drops only. Mode-, biome-, event- and progression-gated loot is not included in this list."
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   }
 ]
