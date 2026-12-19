@@ -32,6 +32,9 @@ jobs:
       - name: Install data builder dependency
         run: python -m pip install --disable-pip-version-check requests
 
+      - name: Test recipe ingredient parser
+        run: python -m unittest scripts.test_data_parser
+
       - name: Build Terraria reference database
         env:
           WIKI_CONTACT: https://github.com/mrcaddlr/Terraria-Index
