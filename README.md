@@ -1,53 +1,63 @@
-# Terraria Index
+# Terraria Database
 
-A compact, dark, searchable Terraria reference built for GitHub Pages.
+A searchable, static reference for Terraria. The site brings structured game information into one place, with an emphasis on readable facts rather than editorial guides.
 
-## Deployment
+## Reference sections
 
-The site is static and deploys through GitHub Actions. Pushes to \`main\` run the Pages workflow:
+The database currently includes:
 
-1. Install the small Python build dependency.
-2. Query the Official Terraria Wiki's Cargo API for the supported reference categories.
-3. Generate JSON files into \`data/\`.
-4. Upload the generated static site to GitHub Pages.
+- Items and item subcategories
+- Town NPCs, enemies, and bosses
+- Crafting records
+- Biomes and events
+- Progression milestones
+- Buffs and debuffs
 
-In **Settings → Pages**, choose **GitHub Actions** as the deployment source.
+Entry details can include descriptions, stats, crafting stations, ingredients, obtaining methods, drops, summon information, and related entries. The exact fields available depend on the source data for each entry.
+
+## Using the site
+
+The site is published with GitHub Pages and does not require a backend.
+
+- Search by entry name or indexed data.
+- Filter by category and available platform, version, biome, or rarity metadata.
+- Open an entry to inspect its available reference data.
+- Save favorites and compare two entries.
+
+Some source fields are incomplete or unavailable in the wiki's structured data. Missing information is left unspecified rather than filled with guesses. Crafting ingredient coverage is currently incomplete and is being worked on.
 
 ## Local preview
 
 Run a static server from the repository root:
 
-\`\`\`sh
+```sh
 python3 -m http.server 8000
-\`\`\`
+```
 
-Open http://localhost:8000.
+Then open http://localhost:8000.
 
-The data refresh runs in GitHub Actions. To preview refreshed data locally, install \`requests\` and run:
+## Refreshing the database
 
-\`\`\`sh
+The data builder uses Python and `requests` to query the Official Terraria Wiki Cargo API.
+
+```sh
 python3 -m pip install requests
 python3 scripts/build_data.py
-\`\`\`
+```
 
-## Data and attribution
+The refresh workflow generates the JSON files in `data/`. The Pages deployment workflow publishes the checked-in site and data.
 
-The data builder queries structured tables from the [Official Terraria Wiki](https://terraria.wiki.gg/), including item, weapon, armor, accessory, tool, ammunition, NPC, creature, and recipe records. Generated records retain source attribution; the interface does not expose per-entry outbound links.
+## Data source and attribution
 
-Wiki-derived data is attributed to the Official Terraria Wiki and is subject to its [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) terms. If you redistribute adapted wiki-derived data, retain attribution and the same license, and do not use it commercially. Terraria and its original assets are owned by Re-Logic. This is an unofficial fan project and is not affiliated with Re-Logic.
+Structured reference data is sourced from the [Official Terraria Wiki](https://terraria.wiki.gg/). Wiki-derived content is subject to the wiki's [CC BY-NC-SA 4.0 license](https://creativecommons.org/licenses/by-nc-sa/4.0/). Adapted or redistributed wiki-derived data must retain attribution and the same license, and must not be used commercially.
 
-## Scope and data quality
+Terraria and its original assets are owned by Re-Logic. This is an unofficial fan-made project and is not affiliated with or endorsed by Re-Logic.
 
-The reference is being expanded toward the full game catalogue: weapons, armor, accessories, tools, ammunition, blocks, furniture, materials, consumables, vanity, fishing, pets, mounts, NPCs, enemies, bosses, crafting, biomes, events, and progression. Coverage depends on the fields exposed by the wiki's structured data and is validated incrementally.
+## Project structure
 
-Platform availability is taken from wiki metadata where available. Historical version coverage is still being expanded, and missing platform/version metadata is shown as unspecified rather than guessed. Boss encounter summaries include concise summon/spawn notes.
-
-## Data format
-
-Each generated file in \`data/\` is a JSON array. Entries can contain:
-
-- \`id\`, \`name\`, \`category\`, \`description\`
-- \`platforms\`, \`versions\`
-- \`stats\`
-- \`summon\`, \`obtaining\`, \`recipes\`, \`drops\`
-- \`sourceUrl\`, \`source\`
+- `index.html`: application shell
+- `css/styles.css`: layout and visual design
+- `js/app.js`: search, filters, entry details, favorites, and comparison
+- `scripts/build_data.py`: wiki data builder
+- `data/*.json`: generated reference datasets
+- `.github/workflows/`: data refresh and Pages deployment workflows
