@@ -197,8 +197,8 @@ def clean_wiki_value(value, *, type_value: bool = False) -> str:
         text = " ".join(parser.parts)
     except Exception:
         text = re.sub(r"<[^>]*>", " ", str(value))
-    text = re.sub(r"\\s+", " ", text).strip()
-    text = text.replace("\\xa0", " ")
+    text = re.sub(r"\s+", " ", text).strip()
+    text = text.replace("\xa0", " ")
     if type_value:
         text = re.sub(r"\\s*\\^\\s*", " · ", text)
         text = re.sub(r"\\s+", " ", text).strip(" ·")
@@ -460,14 +460,15 @@ def build():
                     for field in ingredient_fields:
                         value = row.get(field)
                         if value:
-                            values = [v.strip() for v in str(value).split(";") if v.strip() and v.strip() in by_name]
+                            cleaned = clean_wiki_value(value)
+                            values = [v.strip() for v in cleaned.split(";") if v.strip() and v.strip() in by_name]
                             ingredients.extend({"name": v, "amount": 1} for v in values)
                     if ingredients and amount_fields:
                         amounts = []
                         for field in amount_fields:
                             value = row.get(field)
                             if value:
-                                amounts.extend(v.strip() for v in str(value).split(";") if v.strip())
+                                amounts.extend(v.strip() for v in clean_wiki_value(value).split(";") if v.strip())
                         for ingredient, amount in zip(ingredients, amounts):
                             ingredient["amount"] = amount
                     recipe = {
