@@ -414,6 +414,58 @@ def deduplicate_item_ids(items: list[dict]) -> list[dict]:
     return result
 
 
+def fetch_page_extracts(wiki: Wiki, page_names: list[str]) -> dict[str, str]:
+    """Fetch short plain-text introductions for pages missing Cargo descriptions."""
+    extracts = {}
+    unique_pages = sorted({str(page).strip() for page in page_names if str(page).strip()})
+    for start in range(0, len(unique_pages), 50):
+        batch = unique_pages[start:start + 50]
+        data = wiki.get(
+            action="query",
+            prop="extracts",
+            exintro=1,
+            explaintext=1,
+            exchars=500,
+            redirects=1,
+            titles="|".join(batch),
+        )
+        for page in data.get("query", {}).get("pages", []):
+            title = str(page.get("title") or "")
+            extract = clean_wiki_value(page.get("extract"))
+            if title and extract:
+                extracts[normalized_name(title)] = extract
+        log(f"  fetched page introductions: {min(start + len(batch), len(unique_pages))}/{len(unique_pages)}")
+    return extracts
+
+
+def enrich_missing_item_descriptions(wiki: Wiki, items: list[dict], raw_items: list[dict]) -> int:
+    """Fill blank descriptions from official page introductions for indexed non-combat items."""
+    source_by_name = {
+        clean_wiki_value(row.get("name")): row
+        for row in raw_items if row.get("name")
+    }
+    missing = [
+        item for item in items
+        if not item.get("description") and item.get("category") not in {"weapons", "ammunition"}
+    ]
+    page_by_name = {}
+    for item in missing:
+        source = source_by_name.get(item.get("name"))
+        page = str((source or {}).get("_pageName") or item.get("name") or "").strip()
+        if page:
+            page_by_name[item["name"]] = page
+    extracts = fetch_page_extracts(wiki, list(page_by_name.values()))
+    filled = 0
+    for item in missing:
+        extract = extracts.get(normalized_name(page_by_name.get(item["name"], "")))
+        if extract:
+            item["description"] = extract[:700].rstrip()
+            item["descriptionSource"] = "Official Terraria Wiki page introduction"
+            filled += 1
+    log(f"  enriched {filled}/{len(missing)} missing non-combat item descriptions from page introductions")
+    return filled
+
+
 def build():
     """Refresh the non-combat catalogue and its connected reference data."""
     DATA.mkdir(parents=True, exist_ok=True)
@@ -470,6 +522,13 @@ def build():
 
     # This reference omits weapon and ammunition entries.
     items = [item for item in items if item["category"] not in {"weapons", "ammunition"}]
+
+    # Use the official page introduction when the structured item row has no
+    # description. This only enriches the non-combat catalogue above.
+    try:
+        enrich_missing_item_descriptions(wiki, items, raw_items)
+    except Exception as exc:
+        log(f"  page introduction enrichment skipped: {exc}")
 
     # Platform exclusivity is queried only for pages present in the item catalogue.
     page_names = sorted({str(r.get("_pageName")) for r in raw_items if r.get("_pageName")})
