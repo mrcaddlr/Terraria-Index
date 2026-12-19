@@ -133147,7 +133147,7 @@
   {
     "id": "item-71",
     "name": "Copper Coin",
-    "category": "ammunition",
+    "category": "currency",
     "description": "ammunition^crafting material.",
     "stats": {
       "Internal ID": "71",
@@ -133210,12 +133210,13 @@
         "chance": "1/240",
         "quantity": "50–99"
       }
-    ]
+    ],
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Coins"
   },
   {
     "id": "item-72",
     "name": "Silver Coin",
-    "category": "ammunition",
+    "category": "currency",
     "description": "ammunition^crafting material.",
     "stats": {
       "Internal ID": "72",
@@ -133307,12 +133308,13 @@
         "chance": "<span class=\"chance\" data-sort-value=\"50\">1/2 (50%)</span>",
         "quantity": "10–29"
       }
-    ]
+    ],
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Coins"
   },
   {
     "id": "item-73",
     "name": "Gold Coin",
-    "category": "ammunition",
+    "category": "currency",
     "description": "ammunition^crafting material.",
     "stats": {
       "Internal ID": "73",
@@ -133587,12 +133589,13 @@
         "method": "Dropped by",
         "chance": "100%"
       }
-    ]
+    ],
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Coins"
   },
   {
     "id": "item-74",
     "name": "Platinum Coin",
-    "category": "ammunition",
+    "category": "currency",
     "description": "ammunition^crafting material.",
     "stats": {
       "Internal ID": "74",
@@ -133608,7 +133611,8 @@
         "station": "By Hand",
         "ingredients": []
       }
-    ]
+    ],
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Coins"
   },
   {
     "id": "item-2792",
@@ -133721,7 +133725,7 @@
   {
     "id": "item-3817",
     "name": "Defender Medal",
-    "category": "items",
+    "category": "currency",
     "description": "Terraria item.",
     "stats": {
       "Internal ID": "3817",
@@ -133740,7 +133744,8 @@
         "chance": "100%",
         "quantity": "30-49"
       }
-    ]
+    ],
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Defender_Medal"
   },
   {
     "id": "item-4002",
