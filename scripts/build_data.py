@@ -373,6 +373,9 @@ def build():
             record["versions"] = [str(introduced)]
         items.append(record)
 
+    # This reference omits weapon and ammunition entries.
+    items = [item for item in items if item["category"] not in {"weapons", "ammunition"}]
+
     # Platform exclusivity is queried only for pages present in the item catalogue.
     page_names = sorted({str(r.get("_pageName")) for r in raw_items if r.get("_pageName")})
     try:
