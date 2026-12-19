@@ -498,6 +498,18 @@ def build():
         for name, description in EVENTS
     ]
 
+    # Cargo omits coin denominations and Defender Medals from the Items table.
+    # Add the canonical currency entries explicitly so this category is populated.
+    currency_rows = [
+        {"id": "item-71", "name": "Copper Coin", "category": "currency", "description": "The smallest coin denomination. 100 Copper Coins make 1 Silver Coin.", "stats": {"Internal ID": "71", "Type": "Currency · Ammunition", "Max stack": "100", "Value": "1 Copper"}, "platforms": ["desktop", "console", "mobile"], "sourceUrl": wiki_url("Coins"), "source": "Official Terraria Wiki"},
+        {"id": "item-72", "name": "Silver Coin", "category": "currency", "description": "A coin denomination worth 100 Copper Coins.", "stats": {"Internal ID": "72", "Type": "Currency · Ammunition", "Max stack": "100", "Value": "100 Copper"}, "platforms": ["desktop", "console", "mobile"], "sourceUrl": wiki_url("Coins"), "source": "Official Terraria Wiki"},
+        {"id": "item-73", "name": "Gold Coin", "category": "currency", "description": "A coin denomination worth 100 Silver Coins.", "stats": {"Internal ID": "73", "Type": "Currency · Ammunition", "Max stack": "100", "Value": "10,000 Copper"}, "platforms": ["desktop", "console", "mobile"], "sourceUrl": wiki_url("Coins"), "source": "Official Terraria Wiki"},
+        {"id": "item-74", "name": "Platinum Coin", "category": "currency", "description": "The highest standard coin denomination, worth 100 Gold Coins.", "stats": {"Internal ID": "74", "Type": "Currency · Ammunition", "Max stack": "9999", "Value": "1,000,000 Copper"}, "platforms": ["desktop", "console", "mobile"], "sourceUrl": wiki_url("Coins"), "source": "Official Terraria Wiki"},
+        {"id": "item-3817", "name": "Defender Medal", "category": "currency", "description": "A special currency used to trade with the Tavernkeep.", "stats": {"Internal ID": "3817", "Type": "Currency", "Max stack": "9999"}, "platforms": ["desktop", "console", "mobile"], "sourceUrl": wiki_url("Defender Medal"), "source": "Official Terraria Wiki"},
+    ]
+    existing_ids = {str(item.get("id")) for item in items}
+    items.extend(row for row in currency_rows if row["id"] not in existing_ids)
+
     write_json("items", items)
     for category in ("weapons", "ammunition", "armor", "accessories", "tools", "tiles",
                      "furniture", "materials", "consumables", "currency", "vanity",
