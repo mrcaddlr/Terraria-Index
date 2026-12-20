@@ -214,6 +214,16 @@ def clean_wiki_value(value, *, type_value: bool = False) -> str:
         text = re.sub(r"\s+", " ", text).strip(" ·")
     return text
 
+def is_generic_description(value) -> bool:
+    """Reject Cargo type labels that are not actual item descriptions."""
+    normalized = clean_wiki_value(value).casefold().strip(" .:;")
+    return normalized in {
+        "wall", "block", "tile", "furniture", "placeable",
+        "material", "tool", "seed", "potion", "vanity",
+        "armor", "armour", "accessory", "accessories", "item",
+    }
+
+
 def truthy(value) -> bool:
     return str(value or "").strip().lower() in {"1", "yes", "true", "y"}
 
@@ -525,11 +535,14 @@ def build():
             value = row.get(field)
             if value not in (None, ""):
                 stats[label] = clean_wiki_value(value, type_value=(field == "type"))
+        description = clean_wiki_value(row.get("tooltip") or row.get("description"))
+        if is_generic_description(description):
+            description = ""
         record = {
             "id": f"item-{row.get('itemid') or re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')}",
             "name": name,
             "category": category,
-            "description": clean_wiki_value(row.get("tooltip") or row.get("description")),
+            "description": description,
             "stats": stats,
             "recipes": [],
             "source": "Official Terraria Wiki Cargo data",
@@ -763,6 +776,22 @@ def build():
                 "source": "Official Terraria Wiki",
                 "sourceUrl": wiki_url(town_name),
             })
+
+    # Fill identity-only metadata for town NPCs absent from the pinned
+    # protocol-crate stats table. These are identifiers, not combat values.
+    known_town_npc_ids = {
+        "Zoologist": "633",
+        "Tavernkeep": "550",
+        "Traveling Merchant": "368",
+    }
+    for npc in npcs:
+        npc_id = known_town_npc_ids.get(npc.get("name", ""))
+        if npc_id:
+            stats = npc.setdefault("stats", {})
+            stats.setdefault("NPC ID", npc_id)
+            stats.setdefault("Type", "NPC")
+            stats.setdefault("Environment", "Valid house")
+            npc["statsSource"] = "Official Terraria Wiki NPC statistics"
 
     # Add encounter pages even when the NPC table represents a multi-part encounter separately.
     existing_bosses = {entry["name"] for entry in bosses}
