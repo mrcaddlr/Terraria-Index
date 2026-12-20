@@ -38,7 +38,7 @@ ITEM_SPRITE_CATEGORIES = {
 }
 # Creatures and bosses have artwork on their own pages, so they follow the same rules.
 CREATURE_SPRITE_CATEGORIES = {"npcs", "enemies", "bosses"}
-SPRITE_CATEGORIES = ITEM_SPRITE_CATEGORIES | CREATURE_SPRITE_CATEGORIES | {"biomes"}
+SPRITE_CATEGORIES = ITEM_SPRITE_CATEGORIES | CREATURE_SPRITE_CATEGORIES | {"biomes", "events"}
 # Biome and event artwork is refreshed by hand-curated mappings, so those rows are kept.
 KEPT_PREFIXES = ("biome-", "event-")
 NON_ENTRY_FILES = {"corrections.json", "meta.json", "sprites.json"}
@@ -235,6 +235,53 @@ def biome_images(session: requests.Session, entries: list[dict]) -> dict[tuple[s
     return result
 
 
+
+def event_images(session: requests.Session, entries: list[dict]) -> dict[tuple[str, str], dict]:
+    """Resolve event banner art from each event page's own image gallery."""
+    result: dict[tuple[str, str], dict] = {}
+    for entry in entries:
+        if entry.get("category") != "events":
+            continue
+        title = page_title(entry)
+        if not title:
+            continue
+        payload = api_get(session, {
+            "action": "query", "redirects": "1", "prop": "images",
+            "imlimit": "max", "titles": title,
+        })
+        files = [
+            image.get("title", "")
+            for page in payload.get("query", {}).get("pages", [])
+            for image in page.get("images", [])
+            if image.get("title", "").startswith("File:")
+        ]
+        title_key = key(title)
+        preferred = [
+            file_title for file_title in files
+            if "screenshotbanner" in key(file_title) and title_key in key(file_title)
+        ]
+        if not preferred:
+            preferred = [file_title for file_title in files if title_key in key(file_title)]
+        if not preferred:
+            log(f"No clearly matching event banner found for {title}; leaving placeholder.")
+            continue
+        file_title = preferred[0]
+        info_payload = api_get(session, {
+            "action": "query", "prop": "imageinfo", "iiprop": "url",
+            "iiurlwidth": str(THUMB_SIZE), "titles": file_title,
+        })
+        for page in info_payload.get("query", {}).get("pages", []):
+            info = (page.get("imageinfo") or [{}])[0]
+            url = info.get("thumburl") or info.get("url")
+            if url:
+                result[(str(entry["id"]), normalise(title))] = {
+                    "url": url,
+                    "imageTitle": str(page.get("title") or "").removeprefix("File:"),
+                    "pageTitle": title,
+                }
+        time.sleep(DELAY)
+    return result
+
 def collection_images(session: requests.Session, missing_titles: list[str]) -> dict[str, dict]:
     """Resolve item sprites that are listed on shared category pages rather than their own pages."""
     targets = {
@@ -430,6 +477,7 @@ def main() -> int:
     images.update(buff_art)
     log(f"Resolved {len(buff_art)} buff/debuff icons.")
     biome_art = biome_images(session, entries)
+    event_art = event_images(session, entries)
 
     # Keep existing mappings first so ID-only consumers retain their prior
     # fallback. New supported mappings are stored by both ID and page title,
@@ -461,12 +509,13 @@ def main() -> int:
                 "sourceUrl": "https://terraria.wiki.gg/wiki/" + title.replace(" ", "_"),
             }
     for entry in entries:
-        biome_result = biome_art.get((str(entry["id"]), normalise(page_title(entry))))
-        if not biome_result:
+        entry_key = (str(entry["id"]), normalise(page_title(entry)))
+        art = biome_art.get(entry_key) or event_art.get(entry_key)
+        if not art:
             continue
-        manifest[(str(entry["id"]), normalise(page_title(entry)))] = {
+        manifest[entry_key] = {
             "id": str(entry["id"]),
-            **biome_result,
+            **art,
             "sourceUrl": "https://terraria.wiki.gg/wiki/" + page_title(entry).replace(" ", "_"),
         }
 
