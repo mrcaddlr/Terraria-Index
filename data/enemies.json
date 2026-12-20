@@ -11629,6 +11629,20 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
+    "id": "npc-the-torch-god",
+    "name": "The Torch God",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "20",
+      "Defense": "0",
+      "Contact damage": "0"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Torch_God",
+    "category": "enemies"
+  },
+  {
     "id": "npc-martian-probe",
     "name": "Martian Probe",
     "description": "flying Enemy",
@@ -14095,33 +14109,5 @@
       }
     ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-the-torch-god",
-    "name": "The Torch God",
-    "category": "enemies",
-    "description": "The Torch God enemy family.",
-    "stats": {
-      "Type": "enemy",
-      "Life": "20",
-      "Defense": "0",
-      "Contact damage": "0"
-    },
-    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Torch_God",
-    "source": "Official Terraria Wiki Cargo data",
-    "variants": [
-      {
-        "id": "npc-the-torch-god-dummy",
-        "name": "dummy",
-        "stats": {
-          "Type": "enemy",
-          "Life": "20",
-          "Defense": "0",
-          "Contact damage": "0"
-        },
-        "description": "enemy",
-        "sourceUrl": "https://terraria.wiki.gg/wiki/The_Torch_God"
-      }
-    ]
   }
 ]
