@@ -413,3 +413,42 @@ body {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+
+/* Keep the inventory layout from overflowing narrow and short viewports. */
+@media (max-width: 960px) {
+  .layout,
+  .layout > *,
+  .panel,
+  .toolbar,
+  .search-box {
+    min-width: 0;
+  }
+  .toolbar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .toolbar .search-box {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+}
+@media (orientation: portrait) and (max-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+  }
+  .title-bar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+}
+@media (orientation: landscape) and (max-height: 500px) {
+  body.detail-open .details {
+    max-height: 100vh;
+    overflow-y: auto;
+  }
+  .detail-content {
+    padding-block: 8px;
+  }
+}

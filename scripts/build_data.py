@@ -549,6 +549,62 @@ def deduplicate_item_ids(items: list[dict]) -> list[dict]:
     return result
 
 
+
+ACCESSORY_MODIFIER = re.compile(
+    r"^(?P<base>.+?)\s*(?:\((?P<parenthetical>[^)]*(?:defen[cs]e|modifier|warding|menacing|guarding)[^)]*)\)|"
+    r"(?P<suffix>warding|menacing|guarding|armored|hard|jagged|spiked|violent|quick|arcane|lucky|celestial|healing|hasty|intrepid|precise|reckless|savage|shielding|sighted|sluggish|small|sturdy|unhappy|wild|zombie))$",
+    flags=re.I,
+)
+
+
+def collapse_accessory_modifiers(items: list[dict]) -> list[dict]:
+    """Collapse accessory modifier variants while preserving merged source data."""
+    result = []
+    base_by_name = {}
+    variants_by_name = {}
+
+    for item in items:
+        if str(item.get("category", "")).lower() != "accessories":
+            result.append(item)
+            continue
+        name = clean_wiki_value(item.get("name", ""))
+        match = ACCESSORY_MODIFIER.match(name)
+        if not match:
+            result.append(item)
+            base_by_name[normalized_name(name)] = item
+            continue
+        base = match.group("base").strip()
+        variants_by_name.setdefault(normalized_name(base), []).append((item, base))
+
+    for key, variants in variants_by_name.items():
+        target = base_by_name.get(key)
+        if target is None:
+            target = dict(variants[0][0])
+            target["name"] = variants[0][1]
+            target["stats"] = dict(target.get("stats") or {})
+            result.append(target)
+            base_by_name[key] = target
+
+        for variant, _base in variants:
+            target_stats = target.setdefault("stats", {})
+            for stat_name, value in (variant.get("stats") or {}).items():
+                if value not in (None, ""):
+                    target_stats.setdefault(stat_name, value)
+            for field, value in variant.items():
+                if field in {"id", "name", "category", "stats", "description"}:
+                    continue
+                if not target.get(field) and value:
+                    target[field] = value
+                elif isinstance(target.get(field), list) and isinstance(value, list):
+                    seen = {json.dumps(entry, sort_keys=True, ensure_ascii=False) for entry in target[field]}
+                    for entry in value:
+                        marker = json.dumps(entry, sort_keys=True, ensure_ascii=False)
+                        if marker not in seen:
+                            target[field].append(entry)
+                            seen.add(marker)
+
+    return result
+
 def merge_accessory_modifier_duplicates(items: list[dict]) -> list[dict]:
     """Fold explicitly named modifier variants into an existing base accessory."""
     modifiers = (
@@ -1142,7 +1198,7 @@ def build():
         else:
             items.append(row)
 
-    items = apply_item_data_corrections(deduplicate_item_ids(items))
+    items = apply_item_data_corrections(collapse_accessory_modifiers(deduplicate_item_ids(items)))
 
     terrustia_stats = 0
     try:
