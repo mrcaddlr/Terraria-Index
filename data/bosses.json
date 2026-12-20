@@ -20,7 +20,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "King Slime is a pre-Hardmode boss. Fighting King Slime is not required for game progression, but his defeat may reward the player with useful items. Defeating him for the first time also causes the Nerdy Slime town pet to spawn from the boss. While King Slime is alive, his exclusive music King Slime will play. When Otherworldly music is enabled, the track Boss 1 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-eye-of-cthulhu",
@@ -43,7 +45,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Eye of Cthulhu is a pre-Hardmode boss. It is typically one of the first bosses a player may encounter, as it spawns automatically when a relatively early level of game advancement is achieved. It can also be summoned manually with the Suspicious Looking Eye at night (see Summoning and spawning below). While the Eye of Cthulhu is alive, its exclusive music Boss 1 will play. When Otherworldly music is enabled, the track Boss 1 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-eater-of-worlds",
@@ -66,7 +70,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Eater of Worlds is a pre-Hardmode Corruption-themed worm boss. It is not a single target, but a string of segments with individual health. When any inner body segment is destroyed, it splits into multiple smaller worms, each with their own head and tail. Each section of the Eater of Worlds must be killed in order to defeat the entire boss. The Eater of Worlds is immune to lava, like all enemies that pass through blocks. Fighting the Eater of Worlds is the only way to obtain Shadow Scales, and...",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-brain-of-cthulhu",
@@ -89,7 +95,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Brain of Cthulhu is a pre-Hardmode, Crimson-themed boss. Fighting the boss and its attendant Creepers is the only way to obtain Tissue Samples, and is one of the ways to obtain usable quantities of Crimtane Ore. Defeating the Brain of Cthulhu for the first time also allows the Tavernkeep NPC to spawn as the Unconscious Man, and allows meteorites to land. The Brain of Cthulhu is the Crimson counterpart to The Corruption's Eater of Worlds. Unlike its Corruption counterpart, however, it does not...",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-queen-bee",
@@ -112,7 +120,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Queen Bee is a pre-Hardmode boss. Fighting her is not required for game progression, but defeating her rewards the player with useful items and weapons and allows the Witch Doctor to move into an available vacant house. While the Queen Bee is alive, her exclusive music Queen Bee will play. When Otherworldly music is enabled, the track Boss 1 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-skeletron",
@@ -135,7 +145,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "Skeletron is a pre-Hardmode boss. Defeating Skeletron for the first time grants unlimited access to all Dungeon areas for players within the current world and allows the Clothier NPC to move into an available vacant house. If attempting to enter the Dungeon before killing Skeletron, Dungeon Guardians spawn once a player reaches 0 depth. These enemies deal 9,999 damage and generally kill any player in a single hit. Managing to defeat a Dungeon Guardian does not grant access to the Dungeon, thus defeating...",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-deerclops",
@@ -158,7 +170,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "Deerclops is a pre-Hardmode boss encountered in the Snow biome. Fighting Deerclops is not required for game progression, but defeating it rewards the player with coins and other useful items. While Deerclops is alive, its exclusive music Deerclops will play. When Otherworldly music is enabled, the track Boss 2 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-wall-of-flesh",
@@ -181,7 +195,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Wall of Flesh is the final pre-Hardmode boss. Once it is defeated, the world permanently converts to Hardmode, which brings new content and challenges. To defeat the Wall of Flesh, the player must attack either its eyes or its mouth. They all share the same health counter, so attacking any of the three will deplete the total health of the boss. However, the eyes have less defense (thus take more damage) than the mouth. No other parts of the Wall of Flesh can be damaged. See below for information...",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-queen-slime",
@@ -204,7 +220,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "Queen Slime is an early-Hardmode, Hallow-themed boss. Fighting Queen Slime is not required for game progression – much like her pre-Hardmode counterpart, King Slime – but her defeat may reward the player with useful items. While Queen Slime is alive, her exclusive music Queen Slime will play. When Otherworldly music is enabled, the track Boss 2 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-the-twins",
@@ -227,7 +245,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Twins are a Hardmode mechanical boss which are essentially a more difficult version of the Eye of Cthulhu. The Twins are two separate flying entities, Retinazer and Spazmatism, connected by a tendril, each with its own attack pattern and health. Both must be killed in order to defeat the boss. While The Twins are alive, their exclusive music The Twins will play. When Otherworldly music is enabled, the track Boss 2 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-the-destroyer",
@@ -250,7 +270,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Destroyer is a Hardmode mechanical boss that is essentially a more difficult version of the Eater of Worlds. Its segments share a single health pool, meaning individual segments cannot die. Each of The Destroyer's segments fires lasers at the player, and as they take damage, they launch Probes, independent flying enemies that fire lasers and can be killed individually. While The Destroyer is alive, its exclusive music The Destroyer will play. When Otherworldly music is enabled, the track Boss...",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-skeletron-prime",
@@ -273,7 +295,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "Skeletron Prime is a Hardmode mechanical boss which is essentially a more difficult version of Skeletron. It consists of a head and four limbs, but, similarly to Skeletron, only the head needs to be defeated to defeat the boss. While Skeletron Prime is alive, its exclusive music Skeletron Prime will play. When Otherworldly music is enabled, the track Boss 2 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-plantera",
@@ -296,7 +320,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "Plantera is a Hardmode boss that can be fought in the Underground Jungle after all three mechanical bosses (The Twins, The Destroyer, and Skeletron Prime) have been defeated. Plantera drops a Temple Key upon being defeated, allowing access to the Jungle Temple. While Plantera is alive, her exclusive music Plantera will play. When Otherworldly music is enabled, the track Plantera (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-golem",
@@ -319,7 +345,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "Golem is a Hardmode, post-Plantera boss fought in the Jungle Temple. It attacks the player by stomping on them, launching its fists, and firing barrages of projectiles. Defeating Golem is a prerequisite for unlocking the Lunar Events, the Martian Madness, and Tier 3 of the Old One's Army. While Golem is alive, its exclusive music Boss 4 will play. When Otherworldly music is enabled, the track Boss 2 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-duke-fishron",
@@ -342,7 +370,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "Duke Fishron is a Hardmode boss. While he can be summoned as soon as Hardmode is initiated, his difficulty is on par with that of a post-Golem boss, making him a serious threat to unprepared players. Fighting Duke Fishron is not required for game progression, but his defeat rewards the player with powerful weapons and equipment. While Duke Fishron is alive, his exclusive music Duke Fishron will play. When Otherworldly music is enabled, the track Boss 2 (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-empress-of-light",
@@ -365,7 +395,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Empress of Light is a Hardmode, post-Plantera boss. She is generally fought at night, and becomes \"enraged\" with greatly increased damage during the day. Fighting the Empress of Light is not required for game progression, but her defeat rewards the player with powerful weapons and equipment. While she can be summoned as soon as Plantera is defeated, her difficulty is on par with that of a post-Golem boss, making her a serious threat to unprepared players. Taking her on early poses a significant...",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-lunatic-cultist",
@@ -388,7 +420,9 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Lunatic Cultist is a Hardmode, post-Golem boss. Defeating it initiates the Lunar Events, and also causes the Clothier to begin selling the Solar and Lunar Cultist sets depending on the time of day. Unlike most bosses, the Lunatic Cultist does not drop any weapons, accessories, or materials. However, it does drop the Ancient Manipulator, a placeable crafting station used to craft many endgame items. While the Lunatic Cultist is alive, its exclusive music Lunatic Cultist will play. When Otherworldly...",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "boss-moon-lord",
@@ -411,6 +445,8 @@
       "Town NPC": "No",
       "Friendly": "No"
     },
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
+    "statsSource": "terrustia-proto NPC.SetDefaults table",
+    "description": "The Moon Lord is a Hardmode, post-Lunatic Cultist boss. He is the final boss of the Desktop, Console, and Mobile versions of Terraria. While the Moon Lord is alive, his exclusive music Moon Lord will play. When Otherworldly music is enabled, the track Lunar Boss (Otherworldly) will play instead.",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   }
 ]

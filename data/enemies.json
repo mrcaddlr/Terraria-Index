@@ -8332,7 +8332,7 @@
   {
     "id": "npc-span-class-eil-span-cattiva-cattiva-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-cattiva-distressed-div",
     "name": "<span class=\" eil\"><span>[[Cattiva|Cattiva]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Cattiva Distressed)</div>",
-    "description": "",
+    "description": "Cattiva is a pre-Hardmode summon weapon that summons a Cattiva minion. It runs and jumps towards enemies, dealing contact damage. When Cattiva is falling and its target is more than 6.25 tiles above it, it can also perform a double jump with visuals similar to the Cloud in a Bottle to reach its target. Unlike the double jumps used by the player, Cattiva does not need to land on the ground to refresh its double jump and can use it endlessly while mid-air. Cattiva can also mine alongside the player...",
     "stats": {
       "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
@@ -8340,7 +8340,8 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Cattiva",
-    "category": "enemies"
+    "category": "enemies",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "npc-span-class-eil-span-tax-collector-tax-collector-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
@@ -10805,7 +10806,7 @@
   {
     "id": "npc-span-class-eil-span-foxparks-foxparks-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span-div-class-note-text-foxparks-distressed-div",
     "name": "<span class=\" eil\"><span>[[Foxparks|Foxparks]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span><div class=\"note-text \">(Foxparks Distressed)</div>",
-    "description": "",
+    "description": "Foxparks is a pre-Hardmode summon weapon that summons a Foxparks minion. It does not deal contact damage, but runs and shoots fireballs towards enemies that inflict the On Fire! debuff for 5–10 seconds. When the weapon is held down using ⚒ Use / Attack, Foxparks will teleport to the player and be held while using a special flamethrower attack that does not consume any ammunition. The flamethrower attack rapidly shoots flames that inflict the On Fire! debuff for 5 seconds, can pierce through enemies...",
     "stats": {
       "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
       "Defense": "<span class=\"npcstat\"><span class=\"m-all\">0</span></span>",
@@ -10813,7 +10814,8 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Foxparks",
-    "category": "enemies"
+    "category": "enemies",
+    "descriptionSource": "Official Terraria Wiki page introduction"
   },
   {
     "id": "npc-span-class-eil-span-giant-cursed-skull-giant-cursed-skull-span-span",
