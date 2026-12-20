@@ -433,17 +433,17 @@ def apply_item_data_corrections(items: list[dict]) -> list[dict]:
         if item_type in {"armorset", "armor set", "armourset", "armour set"}:
             stats["Type"] = "Armor set"
             name = str(item.get("name") or "").strip()
-            if re.search(r"\\s+armor$", name, flags=re.I):
-                item["name"] = re.sub(r"\\s+armor$", " Armor", name, flags=re.I)
+            if re.search(r"\s+armor$", name, flags=re.I):
+                item["name"] = re.sub(r"\s+armor$", " Armor", name, flags=re.I)
             item["description"] = "Armor set."
             defense = str(stats.get("Defense") or "")
             if defense:
-                pattern = re.compile(r"\\[\\[File:([^|\\]]+?)(?:\\|[^\\]]*)?\\]\\]\\s*:\\s*(\\d+)")
+                pattern = re.compile(r"\[\[File:([^|\]]+?)(?:\|[^\]]*)?\]\]\s*:\s*(\d+)")
                 matches = pattern.findall(defense)
                 if matches:
                     labels = []
                     for filename, value in matches:
-                        label = re.sub(r"\\.[^.]+$", "", filename).replace("_", " ")
+                        label = re.sub(r"\.[^.]+$", "", filename).replace("_", " ")
                         labels.append(f"{label}: {value}")
                     stats["Defense"] = " / ".join(labels) + " (set)"
     for item in items:
