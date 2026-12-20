@@ -927,7 +927,7 @@ function positionSlotTooltip(slot) {
   const rect = slot.getBoundingClientRect();
   const maxWidth = Math.min(240, window.innerWidth - 16);
   const center = rect.left + rect.width / 2;
-  const left = Math.max(8, Math.min(center - maxWidth / 2, window.innerWidth - maxWidth - 8));
+  const left = Math.max(maxWidth / 2 + 8, Math.min(center, window.innerWidth - maxWidth / 2 - 8));
   const top = rect.top > 64 ? rect.top - 48 : rect.bottom + 8;
   slot.style.setProperty("--tooltip-left", `${left}px`);
   slot.style.setProperty("--tooltip-top", `${Math.max(8, top)}px`);
