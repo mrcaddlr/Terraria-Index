@@ -459,40 +459,92 @@ def fetch_page_extracts(wiki: Wiki, page_names: list[str]) -> dict[str, str]:
             redirects=1,
             titles="|".join(batch),
         )
-        for page in data.get("query", {}).get("pages", []):
+        query = data.get("query", {})
+        aliases = {}
+        for alias in query.get("normalized", []) + query.get("redirects", []):
+            source = normalized_name(alias.get("from", ""))
+            target = normalized_name(alias.get("to", ""))
+            if source and target:
+                aliases[source] = target
+        for page in query.get("pages", []):
             title = str(page.get("title") or "")
             extract = clean_wiki_value(page.get("extract"))
             if title and extract:
                 extracts[normalized_name(title)] = extract
+        for source, target in aliases.items():
+            canonical = target
+            seen = set()
+            while canonical in aliases and canonical not in seen:
+                seen.add(canonical)
+                canonical = aliases[canonical]
+            if canonical in extracts:
+                extracts[source] = extracts[canonical]
         log(f"  fetched page introductions: {min(start + len(batch), len(unique_pages))}/{len(unique_pages)}")
     return extracts
 
 
+def _page_title_from_source_url(source_url: str) -> str:
+    from urllib.parse import unquote, urlparse
+    parsed = urlparse(str(source_url or ""))
+    if parsed.netloc.endswith("terraria.wiki.gg") and "/wiki/" in parsed.path:
+        return unquote(parsed.path.split("/wiki/", 1)[1]).replace("_", " ").strip()
+    return ""
+
+
 def enrich_missing_item_descriptions(wiki: Wiki, items: list[dict], raw_items: list[dict]) -> int:
-    """Fill blank descriptions from official page introductions for every indexed item."""
+    """Fill missing descriptions for non-combat item categories only."""
+    safe_categories = {
+        "seeds", "fishing", "vanity", "consumables", "currency",
+        "materials", "furniture", "tiles", "pets", "mounts",
+    }
     source_by_name = {
-        clean_wiki_value(row.get("name")): row
+        normalized_name(row.get("name")): row
         for row in raw_items if row.get("name")
     }
     missing = [
         item for item in items
-        if not item.get("description")
+        if item.get("category") in safe_categories and not item.get("description")
     ]
-    page_by_name = {}
+    page_by_id = {}
     for item in missing:
-        source = source_by_name.get(item.get("name"))
-        page = str((source or {}).get("_pageName") or item.get("name") or "").strip()
+        source = source_by_name.get(normalized_name(item.get("name", "")), {})
+        page = (
+            _page_title_from_source_url(item.get("sourceUrl", ""))
+            or str(source.get("_pageName") or item.get("name") or "").strip()
+        )
         if page:
-            page_by_name[item["name"]] = page
-    extracts = fetch_page_extracts(wiki, list(page_by_name.values()))
+            page_by_id[str(item.get("id") or item.get("name"))] = page
+    extracts = fetch_page_extracts(wiki, list(page_by_id.values()))
     filled = 0
     for item in missing:
-        extract = extracts.get(normalized_name(page_by_name.get(item["name"], "")))
+        page = page_by_id.get(str(item.get("id") or item.get("name")), "")
+        extract = extracts.get(normalized_name(page))
         if extract:
             item["description"] = extract[:700].rstrip()
             item["descriptionSource"] = "Official Terraria Wiki page introduction"
             filled += 1
-    log(f"  enriched {filled}/{len(missing)} missing item descriptions from page introductions")
+    log(f"  enriched {filled}/{len(missing)} missing non-combat item descriptions from page introductions")
+    return filled
+
+
+def enrich_missing_reference_descriptions(wiki: Wiki, records: list[dict]) -> int:
+    """Fill missing NPC, enemy and boss summaries from their official page introductions."""
+    missing = [record for record in records if not record.get("description")]
+    page_by_id = {}
+    for record in missing:
+        page = _page_title_from_source_url(record.get("sourceUrl", "")) or str(record.get("name") or "")
+        if page:
+            page_by_id[str(record.get("id") or record.get("name"))] = page
+    extracts = fetch_page_extracts(wiki, list(page_by_id.values()))
+    filled = 0
+    for record in missing:
+        page = page_by_id.get(str(record.get("id") or record.get("name")), "")
+        extract = extracts.get(normalized_name(page))
+        if extract:
+            record["description"] = extract[:700].rstrip()
+            record["descriptionSource"] = "Official Terraria Wiki page introduction"
+            filled += 1
+    log(f"  enriched {filled}/{len(missing)} missing NPC/enemy/boss descriptions")
     return filled
 
 
@@ -562,7 +614,7 @@ def build():
     try:
         enrich_missing_item_descriptions(wiki, items, raw_items)
     except Exception as exc:
-        log(f"  page introduction enrichment skipped: {exc}")
+        log(f"  non-combat item description enrichment skipped: {exc}")
 
     # Platform exclusivity is queried only for pages present in the item catalogue.
     page_names = sorted({str(r.get("_pageName")) for r in raw_items if r.get("_pageName")})
@@ -846,6 +898,13 @@ def build():
         log(f"  terrustia-proto: merged {terrustia_stats} NPC stat records")
     except Exception as exc:
         log(f"  terrustia-proto data skipped: {exc}")
+
+    # Fill missing encyclopedia summaries for creature records separately.
+    # This does not alter item or recipe records.
+    try:
+        enrich_missing_reference_descriptions(wiki, npcs + enemies + bosses)
+    except Exception as exc:
+        log(f"  NPC/enemy/boss description enrichment skipped: {exc}")
 
     # Write only the refreshed catalogue. The legacy items.json and its
     # category files are intentionally preserved; the site merges this file
