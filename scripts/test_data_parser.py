@@ -101,3 +101,37 @@ class GlobalItemCorrectionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class WeaponCategoryTests(unittest.TestCase):
+    def test_mechanisms_and_placed_items_are_not_weapons(self):
+        from scripts.build_data import type_category
+
+        self.assertEqual(type_category("furniture · mechanism · weapon"), "items")
+        self.assertEqual(type_category("weapon · ammunition"), "ammunition")
+        self.assertEqual(type_category("weapon · shield"), "accessories")
+        self.assertEqual(type_category("weapon · consumable"), "consumables")
+
+    def test_true_weapons_stay_in_weapons(self):
+        from scripts.build_data import type_category
+
+        self.assertEqual(type_category("weapon"), "weapons")
+        self.assertEqual(type_category("weapon · crafting material"), "weapons")
+        self.assertEqual(type_category("weapon · tool"), "weapons")
+        self.assertEqual(type_category("tool"), "tools")
+
+    def test_melee_tools_move_to_weapons_and_placed_items_lose_damage(self):
+        from scripts.build_data import reclassify_item
+
+        chainsaw = {"name": "Cobalt Chainsaw", "category": "tools", "stats": {"Damage": "23"}}
+        reclassify_item(chainsaw)
+        self.assertEqual(chainsaw["category"], "weapons")
+
+        pickaxe = {"name": "Iron Pickaxe", "category": "tools", "stats": {"Damage": "5"}}
+        reclassify_item(pickaxe)
+        self.assertEqual(pickaxe["category"], "tools")
+
+        rocket = {"name": "Red Rocket", "category": "weapons", "stats": {"Damage": "-1"}}
+        reclassify_item(rocket)
+        self.assertEqual(rocket["category"], "items")
+        self.assertNotIn("Damage", rocket["stats"])

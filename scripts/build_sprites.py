@@ -1,7 +1,18 @@
 #!/usr/bin/env python3
-"""Refresh Wiki image mappings for non-combat catalogue categories.
+"""Refresh exact Wiki image mappings for item catalogue categories.
 
-Existing mappings for other categories are preserved without being refreshed.
+Every item category gets an image mapping, including weapons, armour,
+accessories, ammunition and tools. A mapping is only kept when the image
+belongs to the entry itself:
+
+* the entry's own page (or a redirect to a page with the same name) must
+  provide the image, and the image file must be named after that page;
+* when the page only shows a collection image (for example the armour set
+  artwork shown on "Chlorophyte Mask"), the builder looks for the entry's own
+  File:<name>.png or File:<name>.gif instead;
+* anything else is left without an image, so the site shows a placeholder
+  instead of an unrelated sprite.
+
 Artwork is referenced from the Wiki rather than copied into this repository.
 """
 from __future__ import annotations
@@ -11,20 +22,28 @@ import json
 import re
 import time
 from pathlib import Path
-from urllib.parse import unquote, urlparse
 
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 API = "https://terraria.wiki.gg/api.php"
-UA = "TerrariaIndexSpriteManifest/1.0 (https://github.com/mrcaddlr/Terraria-Index)"
+UA = "TerrariaIndexSpriteManifest/1.1 (https://github.com/mrcaddlr/Terraria-Index)"
 BATCH_SIZE = 40
 DELAY = 0.2
-SAFE_SPRITE_CATEGORIES = {
-    "seeds", "fishing", "vanity", "consumables", "currency",
-    "materials", "furniture", "tiles", "pets", "mounts",
+THUMB_SIZE = 256  # 8x for 32px pixel art; rendered at 2x with pixelated scaling
+
+ITEM_SPRITE_CATEGORIES = {
+    "items", "seeds", "weapons", "armor", "accessories", "tools", "ammunition",
+    "tiles", "furniture", "materials", "consumables", "currency", "vanity",
+    "fishing", "pets", "mounts",
 }
+# Creatures and bosses have artwork on their own pages, so they follow the same rules.
+CREATURE_SPRITE_CATEGORIES = {"npcs", "enemies", "bosses"}
+SPRITE_CATEGORIES = ITEM_SPRITE_CATEGORIES | CREATURE_SPRITE_CATEGORIES
+# Biome and event artwork is refreshed by hand-curated mappings, so those rows are kept.
+KEPT_PREFIXES = ("biome-", "event-")
+NON_ENTRY_FILES = {"corrections.json", "meta.json", "sprites.json"}
 
 
 def log(message: str) -> None:
@@ -35,24 +54,26 @@ def normalise(value: str) -> str:
     return re.sub(r"\s+", " ", str(value or "").replace("_", " ")).strip().casefold()
 
 
+def key(value: str) -> str:
+    """Loose comparison key: letters and digits only, file extension removed."""
+    text = re.sub(r"<[^>]*>", " ", str(value or ""))
+    text = re.sub(r"\.(png|gif|jpg|jpeg|webp)$", "", text.strip(), flags=re.I)
+    return re.sub(r"[^a-z0-9]", "", text.lower())
+
+
 def page_title(entry: dict) -> str:
-    # Always resolve the individual entry page from its own name. sourceUrl can
-    # point to a category or set page shared by hundreds of unrelated entries.
+    """Resolve an entry's own page name, never a shared category or set page."""
     name = str(entry.get("name") or "")
     name = re.sub(r"<[^>]*>", " ", name)
-    name = re.sub(
-        r"\[\[([^]|]+)\|?([^\]]*)\]\]",
-        lambda match: match.group(2) or match.group(1),
-        name,
-    )
+    name = re.sub(r"\[\[([^]|]+)\|?([^\]]*)\]\]", lambda m: m.group(2) or m.group(1), name)
     return html.unescape(re.sub(r"\s+", " ", name)).strip()
 
 
 def load_entries() -> list[dict]:
-    """Load only non-combat entries whose image mappings may be refreshed."""
+    """Load item entries from every item-bearing data file, merged by id."""
     merged: dict[str, dict] = {}
     for path in sorted(DATA.glob("*.json")):
-        if path.name in {"corrections.json", "meta.json", "sprites.json"}:
+        if path.name in NON_ENTRY_FILES:
             continue
         try:
             records = json.loads(path.read_text(encoding="utf-8"))
@@ -62,33 +83,20 @@ def load_entries() -> list[dict]:
         if not isinstance(records, list):
             continue
         for entry in records:
-            if not isinstance(entry, dict):
-                continue
-            if entry.get("category") not in SAFE_SPRITE_CATEGORIES:
+            if not isinstance(entry, dict) or entry.get("category") not in SPRITE_CATEGORIES:
                 continue
             title = page_title(entry)
-            if not title:
+            if not title or not entry.get("id"):
                 continue
-            key = str(entry.get("id") or (str(entry.get("category") or path.stem) + ":" + normalise(title)))
-            merged[key] = {**merged.get(key, {}), **entry}
+            merged[str(entry["id"])] = {**merged.get(str(entry["id"]), {}), **entry}
     return list(merged.values())
 
-def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]:
-    params = {
-        "action": "query",
-        "format": "json",
-        "formatversion": "2",
-        "redirects": "1",
-        "prop": "pageimages",
-        "piprop": "thumbnail|name",
-        "pithumbsize": "256",
-        "titles": "|".join(titles),
-        "maxlag": "5",
-    }
-    last_error = None
+
+def api_get(session: requests.Session, params: dict) -> dict:
+    last_error: Exception | None = None
     for attempt in range(6):
         try:
-            response = session.get(API, params=params, timeout=60)
+            response = session.get(API, params={**params, "format": "json", "formatversion": "2", "maxlag": "5"}, timeout=60)
             if response.status_code == 429 or response.status_code in {500, 502, 503, 504}:
                 wait = min(30 * (attempt + 1), 120)
                 log(f"Wiki API returned {response.status_code}; retrying in {wait}s.")
@@ -98,108 +106,136 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
             payload = response.json()
             if "error" in payload:
                 raise RuntimeError(str(payload["error"]))
-            query = payload.get("query", {})
-            aliases = {}
-            for alias in query.get("normalized", []) + query.get("redirects", []):
-                aliases[normalise(alias.get("from"))] = normalise(alias.get("to"))
-
-            def resolve(title: str) -> str:
-                value = normalise(title)
-                seen = set()
-                while value in aliases and value not in seen:
-                    seen.add(value)
-                    value = aliases[value]
-                return value
-
-            found = {}
-            for page in query.get("pages", []):
-                thumbnail = page.get("thumbnail") or {}
-                source = thumbnail.get("source")
-                image_title = page.get("pageimage", "")
-                resolved_title = str(page.get("title") or "")
-                if not source or not image_title:
-                    continue
-                # Pageimages may return a collection/redirect image rather than
-                # the individual entry icon. Reject those instead of assigning
-                # the same unrelated artwork to dozens of entries.
-                image_key = normalise(image_title.rsplit(".", 1)[0])
-                page_key = normalise(resolved_title)
-                if not image_key or image_key != page_key:
-                    continue
-                found[normalise(resolved_title)] = {
-                    # Use the exact URL returned by MediaWiki instead of
-                    # reconstructing a Special:FilePath URL.
-                    "url": source,
-                    "imageTitle": image_title,
-                    "pageTitle": page.get("title", ""),
-                }
-            return {
-                title: found.get(resolve(title), {}) if resolve(title) == normalise(title) else {}
-                for title in titles
-            }
+            return payload
         except (requests.RequestException, ValueError, RuntimeError) as exc:
             last_error = exc
-            if attempt < 5:
-                time.sleep(min(5 * (attempt + 1), 30))
+            time.sleep(min(5 * (attempt + 1), 30))
     raise RuntimeError(f"Wiki API request failed: {last_error}")
+
+
+def page_images(session: requests.Session, titles: list[str]) -> dict[str, dict]:
+    """Return {normalised entry title: image} for entries whose own page owns the image."""
+    payload = api_get(session, {
+        "action": "query",
+        "redirects": "1",
+        "prop": "pageimages",
+        "piprop": "thumbnail|name",
+        "pithumbsize": str(THUMB_SIZE),
+        "titles": "|".join(titles),
+    })
+    query = payload.get("query", {})
+    # Map each requested title to the page it finally resolves to.
+    resolved = {normalise(t): normalise(t) for t in titles}
+    for alias in query.get("normalized", []) + query.get("redirects", []):
+        source, target = normalise(alias.get("from")), normalise(alias.get("to"))
+        for requested, current in resolved.items():
+            if current == source:
+                resolved[requested] = target
+
+    found: dict[str, dict] = {}
+    for page in query.get("pages", []):
+        thumbnail = page.get("thumbnail") or {}
+        source = thumbnail.get("source")
+        image_title = page.get("pageimage", "")
+        page_name = str(page.get("title") or "")
+        if not source or not image_title:
+            continue
+        # Reject collection or set artwork: the image must be named after the page itself.
+        if key(image_title) != key(page_name):
+            continue
+        found[normalise(page_name)] = {"url": source, "imageTitle": image_title, "pageTitle": page_name}
+
+    result: dict[str, dict] = {}
+    for title in titles:
+        target = resolved.get(normalise(title), normalise(title))
+        # A redirect to a differently named page means the artwork is not this entry's own.
+        if target != normalise(title) and key(target) != key(title):
+            continue
+        if normalise(target) in found:
+            result[normalise(title)] = found[normalise(target)]
+    return result
+
+
+def file_images(session: requests.Session, titles: list[str]) -> dict[str, dict]:
+    """Look for the entry's own File:<name>.png/.gif, used when the page shows a collection image."""
+    result: dict[str, dict] = {}
+    for extension in ("png", "gif"):
+        remaining = [t for t in titles if normalise(t) not in result]
+        for start in range(0, len(remaining), BATCH_SIZE):
+            batch = remaining[start:start + BATCH_SIZE]
+            payload = api_get(session, {
+                "action": "query",
+                "prop": "imageinfo",
+                "iiprop": "url",
+                "iiurlwidth": str(THUMB_SIZE),
+                "titles": "|".join(f"File:{t}.{extension}" for t in batch),
+            })
+            for page in payload.get("query", {}).get("pages", []):
+                info = (page.get("imageinfo") or [{}])[0]
+                url = info.get("thumburl") or info.get("url")
+                file_name = str(page.get("title") or "")
+                if not url or not file_name.startswith("File:"):
+                    continue
+                base = file_name[len("File:"):]
+                entry_title = re.sub(r"\.(png|gif)$", "", base, flags=re.I)
+                result[normalise(entry_title)] = {"url": url, "imageTitle": base, "pageTitle": entry_title}
+            time.sleep(DELAY)
+    return result
 
 
 def main() -> int:
     entries = load_entries()
     title_to_ids: dict[str, list[str]] = {}
     for entry in entries:
-        title = page_title(entry)
-        title_to_ids.setdefault(normalise(title), []).append(str(entry.get("id") or title))
-
+        title_to_ids.setdefault(normalise(page_title(entry)), []).append(str(entry["id"]))
     titles = sorted({page_title(entry) for entry in entries}, key=normalise)
+
     session = requests.Session()
     session.headers.update({"User-Agent": UA})
-    # Preserve mappings for categories that this refresh does not touch.
-    target = DATA / "sprites.json"
-    try:
-        previous = json.loads(target.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
-        previous = []
-    # Drop old mappings for the categories being refreshed. Keeping stale
-    # mappings when a lookup fails is what allowed wrong collection images to
-    # survive every rebuild.
-    target_ids = {
-        str(entry.get("id") or page_title(entry))
-        for entry in entries
-    }
-    manifest: dict[str, dict] = {
-        str(entry["id"]): entry for entry in previous
-        if isinstance(entry, dict)
-        and entry.get("id") is not None
-        and str(entry["id"]) not in target_ids
-    }
-    missing = 0
 
+    images: dict[str, dict] = {}
     for start in range(0, len(titles), BATCH_SIZE):
         batch = titles[start:start + BATCH_SIZE]
-        results = fetch_batch(session, batch)
-        for title, result in results.items():
-            if not result.get("url"):
-                missing += len(title_to_ids.get(normalise(title), []))
-                continue
-            for entry_id in title_to_ids.get(normalise(title), []):
-                manifest[entry_id] = {
-                    "id": entry_id,
-                    "url": result["url"],
-                    "imageTitle": result.get("imageTitle", ""),
-                    "pageTitle": result.get("pageTitle", title),
-                    "sourceUrl": "https://terraria.wiki.gg/wiki/" + result.get("pageTitle", title).replace(" ", "_"),
-                }
-        log(f"Resolved {min(start + len(batch), len(titles))}/{len(titles)} article images.")
+        images.update(page_images(session, batch))
+        log(f"Page images: {min(start + len(batch), len(titles))}/{len(titles)} checked.")
         time.sleep(DELAY)
 
-    output = [manifest[key] for key in sorted(manifest)]
-    DATA.mkdir(parents=True, exist_ok=True)
+    still_missing = [t for t in titles if normalise(t) not in images]
+    log(f"{len(still_missing)} entries need their own File: image; checking files.")
+    images.update(file_images(session, still_missing))
+
+    # Keep mappings for non-item entries (biomes, NPCs, enemies, bosses) that this
+    # refresh does not rebuild. Item mappings are rebuilt from scratch above.
+    managed_ids = {str(entry["id"]) for entry in entries}
+    try:
+        previous = json.loads((DATA / "sprites.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        previous = []
+    manifest: dict[str, dict] = {
+        str(row["id"]): row for row in previous
+        if isinstance(row, dict) and str(row.get("id", "")).startswith(KEPT_PREFIXES)
+    }
+    missing = 0
+    for title in titles:
+        result = images.get(normalise(title))
+        if not result:
+            missing += len(title_to_ids.get(normalise(title), []))
+            continue
+        for entry_id in title_to_ids.get(normalise(title), []):
+            manifest[entry_id] = {
+                "id": entry_id,
+                "url": result["url"],
+                "imageTitle": result["imageTitle"],
+                "pageTitle": title,
+                "sourceUrl": "https://terraria.wiki.gg/wiki/" + title.replace(" ", "_"),
+            }
+
+    if not images:
+        raise RuntimeError("No item sprites were resolved; refusing to replace the manifest with an empty file.")
+    output = [manifest[key_] for key_ in sorted(manifest)]
     target = DATA / "sprites.json"
     target.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
-    log(f"Wrote {len(output)} exact image mappings to {target.relative_to(ROOT)}; {missing} entries have no page image.")
-    if not output:
-        raise RuntimeError("No sprites were resolved; refusing to replace the manifest with an empty file.")
+    log(f"Wrote {len(output)} exact image mappings to {target.relative_to(ROOT)}; {missing} entries have no image of their own.")
     return 0
 
 

@@ -195,10 +195,77 @@ class _WikiTextParser(HTMLParser):
         if data and data.strip():
             self.parts.append(data.strip())
 
+def strip_wiki_markup(value: str) -> str:
+    """Remove wiki link syntax: drop File/Image embeds and keep the visible label of other links."""
+    text = re.sub(r"\[\[(?:File|Image):[^\]]*\]\]", "", value)
+    text = re.sub(r"\[\[([^\]|]+)\|([^\]]*)\]\]", lambda m: m.group(2).strip() or m.group(1).strip(), text)
+    text = re.sub(r"\[\[([^\]]+)\]\]", lambda m: m.group(1).strip(), text)
+    return text
+
+
+PLATFORM_NOTE = re.compile(r"\s*\((?:Desktop|Console|Mobile|Old-gen|3DS|Switch|PlayStation|Xbox|PS4|PS5)[^)]*\)", re.I)
+
+
+def creature_name(raw) -> str:
+    """Creature name without platform notes such as '(Desktop, Console and Mobile versions)'."""
+    return PLATFORM_NOTE.sub("", clean_wiki_value(raw)).strip()
+
+
+def monster_stat(raw) -> str:
+    """Turn a creature's per-difficulty wiki stat into 'Classic · Expert n · Master n'.
+
+    Wiki values hold one span per mode (m-normal, m-expert, m-master, m-all) plus
+    platform notes. Only the numbers are kept.
+    """
+    text = str(raw or "")
+    if not text:
+        return ""
+    if re.search(r'class="m-all', text):
+        match = re.search(r'class="m-all[^"]*"[^>]*>\s*(\d[\d,]*)', text)
+        return match.group(1).replace(",", "") if match else clean_wiki_value(text)
+    normal = re.search(r'class="m-normal[^"]*"[^>]*>\s*(\d[\d,]*)', text)
+    expert = re.search(r'class="m-expert[^"]*"[^>]*>.*?>\s*(\d[\d,]*)', text, flags=re.S)
+    master = re.search(r'class="m-master[^"]*"[^>]*>.*?>\s*(\d[\d,]*)', text, flags=re.S)
+    if not normal:
+        return clean_wiki_value(text)
+    parts = [normal.group(1).replace(",", "")]
+    if expert:
+        parts.append("Expert " + expert.group(1).replace(",", ""))
+    if master:
+        parts.append("Master " + master.group(1).replace(",", ""))
+    return " · ".join(parts)
+
+
+def mode_text(raw) -> str:
+    """Drop-chance or quantity text with per-mode values, e.g. '6.67% · Expert 10% · Master 25%'."""
+    text = str(raw or "")
+    if "[[Expert Mode|" not in text and "[[Master Mode|" not in text and "m-normal" not in text:
+        return clean_wiki_value(text)
+    chunks = re.split(r"\[\[(Expert Mode|Master Mode)\|([^\]]*)\]\]", text)
+
+    def first_value(fragment: str) -> str:
+        found = re.search(r"\d[\d.,\u2013\-]*%?", clean_wiki_value(fragment))
+        return found.group(0) if found else ""
+
+    parts = []
+    normal = first_value(chunks[0])
+    if normal:
+        parts.append(normal)
+    for index in range(1, len(chunks) - 1, 3):
+        label = "Expert" if chunks[index].startswith("Expert") else "Master"
+        value = first_value(chunks[index + 1])
+        if value:
+            parts.append(f"{label} {value}")
+    if not parts:
+        return clean_wiki_value(text)
+    return " · ".join(parts)
+
+
 def clean_wiki_value(value, *, type_value: bool = False) -> str:
     """Convert Cargo's HTML-formatted values into readable plain text."""
     if value is None:
         return ""
+    value = strip_wiki_markup(str(value))
     parser = _WikiTextParser()
     try:
         parser.feed(str(value))
@@ -219,9 +286,24 @@ def is_generic_description(value) -> bool:
     normalized = clean_wiki_value(value).casefold().strip(" .:;")
     return normalized in {
         "wall", "block", "tile", "furniture", "placeable",
-        "material", "tool", "seed", "potion", "vanity",
-        "armor", "armour", "accessory", "accessories", "item",
+        "material", "materials", "tool", "tools", "seed", "seeds", "potion", "vanity",
+        "armor", "armour", "accessory", "accessories", "item", "items",
+        "weapon", "weapons", "ammunition", "ammo", "consumable", "consumables",
+        "pet", "pets", "mount", "mounts", "bait", "dye", "dyes", "coin", "coins",
+        "currency", "fishing", "fishing item", "crafting material", "crafting station",
     }
+
+
+def rarity_level(value) -> str | None:
+    """Turn Cargo rarity markup into a plain level, e.g. '[[File:Rarity color 1.png|…' -> '1'."""
+    text = str(value or "")
+    match = re.search(r"Rarity color\s*(-?\d+)", text, flags=re.I) or re.search(r"Rarity level:\s*(-?\d+)", text, flags=re.I)
+    if match:
+        return str(int(match.group(1)))
+    plain_match = re.match(r"\s*(-?\d+)\b", clean_wiki_value(text))
+    if plain_match:
+        return str(int(plain_match.group(1)))
+    return None
 
 
 def truthy(value) -> bool:
@@ -229,10 +311,52 @@ def truthy(value) -> bool:
 
 def type_category(item_type: str) -> str | None:
     value = (item_type or "").lower()
-    for category, tokens in TYPE_RULES:
-        if any(token in value for token in tokens):
+    tokens = {part.strip() for part in value.replace("^", "·").split("·")}
+    # Several wiki types carry "weapon" alongside another role. The other role wins:
+    # rockets and cannons are placed mechanisms, ammunition is ammunition, and shields
+    # are accessories. Only true weapons stay in Weapons.
+    if "weapon" in tokens:
+        if "mechanism" in tokens or "furniture" in tokens:
+            return "items"
+        if "ammunition" in tokens:
+            return "ammunition"
+        if "shield" in tokens:
+            return "accessories"
+        if "consumable" in tokens or "potion" in tokens:
+            return "consumables"
+        return "weapons"
+    for category, rule_tokens in TYPE_RULES:
+        if any(token in value for token in rule_tokens):
             return category
     return "items"
+
+
+# Tools that also work as melee weapons. They are moved into Weapons; other tools stay in Tools.
+MELEE_TOOL_NAME = re.compile(r"\b(?:Chainsaw|Waraxe|Greataxe|Jackhammer)\b")
+# Names the wiki types ambiguously, decided by name.
+NAME_CATEGORY_OVERRIDES = {
+    "Snowball": "ammunition",
+    "Firecracker (mobile)": "consumables",
+    "Sergeant United Shield": "accessories",
+    "Red Rocket": "items", "Green Rocket": "items", "Blue Rocket": "items", "Yellow Rocket": "items",
+    "Land Mine": "items", "Cannon": "items", "Bunny Cannon": "items", "Snowball Launcher": "items",
+}
+
+
+def reclassify_item(item: dict) -> None:
+    """Put an item in the category a player expects. Works on the record in place."""
+    name = clean_wiki_value(item.get("name"))
+    stats = item.setdefault("stats", {})
+    category = NAME_CATEGORY_OVERRIDES.get(name)
+    if category is None and MELEE_TOOL_NAME.search(name) and str(item.get("category")) == "tools":
+        category = "weapons"
+    if category is None:
+        return
+    item["category"] = category
+    # Mechanisms and placed items show a Damage of -1 or nothing, which is not a weapon stat.
+    damage = str(stats.get("Damage") or "").strip()
+    if category != "weapons" and damage and not re.fullmatch(r"\d+(?:\.\d+)?", damage):
+        stats.pop("Damage", None)
 
 def sql_values(values: list[str]) -> str:
     return ",".join("'" + value.replace("\\", "\\\\").replace("'", "\\'") + "'" for value in values)
@@ -428,6 +552,14 @@ def deduplicate_item_ids(items: list[dict]) -> list[dict]:
 def apply_item_data_corrections(items: list[dict]) -> list[dict]:
     """Normalize repeated armor Cargo labels and apply verified corrections."""
     for item in items:
+        reclassify_item(item)
+        stats = item.get("stats")
+        if isinstance(stats, dict) and "Rarity" in stats:
+            level = rarity_level(stats.get("Rarity"))
+            if level is not None:
+                stats["Rarity"] = level
+        if is_generic_description(item.get("description")):
+            item["description"] = ""
         if str(item.get("category") or "").casefold() != "armor":
             continue
         name = str(item.get("name") or "").strip()
@@ -623,7 +755,12 @@ def build():
         for field, label in stat_names.items():
             value = row.get(field)
             if value not in (None, ""):
-                stats[label] = clean_wiki_value(value, type_value=(field == "type"))
+                text = PLATFORM_NOTE.sub("", clean_wiki_value(value, type_value=(field == "type")))
+                if field == "stack":
+                    # "9999 (Desktop…) / 99 (3DS)": the stack limit on the main platform is the first number.
+                    first = re.search(r"\d+", text)
+                    text = first.group(0) if first else text
+                stats[label] = text.strip()
         description = clean_wiki_value(row.get("tooltip") or row.get("description"))
         if is_generic_description(description):
             description = ""
@@ -811,9 +948,9 @@ def build():
                     if source_field:
                         detail["source"] = source_name
                     if chance_field:
-                        detail["chance"] = str(row.get(chance_field))
+                        detail["chance"] = mode_text(row.get(chance_field))
                     if quantity_field:
-                        detail["quantity"] = str(row.get(quantity_field))
+                        detail["quantity"] = mode_text(row.get(quantity_field))
                     item.setdefault("obtaining", []).append(detail)
     except Exception as exc:
         log(f"  drop data skipped: {exc}")
@@ -833,12 +970,14 @@ def build():
             if not name:
                 continue
             page = row.get("_pageName") or name
+            name = creature_name(name)
             stats = {}
             for field, label in (("id", "NPC ID"), ("type", "Type"), ("life", "Life"), ("maxlife", "Life"), ("maxhealth", "Life"),
                                  ("defense", "Defense"), ("damage", "Contact damage"),
                                  ("environment", "Environment")):
                 if row.get(field) not in (None, ""):
-                    stats[label] = row[field]
+                    stats[label] = (monster_stat(row[field]) if label in {"Life", "Defense", "Contact damage"}
+                                    else clean_wiki_value(row[field]))
             spawn_parts = [row.get(f) for f in ("spawn", "spawntime", "spawncondition") if row.get(f)]
             record = {
                 "id": "npc-" + re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-"),

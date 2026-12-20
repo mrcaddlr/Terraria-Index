@@ -3,38 +3,91 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#111315">
+<meta name="theme-color" content="#0c1233">
 <meta name="description" content="A searchable Terraria reference for item stats, crafting recipes, enemies, bosses, biomes, and game data.">
+<meta property="og:title" content="Terraria Index">
+<meta property="og:description" content="Item stats, crafting recipes, drops, enemies, bosses, and world data for Terraria.">
+<meta property="og:type" content="website">
+<meta name="referrer" content="no-referrer-when-downgrade">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b1030'/%3E%3Crect x='2' y='2' width='12' height='12' fill='%23ffd75a'/%3E%3Cpath d='M5 5h6v2H8.5v4h-2V7H5z' fill='%230b1030'/%3E%3C/svg%3E">
 <title>Terraria Index</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600&family=Silkscreen:wght@700&display=swap">
 <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
-<header class="site-header">
-  <a class="brand" href="./" aria-label="Terraria Index home"><span class="brand-mark">T</span><span><b>TERRARIA INDEX</b><small>GAME DATA REFERENCE</small></span></a>
-  <div class="header-meta"><span class="status-dot"></span><span id="database-status">Loading data…</span></div>
+<noscript><p class="noscript">Terraria Index needs JavaScript to load its data. The data files are still in the <code>data</code> folder if you want to read them directly.</p></noscript>
+<div class="sky" aria-hidden="true"></div>
+<header class="title-bar">
+  <a class="logo" href="./" aria-label="Terraria Index home">
+    <span class="logo-word">Terraria</span>
+    <span class="logo-sub">Index</span>
+  </a>
+  <p class="tagline">Item stats, crafting, drops, and world data</p>
+  <div class="status" role="status"><span class="status-gem" aria-hidden="true"></span><span id="database-status">Loading data…</span></div>
 </header>
-<main class="shell">
-  <section class="search-area">
-    <div class="page-intro"><p class="eyebrow">ITEMS · CRAFTING · WORLD DATA</p><h1>Terraria Index</h1><p class="intro-copy">A searchable reference for stats, recipes, drops, and game information.</p></div>
-    <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search items, creatures, recipes…" autocomplete="off"><kbd>/</kbd></label>
-  </section>
-  <section class="toolbar" aria-label="Reference controls">
-    <label class="control"><span>Category</span><select id="category"><option value="all">All categories</option></select></label>
-    <label class="control"><span>Sort</span><select id="sort"><option value="name">Name A–Z</option><option value="category">Category</option><option value="damage">Damage: high to low</option><option value="defense">Defense: high to low</option><option value="rarity">Rarity: high to low</option><option value="sell">Sell value: high to low</option></select></label>
-    <button id="clear" class="quiet-button" type="button">Reset</button>
-  </section>
-  <section class="content">
-    <div class="results-column">
-      <div class="results-heading"><div><p class="eyebrow" id="crumb">REFERENCE INDEX</p><h2 id="heading">All entries</h2></div><span id="count" class="result-count"></span></div>
-      <div id="entries" class="entries" aria-live="polite"></div>
-      <div id="empty" class="empty" hidden><b>No matching entries</b><p>Try another search or category.</p></div>
-      <div class="list-footer" id="list-footer"></div>
+
+<main class="layout">
+  <section class="panel inventory" aria-labelledby="heading">
+    <form class="toolbar" role="search" onsubmit="return false">
+      <label class="search-box">
+        <span class="visually-hidden">Search entries</span>
+        <input id="search" type="search" placeholder="Search items, creatures, recipes…" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <label class="control">
+        <span>Category</span>
+        <select id="category"><option value="all">All categories</option></select>
+      </label>
+      <label class="control" id="weapon-class-control" hidden>
+        <span>Weapon type</span>
+        <select id="weapon-class"><option value="all">All weapon types</option></select>
+      </label>
+      <label class="control">
+        <span>Sort</span>
+        <select id="sort">
+          <option value="name">Name A–Z</option>
+          <option value="category">Category</option>
+          <option value="damage">Damage, high to low</option>
+          <option value="defense">Defense, high to low</option>
+          <option value="rarity">Rarity, high to low</option>
+          <option value="sell">Sell value, high to low</option>
+        </select>
+      </label>
+      <button id="random" class="menu-button" type="button">Surprise me</button>
+      <button id="clear" class="menu-button" type="button">Reset</button>
+    </form>
+
+    <div class="panel-head">
+      <div>
+        <p class="crumb" id="crumb">Reference index</p>
+        <h2 id="heading">All entries</h2>
+      </div>
+      <span id="count" class="count" aria-live="polite"></span>
     </div>
 
+    <div id="entries" class="grid" aria-label="Entries">
+      <span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span><span class="slot-skeleton" aria-hidden="true"></span>
+    </div>
+    <div id="empty" class="empty" hidden><b>Nothing matches that.</b><p>Try another search or category.</p></div>
+    <p class="list-footer" id="list-footer"></p>
   </section>
-  <footer><span>Terraria Index</span><span>Unofficial fan reference. Not affiliated with Re-Logic.</span><span>Wiki text/data: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Game sprites © Re-Logic, used non-commercially with permission.</span><a href="https://terraria.wiki.gg/" target="_blank" rel="noopener">Sprite and data source: Terraria Wiki ↗</a></footer>
+
+  <aside class="panel details" id="details" aria-label="Entry details">
+    <div class="detail-empty">
+      <div class="detail-slot-large" aria-hidden="true"></div>
+      <h2>Select an entry</h2>
+      <p>Stats, recipes, drops, and other reference data appear here.</p>
+    </div>
+  </aside>
 </main>
-    <div class="detail-panel" id="details" role="dialog" aria-modal="true" aria-label="Entry details" aria-live="polite" hidden><div class="detail-empty"><p class="eyebrow">ENTRY DETAILS</p><h2>Select an entry</h2><p>Stats, recipes, drops, and other reference data appear here.</p></div></div>
+
+<footer class="site-footer">
+  <span>Terraria Index is an unofficial fan reference. It is not affiliated with Re-Logic.</span>
+  <span>Wiki text and data: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Any game art shown belongs to Re-Logic.</span>
+  <a href="https://terraria.wiki.gg/" target="_blank" rel="noopener">Source: Terraria Wiki ↗</a>
+</footer>
 <script src="./js/app.js"></script>
 </body>
 </html>
