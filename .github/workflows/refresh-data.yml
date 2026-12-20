@@ -6,6 +6,8 @@ on:
     branches: ["main"]
     paths:
       - "scripts/build_data.py"
+      - "scripts/build_sprites.py"
+      - "scripts/audit_sprites.py"
       - "scripts/test_data_parser.py"
       - ".github/workflows/refresh-data.yml"
 
@@ -42,6 +44,12 @@ jobs:
           WIKI_CONTACT: https://github.com/mrcaddlr/Terraria-Index
         run: python scripts/build_data.py
 
+      - name: Refresh exact sprite manifest
+        run: python scripts/build_sprites.py
+
+      - name: Audit sprite coverage
+        run: python scripts/audit_sprites.py
+
       - name: Validate generated database
         run: |
           python - <<'PY'
@@ -56,6 +64,10 @@ jobs:
           bosses = load("bosses")
           biomes = load("biomes")
           recipes = load("recipes")
+          meta = load("meta")
+          sprites = load("sprites")
+          if not isinstance(meta, list) or not meta or not isinstance(sprites, list):
+              raise SystemExit("Metadata or sprite manifest is invalid")
           if len(items) < 5000 or len(npcs) < 20:
               raise SystemExit("Database validation failed: item or town NPC data is incomplete")
           from collections import Counter
@@ -125,15 +137,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Stage generated files before rebasing so newly created data files
-          # are included in the autostash and cannot block the checkout.
-          git add -A data/
-          git pull --rebase --autostash origin main
-          git add -A data/
+          git add -A data/ SPRITE_AUDIT.md
           if git diff --cached --quiet; then
             echo "Database is already up to date."
           else
-            git commit -m "Populate Terraria reference database"
+            git commit -m "Refresh Terraria data and sprite manifest"
+            # Replay the generated-data commit on top of the latest main.
+            # If another workflow updated generated data meanwhile, keep this
+            # freshly generated version instead of applying a conflicted autostash.
+            git pull --rebase --strategy-option=theirs origin main
             git push origin HEAD:main
           fi
 
