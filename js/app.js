@@ -315,8 +315,8 @@ function spriteFor(x) {
       const robe = state.data.find((entry) => categoryOf(entry) === "armor"
         && compareKey(entry.name) === compareKey(`${wizardSet[1]} Robe`));
       if (robe) representatives.push(robe);
-    } else if (category === "vanity" && /\s+set$/i.test(plain(x.name))) {
-      const base = plain(x.name).replace(/\s+set$/i, "").toLowerCase() + " ";
+    } else if (category === "vanity" && /^(.+?) set(?:\s+\(.+\))?$/i.test(plain(x.name))) {
+      const base = plain(x.name).match(/^(.+?) set(?:\s+\(.+\))?$/i)[1].toLowerCase() + " ";
       representatives = state.data.filter((entry) => entry !== x && categoryOf(entry) === "vanity"
         && entry.$name.startsWith(base));
     }
@@ -667,8 +667,8 @@ function armorSetItems(x) {
           : "Headgear option · +60 maximum mana set bonus",
       });
     }
-  } else if (category === "vanity" && /\s+set$/i.test(plain(x.name))) {
-    const base = plain(x.name).replace(/\s+set$/i, "").toLowerCase() + " ";
+  } else if (category === "vanity" && /^(.+?) set(?:\s+\(.+\))?$/i.test(plain(x.name))) {
+    const base = plain(x.name).match(/^(.+?) set(?:\s+\(.+\))?$/i)[1].toLowerCase() + " ";
     pieces = state.data
       .filter((y) => y !== x && categoryOf(y) === "vanity" && y.$name.startsWith(base))
       .slice(0, 16)
@@ -687,6 +687,17 @@ function armorSetItems(x) {
     html: `<button type="button" class="inline-entry-link" data-entry-link="${esc(entry.id)}">${esc(plain(entry.name))}</button>`,
     meta,
   }));
+}
+
+function setDescription(x) {
+  const category = categoryOf(x);
+  if (category !== "armor" && category !== "vanity") return "";
+  const pieces = armorSetItems(x).map((piece) => piece.title).filter(Boolean);
+  if (!pieces.length) return "";
+  if (category === "vanity") {
+    return `A vanity set consisting of ${pieces.join(", ")}. These pieces change appearance only and do not provide combat stats.`;
+  }
+  return `An armor set consisting of ${pieces.join(", ")}. Its combined defense and any set effects are shown in the set details.`;
 }
 
 function usedIn(x) {
@@ -734,7 +745,7 @@ function renderDetail(x) {
   const panel = $("#details");
   const category = categoryOf(x);
   const name = plain(x.name);
-  const description = isGenericText(x.description) ? "" : plain(x.description);
+  const description = (isGenericText(x.description) ? "" : plain(x.description)) || setDescription(x);
   const related = (x.related || []).map((id) => state.index.get(String(id))).filter(Boolean).map((v) => ({
     title: plain(v.name), html: entryLink(v), meta: CATEGORY_NAMES[categoryOf(v)] || categoryOf(v),
   }));
