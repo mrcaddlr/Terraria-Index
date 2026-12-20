@@ -6,11 +6,7 @@ on:
     branches: ["main"]
     paths:
       - "scripts/build_sprites.py"
-      - "data/items.json"
-      - "data/items-refresh.json"
-      - "data/npcs.json"
-      - "data/enemies.json"
-      - "data/bosses.json"
+      - "data/**"
 
 permissions:
   contents: write
