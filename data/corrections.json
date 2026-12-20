@@ -2,7 +2,7 @@
   {
     "id": "item-27",
     "category": "seeds",
-    "description": "A seed used to grow trees.",
+    "description": "A seed used to grow trees. Acorns can be obtained by shaking trees, chopping them down, or buying them from the Dryad.",
     "stats": {
       "Type": "seeds · crafting material"
     },
@@ -30,6 +30,11 @@
         "source": "Pearlwood tree",
         "chance": "14.1429%",
         "quantity": "1–2"
+      },
+      {
+        "method": "Chopped from",
+        "source": "Trees",
+        "chance": "Chance per leaf patch"
       },
       {
         "method": "Sold by",
