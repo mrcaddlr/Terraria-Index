@@ -73,3 +73,7 @@ footer{display:flex;gap:15px;align-items:center;border-top:1px solid var(--line)
   .search-area{gap:20px}
   .control select{min-width:130px}
 }
+
+/* Terraria Wiki sprites */
+.entry{min-height:48px}.entry-main{display:flex;align-items:center;gap:10px;min-width:0}.entry-sprite{width:32px;height:32px;flex:0 0 32px;object-fit:contain;image-rendering:pixelated}.entry-name{min-width:0}.detail-identity{display:flex;align-items:center;gap:14px;margin:12px 0 8px;min-height:48px}.detail-identity .detail-title{margin:0}.detail-sprite{width:48px;height:48px;flex:0 0 48px;object-fit:contain;image-rendering:pixelated}.entry-sprite[hidden],.detail-sprite[hidden]{display:none}
+@media(max-width:480px){.entry-sprite{width:30px;height:30px;flex-basis:30px}.detail-sprite{width:42px;height:42px;flex-basis:42px}}
