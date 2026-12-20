@@ -170,6 +170,30 @@ class SegmentedEntityComponentTests(unittest.TestCase):
             {"Blood Eel Head", "Blood Eel Body", "Blood Eel Tail"},
         )
 
+    def test_numbered_body_segments_merge_but_eye_variants_do_not(self):
+        from scripts.build_data import merge_entity_components
+
+        dragon_parts = [
+            {"id": "npc-phantasm-dragon-phantasm-dragon-head",
+             "name": "Phantasm Dragon (Phantasm Dragon Head)",
+             "category": "enemies", "stats": {}},
+            {"id": "npc-phantasm-dragon-phantasm-dragon-body-1",
+             "name": "Phantasm Dragon (Phantasm Dragon Body 1)",
+             "category": "enemies", "stats": {}},
+            {"id": "npc-phantasm-dragon-phantasm-dragon-body-2",
+             "name": "Phantasm Dragon (Phantasm Dragon Body 2)",
+             "category": "enemies", "stats": {}},
+        ]
+        demon_eye = {
+            "id": "npc-demon-eye-cataract-eye", "name": "Demon Eye (Cataract Eye)",
+            "category": "enemies", "stats": {},
+        }
+        result = merge_entity_components([*dragon_parts, demon_eye])
+        self.assertEqual(len(result), 2)
+        dragon = next(row for row in result if row["name"] == "Phantasm Dragon")
+        self.assertEqual(len(dragon["variants"]), 3)
+        self.assertIn(demon_eye, result)
+
     def test_segment_parts_merge_into_existing_boss_without_duplicate(self):
         from scripts.build_data import merge_entity_components
 
