@@ -12,7 +12,7 @@ import json
 import re
 import time
 from pathlib import Path
-from urllib.parse import unquote, urljoin, urlparse
+from urllib.parse import quote, unquote, urljoin, urlparse
 
 import requests
 
@@ -63,6 +63,9 @@ def load_entries() -> list[dict]:
             continue
         for entry in records:
             if not isinstance(entry, dict):
+                continue
+            category = str(entry.get("category") or "").casefold()
+            if category in {"weapons", "ammunition"} or path.stem in {"weapons", "ammunition"}:
                 continue
             title = page_title(entry)
             if not title:
@@ -116,7 +119,7 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
                 if not source:
                     continue
                 found[normalise(page.get("title"))] = {
-                    "url": urljoin(API, source),
+                    "url": "https://terraria.wiki.gg/wiki/Special:FilePath/" + quote(page.get("pageimage", ""), safe=""),
                     "imageTitle": page.get("pageimage", ""),
                     "pageTitle": page.get("title", ""),
                 }
