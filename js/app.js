@@ -249,8 +249,13 @@ async function load() {
   ];
 
   // Exclude bonus-only pseudo-entries even when they survive in legacy JSON files.
-  const visibleEntries = merged.filter((entry) =>
-    !/\b(?:armor\s+)?set\s+bonuses?\b/i.test(plain(entry.name)));
+  const visibleEntries = merged.filter((entry) => {
+    const category = String(entry.category || "").toLowerCase();
+    // Defense reference pages are mechanics, not standalone catalogue entries.
+    // Real items such as Aegis Fruit remain in their normal item category.
+    if (category === "defense") return false;
+    return !/\b(?:armor\s+)?set\s+bonuses?\b/i.test(plain(entry.name));
+  });
 
   state.data = visibleEntries.map((x) => {
     const fix = fixes.get(String(x.id));
