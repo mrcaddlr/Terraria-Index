@@ -178,17 +178,21 @@ body {
 /* ---------- Inventory grid ---------- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 76px), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(72px, 100%), 1fr));
   gap: 7px;
   padding: 4px;
   background: linear-gradient(180deg, #1a1e47, #14183a);
   box-shadow: inset 0 0 0 1px #0e1233;
   min-height: 120px;
+  width: 100%;
+  max-width: 100%;
+  align-content: start;
 }
 .grid[hidden] { display: none; }
 
 .slot-entry {
   position: relative;
+  isolation: isolate;
   z-index: 0;
   min-width: 0;
   min-height: 88px;
@@ -206,7 +210,7 @@ body {
   transition: none;
 }
 .slot-entry::before {
-  content: ""; position: absolute; inset: 4px;
+  content: ""; position: absolute; inset: 4px; z-index: 0;
   background: #33398a;
   box-shadow: inset 2px 2px 0 #2a2f74, inset -2px -2px 0 #4b53a4;
   pointer-events: none;
@@ -225,7 +229,7 @@ body {
 .slot-entry .slot-sprite { width: 44px; height: 44px; object-fit: contain; image-rendering: pixelated; pointer-events: none; }
 .slot-entry .sprite-placeholder { width: 44px; height: 44px; font-size: 10px; }
 .slot-name {
-  position: relative; z-index: 1;
+  position: relative; z-index: 2;
   display: -webkit-box;
   width: 100%;
   overflow: hidden;
@@ -244,23 +248,23 @@ body {
 }
 .sprite-placeholder.large { width: 96px; height: 96px; font-size: 22px; }
 
-/* Tooltip shown when an inventory slot is hovered or focused. */
-.slot-entry::after {
-  content: attr(data-name);
-  position: fixed; left: var(--tooltip-left, 8px); top: var(--tooltip-top, 8px);
-  transform: translateX(-50%);
-  width: max-content; max-width: min(240px, calc(100vw - 16px));
+/* One floating tooltip appended to body, clamped to the viewport by JS. */
+.slot-tooltip {
+  position: fixed;
+  z-index: 9999;
+  width: max-content;
+  max-width: min(240px, calc(100vw - 16px));
   padding: 6px 10px;
   font: 16px/1.2 var(--body);
-  color: var(--rarity, #fff);
+  color: #fff;
   background: var(--tooltip-bg);
   box-shadow: 0 0 0 2px var(--tooltip-edge), inset 0 0 0 2px var(--tooltip-inner);
-  white-space: normal; text-align: center;
-  opacity: 0; visibility: hidden; pointer-events: none;
-  z-index: 5;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: center;
+  pointer-events: none;
 }
-.slot-entry:focus-visible::after { opacity: 1; visibility: visible; }
-.slot-entry:hover::after { opacity: 1; visibility: visible; }
+.slot-tooltip[hidden] { display: none; }
 
 .slot-skeleton {
   aspect-ratio: 1 / 1;
@@ -426,7 +430,7 @@ body {
   .panel { padding: 10px; }
   .panel-head { align-items: center; gap: 8px; }
   .panel-head h2 { font-size: 21px; }
-  .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 72px), 1fr)); gap: 5px; }
+  .grid { grid-template-columns: repeat(auto-fit, minmax(min(72px, 100%), 1fr)); gap: 5px; }
    .slot-entry .slot-sprite, .slot-entry .sprite-placeholder { width: 40px; height: 40px; }
   .detail-content { padding: 12px; }
   .tooltip-frame { padding: 12px; }
