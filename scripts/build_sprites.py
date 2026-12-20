@@ -544,6 +544,21 @@ def main() -> int:
     source_still_missing = [title for title in source_titles if normalise(title) not in source_art]
     if source_still_missing:
         source_art.update(file_images(session, source_still_missing))
+
+    # Some grouped creatures use a plural or redirected family page whose
+    # lead image is a valid representative, even though its filename differs
+    # from the family title (for example Pigron or Slimes). Use this fallback
+    # only for entries that explicitly contain variants, never for ordinary
+    # standalone entries or item collection pages.
+    grouped_source_titles = sorted({
+        source_page_title(entry)
+        for entry in missing_enemy_entries
+        if entry.get("variants") and source_page_title(entry)
+        and normalise(source_page_title(entry)) not in source_art
+    }, key=normalise)
+    if grouped_source_titles:
+        source_art.update(page_thumbnail_images(session, grouped_source_titles))
+
     family_mappings = 0
     for entry in missing_enemy_entries:
         source_title = source_page_title(entry)
