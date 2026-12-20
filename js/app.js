@@ -16,6 +16,8 @@ const CATEGORY_NAMES = {
 
 // Categories that hold inventory items. Their sprites must match the entry's own page.
 const CREATURE_CATEGORIES = new Set(["npcs", "enemies", "bosses"]);
+const SPRITE_TRACKED_CATEGORIES = new Set([...ITEM_CATEGORIES, ...CREATURE_CATEGORIES, "biomes", "buffs"]);
+const UNSUPPORTED_SPRITE_IDS = new Set(["item-3315"]);
 const ITEM_CATEGORIES = new Set([
   "items", "seeds", "weapons", "armor", "accessories", "tools", "ammunition", "tiles",
   "furniture", "materials", "consumables", "currency", "vanity", "fishing", "pets", "mounts",
@@ -113,7 +115,7 @@ const WEAPON_CLASS_ORDER = ["Melee", "Ranged", "Magic", "Summon", "Throwing", "U
 
 function belongs(x, category) {
   if (category === "all") return true;
-  if (category === "missing-sprites") return categoryOf(x) !== "recipes" && !spriteFor(x);
+  if (category === "missing-sprites") return SPRITE_TRACKED_CATEGORIES.has(categoryOf(x)) && !UNSUPPORTED_SPRITE_IDS.has(String(x.id)) && !spriteFor(x);
   return categoryOf(x) === category;
 }
 
@@ -298,7 +300,7 @@ function buildFilters() {
     if (c === "recipes") continue;
     counts.set(c, (counts.get(c) || 0) + 1);
   }
-  const missingSprites = state.data.filter((x) => categoryOf(x) !== "recipes" && !spriteFor(x)).length;
+  const missingSprites = state.data.filter((x) => SPRITE_TRACKED_CATEGORIES.has(categoryOf(x)) && !UNSUPPORTED_SPRITE_IDS.has(String(x.id)) && !spriteFor(x)).length;
   counts.set("missing-sprites", missingSprites);
   const categories = [...counts.keys()].sort((a, b) => (CATEGORY_NAMES[a] || a).localeCompare(CATEGORY_NAMES[b] || b));
   const total = [...counts.values()].reduce((sum, n) => sum + n, 0);
