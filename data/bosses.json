@@ -179,6 +179,34 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
     "category": "bosses",
     "summon": "Drop a Guide Voodoo Doll into lava in the Underworld while the Guide is alive.",
+    "variants": [
+      {
+        "id": "npc-wall-of-flesh-wall-of-flesh-eye",
+        "name": "Wall of Flesh Eye",
+        "stats": {
+          "Type": "boss",
+          "Life": "8000 · Expert 11200 · Master 14280",
+          "Defense": "0 · Expert 6",
+          "Contact damage": "50 · Expert 150 · Master 225",
+          "Environment": "The Underworld"
+        },
+        "description": "boss",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh"
+      },
+      {
+        "id": "npc-wall-of-flesh-wall-of-flesh-mouth",
+        "name": "Wall of Flesh Mouth",
+        "stats": {
+          "Type": "boss",
+          "Life": "8000 · Expert 11200 · Master 14280",
+          "Defense": "12 · Expert 18",
+          "Contact damage": "50 · Expert 150 · Master 225",
+          "Environment": "The Underworld"
+        },
+        "description": "boss",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -396,6 +424,47 @@
     "summon": "Break three Shadow Orbs, or use Worm Food in the Corruption.",
     "source": "Official Terraria Wiki",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
+    "variants": [
+      {
+        "id": "npc-eater-of-worlds-eater-of-worlds-body",
+        "name": "Eater of Worlds Body",
+        "stats": {
+          "Type": "boss Part",
+          "Life": "150 · Expert 210 · Master 268",
+          "Defense": "4 · Expert 6",
+          "Contact damage": "13 · Expert 21 · Master 31",
+          "Environment": "The Corruption"
+        },
+        "description": "boss Part",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds"
+      },
+      {
+        "id": "npc-eater-of-worlds-eater-of-worlds-head",
+        "name": "Eater of Worlds Head",
+        "stats": {
+          "Type": "boss Part",
+          "Life": "150 · Expert 210 · Master 268",
+          "Defense": "2 · Expert 4",
+          "Contact damage": "22 · Expert 48 · Master 73",
+          "Environment": "The Corruption"
+        },
+        "description": "boss Part",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds"
+      },
+      {
+        "id": "npc-eater-of-worlds-eater-of-worlds-tail",
+        "name": "Eater of Worlds Tail",
+        "stats": {
+          "Type": "boss Part",
+          "Life": "150 · Expert 210 · Master 268",
+          "Defense": "8 · Expert 10",
+          "Contact damage": "11 · Expert 18 · Master 26",
+          "Environment": "The Corruption"
+        },
+        "description": "boss Part",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds"
+      }
+    ],
     "stats": {
       "NPC ID": "13",
       "Contact damage": "22",
@@ -421,6 +490,34 @@
     "summon": "Speak to the Old Man at the Dungeon entrance at night and choose the curse option.",
     "source": "Official Terraria Wiki",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron",
+    "variants": [
+      {
+        "id": "npc-skeletron-skeletron-hand",
+        "name": "Skeletron Hand",
+        "stats": {
+          "Type": "boss Part",
+          "Life": "600 · Expert 1560 · Master 1989",
+          "Defense": "14",
+          "Contact damage": "20 · Expert 44 · Master 66",
+          "Environment": "Dungeon entrance+Night"
+        },
+        "description": "boss Part",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron"
+      },
+      {
+        "id": "npc-skeletron-skeletron-head",
+        "name": "Skeletron Head",
+        "stats": {
+          "Type": "boss",
+          "Life": "4400 · Expert 8800 · Master 11220",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "32 · Expert 70 · Master 106",
+          "Environment": "Dungeon entrance+Night"
+        },
+        "description": "boss",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron"
+      }
+    ],
     "stats": {
       "NPC ID": "35",
       "Contact damage": "32",
@@ -471,6 +568,47 @@
     "summon": "Use a Mechanical Worm at night, or meet its natural spawn conditions.",
     "source": "Official Terraria Wiki",
     "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer",
+    "variants": [
+      {
+        "id": "npc-the-destroyer-the-destroyer-body",
+        "name": "The Destroyer Body",
+        "stats": {
+          "Type": "boss Part^burrowing Enemy",
+          "Life": "80000 · Expert 120000 · Master 153000",
+          "Defense": "30",
+          "Contact damage": "55 · Expert 94 · Master 140",
+          "Environment": "Surface+Night/Space+Night"
+        },
+        "description": "boss Part^burrowing Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer"
+      },
+      {
+        "id": "npc-the-destroyer-the-destroyer-head",
+        "name": "The Destroyer Head",
+        "stats": {
+          "Type": "boss Part^burrowing Enemy",
+          "Life": "80000 · Expert 120000 · Master 153000",
+          "Defense": "0",
+          "Contact damage": "70 · Expert 280 · Master 420",
+          "Environment": "Surface+Night/Space+Night"
+        },
+        "description": "boss Part^burrowing Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer"
+      },
+      {
+        "id": "npc-the-destroyer-the-destroyer-tail",
+        "name": "The Destroyer Tail",
+        "stats": {
+          "Type": "boss Part^burrowing Enemy",
+          "Life": "80000 · Expert 120000 · Master 153000",
+          "Defense": "35",
+          "Contact damage": "40 · Expert 68 · Master 102",
+          "Environment": "Surface+Night/Space+Night"
+        },
+        "description": "boss Part^burrowing Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer"
+      }
+    ],
     "stats": {
       "NPC ID": "134",
       "Contact damage": "70",
@@ -496,6 +634,21 @@
     "summon": "Use a Lihzahrd Power Cell at the Lihzahrd Altar in the Jungle Temple.",
     "source": "Official Terraria Wiki",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
+    "variants": [
+      {
+        "id": "npc-golem-golem-body",
+        "name": "Golem Body",
+        "stats": {
+          "Type": "boss Part",
+          "Life": "15000 · Expert 22500 · Master 28687",
+          "Defense": "26",
+          "Contact damage": "72 · Expert 115 · Master 173",
+          "Environment": "Jungle Temple"
+        },
+        "description": "boss Part",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Golem"
+      }
+    ],
     "stats": {
       "NPC ID": "245",
       "Contact damage": "72",

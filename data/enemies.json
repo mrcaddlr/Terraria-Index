@@ -1576,51 +1576,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-dune-splicer-dune-splicer-head",
-    "name": "Dune Splicer (Dune Splicer Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "18",
-      "Contact damage": "58 · Expert 116 · Master 174",
-      "Environment": "Underground Desert/Sandstorm"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-dune-splicer-dune-splicer-body",
-    "name": "Dune Splicer (Dune Splicer Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "28",
-      "Contact damage": "54 · Expert 108 · Master 162",
-      "Environment": "Underground Desert/Sandstorm"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-dune-splicer-dune-splicer-tail",
-    "name": "Dune Splicer (Dune Splicer Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "34",
-      "Contact damage": "50 · Expert 100 · Master 150",
-      "Environment": "Underground Desert/Sandstorm"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer",
-    "category": "enemies"
-  },
-  {
     "id": "npc-chaos-ball",
     "name": "Chaos Ball",
     "description": "projectile NPC",
@@ -3572,51 +3527,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-milkyway-weaver-milkyway-weaver-head",
-    "name": "Milkyway Weaver (Milkyway Weaver Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "1200 · Expert 2400 · Master 3600",
-      "Defense": "10",
-      "Contact damage": "80 · Expert 160 · Master 240",
-      "Environment": "Lunar Events"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-milkyway-weaver-milkyway-weaver-body",
-    "name": "Milkyway Weaver (Milkyway Weaver Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "0",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Lunar Events"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-milkyway-weaver-milkyway-weaver-tail",
-    "name": "Milkyway Weaver (Milkyway Weaver Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "0",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Lunar Events"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver",
-    "category": "enemies"
-  },
-  {
     "id": "npc-predictor",
     "name": "Predictor",
     "description": "enemy",
@@ -4074,51 +3984,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton_Archer",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-tomb-crawler-tomb-crawler-head",
-    "name": "Tomb Crawler (Tomb Crawler Head)",
-    "description": "burrowing Enemy",
-    "stats": {
-      "Type": "burrowing Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "0",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Underground Desert/Sandstorm"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-tomb-crawler-tomb-crawler-body",
-    "name": "Tomb Crawler (Tomb Crawler Body)",
-    "description": "burrowing Enemy",
-    "stats": {
-      "Type": "burrowing Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "12 · Expert 12",
-      "Contact damage": "7 · Expert 14 · Master 21",
-      "Environment": "Underground Desert/Sandstorm"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-tomb-crawler-tomb-crawler-tail",
-    "name": "Tomb Crawler (Tomb Crawler Tail)",
-    "description": "burrowing Enemy",
-    "stats": {
-      "Type": "burrowing Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "14 · Expert 14",
-      "Contact damage": "7 · Expert 14 · Master 21",
-      "Environment": "Underground Desert/Sandstorm"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler",
-    "category": "enemies"
   },
   {
     "id": "npc-flying-fish",
@@ -4593,96 +4458,6 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-giant-worm-giant-worm-head",
-    "name": "Giant Worm (Giant Worm Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "30 · Expert 60 · Master 90",
-      "Defense": "0",
-      "Contact damage": "8 · Expert 16 · Master 24",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-giant-worm-giant-worm-body",
-    "name": "Giant Worm (Giant Worm Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "30 · Expert 60 · Master 90",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "4 · Expert 8 · Master 12",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-giant-worm-giant-worm-tail",
-    "name": "Giant Worm (Giant Worm Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "30 · Expert 60 · Master 90",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "4 · Expert 8 · Master 12",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-digger-digger-head",
-    "name": "Digger (Digger Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "200 · Expert 400 · Master 600",
-      "Defense": "10",
-      "Contact damage": "45 · Expert 90 · Master 135",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Digger",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-digger-digger-body",
-    "name": "Digger (Digger Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "200 · Expert 400 · Master 600",
-      "Defense": "20",
-      "Contact damage": "28 · Expert 56 · Master 84",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Digger",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-digger-digger-tail",
-    "name": "Digger (Digger Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "200 · Expert 400 · Master 600",
-      "Defense": "30",
-      "Contact damage": "26 · Expert 52 · Master 78",
-      "Environment": "Underground/Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Digger",
     "category": "enemies"
   },
   {
@@ -6316,186 +6091,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-phantasm-dragon-phantasm-dragon-head",
-    "name": "Phantasm Dragon (Phantasm Dragon Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 15000 · Master 19125",
-      "Defense": "15",
-      "Contact damage": "100 · Expert 150 · Master 225",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-phantasm-dragon-phantasm-dragon-body-1",
-    "name": "Phantasm Dragon (Phantasm Dragon Body 1)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 15000 · Master 19125",
-      "Defense": "30",
-      "Contact damage": "50 · Expert 75 · Master 112",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-phantasm-dragon-phantasm-dragon-body-2",
-    "name": "Phantasm Dragon (Phantasm Dragon Body 2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 15000 · Master 19125",
-      "Defense": "30",
-      "Contact damage": "50 · Expert 75 · Master 112",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-phantasm-dragon-phantasm-dragon-body-3",
-    "name": "Phantasm Dragon (Phantasm Dragon Body 3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 15000 · Master 19125",
-      "Defense": "30",
-      "Contact damage": "50 · Expert 75 · Master 112",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-phantasm-dragon-phantasm-dragon-body-4",
-    "name": "Phantasm Dragon (Phantasm Dragon Body 4)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 15000 · Master 19125",
-      "Defense": "30",
-      "Contact damage": "50 · Expert 75 · Master 112",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-phantasm-dragon-phantasm-dragon-tail",
-    "name": "Phantasm Dragon (Phantasm Dragon Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 15000 · Master 19125",
-      "Defense": "30",
-      "Contact damage": "50 · Expert 75 · Master 112",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-crawltipede-solar-crawltipede-head",
-    "name": "Crawltipede (Solar Crawltipede Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 20000 · Master 30000",
-      "Defense": "1000",
-      "Contact damage": "120 · Expert 240 · Master 360",
-      "Environment": "Lunar Events"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-crawltipede-solar-crawltipede-body",
-    "name": "Crawltipede (Solar Crawltipede Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 20000 · Master 30000",
-      "Defense": "1000",
-      "Contact damage": "80 · Expert 160 · Master 240",
-      "Environment": "Lunar Events"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-crawltipede-solar-crawltipede-tail",
-    "name": "Crawltipede (Solar Crawltipede Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "10000 · Expert 20000 · Master 30000",
-      "Defense": "0",
-      "Contact damage": "50 · Expert 100 · Master 150",
-      "Environment": "Lunar Events"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-bone-serpent-bone-serpent-head",
-    "name": "Bone Serpent (Bone Serpent Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "300 · Expert 600 · Master 900",
-      "Defense": "12",
-      "Contact damage": "36 · Expert 72 · Master 108",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-bone-serpent-bone-serpent-body",
-    "name": "Bone Serpent (Bone Serpent Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "300 · Expert 600 · Master 900",
-      "Defense": "18",
-      "Contact damage": "20 · Expert 40 · Master 60",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-bone-serpent-bone-serpent-tail",
-    "name": "Bone Serpent (Bone Serpent Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "300 · Expert 600 · Master 900",
-      "Defense": "18",
-      "Contact damage": "16 · Expert 32 · Master 48",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent",
-    "category": "enemies"
-  },
-  {
     "id": "npc-bone-biter",
     "name": "Bone Biter",
     "description": "enemy",
@@ -7991,51 +7586,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-the-destroyer-the-destroyer-head",
-    "name": "The Destroyer (The Destroyer Head)",
-    "description": "boss Part^burrowing Enemy",
-    "stats": {
-      "Type": "boss Part^burrowing Enemy",
-      "Life": "80000 · Expert 120000 · Master 153000",
-      "Defense": "0",
-      "Contact damage": "70 · Expert 280 · Master 420",
-      "Environment": "Surface+Night/Space+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-the-destroyer-the-destroyer-body",
-    "name": "The Destroyer (The Destroyer Body)",
-    "description": "boss Part^burrowing Enemy",
-    "stats": {
-      "Type": "boss Part^burrowing Enemy",
-      "Life": "80000 · Expert 120000 · Master 153000",
-      "Defense": "30",
-      "Contact damage": "55 · Expert 94 · Master 140",
-      "Environment": "Surface+Night/Space+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-the-destroyer-the-destroyer-tail",
-    "name": "The Destroyer (The Destroyer Tail)",
-    "description": "boss Part^burrowing Enemy",
-    "stats": {
-      "Type": "boss Part^burrowing Enemy",
-      "Life": "80000 · Expert 120000 · Master 153000",
-      "Defense": "35",
-      "Contact damage": "40 · Expert 68 · Master 102",
-      "Environment": "Surface+Night/Space+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Destroyer",
-    "category": "enemies"
-  },
-  {
     "id": "npc-pigron-corruption-pigron",
     "name": "Pigron (Corruption Pigron)",
     "description": "flying Enemy",
@@ -8708,96 +8258,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/The_Groom",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-wyvern-wyvern-head",
-    "name": "Wyvern (Wyvern Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "4000 · Expert 8000 · Master 12000",
-      "Defense": "10",
-      "Contact damage": "80 · Expert 160 · Master 240",
-      "Environment": "Space"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-wyvern-wyvern-legs",
-    "name": "Wyvern (Wyvern Legs)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "4000 · Expert 8000 · Master 12000",
-      "Defense": "20",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Space"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-wyvern-wyvern-body",
-    "name": "Wyvern (Wyvern Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "4000 · Expert 8000 · Master 12000",
-      "Defense": "20",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Space"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-wyvern-wyvern-body-2",
-    "name": "Wyvern (Wyvern Body 2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "4000 · Expert 8000 · Master 12000",
-      "Defense": "20",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Space"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-wyvern-wyvern-body-3",
-    "name": "Wyvern (Wyvern Body 3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "4000 · Expert 8000 · Master 12000",
-      "Defense": "20",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Space"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-wyvern-wyvern-tail",
-    "name": "Wyvern (Wyvern Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "4000 · Expert 8000 · Master 12000",
-      "Defense": "20",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Space"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
-    "category": "enemies"
   },
   {
     "id": "npc-dark-caster",
@@ -9512,51 +8972,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-leech-leech-head",
-    "name": "Leech (Leech Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "60 · Expert 96 · Master 144",
-      "Defense": "2",
-      "Contact damage": "26 · Expert 52 · Master 78",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Leech",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-leech-leech-body",
-    "name": "Leech (Leech Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "60 · Expert 96 · Master 144",
-      "Defense": "6",
-      "Contact damage": "22 · Expert 44 · Master 66",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Leech",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-leech-leech-tail",
-    "name": "Leech (Leech Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "60 · Expert 96 · Master 144",
-      "Defense": "10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Leech",
-    "category": "enemies"
-  },
-  {
     "id": "npc-giant-tortoise",
     "name": "Giant Tortoise",
     "description": "enemy",
@@ -9889,51 +9304,6 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Selenian",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-eater-of-worlds-eater-of-worlds-head",
-    "name": "Eater of Worlds (Eater of Worlds Head)",
-    "description": "boss Part",
-    "stats": {
-      "Type": "boss Part",
-      "Life": "150 · Expert 210 · Master 268",
-      "Defense": "2 · Expert 4",
-      "Contact damage": "22 · Expert 48 · Master 73",
-      "Environment": "The Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-eater-of-worlds-eater-of-worlds-body",
-    "name": "Eater of Worlds (Eater of Worlds Body)",
-    "description": "boss Part",
-    "stats": {
-      "Type": "boss Part",
-      "Life": "150 · Expert 210 · Master 268",
-      "Defense": "4 · Expert 6",
-      "Contact damage": "13 · Expert 21 · Master 31",
-      "Environment": "The Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-eater-of-worlds-eater-of-worlds-tail",
-    "name": "Eater of Worlds (Eater of Worlds Tail)",
-    "description": "boss Part",
-    "stats": {
-      "Type": "boss Part",
-      "Life": "150 · Expert 210 · Master 268",
-      "Defense": "8 · Expert 10",
-      "Contact damage": "11 · Expert 18 · Master 26",
-      "Environment": "The Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Worlds",
     "category": "enemies"
   },
   {
@@ -10609,6 +9979,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-golem-head-free-golem-head",
+        "name": "Free Golem Head",
+        "stats": {
+          "Type": "boss Part^invincible",
+          "Life": "16000 · Expert 24000 · Master 30600",
+          "Defense": "32",
+          "Contact damage": "80 · Expert 128 · Master 192",
+          "Environment": "Jungle Temple"
+        },
+        "description": "boss Part^invincible",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Golem"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -10642,36 +10027,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-golem-head-free-golem-head",
-    "name": "Golem Head (Free Golem Head)",
-    "description": "boss Part^invincible",
-    "stats": {
-      "Type": "boss Part^invincible",
-      "Life": "16000 · Expert 24000 · Master 30600",
-      "Defense": "32",
-      "Contact damage": "80 · Expert 128 · Master 192",
-      "Environment": "Jungle Temple"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-golem-golem-body",
-    "name": "Golem (Golem Body)",
-    "description": "boss Part",
-    "stats": {
-      "Type": "boss Part",
-      "Life": "15000 · Expert 22500 · Master 28687",
-      "Defense": "26",
-      "Contact damage": "72 · Expert 115 · Master 173",
-      "Environment": "Jungle Temple"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Golem",
-    "category": "enemies"
-  },
-  {
     "id": "npc-martian-saucer",
     "name": "Martian Saucer",
     "description": "boss",
@@ -10694,6 +10049,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-martian-saucer-martian-saucer-core",
+        "name": "Martian Saucer Core",
+        "stats": {
+          "Type": "flying Enemy^boss Part",
+          "Life": "17000 / 25500",
+          "Defense": "0",
+          "Contact damage": "160 · Expert 160 · Master 240",
+          "Environment": "Martian Madness"
+        },
+        "description": "flying Enemy^boss Part",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -10745,21 +10115,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-martian-saucer-martian-saucer-core",
-    "name": "Martian Saucer (Martian Saucer Core)",
-    "description": "flying Enemy^boss Part",
-    "stats": {
-      "Type": "flying Enemy^boss Part",
-      "Life": "17000 / 25500",
-      "Defense": "0",
-      "Contact damage": "160 · Expert 160 · Master 240",
-      "Environment": "Martian Madness"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Saucer",
-    "category": "enemies"
   },
   {
     "id": "npc-vampire-vampire-bat",
@@ -11221,51 +10576,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-blood-eel-blood-eel-head",
-    "name": "Blood Eel (Blood Eel Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "6000 · Expert 12000 · Master 18000",
-      "Defense": "0",
-      "Contact damage": "90 · Expert 180 · Master 270",
-      "Environment": "Blood Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-blood-eel-blood-eel-body",
-    "name": "Blood Eel (Blood Eel Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "6000 · Expert 12000 · Master 18000",
-      "Defense": "30",
-      "Contact damage": "60 · Expert 120 · Master 180",
-      "Environment": "Blood Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-blood-eel-blood-eel-tail",
-    "name": "Blood Eel (Blood Eel Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "6000 · Expert 12000 · Master 18000",
-      "Defense": "40",
-      "Contact damage": "50 · Expert 100 · Master 150",
-      "Environment": "Blood Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel",
-    "category": "enemies"
-  },
-  {
     "id": "npc-blood-crawler",
     "name": "Blood Crawler",
     "description": "enemy",
@@ -11516,51 +10826,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-devourer-devourer-head",
-    "name": "Devourer (Devourer Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "100 · Expert 200 · Master 300",
-      "Defense": "2",
-      "Contact damage": "31 · Expert 62 · Master 93",
-      "Environment": "The Corruption/Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-devourer-devourer-body",
-    "name": "Devourer (Devourer Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "100 · Expert 200 · Master 300",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "16 · Expert 32 · Master 48",
-      "Environment": "The Corruption/Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-devourer-devourer-tail",
-    "name": "Devourer (Devourer Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "100 · Expert 200 · Master 300",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "13 · Expert 26 · Master 39",
-      "Environment": "The Corruption/Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer",
-    "category": "enemies"
-  },
-  {
     "id": "npc-eater-of-souls",
     "name": "Eater of Souls",
     "description": "flying Enemy",
@@ -11729,51 +10994,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Slimer",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-world-feeder-world-feeder-head",
-    "name": "World Feeder (World Feeder Head)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "36",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "The Corruption/Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-world-feeder-world-feeder-body",
-    "name": "World Feeder (World Feeder Body)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "40",
-      "Contact damage": "55 · Expert 110 · Master 165",
-      "Environment": "The Corruption/Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-world-feeder-world-feeder-tail",
-    "name": "World Feeder (World Feeder Tail)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "44",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "The Corruption/Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder",
-    "category": "enemies"
   },
   {
     "id": "npc-ichor-sticker",
@@ -12970,36 +12190,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-wall-of-flesh-wall-of-flesh-eye",
-    "name": "Wall of Flesh (Wall of Flesh Eye)",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "8000 · Expert 11200 · Master 14280",
-      "Defense": "0 · Expert 6",
-      "Contact damage": "50 · Expert 150 · Master 225",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-wall-of-flesh-wall-of-flesh-mouth",
-    "name": "Wall of Flesh (Wall of Flesh Mouth)",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "8000 · Expert 11200 · Master 14280",
-      "Defense": "12 · Expert 18",
-      "Contact damage": "50 · Expert 150 · Master 225",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_of_Flesh",
-    "category": "enemies"
-  },
-  {
     "id": "npc-the-hungry-the-hungry-ii",
     "name": "The Hungry (The Hungry II)",
     "description": "flying Enemy",
@@ -13982,36 +13172,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-skeletron-skeletron-head",
-    "name": "Skeletron (Skeletron Head)",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "4400 · Expert 8800 · Master 11220",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "32 · Expert 70 · Master 106",
-      "Environment": "Dungeon entrance+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeletron-skeletron-hand",
-    "name": "Skeletron (Skeletron Hand)",
-    "description": "boss Part",
-    "stats": {
-      "Type": "boss Part",
-      "Life": "600 · Expert 1560 · Master 1989",
-      "Defense": "14",
-      "Contact damage": "20 · Expert 44 · Master 66",
-      "Environment": "Dungeon entrance+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeletron",
-    "category": "enemies"
-  },
-  {
     "id": "npc-town-bunny",
     "name": "Town Bunny",
     "description": "nPC",
@@ -14034,6 +13194,812 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Bunny",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
+  },
+  {
+    "id": "npc-dune-splicer",
+    "name": "Dune Splicer",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "500 · Expert 1000 · Master 1500",
+      "Defense": "18",
+      "Contact damage": "58 · Expert 116 · Master 174",
+      "Environment": "Underground Desert/Sandstorm"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-dune-splicer-dune-splicer-body",
+        "name": "Dune Splicer Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "28",
+          "Contact damage": "54 · Expert 108 · Master 162",
+          "Environment": "Underground Desert/Sandstorm"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer"
+      },
+      {
+        "id": "npc-dune-splicer-dune-splicer-head",
+        "name": "Dune Splicer Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "18",
+          "Contact damage": "58 · Expert 116 · Master 174",
+          "Environment": "Underground Desert/Sandstorm"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer"
+      },
+      {
+        "id": "npc-dune-splicer-dune-splicer-tail",
+        "name": "Dune Splicer Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "34",
+          "Contact damage": "50 · Expert 100 · Master 150",
+          "Environment": "Underground Desert/Sandstorm"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Dune_Splicer"
+      }
+    ]
+  },
+  {
+    "id": "npc-milkyway-weaver",
+    "name": "Milkyway Weaver",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "1200 · Expert 2400 · Master 3600",
+      "Defense": "10",
+      "Contact damage": "80 · Expert 160 · Master 240",
+      "Environment": "Lunar Events"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-milkyway-weaver-milkyway-weaver-body",
+        "name": "Milkyway Weaver Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "0",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Lunar Events"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver"
+      },
+      {
+        "id": "npc-milkyway-weaver-milkyway-weaver-head",
+        "name": "Milkyway Weaver Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "1200 · Expert 2400 · Master 3600",
+          "Defense": "10",
+          "Contact damage": "80 · Expert 160 · Master 240",
+          "Environment": "Lunar Events"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver"
+      },
+      {
+        "id": "npc-milkyway-weaver-milkyway-weaver-tail",
+        "name": "Milkyway Weaver Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "0",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Lunar Events"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Milkyway_Weaver"
+      }
+    ]
+  },
+  {
+    "id": "npc-tomb-crawler",
+    "name": "Tomb Crawler",
+    "category": "enemies",
+    "description": "burrowing Enemy",
+    "stats": {
+      "Type": "burrowing Enemy",
+      "Life": "60 · Expert 120 · Master 180",
+      "Defense": "0",
+      "Contact damage": "18 · Expert 36 · Master 54",
+      "Environment": "Underground Desert/Sandstorm"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-tomb-crawler-tomb-crawler-body",
+        "name": "Tomb Crawler Body",
+        "stats": {
+          "Type": "burrowing Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "12 · Expert 12",
+          "Contact damage": "7 · Expert 14 · Master 21",
+          "Environment": "Underground Desert/Sandstorm"
+        },
+        "description": "burrowing Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler"
+      },
+      {
+        "id": "npc-tomb-crawler-tomb-crawler-head",
+        "name": "Tomb Crawler Head",
+        "stats": {
+          "Type": "burrowing Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "0",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Underground Desert/Sandstorm"
+        },
+        "description": "burrowing Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler"
+      },
+      {
+        "id": "npc-tomb-crawler-tomb-crawler-tail",
+        "name": "Tomb Crawler Tail",
+        "stats": {
+          "Type": "burrowing Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "14 · Expert 14",
+          "Contact damage": "7 · Expert 14 · Master 21",
+          "Environment": "Underground Desert/Sandstorm"
+        },
+        "description": "burrowing Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Tomb_Crawler"
+      }
+    ]
+  },
+  {
+    "id": "npc-giant-worm",
+    "name": "Giant Worm",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "30 · Expert 60 · Master 90",
+      "Defense": "0",
+      "Contact damage": "8 · Expert 16 · Master 24",
+      "Environment": "Underground/Cavern"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-giant-worm-giant-worm-body",
+        "name": "Giant Worm Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "30 · Expert 60 · Master 90",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "4 · Expert 8 · Master 12",
+          "Environment": "Underground/Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm"
+      },
+      {
+        "id": "npc-giant-worm-giant-worm-head",
+        "name": "Giant Worm Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "30 · Expert 60 · Master 90",
+          "Defense": "0",
+          "Contact damage": "8 · Expert 16 · Master 24",
+          "Environment": "Underground/Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm"
+      },
+      {
+        "id": "npc-giant-worm-giant-worm-tail",
+        "name": "Giant Worm Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "30 · Expert 60 · Master 90",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "4 · Expert 8 · Master 12",
+          "Environment": "Underground/Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Giant_Worm"
+      }
+    ]
+  },
+  {
+    "id": "npc-digger",
+    "name": "Digger",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "200 · Expert 400 · Master 600",
+      "Defense": "10",
+      "Contact damage": "45 · Expert 90 · Master 135",
+      "Environment": "Underground/Cavern"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Digger",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-digger-digger-body",
+        "name": "Digger Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "200 · Expert 400 · Master 600",
+          "Defense": "20",
+          "Contact damage": "28 · Expert 56 · Master 84",
+          "Environment": "Underground/Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Digger"
+      },
+      {
+        "id": "npc-digger-digger-head",
+        "name": "Digger Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "200 · Expert 400 · Master 600",
+          "Defense": "10",
+          "Contact damage": "45 · Expert 90 · Master 135",
+          "Environment": "Underground/Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Digger"
+      },
+      {
+        "id": "npc-digger-digger-tail",
+        "name": "Digger Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "200 · Expert 400 · Master 600",
+          "Defense": "30",
+          "Contact damage": "26 · Expert 52 · Master 78",
+          "Environment": "Underground/Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Digger"
+      }
+    ]
+  },
+  {
+    "id": "npc-phantasm-dragon",
+    "name": "Phantasm Dragon",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "10000 · Expert 15000 · Master 19125",
+      "Defense": "15",
+      "Contact damage": "100 · Expert 150 · Master 225",
+      "Environment": "Dungeon entrance"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-phantasm-dragon-phantasm-dragon-body-1",
+        "name": "Phantasm Dragon Body 1",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 15000 · Master 19125",
+          "Defense": "30",
+          "Contact damage": "50 · Expert 75 · Master 112",
+          "Environment": "Dungeon entrance"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon"
+      },
+      {
+        "id": "npc-phantasm-dragon-phantasm-dragon-body-2",
+        "name": "Phantasm Dragon Body 2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 15000 · Master 19125",
+          "Defense": "30",
+          "Contact damage": "50 · Expert 75 · Master 112",
+          "Environment": "Dungeon entrance"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon"
+      },
+      {
+        "id": "npc-phantasm-dragon-phantasm-dragon-body-3",
+        "name": "Phantasm Dragon Body 3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 15000 · Master 19125",
+          "Defense": "30",
+          "Contact damage": "50 · Expert 75 · Master 112",
+          "Environment": "Dungeon entrance"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon"
+      },
+      {
+        "id": "npc-phantasm-dragon-phantasm-dragon-body-4",
+        "name": "Phantasm Dragon Body 4",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 15000 · Master 19125",
+          "Defense": "30",
+          "Contact damage": "50 · Expert 75 · Master 112",
+          "Environment": "Dungeon entrance"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon"
+      },
+      {
+        "id": "npc-phantasm-dragon-phantasm-dragon-head",
+        "name": "Phantasm Dragon Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 15000 · Master 19125",
+          "Defense": "15",
+          "Contact damage": "100 · Expert 150 · Master 225",
+          "Environment": "Dungeon entrance"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon"
+      },
+      {
+        "id": "npc-phantasm-dragon-phantasm-dragon-tail",
+        "name": "Phantasm Dragon Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 15000 · Master 19125",
+          "Defense": "30",
+          "Contact damage": "50 · Expert 75 · Master 112",
+          "Environment": "Dungeon entrance"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Phantasm_Dragon"
+      }
+    ]
+  },
+  {
+    "id": "npc-crawltipede",
+    "name": "Crawltipede",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "10000 · Expert 20000 · Master 30000",
+      "Defense": "1000",
+      "Contact damage": "120 · Expert 240 · Master 360",
+      "Environment": "Lunar Events"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-crawltipede-solar-crawltipede-body",
+        "name": "Solar Crawltipede Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 20000 · Master 30000",
+          "Defense": "1000",
+          "Contact damage": "80 · Expert 160 · Master 240",
+          "Environment": "Lunar Events"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede"
+      },
+      {
+        "id": "npc-crawltipede-solar-crawltipede-head",
+        "name": "Solar Crawltipede Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 20000 · Master 30000",
+          "Defense": "1000",
+          "Contact damage": "120 · Expert 240 · Master 360",
+          "Environment": "Lunar Events"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede"
+      },
+      {
+        "id": "npc-crawltipede-solar-crawltipede-tail",
+        "name": "Solar Crawltipede Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "10000 · Expert 20000 · Master 30000",
+          "Defense": "0",
+          "Contact damage": "50 · Expert 100 · Master 150",
+          "Environment": "Lunar Events"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Crawltipede"
+      }
+    ]
+  },
+  {
+    "id": "npc-bone-serpent",
+    "name": "Bone Serpent",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "300 · Expert 600 · Master 900",
+      "Defense": "12",
+      "Contact damage": "36 · Expert 72 · Master 108",
+      "Environment": "The Underworld"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-bone-serpent-bone-serpent-body",
+        "name": "Bone Serpent Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "300 · Expert 600 · Master 900",
+          "Defense": "18",
+          "Contact damage": "20 · Expert 40 · Master 60",
+          "Environment": "The Underworld"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent"
+      },
+      {
+        "id": "npc-bone-serpent-bone-serpent-head",
+        "name": "Bone Serpent Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "300 · Expert 600 · Master 900",
+          "Defense": "12",
+          "Contact damage": "36 · Expert 72 · Master 108",
+          "Environment": "The Underworld"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent"
+      },
+      {
+        "id": "npc-bone-serpent-bone-serpent-tail",
+        "name": "Bone Serpent Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "300 · Expert 600 · Master 900",
+          "Defense": "18",
+          "Contact damage": "16 · Expert 32 · Master 48",
+          "Environment": "The Underworld"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Bone_Serpent"
+      }
+    ]
+  },
+  {
+    "id": "npc-wyvern",
+    "name": "Wyvern",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "4000 · Expert 8000 · Master 12000",
+      "Defense": "10",
+      "Contact damage": "80 · Expert 160 · Master 240",
+      "Environment": "Space"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-wyvern-wyvern-body",
+        "name": "Wyvern Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "4000 · Expert 8000 · Master 12000",
+          "Defense": "20",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Space"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern"
+      },
+      {
+        "id": "npc-wyvern-wyvern-body-2",
+        "name": "Wyvern Body 2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "4000 · Expert 8000 · Master 12000",
+          "Defense": "20",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Space"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern"
+      },
+      {
+        "id": "npc-wyvern-wyvern-body-3",
+        "name": "Wyvern Body 3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "4000 · Expert 8000 · Master 12000",
+          "Defense": "20",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Space"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern"
+      },
+      {
+        "id": "npc-wyvern-wyvern-head",
+        "name": "Wyvern Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "4000 · Expert 8000 · Master 12000",
+          "Defense": "10",
+          "Contact damage": "80 · Expert 160 · Master 240",
+          "Environment": "Space"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern"
+      },
+      {
+        "id": "npc-wyvern-wyvern-legs",
+        "name": "Wyvern Legs",
+        "stats": {
+          "Type": "enemy",
+          "Life": "4000 · Expert 8000 · Master 12000",
+          "Defense": "20",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Space"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern"
+      },
+      {
+        "id": "npc-wyvern-wyvern-tail",
+        "name": "Wyvern Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "4000 · Expert 8000 · Master 12000",
+          "Defense": "20",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Space"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wyvern"
+      }
+    ]
+  },
+  {
+    "id": "npc-leech",
+    "name": "Leech",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "60 · Expert 96 · Master 144",
+      "Defense": "2",
+      "Contact damage": "26 · Expert 52 · Master 78",
+      "Environment": "The Underworld"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Leech",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-leech-leech-body",
+        "name": "Leech Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "60 · Expert 96 · Master 144",
+          "Defense": "6",
+          "Contact damage": "22 · Expert 44 · Master 66",
+          "Environment": "The Underworld"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Leech"
+      },
+      {
+        "id": "npc-leech-leech-head",
+        "name": "Leech Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "60 · Expert 96 · Master 144",
+          "Defense": "2",
+          "Contact damage": "26 · Expert 52 · Master 78",
+          "Environment": "The Underworld"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Leech"
+      },
+      {
+        "id": "npc-leech-leech-tail",
+        "name": "Leech Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "60 · Expert 96 · Master 144",
+          "Defense": "10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "The Underworld"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Leech"
+      }
+    ]
+  },
+  {
+    "id": "npc-blood-eel",
+    "name": "Blood Eel",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "6000 · Expert 12000 · Master 18000",
+      "Defense": "0",
+      "Contact damage": "90 · Expert 180 · Master 270",
+      "Environment": "Blood Moon"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-blood-eel-blood-eel-body",
+        "name": "Blood Eel Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "6000 · Expert 12000 · Master 18000",
+          "Defense": "30",
+          "Contact damage": "60 · Expert 120 · Master 180",
+          "Environment": "Blood Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel"
+      },
+      {
+        "id": "npc-blood-eel-blood-eel-head",
+        "name": "Blood Eel Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "6000 · Expert 12000 · Master 18000",
+          "Defense": "0",
+          "Contact damage": "90 · Expert 180 · Master 270",
+          "Environment": "Blood Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel"
+      },
+      {
+        "id": "npc-blood-eel-blood-eel-tail",
+        "name": "Blood Eel Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "6000 · Expert 12000 · Master 18000",
+          "Defense": "40",
+          "Contact damage": "50 · Expert 100 · Master 150",
+          "Environment": "Blood Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Eel"
+      }
+    ]
+  },
+  {
+    "id": "npc-devourer",
+    "name": "Devourer",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "100 · Expert 200 · Master 300",
+      "Defense": "2",
+      "Contact damage": "31 · Expert 62 · Master 93",
+      "Environment": "The Corruption/Underground Corruption"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-devourer-devourer-body",
+        "name": "Devourer Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "100 · Expert 200 · Master 300",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "16 · Expert 32 · Master 48",
+          "Environment": "The Corruption/Underground Corruption"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer"
+      },
+      {
+        "id": "npc-devourer-devourer-head",
+        "name": "Devourer Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "100 · Expert 200 · Master 300",
+          "Defense": "2",
+          "Contact damage": "31 · Expert 62 · Master 93",
+          "Environment": "The Corruption/Underground Corruption"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer"
+      },
+      {
+        "id": "npc-devourer-devourer-tail",
+        "name": "Devourer Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "100 · Expert 200 · Master 300",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "13 · Expert 26 · Master 39",
+          "Environment": "The Corruption/Underground Corruption"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Devourer"
+      }
+    ]
+  },
+  {
+    "id": "npc-world-feeder",
+    "name": "World Feeder",
+    "category": "enemies",
+    "description": "enemy",
+    "stats": {
+      "Type": "enemy",
+      "Life": "500 · Expert 1000 · Master 1500",
+      "Defense": "36",
+      "Contact damage": "70 · Expert 140 · Master 210",
+      "Environment": "The Corruption/Underground Corruption"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-world-feeder-world-feeder-body",
+        "name": "World Feeder Body",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "40",
+          "Contact damage": "55 · Expert 110 · Master 165",
+          "Environment": "The Corruption/Underground Corruption"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder"
+      },
+      {
+        "id": "npc-world-feeder-world-feeder-head",
+        "name": "World Feeder Head",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "36",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "The Corruption/Underground Corruption"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder"
+      },
+      {
+        "id": "npc-world-feeder-world-feeder-tail",
+        "name": "World Feeder Tail",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "44",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "The Corruption/Underground Corruption"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/World_Feeder"
+      }
+    ]
   },
   {
     "id": "npc-rusty-armored-bones",
