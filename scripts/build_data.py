@@ -739,6 +739,82 @@ def merge_entity_variants(items: list[dict]) -> list[dict]:
         log(f"  merged {removed} wall/parts entity variants into their base listings")
     return drop_set_bonus_listings(result)
 
+
+BONE_VARIANT = re.compile(
+    r"^(?P<family>Angry Bones|Blue Armored Bones|Rusty Armored Bones|Hell Armored Bones)\\s+\\((?P<variant>.+)\\)$",
+    re.I,
+)
+
+
+def merge_bone_family_variants(items: list[dict]) -> list[dict]:
+    """Keep bone enemy families as one entry while preserving each form's stats."""
+    families = {
+        "angry bones": ("Angry Bones", "npc-angry-bones"),
+        "blue armored bones": ("Blue Armored Bones", "npc-blue-armored-bones"),
+        "rusty armored bones": ("Rusty Armored Bones", "npc-rusty-armored-bones"),
+        "hell armored bones": ("Hell Armored Bones", "npc-hell-armored-bones"),
+    }
+    by_family = {}
+    for item in items:
+        if str(item.get("category") or "").casefold() != "enemies":
+            continue
+        name = clean_wiki_value(item.get("name", ""))
+        family_match = BONE_VARIANT.match(name)
+        family_key = (family_match.group("family") if family_match else name).casefold()
+        if family_key in families and not family_match:
+            by_family[family_key] = item
+
+    for key, (family_name, family_id) in families.items():
+        if key not in by_family:
+            source = next((item for item in items
+                if BONE_VARIANT.match(clean_wiki_value(item.get("name", "")))
+                and BONE_VARIANT.match(clean_wiki_value(item.get("name", ""))).group("family").casefold() == key), None)
+            if source is None:
+                continue
+            base = {
+                "id": family_id,
+                "name": family_name,
+                "category": "enemies",
+                "description": f"{family_name} variants found in the Dungeon.",
+                "stats": {},
+                "sourceUrl": "https://terraria.wiki.gg/wiki/" + family_name.replace(" ", "_"),
+            }
+            items.append(base)
+            by_family[key] = base
+
+    result = []
+    merged = 0
+    for item in items:
+        name = clean_wiki_value(item.get("name", ""))
+        match = BONE_VARIANT.match(name)
+        if not match or str(item.get("category") or "").casefold() != "enemies":
+            result.append(item)
+            continue
+        key = match.group("family").casefold()
+        base = by_family.get(key)
+        if base is None or base is item:
+            result.append(item)
+            continue
+        variant = {
+            "id": item.get("id"),
+            "name": match.group("variant").strip(),
+            "stats": item.get("stats") or {},
+        }
+        for field in ("description", "drops", "obtaining", "sourceUrl"):
+            if item.get(field):
+                variant[field] = item[field]
+        variants = base.setdefault("variants", [])
+        if not any(str(existing.get("id")) == str(variant.get("id")) for existing in variants):
+            variants.append(variant)
+        merged += 1
+
+    for base in by_family.values():
+        if isinstance(base.get("variants"), list):
+            base["variants"].sort(key=lambda row: str(row.get("name", "")).casefold())
+    if merged:
+        log(f"  consolidated {merged} Angry/Armored Bones variants into four family entries")
+    return result
+
 def apply_item_data_corrections(items: list[dict]) -> list[dict]:
     """Normalize armor labels, merge accessory modifier duplicates, and apply corrections."""
     items = merge_accessory_modifier_duplicates(items)
@@ -1283,7 +1359,7 @@ def build():
     items = drop_set_bonus_listings(items)
 
     # Collapse duplicate multi-form entity pages before importing supplemental stats.
-    merged_entities = merge_entity_variants(npcs + enemies + bosses)
+    merged_entities = merge_bone_family_variants(merge_entity_variants(npcs + enemies + bosses))
     npcs = [entry for entry in merged_entities if entry.get("category") == "npcs"]
     enemies = [entry for entry in merged_entities if entry.get("category") == "enemies"]
     bosses = [entry for entry in merged_entities if entry.get("category") == "bosses"]
