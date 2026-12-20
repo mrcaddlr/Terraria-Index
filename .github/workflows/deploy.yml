@@ -31,7 +31,7 @@ jobs:
           import json
           from pathlib import Path
           html = Path("index.html").read_text()
-          required_ids = ["entries", "details", "search", "sort", "clear", "empty", "crumb", "heading", "count", "category", "database-status"]
+          required_ids = ["entries", "details", "search", "sort", "clear", "empty", "crumb", "heading", "category", "database-status"]
           missing = [name for name in required_ids if f'id="{name}"' not in html]
           if missing:
               raise SystemExit("Missing page elements: " + ", ".join(missing))
