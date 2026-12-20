@@ -32,7 +32,7 @@ DELAY = 0.2
 THUMB_SIZE = 256  # 8x for 32px pixel art; rendered at 2x with pixelated scaling
 
 ITEM_SPRITE_CATEGORIES = {
-    "items", "seeds", "armor", "accessories", "tools",
+    "items", "seeds", "armor", "accessories", "tools", "weapons", "ammunition",
     "tiles", "furniture", "materials", "consumables", "currency", "vanity",
     "fishing", "pets", "mounts",
 }
@@ -71,7 +71,7 @@ def load_entries() -> list[dict]:
     """Load supported entries while keeping distinct names that share an ID."""
     merged: dict[tuple[str, str], dict] = {}
     for path in sorted(DATA.glob("*.json")):
-        if path.name in NON_ENTRY_FILES or path.name in {"weapons.json", "ammunition.json"}:
+        if path.name in NON_ENTRY_FILES:
             continue
         try:
             records = json.loads(path.read_text(encoding="utf-8"))
