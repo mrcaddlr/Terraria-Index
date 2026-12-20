@@ -199,7 +199,7 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: flex-start;
+  justify-content: center;
   gap: 3px;
   padding: 6px 3px 5px;
   color: inherit; font: inherit;
@@ -296,7 +296,16 @@ body {
   padding: 14px 16px;
   margin-bottom: 14px;
 }
-.detail-identity { display: flex; gap: 14px; align-items: center; margin-bottom: 10px; }
+ .detail-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.detail-identity > div:last-child { width: 100%; text-align: center; }
+.detail-title { text-align: center; overflow-wrap: anywhere; }
 .detail-sprite-slot {
   position: relative; flex: 0 0 auto;
   width: 84px; height: 84px; display: grid; place-items: center;
