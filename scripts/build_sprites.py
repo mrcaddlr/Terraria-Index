@@ -34,7 +34,7 @@ THUMB_SIZE = 256  # 8x for 32px pixel art; rendered at 2x with pixelated scaling
 ITEM_SPRITE_CATEGORIES = {
     "items", "seeds", "armor", "accessories", "tools",
     "tiles", "furniture", "materials", "consumables", "currency", "vanity", "buffs",
-    "fishing", "pets", "mounts",
+    "fishing", "pets", "mounts", "weapons", "ammunition",
 }
 # Creatures and bosses have artwork on their own pages, so they follow the same rules.
 CREATURE_SPRITE_CATEGORIES = {"npcs", "enemies", "bosses"}
@@ -158,7 +158,7 @@ def page_images(session: requests.Session, titles: list[str]) -> dict[str, dict]
 def file_images(session: requests.Session, titles: list[str]) -> dict[str, dict]:
     """Look for the entry's own File:<name>.png/.gif, used when the page shows a collection image."""
     result: dict[str, dict] = {}
-    for extension in ("png", "gif"):
+    for extension in ("png", "gif", "webp", "jpg", "jpeg"):
         remaining = [t for t in titles if normalise(t) not in result]
         for start in range(0, len(remaining), BATCH_SIZE):
             batch = remaining[start:start + BATCH_SIZE]
@@ -176,7 +176,7 @@ def file_images(session: requests.Session, titles: list[str]) -> dict[str, dict]
                 if not url or not file_name.startswith("File:"):
                     continue
                 base = file_name[len("File:"):]
-                entry_title = re.sub(r"\.(png|gif)$", "", base, flags=re.I)
+                entry_title = re.sub(r"\.(png|gif|webp|jpg|jpeg)$", "", base, flags=re.I)
                 result[normalise(entry_title)] = {"url": url, "imageTitle": base, "pageTitle": entry_title}
             time.sleep(DELAY)
     return result
