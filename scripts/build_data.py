@@ -2,8 +2,10 @@
 """Build the complete Terraria Index reference data from the Official Terraria Wiki Cargo API.
 
 All item types are queried. Recipe and drop queries are then
-restricted to the returned item names. Run this script only when refreshing the
-checked-in static database, not during ordinary site deployment.
+restricted to the returned item names. Entity variants are consolidated and
+armor set-bonus-only pseudo-entries are excluded before writing the catalogue.
+Run this script only when refreshing the checked-in static database, not during
+ordinary site deployment.
 """
 from __future__ import annotations
 
