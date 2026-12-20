@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Build exact, non-combat Terraria Wiki image URLs for Terraria Index.
+
+The site uses the Wiki's MediaWiki pageimages API to resolve each article's
+actual lead image. It does not guess filenames or copy copyrighted game art
+into this repository. Combat equipment and ammunition are intentionally
+excluded from the sprite manifest.
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+import time
+from pathlib import Path
+from urllib.parse import unquote, urljoin, urlparse
+
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data"
+API = "https://terraria.wiki.gg/api.php"
+UA = "TerrariaIndexSpriteManifest/1.0 (https://github.com/mrcaddlr/Terraria-Index)"
+BATCH_SIZE = 40
+DELAY = 0.2
+
+
+def log(message: str) -> None:
+    print(message, flush=True)
+
+
+def normalise(value: str) -> str:
+    return re.sub(r"\s+", " ", str(value or "").replace("_", " ")).strip().casefold()
+
+
+def page_title(entry: dict) -> str:
+    source = str(entry.get("sourceUrl") or "")
+    parsed = urlparse(source)
+    if parsed.netloc.endswith("terraria.wiki.gg") and "/wiki/" in parsed.path:
+        return unquote(parsed.path.split("/wiki/", 1)[1]).replace("_", " ").strip()
+    name = str(entry.get("name") or "")
+    name = re.sub(r"<[^>]*>", " ", name)
+    name = re.sub(
+        r"\[\[([^]|]+)\|?([^\]]*)\]\]",
+        lambda match: match.group(2) or match.group(1),
+        name,
+    )
+    return html.unescape(re.sub(r"\s+", " ", name)).strip()
+
+
+def load_entries() -> list[dict]:
+    merged: dict[str, dict] = {}
+    for filename in ("items.json", "items-refresh.json"):
+        path = DATA / filename
+        if not path.exists():
+            continue
+        for entry in json.loads(path.read_text(encoding="utf-8")):
+            category = str(entry.get("category") or "items").casefold()
+            if category in {"weapons", "ammunition"}:
+                continue
+            key = str(entry.get("id") or page_title(entry))
+            merged[key] = {**merged.get(key, {}), **entry}
+    for filename in ("npcs.json", "enemies.json", "bosses.json"):
+        path = DATA / filename
+        if not path.exists():
+            continue
+        for entry in json.loads(path.read_text(encoding="utf-8")):
+            key = str(entry.get("id") or page_title(entry))
+            merged[key] = {**merged.get(key, {}), **entry}
+    return [entry for entry in merged.values() if page_title(entry)]
+
+
+def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]:
+    params = {
+        "action": "query",
+        "format": "json",
+        "formatversion": "2",
+        "redirects": "1",
+        "prop": "pageimages",
+        "piprop": "thumbnail|name",
+        "pithumbsize": "128",
+        "titles": "|".join(titles),
+        "maxlag": "5",
+    }
+    last_error = None
+    for attempt in range(6):
+        try:
+            response = session.get(API, params=params, timeout=60)
+            if response.status_code == 429 or response.status_code in {500, 502, 503, 504}:
+                wait = min(30 * (attempt + 1), 120)
+                log(f"Wiki API returned {response.status_code}; retrying in {wait}s.")
+                time.sleep(wait)
+                continue
+            response.raise_for_status()
+            payload = response.json()
+            if "error" in payload:
+                raise RuntimeError(str(payload["error"]))
+            query = payload.get("query", {})
+            aliases = {}
+            for alias in query.get("normalized", []) + query.get("redirects", []):
+                aliases[normalise(alias.get("from"))] = normalise(alias.get("to"))
+
+            def resolve(title: str) -> str:
+                value = normalise(title)
+                seen = set()
+                while value in aliases and value not in seen:
+                    seen.add(value)
+                    value = aliases[value]
+                return value
+
+            found = {}
+            for page in query.get("pages", []):
+                thumbnail = page.get("thumbnail") or {}
+                source = thumbnail.get("source")
+                if not source:
+                    continue
+                found[normalise(page.get("title"))] = {
+                    "url": urljoin(API, source),
+                    "imageTitle": page.get("pageimage", ""),
+                    "pageTitle": page.get("title", ""),
+                }
+            return {title: found.get(resolve(title), {}) for title in titles}
+        except (requests.RequestException, ValueError, RuntimeError) as exc:
+            last_error = exc
+            if attempt < 5:
+                time.sleep(min(5 * (attempt + 1), 30))
+    raise RuntimeError(f"Wiki API request failed: {last_error}")
+
+
+def main() -> int:
+    entries = load_entries()
+    title_to_ids: dict[str, list[str]] = {}
+    for entry in entries:
+        title = page_title(entry)
+        title_to_ids.setdefault(normalise(title), []).append(str(entry.get("id") or title))
+
+    titles = sorted({page_title(entry) for entry in entries}, key=normalise)
+    session = requests.Session()
+    session.headers.update({"User-Agent": UA})
+    manifest: dict[str, dict] = {}
+    missing = 0
+
+    for start in range(0, len(titles), BATCH_SIZE):
+        batch = titles[start:start + BATCH_SIZE]
+        results = fetch_batch(session, batch)
+        for title, result in results.items():
+            if not result.get("url"):
+                missing += len(title_to_ids.get(normalise(title), []))
+                continue
+            for entry_id in title_to_ids.get(normalise(title), []):
+                manifest[entry_id] = {
+                    "id": entry_id,
+                    "url": result["url"],
+                    "imageTitle": result.get("imageTitle", ""),
+                    "pageTitle": result.get("pageTitle", title),
+                    "sourceUrl": "https://terraria.wiki.gg/wiki/" + result.get("pageTitle", title).replace(" ", "_"),
+                }
+        log(f"Resolved {min(start + len(batch), len(titles))}/{len(titles)} article images.")
+        time.sleep(DELAY)
+
+    output = [manifest[key] for key in sorted(manifest)]
+    DATA.mkdir(parents=True, exist_ok=True)
+    target = DATA / "sprites.json"
+    target.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+    log(f"Wrote {len(output)} exact image mappings to {target.relative_to(ROOT)}; {missing} entries have no page image.")
+    if not output:
+        raise RuntimeError("No sprites were resolved; refusing to replace the manifest with an empty file.")
+    return 0
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as exc:
+        log(f"Sprite manifest build failed: {exc}")
+        raise
