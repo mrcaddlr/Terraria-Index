@@ -824,7 +824,7 @@ def merge_entity_components(items: list[dict]) -> list[dict]:
     return result
 
 BONE_VARIANT = re.compile(
-    r"^(?P<family>Angry Bones|Blue Armored Bones|Rusty Armored Bones|Hell Armored Bones)\s+\((?P<variant>.+)\)$",
+    r"^(?P<family>Angry Bones|Armored Skeleton|Blue Armored Bones|Rusty Armored Bones|Hell Armored Bones)\s+\((?P<variant>.+)\)$",
     re.I,
 )
 
@@ -833,6 +833,7 @@ def merge_bone_family_variants(items: list[dict]) -> list[dict]:
     """Keep bone enemy families as one entry while preserving each form's stats."""
     families = {
         "angry bones": ("Angry Bones", "npc-angry-bones"),
+        "armored skeleton": ("Armored Skeleton", "npc-armored-skeleton"),
         "blue armored bones": ("Blue Armored Bones", "npc-blue-armored-bones"),
         "rusty armored bones": ("Rusty Armored Bones", "npc-rusty-armored-bones"),
         "hell armored bones": ("Hell Armored Bones", "npc-hell-armored-bones"),
@@ -892,10 +893,29 @@ def merge_bone_family_variants(items: list[dict]) -> list[dict]:
         merged += 1
 
     for base in by_family.values():
-        if isinstance(base.get("variants"), list):
-            base["variants"].sort(key=lambda row: str(row.get("name", "")).casefold())
+        variants = base.get("variants")
+        if isinstance(variants, list):
+            variants.sort(key=lambda row: str(row.get("name", "")).casefold())
+            # Family pages such as Rusty Armored Bones have no separate root
+            # creature row. Preserve only facts shared by every form instead
+            # of leaving the family entry completely blank or copying one
+            # variant's different combat values onto the whole family.
+            variant_stats = [
+                row.get("stats") for row in variants
+                if isinstance(row.get("stats"), dict) and row.get("stats")
+            ]
+            if variant_stats:
+                common = dict(variant_stats[0])
+                for stats in variant_stats[1:]:
+                    common = {
+                        key: value for key, value in common.items()
+                        if stats.get(key) == value
+                    }
+                target_stats = base.setdefault("stats", {})
+                for key, value in common.items():
+                    target_stats.setdefault(key, value)
     if merged:
-        log(f"  consolidated {merged} Angry/Armored Bones variants into four family entries")
+        log(f"  consolidated {merged} Angry/Armored Bones/Skeleton variants into family entries")
     return result
 
 def apply_item_data_corrections(items: list[dict]) -> list[dict]:
