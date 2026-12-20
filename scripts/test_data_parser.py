@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.build_data import deduplicate_item_ids, parse_cargo_recipe_ingredients
+from scripts.build_data import apply_item_data_corrections, deduplicate_item_ids, parse_cargo_recipe_ingredients
 
 
 class RecipeIngredientParserTests(unittest.TestCase):
@@ -77,6 +77,25 @@ class ItemIdDeduplicationTests(unittest.TestCase):
         self.assertEqual(len(result), 2)
         self.assertEqual(len({row["id"] for row in result}), 2)
         self.assertEqual(result[1]["id"], "item-100-another-item")
+
+
+
+class GlobalItemCorrectionTests(unittest.TestCase):
+    def test_acorn_correction_is_applied_to_refreshed_data(self):
+        rows = [{
+            "id": "item-27", "name": "Acorn", "category": "items",
+            "description": "", "stats": {"Internal ID": "27", "Type": "material"},
+            "obtaining": [{"method": "Dropped by"}],
+        }, {
+            "id": "item-28", "name": "Unrelated item", "category": "items",
+        }]
+        result = apply_item_data_corrections(rows)
+        acorn = next(row for row in result if row["id"] == "item-27")
+        self.assertEqual(acorn["category"], "seeds")
+        self.assertEqual(acorn["stats"]["Type"], "seeds · crafting material")
+        self.assertTrue(all(row["method"] != "Chopped from" for row in acorn["obtaining"]))
+        self.assertTrue(any(row["method"] == "Sold by" and row["source"] == "Dryad" for row in acorn["obtaining"]))
+        self.assertEqual(next(row for row in result if row["id"] == "item-28")["category"], "items")
 
 
 if __name__ == "__main__":
