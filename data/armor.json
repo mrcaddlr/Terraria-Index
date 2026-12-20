@@ -1,11 +1,11 @@
 [
   {
     "id": "item-palm-wood-armor",
-    "name": "Palm Wood armor",
+    "name": "Palm Wood Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "4 (3+1) (set)"
@@ -22,10 +22,10 @@
     "id": "item-2513",
     "name": "Palm Wood Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "2513",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -53,10 +53,10 @@
     "id": "item-2512",
     "name": "Palm Wood Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "2512",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -84,10 +84,10 @@
     "id": "item-2514",
     "name": "Palm Wood Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "2514",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -113,11 +113,11 @@
   },
   {
     "id": "item-pearlwood-armor",
-    "name": "Pearlwood armor",
+    "name": "Pearlwood Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Hardmode": "1",
@@ -129,10 +129,10 @@
     "id": "item-737",
     "name": "Pearlwood Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "737",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "3"
@@ -154,10 +154,10 @@
     "id": "item-736",
     "name": "Pearlwood Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "736",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -179,10 +179,10 @@
     "id": "item-738",
     "name": "Pearlwood Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "738",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -204,10 +204,10 @@
     "id": "item-867",
     "name": "Green Cap",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "867",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "50 SC",
@@ -223,11 +223,11 @@
   },
   {
     "id": "item-rain-armor",
-    "name": "Rain armor",
+    "name": "Rain Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "4 SC (set)",
@@ -244,10 +244,10 @@
     "id": "item-1136",
     "name": "Rain Coat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "1136",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 SC",
@@ -271,10 +271,10 @@
     "id": "item-1135",
     "name": "Rain Hat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "1135",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 SC",
@@ -296,11 +296,11 @@
   },
   {
     "id": "item-pink-snow-armor",
-    "name": "Pink Snow armor",
+    "name": "Pink Snow Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 GC 40 SC (set)",
@@ -312,10 +312,10 @@
     "id": "item-979",
     "name": "Pink Snow Coat",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "979",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "80 SC",
@@ -333,10 +333,10 @@
     "id": "item-978",
     "name": "Pink Snow Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "978",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "1 GC",
@@ -354,10 +354,10 @@
     "id": "item-980",
     "name": "Pink Snow Pants",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "980",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "60 SC",
@@ -373,11 +373,11 @@
   },
   {
     "id": "item-snow-armor",
-    "name": "Snow armor",
+    "name": "Snow Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 GC 40 SC (set)",
@@ -389,10 +389,10 @@
     "id": "item-804",
     "name": "Snow Coat",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Armor crafting material.",
     "stats": {
       "Internal ID": "804",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "80 SC",
@@ -411,10 +411,10 @@
     "id": "item-803",
     "name": "Snow Hood",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Armor crafting material.",
     "stats": {
       "Internal ID": "803",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "1 GC",
@@ -433,10 +433,10 @@
     "id": "item-805",
     "name": "Snow Pants",
     "category": "armor",
-    "description": "armor^crafting material.",
+    "description": "Armor crafting material.",
     "stats": {
       "Internal ID": "805",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "60 SC",
@@ -453,11 +453,11 @@
   },
   {
     "id": "item-cactus-armor",
-    "name": "Cactus armor",
+    "name": "Cactus Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "1 SC 50 CC (set)",
@@ -469,10 +469,10 @@
     "id": "item-895",
     "name": "Cactus Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "895",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "60 CC",
@@ -495,10 +495,10 @@
     "id": "item-894",
     "name": "Cactus Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "894",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "40 CC",
@@ -521,10 +521,10 @@
     "id": "item-896",
     "name": "Cactus Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "896",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "50 CC",
@@ -550,7 +550,7 @@
     "description": "Improves vision",
     "stats": {
       "Internal ID": "3109",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "2",
       "Buy price": "5 GC",
@@ -578,11 +578,11 @@
   },
   {
     "id": "item-rich-mahogany-armor",
-    "name": "Rich Mahogany armor",
+    "name": "Rich Mahogany Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "4 (3+1) (set)"
@@ -593,10 +593,10 @@
     "id": "item-734",
     "name": "Rich Mahogany Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "734",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -618,10 +618,10 @@
     "id": "item-733",
     "name": "Rich Mahogany Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "733",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -643,10 +643,10 @@
     "id": "item-735",
     "name": "Rich Mahogany Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "735",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -666,11 +666,11 @@
   },
   {
     "id": "item-ash-wood-armor",
-    "name": "Ash Wood armor",
+    "name": "Ash Wood Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "7 (set)"
@@ -686,10 +686,10 @@
     "id": "item-5280",
     "name": "Ash Wood Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "5280",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "3"
@@ -716,10 +716,10 @@
     "id": "item-5279",
     "name": "Ash Wood Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "5279",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -746,10 +746,10 @@
     "id": "item-5281",
     "name": "Ash Wood Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "5281",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -774,11 +774,11 @@
   },
   {
     "id": "item-gladiator-armor",
-    "name": "Gladiator armor",
+    "name": "Gladiator Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "84 SC (set)",
@@ -795,10 +795,10 @@
     "id": "item-3188",
     "name": "Gladiator Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "3188",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "28 SC",
@@ -833,10 +833,10 @@
     "id": "item-3187",
     "name": "Gladiator Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "3187",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "35 SC",
@@ -871,10 +871,10 @@
     "id": "item-3189",
     "name": "Gladiator Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "3189",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "21 SC",
@@ -909,10 +909,10 @@
     "id": "item-879",
     "name": "Viking Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "879",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "50 SC",
@@ -929,11 +929,11 @@
   },
   {
     "id": "item-pumpkin-armor",
-    "name": "Pumpkin armor",
+    "name": "Pumpkin Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "7 (set)"
@@ -944,10 +944,10 @@
     "id": "item-1732",
     "name": "Pumpkin Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "1732",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "3"
@@ -969,10 +969,10 @@
     "id": "item-1731",
     "name": "Pumpkin Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "1731",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -994,10 +994,10 @@
     "id": "item-1733",
     "name": "Pumpkin Leggings",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "1733",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -1017,11 +1017,11 @@
   },
   {
     "id": "item-shadewood-armor",
-    "name": "Shadewood armor",
+    "name": "Shadewood Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "5 (4+1) (set)"
@@ -1032,10 +1032,10 @@
     "id": "item-925",
     "name": "Shadewood Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "925",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -1057,10 +1057,10 @@
     "id": "item-924",
     "name": "Shadewood Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "924",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -1082,10 +1082,10 @@
     "id": "item-926",
     "name": "Shadewood Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "926",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -1105,16 +1105,16 @@
   },
   {
     "id": "item-ancient-hallowed-armor",
-    "name": "Ancient Hallowed armor",
+    "name": "Ancient Hallowed Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "12 GC (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Ancient Hallowed Headgear.png|link=|Ancient Hallowed Headgear|20x16px]] : 31 / [[File:Ancient Hallowed Helmet.png|link=|Ancient Hallowed Helmet|20x16px]] : 35 / [[File:Ancient Hallowed Mask.png|link=|Ancient Hallowed Mask|20x16px]] : 50 / [[File:Ancient Hallowed Hood.png|link=|Ancient Hallowed Hood|20x16px]] : 27 (set)"
+      "Defense": "Ancient Hallowed Headgear: 31 / Ancient Hallowed Helmet: 35 / Ancient Hallowed Mask: 50 / Ancient Hallowed Hood: 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data",
     "platforms": [
@@ -1130,7 +1130,7 @@
     "description": "7% increased damage ; 8% increased movement speed",
     "stats": {
       "Internal ID": "4901",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "3 GC",
@@ -1162,7 +1162,7 @@
     "description": "7% increased critical strike chance",
     "stats": {
       "Internal ID": "4900",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "4 GC",
@@ -1194,7 +1194,7 @@
     "description": "15% increased ranged damage ; 8% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "4897",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 GC",
@@ -1226,7 +1226,7 @@
     "description": "10% increased melee damage and critical strike chance ; 10% increased melee speed",
     "stats": {
       "Internal ID": "4896",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 GC",
@@ -1258,7 +1258,7 @@
     "description": "Increases maximum mana by 100 ; 12% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "4898",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 GC",
@@ -1290,7 +1290,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "4899",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 GC",
@@ -1317,11 +1317,11 @@
   },
   {
     "id": "item-ancient-shadow-armor",
-    "name": "Ancient Shadow armor",
+    "name": "Ancient Shadow Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 GC 80 SC (set)",
@@ -1336,7 +1336,7 @@
     "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "957",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "60 SC",
@@ -1369,7 +1369,7 @@
     "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "956",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "75 SC",
@@ -1402,7 +1402,7 @@
     "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "958",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "45 SC",
@@ -1435,7 +1435,7 @@
     "description": "Increases summon damage by 5% ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "5068",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "2 GC 50 SC",
@@ -1460,11 +1460,11 @@
   },
   {
     "id": "item-tiki-armor",
-    "name": "Tiki armor",
+    "name": "Tiki Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "7",
       "Buy price": "1 PC 50 GC (set)",
@@ -1481,7 +1481,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "1160",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Buy price": "50 GC",
@@ -1498,7 +1498,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 10% ; Increases whip range by 10%",
     "stats": {
       "Internal ID": "1159",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Buy price": "50 GC",
@@ -1515,7 +1515,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "1161",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Buy price": "50 GC",
@@ -1527,11 +1527,11 @@
   },
   {
     "id": "item-boreal-wood-armor",
-    "name": "Boreal Wood armor",
+    "name": "Boreal Wood Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "4 (3+1) (set)"
@@ -1548,10 +1548,10 @@
     "id": "item-2510",
     "name": "Boreal Wood Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "2510",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -1579,10 +1579,10 @@
     "id": "item-2509",
     "name": "Boreal Wood Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "2509",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -1610,10 +1610,10 @@
     "id": "item-2511",
     "name": "Boreal Wood Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "2511",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -1639,11 +1639,11 @@
   },
   {
     "id": "item-meteor-armor",
-    "name": "Meteor armor",
+    "name": "Meteor Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "2 Gold 10 Silver (set)",
@@ -1658,7 +1658,7 @@
     "description": "9% increased magic damage",
     "stats": {
       "Internal ID": "124",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "60 Silver",
@@ -1693,7 +1693,7 @@
     "description": "9% increased magic damage",
     "stats": {
       "Internal ID": "123",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "90 Silver",
@@ -1728,7 +1728,7 @@
     "description": "9% increased magic damage",
     "stats": {
       "Internal ID": "125",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "60 Silver",
@@ -1758,11 +1758,11 @@
   },
   {
     "id": "item-spider-armor",
-    "name": "Spider armor",
+    "name": "Spider Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 25 Silver (set)",
@@ -1784,7 +1784,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 5%",
     "stats": {
       "Internal ID": "2371",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "75 Silver",
@@ -1826,7 +1826,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 5%",
     "stats": {
       "Internal ID": "2370",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "75 Silver",
@@ -1868,7 +1868,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 6%",
     "stats": {
       "Internal ID": "2372",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "75 Silver",
@@ -1905,11 +1905,11 @@
   },
   {
     "id": "item-wood-armor",
-    "name": "Wood armor",
+    "name": "Wood Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "3 (2+1) (set)"
@@ -1920,10 +1920,10 @@
     "id": "item-728",
     "name": "Wood Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "728",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -1945,10 +1945,10 @@
     "id": "item-727",
     "name": "Wood Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "727",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -1970,10 +1970,10 @@
     "id": "item-729",
     "name": "Wood Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "729",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0"
     },
@@ -1997,7 +1997,7 @@
     "description": "6% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2275",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Buy price": "3 Gold",
@@ -2026,7 +2026,7 @@
     "description": "Improves vision and provides light when worn ; 'The darkness holds no secrets for you'",
     "stats": {
       "Internal ID": "4008",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "2 Gold",
@@ -2059,7 +2059,7 @@
     "description": "Increases maximum mana by 80 ; 15% reduced mana cost ; Enchants gem-powered magic ; Diamonds shine brilliantly",
     "stats": {
       "Internal ID": "1287",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "3 Gold",
@@ -2080,7 +2080,7 @@
     "description": "Increases maximum mana by 60 ; 13% reduced mana cost ; Enchants gem-powered magic ; Ambers carve a path",
     "stats": {
       "Internal ID": "4256",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "3 Gold",
@@ -2106,7 +2106,7 @@
     "description": "Increases maximum mana by 60 ; 13% reduced mana cost ; Enchants gem-powered magic ; Rubies flash double",
     "stats": {
       "Internal ID": "1286",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "2 Gold 50 Silver",
@@ -2127,7 +2127,7 @@
     "description": "Increases maximum mana by 60 ; 11% reduced mana cost ; Enchants gem-powered magic ; Emeralds light the night",
     "stats": {
       "Internal ID": "1285",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "2 Gold",
@@ -2148,7 +2148,7 @@
     "description": "Increases maximum mana by 40 ; 9% reduced mana cost ; Enchants gem-powered magic ; Sapphires swirl in pairs",
     "stats": {
       "Internal ID": "1284",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold 50 Silver",
@@ -2169,7 +2169,7 @@
     "description": "Increases maximum mana by 40 ; 7% reduced mana cost ; Enchants gem-powered magic ; Topazes burst brightly",
     "stats": {
       "Internal ID": "1283",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "1 Gold",
@@ -2190,7 +2190,7 @@
     "description": "Increases maximum mana by 20 ; 5% reduced mana cost ; Enchants gem-powered magic ; Amethysts find their path",
     "stats": {
       "Internal ID": "1282",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "50 Silver"
@@ -2210,7 +2210,7 @@
     "description": "6% increased magic damage and critical strike chance ; 10% reduced mana cost",
     "stats": {
       "Internal ID": "2279",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Buy price": "3 Gold 50 Silver",
@@ -2229,12 +2229,12 @@
     "id": "item-mystic-wizard-set",
     "name": "Mystic Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 1 Gold 30 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 90 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
+      "Defense": "Magic Hat: 4 / Wizard Hat: 6 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2242,12 +2242,12 @@
     "id": "item-amethyst-wizard-set",
     "name": "Amethyst Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 1 Gold 10 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 70 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 2 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 4 (set)"
+      "Defense": "Magic Hat: 2 / Wizard Hat: 4 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2255,12 +2255,12 @@
     "id": "item-topaz-wizard-set",
     "name": "Topaz Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 1 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 1 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 5 (set)"
+      "Defense": "Magic Hat: 3 / Wizard Hat: 5 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2268,12 +2268,12 @@
     "id": "item-sapphire-wizard-set",
     "name": "Sapphire Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 2 Gold 10 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 1 Gold 70 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 5 (set)"
+      "Defense": "Magic Hat: 3 / Wizard Hat: 5 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2281,12 +2281,12 @@
     "id": "item-emerald-wizard-set",
     "name": "Emerald Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 2 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 2 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
+      "Defense": "Magic Hat: 4 / Wizard Hat: 6 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2294,12 +2294,12 @@
     "id": "item-ruby-wizard-set",
     "name": "Ruby Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 Gold 10 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 2 Gold 70 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 4 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 6 (set)"
+      "Defense": "Magic Hat: 4 / Wizard Hat: 6 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2307,12 +2307,12 @@
     "id": "item-amber-wizard-set",
     "name": "Amber Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 3 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 5 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 7 (set)"
+      "Defense": "Magic Hat: 5 / Wizard Hat: 7 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2320,12 +2320,12 @@
     "id": "item-diamond-wizard-set",
     "name": "Diamond Wizard set",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Sell price": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 3 Gold 60 Silver / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 3 Gold 20 Silver (set)",
-      "Defense": "[[File:Magic Hat.png|link=|Magic Hat|20x16px]] : 5 / [[File:Wizard Hat.png|link=|Wizard Hat|20x16px]] : 7 (set)"
+      "Defense": "Magic Hat: 5 / Wizard Hat: 7 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -2336,7 +2336,7 @@
     "description": "Greatly extends underwater breathing",
     "stats": {
       "Internal ID": "268",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "2 Silver",
@@ -2363,7 +2363,7 @@
     "description": "5% increased magic damage",
     "stats": {
       "Internal ID": "238",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "20 Silver",
@@ -2385,11 +2385,11 @@
   },
   {
     "id": "item-molten-armor",
-    "name": "Molten armor",
+    "name": "Molten Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "2 Gold 10 Silver (set)",
@@ -2404,7 +2404,7 @@
     "description": "7% increased melee damage",
     "stats": {
       "Internal ID": "232",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "60 Silver",
@@ -2430,7 +2430,7 @@
     "description": "7% increased melee critical strike chance",
     "stats": {
       "Internal ID": "231",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "90 Silver",
@@ -2456,7 +2456,7 @@
     "description": "7% increased melee speed",
     "stats": {
       "Internal ID": "233",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "60 Silver",
@@ -2477,11 +2477,11 @@
   },
   {
     "id": "item-ebonwood-armor",
-    "name": "Ebonwood armor",
+    "name": "Ebonwood Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "5 (4+1) (set)"
@@ -2492,10 +2492,10 @@
     "id": "item-731",
     "name": "Ebonwood Breastplate",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "731",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "2"
@@ -2517,10 +2517,10 @@
     "id": "item-730",
     "name": "Ebonwood Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "730",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -2542,10 +2542,10 @@
     "id": "item-732",
     "name": "Ebonwood Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "732",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Defense": "1"
@@ -2570,7 +2570,7 @@
     "description": "5% increased damage and critical strike chance ; 10% increased melee and movement speed",
     "stats": {
       "Internal ID": "2277",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Buy price": "2 Gold",
@@ -2592,7 +2592,7 @@
     "description": "Slightly increases mobility ; 'These might be Steve's'",
     "stats": {
       "Internal ID": "5001",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "2 Gold",
@@ -2607,11 +2607,11 @@
   },
   {
     "id": "item-captain-armor",
-    "name": "Captain armor",
+    "name": "Captain Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "7 Gold 50 Silver (set)",
@@ -2632,7 +2632,7 @@
     "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "5592",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 50 Silver",
@@ -2659,7 +2659,7 @@
     "description": "Increases fishing power by 5 ; 'You are the captain now'",
     "stats": {
       "Internal ID": "5591",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 50 Silver",
@@ -2686,7 +2686,7 @@
     "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "5593",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 50 Silver",
@@ -2708,11 +2708,11 @@
   },
   {
     "id": "item-angler-armor",
-    "name": "Angler armor",
+    "name": "Angler Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "3 Gold (set)",
@@ -2727,7 +2727,7 @@
     "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "2367",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold",
@@ -2742,7 +2742,7 @@
     "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "2368",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold",
@@ -2757,7 +2757,7 @@
     "description": "Increases fishing power by 5",
     "stats": {
       "Internal ID": "2369",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold",
@@ -2767,11 +2767,11 @@
   },
   {
     "id": "item-copper-armor",
-    "name": "Copper armor",
+    "name": "Copper Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "6 Silver (set)",
@@ -2783,10 +2783,10 @@
     "id": "item-80",
     "name": "Copper Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "80",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 Silver 50 Copper",
@@ -2818,10 +2818,10 @@
     "id": "item-89",
     "name": "Copper Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "89",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "1 Silver 50 Copper",
@@ -2853,10 +2853,10 @@
     "id": "item-76",
     "name": "Copper Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "76",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 Silver",
@@ -2886,11 +2886,11 @@
   },
   {
     "id": "item-tin-armor",
-    "name": "Tin armor",
+    "name": "Tin Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "9 Silver (set)",
@@ -2902,10 +2902,10 @@
     "id": "item-688",
     "name": "Tin Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "688",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "3 Silver 75 Copper",
@@ -2937,10 +2937,10 @@
     "id": "item-687",
     "name": "Tin Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "687",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 Silver 25 Copper",
@@ -2972,10 +2972,10 @@
     "id": "item-689",
     "name": "Tin Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "689",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "3 Silver",
@@ -3005,11 +3005,11 @@
   },
   {
     "id": "item-lead-armor",
-    "name": "Lead armor",
+    "name": "Lead Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "36 Silver (set)",
@@ -3021,10 +3021,10 @@
     "id": "item-691",
     "name": "Lead Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "691",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "15 Silver",
@@ -3056,10 +3056,10 @@
     "id": "item-690",
     "name": "Lead Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "690",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "9 Silver",
@@ -3091,10 +3091,10 @@
     "id": "item-692",
     "name": "Lead Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "692",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "12 Silver",
@@ -3124,11 +3124,11 @@
   },
   {
     "id": "item-silver-armor",
-    "name": "Silver armor",
+    "name": "Silver Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "60 Silver (set)",
@@ -3140,10 +3140,10 @@
     "id": "item-82",
     "name": "Silver Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "82",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "25 Silver",
@@ -3175,10 +3175,10 @@
     "id": "item-91",
     "name": "Silver Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "91",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "15 Silver",
@@ -3210,10 +3210,10 @@
     "id": "item-78",
     "name": "Silver Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "78",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "20 Silver",
@@ -3243,11 +3243,11 @@
   },
   {
     "id": "item-platinum-armor",
-    "name": "Platinum armor",
+    "name": "Platinum Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "1 Gold 80 Silver (set)",
@@ -3259,10 +3259,10 @@
     "id": "item-697",
     "name": "Platinum Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "697",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "75 Silver",
@@ -3294,10 +3294,10 @@
     "id": "item-696",
     "name": "Platinum Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "696",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "45 Silver",
@@ -3329,10 +3329,10 @@
     "id": "item-698",
     "name": "Platinum Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "698",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "60 Silver",
@@ -3362,11 +3362,11 @@
   },
   {
     "id": "item-mining-armor",
-    "name": "Mining armor",
+    "name": "Mining Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold (set)",
@@ -3381,7 +3381,7 @@
     "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "410",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "10 Silver",
@@ -3414,7 +3414,7 @@
     "description": "Provides light when worn",
     "stats": {
       "Internal ID": "88",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "1",
       "Buy price": "4 Gold",
@@ -3437,7 +3437,7 @@
     "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "411",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "10 Silver",
@@ -3465,16 +3465,16 @@
   },
   {
     "id": "item-cobalt-armor",
-    "name": "Cobalt armor",
+    "name": "Cobalt Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold 60 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Cobalt Hat.png|link=|Cobalt Hat|20x14px]] : 21 / [[File:Cobalt Helmet.png|link=|Cobalt Helmet|20x16px]] : 32 / [[File:Cobalt Mask.png|link=|Cobalt Mask|20x16px]] : 23 (set)"
+      "Defense": "Cobalt Hat: 21 / Cobalt Helmet: 32 / Cobalt Mask: 23 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3485,7 +3485,7 @@
     "description": "10% increased movement speed and 3% increased damage",
     "stats": {
       "Internal ID": "375",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "90 Silver",
@@ -3512,7 +3512,7 @@
     "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "374",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 20 Silver",
@@ -3539,7 +3539,7 @@
     "description": "10% increased ranged damage ; 10% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "373",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 50 Silver",
@@ -3566,7 +3566,7 @@
     "description": "10% increased movement speed ; 15% increased melee damage",
     "stats": {
       "Internal ID": "372",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 50 Silver",
@@ -3593,7 +3593,7 @@
     "description": "Increases maximum mana by 40 ; 10% increased magic damage ; 9% increased magic critical strike chance",
     "stats": {
       "Internal ID": "371",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 50 Silver",
@@ -3615,16 +3615,16 @@
   },
   {
     "id": "item-palladium-armor",
-    "name": "Palladium armor",
+    "name": "Palladium Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold 60 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Palladium Mask.png|link=|Palladium Mask|20x16px]] : 32 / [[File:Palladium Helmet.png|link=|Palladium Helmet|20x16px]] : 23 / [[File:Palladium Headgear.png|link=|Palladium Headgear|20x16px]] : 21 (set)"
+      "Defense": "Palladium Mask: 32 / Palladium Helmet: 23 / Palladium Headgear: 21 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3635,7 +3635,7 @@
     "description": "2% increased damage ; 1% increased critical strike chance",
     "stats": {
       "Internal ID": "1209",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "90 Silver",
@@ -3662,7 +3662,7 @@
     "description": "3% increased damage ; 2% increased critical strike chance",
     "stats": {
       "Internal ID": "1208",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 20 Silver",
@@ -3689,7 +3689,7 @@
     "description": "9% increased ranged damage ; 9% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1206",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 50 Silver",
@@ -3716,7 +3716,7 @@
     "description": "12% increased melee damage ; 12% increased melee speed",
     "stats": {
       "Internal ID": "1205",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 50 Silver",
@@ -3743,7 +3743,7 @@
     "description": "9% increased magic damage and critical strike chance ; Increases maximum mana by 60",
     "stats": {
       "Internal ID": "1207",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 50 Silver",
@@ -3765,16 +3765,16 @@
   },
   {
     "id": "item-mythril-armor",
-    "name": "Mythril armor",
+    "name": "Mythril Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "5 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Mythril Hood.png|link=|Mythril Hood|20x16px]] : 24 / [[File:Mythril Helmet.png|link=|Mythril Helmet|20x16px]] : 37 / [[File:Mythril Hat.png|link=|Mythril Hat|20x16px]] : 27 (set)"
+      "Defense": "Mythril Hood: 24 / Mythril Helmet: 37 / Mythril Hat: 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3785,7 +3785,7 @@
     "description": "10% increased critical strike chance",
     "stats": {
       "Internal ID": "380",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 35 Silver",
@@ -3812,7 +3812,7 @@
     "description": "7% increased damage",
     "stats": {
       "Internal ID": "379",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 80 Silver",
@@ -3839,7 +3839,7 @@
     "description": "8% increased melee critical strike chance ; 10% increased melee damage",
     "stats": {
       "Internal ID": "377",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 25 Silver",
@@ -3866,7 +3866,7 @@
     "description": "Increases maximum mana by 60 ; 15% increased magic damage",
     "stats": {
       "Internal ID": "376",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 25 Silver",
@@ -3893,7 +3893,7 @@
     "description": "12% increased ranged damage ; 7% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "378",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 25 Silver",
@@ -3915,16 +3915,16 @@
   },
   {
     "id": "item-orichalcum-armor",
-    "name": "Orichalcum armor",
+    "name": "Orichalcum Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "5 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Orichalcum Mask.png|link=|Orichalcum Mask|20x16px]] : 42 / [[File:Orichalcum Helmet.png|link=|Orichalcum Helmet|20x16px]] : 30 / [[File:Orichalcum Headgear.png|link=|Orichalcum Headgear|20x16px]] : 27 (set)"
+      "Defense": "Orichalcum Mask: 42 / Orichalcum Helmet: 30 / Orichalcum Headgear: 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -3935,7 +3935,7 @@
     "description": "8% increased damage and 11% increased movement speed",
     "stats": {
       "Internal ID": "1214",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 35 Silver",
@@ -3962,7 +3962,7 @@
     "description": "6% increased critical strike chance",
     "stats": {
       "Internal ID": "1213",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 80 Silver",
@@ -3989,7 +3989,7 @@
     "description": "11% increased melee damage and melee speed ; 7% increased movement speed",
     "stats": {
       "Internal ID": "1210",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 25 Silver",
@@ -4016,7 +4016,7 @@
     "description": "18% increased magic critical strike chance ; Increases maximum mana by 80",
     "stats": {
       "Internal ID": "1212",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 25 Silver",
@@ -4043,7 +4043,7 @@
     "description": "15% increased ranged critical strike chance ; 8% increased movement speed",
     "stats": {
       "Internal ID": "1211",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 25 Silver",
@@ -4065,16 +4065,16 @@
   },
   {
     "id": "item-titanium-armor",
-    "name": "Titanium armor",
+    "name": "Titanium Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "7 Gold 20 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Titanium Mask.png|link=|Titanium Mask|20x16px]] : 49 / [[File:Titanium Helmet.png|link=|Titanium Helmet|20x16px]] : 34 / [[File:Titanium Headgear.png|link=|Titanium Headgear|20x16px]] : 30 (set)"
+      "Defense": "Titanium Mask: 49 / Titanium Helmet: 34 / Titanium Headgear: 30 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -4085,7 +4085,7 @@
     "description": "3% increased damage and critical strike chance ; 6% increased movement speed",
     "stats": {
       "Internal ID": "1219",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 80 Silver",
@@ -4112,7 +4112,7 @@
     "description": "4% increased damage ; 3% increased critical strike chance",
     "stats": {
       "Internal ID": "1218",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 40 Silver",
@@ -4139,7 +4139,7 @@
     "description": "16% increased ranged damage ; 7% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1216",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold",
@@ -4166,7 +4166,7 @@
     "description": "9% increased melee damage and critical strike chance ; 9% increased melee speed",
     "stats": {
       "Internal ID": "1215",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold",
@@ -4193,7 +4193,7 @@
     "description": "16% increased magic damage and 7% increased magic critical strike chance ; Increases maximum mana by 100",
     "stats": {
       "Internal ID": "1217",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold",
@@ -4215,16 +4215,16 @@
   },
   {
     "id": "item-hallowed-armor",
-    "name": "Hallowed armor",
+    "name": "Hallowed Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "12 Gold (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Hallowed Headgear.png|link=|Hallowed Headgear|20x14px]] : 31 / [[File:Hallowed Helmet.png|link=|Hallowed Helmet|20x16px]] : 35 / [[File:Hallowed Mask.png|link=|Hallowed Mask|20x16px]] : 50 / [[File:Hallowed Hood.png|link=|Hallowed Hood|20x16px]] : 27 (set)"
+      "Defense": "Hallowed Headgear: 31 / Hallowed Helmet: 35 / Hallowed Mask: 50 / Hallowed Hood: 27 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -4235,7 +4235,7 @@
     "description": "7% increased damage ; 8% increased movement speed",
     "stats": {
       "Internal ID": "552",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "3 Gold",
@@ -4262,7 +4262,7 @@
     "description": "7% increased critical strike chance",
     "stats": {
       "Internal ID": "551",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "4 Gold",
@@ -4289,7 +4289,7 @@
     "description": "15% increased ranged damage ; 8% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "553",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 Gold",
@@ -4316,7 +4316,7 @@
     "description": "10% increased melee damage and critical strike chance ; 10% increased melee speed",
     "stats": {
       "Internal ID": "559",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 Gold",
@@ -4343,7 +4343,7 @@
     "description": "Increases maximum mana by 100 ; 12% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "558",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 Gold",
@@ -4370,7 +4370,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 10%",
     "stats": {
       "Internal ID": "4873",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 Gold",
@@ -4392,16 +4392,16 @@
   },
   {
     "id": "item-spectre-armor",
-    "name": "Spectre armor",
+    "name": "Spectre Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "18 Gold (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Spectre Hood.png|link=|Spectre Hood|20x16px]] : 30 / [[File:Spectre Mask.png|link=|Spectre Mask|20x16px]] : 42 (set)"
+      "Defense": "Spectre Hood: 30 / Spectre Mask: 42 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -4412,7 +4412,7 @@
     "description": "8% increased magic damage ; 8% increased movement speed",
     "stats": {
       "Internal ID": "1505",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "4 Gold 50 Silver",
@@ -4443,7 +4443,7 @@
     "description": "7% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "1504",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "6 Gold",
@@ -4471,10 +4471,10 @@
     "id": "item-1503",
     "name": "Spectre Hood",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "1503",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "7 Gold 50 Silver",
@@ -4505,7 +4505,7 @@
     "description": "Increases maximum mana by 60 and 13% reduced mana cost ; 10% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2189",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "7 Gold 50 Silver",
@@ -4531,11 +4531,11 @@
   },
   {
     "id": "item-spooky-armor",
-    "name": "Spooky armor",
+    "name": "Spooky Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "3 Gold (set)",
@@ -4551,7 +4551,7 @@
     "description": "Increases your max number of minions by 2 ; Increases summon damage by 11%",
     "stats": {
       "Internal ID": "1833",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "1 Gold",
@@ -4578,7 +4578,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 11%",
     "stats": {
       "Internal ID": "1832",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "1 Gold",
@@ -4605,7 +4605,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 11% ; 20% increased movement speed",
     "stats": {
       "Internal ID": "1834",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "1 Gold",
@@ -4627,11 +4627,11 @@
   },
   {
     "id": "item-solar-flare-armor",
-    "name": "Solar Flare armor",
+    "name": "Solar Flare Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "31 Gold 50 Silver (set)",
@@ -4652,7 +4652,7 @@
     "description": "29% increased melee damage ; Grants minor life regeneration ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2764",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "14 Gold",
@@ -4679,7 +4679,7 @@
     "description": "26% increased melee critical strike chance ; Grants minor life regeneration ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2763",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "7 Gold",
@@ -4706,7 +4706,7 @@
     "description": "15% increased movement and melee speed ; Grants minor life regeneration ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2765",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "10 Gold 50 Silver",
@@ -4728,11 +4728,11 @@
   },
   {
     "id": "item-vortex-armor",
-    "name": "Vortex armor",
+    "name": "Vortex Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "31 Gold 50 Silver (set)",
@@ -4753,7 +4753,7 @@
     "description": "12% increased ranged damage and critical strike chance ; 25% chance to save ammo",
     "stats": {
       "Internal ID": "2758",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "14 Gold",
@@ -4780,7 +4780,7 @@
     "description": "16% increased ranged damage ; 7% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "2757",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "7 Gold",
@@ -4807,7 +4807,7 @@
     "description": "8% increased ranged damage and critical strike chance ; 10% increased movement speed",
     "stats": {
       "Internal ID": "2759",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "10 Gold 50 Silver",
@@ -4829,11 +4829,11 @@
   },
   {
     "id": "item-squire-armor",
-    "name": "Squire armor",
+    "name": "Squire Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "45 Defender Medals (set)",
@@ -4855,7 +4855,7 @@
     "description": "15% increased summon and melee damage",
     "stats": {
       "Internal ID": "3801",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -4877,7 +4877,7 @@
     "description": "Increases your max number of sentries by 1 and increases your life regeneration",
     "stats": {
       "Internal ID": "3800",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -4899,7 +4899,7 @@
     "description": "15% increased summon damage, 15% increased melee critical strike chance and movement speed",
     "stats": {
       "Internal ID": "3802",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -4916,11 +4916,11 @@
   },
   {
     "id": "item-huntress-armor",
-    "name": "Huntress armor",
+    "name": "Huntress Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "45 Defender Medals (set)",
@@ -4942,7 +4942,7 @@
     "description": "20% increased summon and ranged damage and 10% chance to save ammo",
     "stats": {
       "Internal ID": "3804",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -4964,7 +4964,7 @@
     "description": "Increases your max number of sentries by 1 and increases ranged critical strike chance by 10%",
     "stats": {
       "Internal ID": "3803",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -4986,7 +4986,7 @@
     "description": "10% increased summon damage and 20% increased movement speed",
     "stats": {
       "Internal ID": "3805",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -5003,11 +5003,11 @@
   },
   {
     "id": "item-apprentice-armor",
-    "name": "Apprentice armor",
+    "name": "Apprentice Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "45 Defender Medals (set)",
@@ -5029,7 +5029,7 @@
     "description": "20% increased summon damage and 10% increased magic damage",
     "stats": {
       "Internal ID": "3798",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -5051,7 +5051,7 @@
     "description": "Increases your max number of sentries by 1, 10% increased magic damage and 10% reduced mana cost",
     "stats": {
       "Internal ID": "3797",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -5073,7 +5073,7 @@
     "description": "10% increased summon damage, 20% increased magic critical strike chance and movement speed",
     "stats": {
       "Internal ID": "3799",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -5090,11 +5090,11 @@
   },
   {
     "id": "item-valhalla-knight-armor",
-    "name": "Valhalla Knight armor",
+    "name": "Valhalla Knight Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "150 Defender Medals (set)",
@@ -5116,7 +5116,7 @@
     "description": "30% increased summon damage and massively increased life regeneration",
     "stats": {
       "Internal ID": "3872",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5138,7 +5138,7 @@
     "description": "Increases your max number of sentries by 2 and increases summon and melee damage by 10%",
     "stats": {
       "Internal ID": "3871",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5160,7 +5160,7 @@
     "description": "20% increased summon damage and melee critical strike chance ; 20% increased movement speed",
     "stats": {
       "Internal ID": "3873",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5177,11 +5177,11 @@
   },
   {
     "id": "item-red-riding-armor",
-    "name": "Red Riding armor",
+    "name": "Red Riding Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "150 Defender Medals (set)",
@@ -5203,7 +5203,7 @@
     "description": "25% increased summon & ranged damage and 20% chance to save ammo",
     "stats": {
       "Internal ID": "3878",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5225,7 +5225,7 @@
     "description": "Increases your max number of sentries by 2 ; 10% increased summon damage and ranged critical strike chance",
     "stats": {
       "Internal ID": "3877",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5247,7 +5247,7 @@
     "description": "25% increased summon damage and 10% increased ranged critical strike chance ; 20% increased movement speed",
     "stats": {
       "Internal ID": "3879",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5264,11 +5264,11 @@
   },
   {
     "id": "item-dark-artist-armor",
-    "name": "Dark Artist armor",
+    "name": "Dark Artist Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "150 Defender Medals (set)",
@@ -5290,7 +5290,7 @@
     "description": "25% increased summon damage and 10% increased magic damage ; 15% reduced mana cost",
     "stats": {
       "Internal ID": "3875",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5312,7 +5312,7 @@
     "description": "Increases your max number of sentries by 2 ; 15% increased summon & magic damage",
     "stats": {
       "Internal ID": "3874",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5334,7 +5334,7 @@
     "description": "20% increased summon damage and 25% increased magic critical strike chance ; 20% increased movement speed",
     "stats": {
       "Internal ID": "3876",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5351,16 +5351,16 @@
   },
   {
     "id": "item-beetle-armor",
-    "name": "Beetle armor",
+    "name": "Beetle Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "14 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Beetle Scale Mail.png|link=|Beetle Scale Mail|20x16px]] : 61 / [[File:Beetle Shell.png|link=|Beetle Shell|20x16px]] : 73 (set)"
+      "Defense": "Beetle Scale Mail: 61 / Beetle Shell: 73 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -5371,7 +5371,7 @@
     "description": "6% increased movement and melee speed ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2202",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "3 Gold 60 Silver",
@@ -5393,7 +5393,7 @@
     "description": "6% increased melee damage ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2199",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "6 Gold",
@@ -5415,7 +5415,7 @@
     "description": "5% increased melee damage and critical strike chance ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "2201",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "4 Gold 80 Silver",
@@ -5437,7 +5437,7 @@
     "description": "8% increased melee damage and critical strike chance ; 6% increased movement and melee speed",
     "stats": {
       "Internal ID": "2200",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "4 Gold 80 Silver",
@@ -5454,11 +5454,11 @@
   },
   {
     "id": "item-crimson-armor",
-    "name": "Crimson armor",
+    "name": "Crimson Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "2 Gold 40 Silver (set)",
@@ -5473,7 +5473,7 @@
     "description": "3% increased damage",
     "stats": {
       "Internal ID": "793",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "80 Silver",
@@ -5494,7 +5494,7 @@
     "description": "3% increased damage",
     "stats": {
       "Internal ID": "792",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold",
@@ -5515,7 +5515,7 @@
     "description": "3% increased damage",
     "stats": {
       "Internal ID": "794",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "60 Silver",
@@ -5531,11 +5531,11 @@
   },
   {
     "id": "item-monk-armor",
-    "name": "Monk armor",
+    "name": "Monk Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "45 Defender Medals (set)",
@@ -5557,7 +5557,7 @@
     "description": "20% increased summon and melee damage",
     "stats": {
       "Internal ID": "3807",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -5579,7 +5579,7 @@
     "description": "Increases your max number of sentries by 1 and increases melee speed by 20%",
     "stats": {
       "Internal ID": "3806",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -5601,7 +5601,7 @@
     "description": "10% increased summon damage, ; 15% increased melee critical strike chance and 20% increased movement speed",
     "stats": {
       "Internal ID": "3808",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "15 Defender Medals",
@@ -5618,11 +5618,11 @@
   },
   {
     "id": "item-necro-armor",
-    "name": "Necro armor",
+    "name": "Necro Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "2 Gold 10 Silver (set)",
@@ -5637,7 +5637,7 @@
     "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "959",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "90 Silver",
@@ -5680,7 +5680,7 @@
     "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "151",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "90 Silver",
@@ -5710,7 +5710,7 @@
     "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "152",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "60 Silver",
@@ -5731,7 +5731,7 @@
     "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "153",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "60 Silver",
@@ -5747,11 +5747,11 @@
   },
   {
     "id": "item-shinobi-infiltrator-armor",
-    "name": "Shinobi Infiltrator armor",
+    "name": "Shinobi Infiltrator Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "150 Defender Medals (set)",
@@ -5773,7 +5773,7 @@
     "description": "20% increased summon damage and melee speed ; 5% increased melee critical strike chance",
     "stats": {
       "Internal ID": "3881",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5795,7 +5795,7 @@
     "description": "Increases your max number of sentries by 2 and increases summon & melee damage by 20%",
     "stats": {
       "Internal ID": "3880",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5817,7 +5817,7 @@
     "description": "20% increased summon damage and melee critical strike chance ; 30% increased movement speed",
     "stats": {
       "Internal ID": "3882",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Buy price": "50 Defender Medals",
@@ -5858,11 +5858,11 @@
   },
   {
     "id": "item-iron-armor",
-    "name": "Iron armor",
+    "name": "Iron Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "[[File:Iron Helmet.png|link=|Iron Helmet|20x16px]] : 24 Silver / [[File:Ancient Iron Helmet.png|link=|Ancient Iron Helmet|16x16px]] : 28 Silver (set)",
@@ -5874,10 +5874,10 @@
     "id": "item-954",
     "name": "Ancient Iron Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "954",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "10 Silver",
@@ -5912,10 +5912,10 @@
     "id": "item-90",
     "name": "Iron Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "90",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "6 Silver",
@@ -5956,10 +5956,10 @@
     "id": "item-81",
     "name": "Iron Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "81",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "10 Silver",
@@ -5991,10 +5991,10 @@
     "id": "item-77",
     "name": "Iron Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "77",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "8 Silver",
@@ -6024,11 +6024,11 @@
   },
   {
     "id": "item-crystal-assassin-armor",
-    "name": "Crystal Assassin armor",
+    "name": "Crystal Assassin Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "6 Gold (set)",
@@ -6049,7 +6049,7 @@
     "description": "5% increased damage ; 10% chance to save ammo",
     "stats": {
       "Internal ID": "4983",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "2 Gold",
@@ -6082,7 +6082,7 @@
     "description": "5% increased critical strike chance ; 10% reduced mana cost",
     "stats": {
       "Internal ID": "4982",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "2 Gold",
@@ -6115,7 +6115,7 @@
     "description": "20% increased movement speed ; 10% increased melee speed",
     "stats": {
       "Internal ID": "4984",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "2 Gold",
@@ -6163,7 +6163,7 @@
     "description": "7% increased critical strike chance ; 5% increased movement speed",
     "stats": {
       "Internal ID": "404",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold 80 Silver",
@@ -6190,7 +6190,7 @@
     "description": "8% increased damage",
     "stats": {
       "Internal ID": "403",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 40 Silver",
@@ -6217,7 +6217,7 @@
     "description": "7% increased melee critical strike chance ; 14% increased melee damage",
     "stats": {
       "Internal ID": "401",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold",
@@ -6244,7 +6244,7 @@
     "description": "Increases maximum mana by 80 ; 12% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "400",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold",
@@ -6271,7 +6271,7 @@
     "description": "14% increased ranged damage ; 10% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "402",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "3 Gold",
@@ -6293,11 +6293,11 @@
   },
   {
     "id": "item-tungsten-armor",
-    "name": "Tungsten armor",
+    "name": "Tungsten Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "90 Silver (set)",
@@ -6309,10 +6309,10 @@
     "id": "item-694",
     "name": "Tungsten Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "694",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "37 Silver 50 Copper",
@@ -6344,10 +6344,10 @@
     "id": "item-693",
     "name": "Tungsten Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "693",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "22 Silver 50 Copper",
@@ -6379,10 +6379,10 @@
     "id": "item-695",
     "name": "Tungsten Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "695",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "30 Silver",
@@ -6412,11 +6412,11 @@
   },
   {
     "id": "item-frost-armor",
-    "name": "Frost armor",
+    "name": "Frost Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "12 Gold (set)",
@@ -6432,7 +6432,7 @@
     "description": "11% increased melee and ranged critical strike chance",
     "stats": {
       "Internal ID": "685",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "4 Gold",
@@ -6458,7 +6458,7 @@
     "description": "16% increased melee and ranged damage",
     "stats": {
       "Internal ID": "684",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 Gold",
@@ -6484,7 +6484,7 @@
     "description": "8% increased movement speed ; 10% increased melee speed",
     "stats": {
       "Internal ID": "686",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "3 Gold",
@@ -6505,11 +6505,11 @@
   },
   {
     "id": "item-forbidden-armor",
-    "name": "Forbidden armor",
+    "name": "Forbidden Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "12 Gold (set)",
@@ -6530,7 +6530,7 @@
     "description": "Increases maximum mana by 40 ; 10% increased summon damage ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "3777",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "4 Gold",
@@ -6557,7 +6557,7 @@
     "description": "15% increased magic and summon damage",
     "stats": {
       "Internal ID": "3776",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "5 Gold",
@@ -6584,7 +6584,7 @@
     "description": "Increases maximum mana by 40 ; 10% increased magic damage ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "3778",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "5",
       "Sell price": "3 Gold",
@@ -6606,11 +6606,11 @@
   },
   {
     "id": "item-fossil-armor",
-    "name": "Fossil armor",
+    "name": "Fossil Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold 20 Silver (set)",
@@ -6630,7 +6630,7 @@
     "description": "5% increased ranged damage",
     "stats": {
       "Internal ID": "3375",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "50 Silver",
@@ -6661,7 +6661,7 @@
     "description": "4% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "3374",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "30 Silver",
@@ -6692,7 +6692,7 @@
     "description": "4% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "3376",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "40 Silver",
@@ -6718,11 +6718,11 @@
   },
   {
     "id": "item-bee-armor",
-    "name": "Bee armor",
+    "name": "Bee Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "1 Gold 50 Silver (set)",
@@ -6743,7 +6743,7 @@
     "description": "Increases summon damage by 4% ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "2362",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "60 Silver",
@@ -6775,7 +6775,7 @@
     "description": "Increases summon damage by 4% ; Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "2361",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "40 Silver",
@@ -6807,7 +6807,7 @@
     "description": "Increases summon damage by 5%",
     "stats": {
       "Internal ID": "2363",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "50 Silver",
@@ -6834,11 +6834,11 @@
   },
   {
     "id": "item-shadow-armor",
-    "name": "Shadow armor",
+    "name": "Shadow Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "1 Gold 80 Silver (set)",
@@ -6853,7 +6853,7 @@
     "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "101",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "60 Silver",
@@ -6883,7 +6883,7 @@
     "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "102",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "75 Silver",
@@ -6913,7 +6913,7 @@
     "description": "5% increased critical strike chance",
     "stats": {
       "Internal ID": "100",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "45 Silver",
@@ -6938,11 +6938,11 @@
   },
   {
     "id": "item-ancient-cobalt-armor",
-    "name": "Ancient Cobalt armor",
+    "name": "Ancient Cobalt Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "2 Gold 10 Silver (set)",
@@ -6957,7 +6957,7 @@
     "description": "Increases maximum mana by 20 ; 6% increased magic damage",
     "stats": {
       "Internal ID": "961",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "60 Silver",
@@ -6995,7 +6995,7 @@
     "description": "Increases maximum mana by 40 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "960",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "90 Silver",
@@ -7033,7 +7033,7 @@
     "description": "Increases maximum mana by 20 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "962",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "60 Silver",
@@ -7071,7 +7071,7 @@
     "description": "Grants slow fall in exchange for your feet",
     "stats": {
       "Internal ID": "3770",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "1 Gold",
@@ -7093,11 +7093,11 @@
   },
   {
     "id": "item-nebula-armor",
-    "name": "Nebula armor",
+    "name": "Nebula Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "31 Gold 50 Silver (set)",
@@ -7118,7 +7118,7 @@
     "description": "9% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2761",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "14 Gold",
@@ -7145,7 +7145,7 @@
     "description": "Increases maximum mana by 60 and 15% reduced mana cost ; 7% increased magic damage and critical strike chance",
     "stats": {
       "Internal ID": "2760",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "7 Gold",
@@ -7172,7 +7172,7 @@
     "description": "10% increased magic damage ; 10% increased movement speed",
     "stats": {
       "Internal ID": "2762",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "10 Gold 50 Silver",
@@ -7196,10 +7196,10 @@
     "id": "item-37",
     "name": "Goggles",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "37",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "2 Silver",
@@ -7229,11 +7229,11 @@
   },
   {
     "id": "item-gold-armor",
-    "name": "Gold armor",
+    "name": "Gold Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "[[File:Gold Helmet.png|link=|Gold Helmet|20x16px]] : 1 Gold 20 Silver / [[File:Ancient Gold Helmet.png|link=|Ancient Gold Helmet|20x16px]] : 1 Gold 40 Silver (set)",
@@ -7245,10 +7245,10 @@
     "id": "item-955",
     "name": "Ancient Gold Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "955",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "50 Silver",
@@ -7283,10 +7283,10 @@
     "id": "item-92",
     "name": "Gold Helmet",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "92",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "30 Silver",
@@ -7327,10 +7327,10 @@
     "id": "item-83",
     "name": "Gold Chainmail",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "83",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "50 Silver",
@@ -7362,10 +7362,10 @@
     "id": "item-79",
     "name": "Gold Greaves",
     "category": "armor",
-    "description": "armor.",
+    "description": "Armor piece.",
     "stats": {
       "Internal ID": "79",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "0",
       "Sell price": "40 Silver",
@@ -7395,11 +7395,11 @@
   },
   {
     "id": "item-shroomite-armor",
-    "name": "Shroomite armor",
+    "name": "Shroomite Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "18 Gold (set)",
@@ -7415,7 +7415,7 @@
     "description": "7% increased ranged critical strike chance ; 12% increased movement speed",
     "stats": {
       "Internal ID": "1550",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "4 Gold 50 Silver",
@@ -7442,7 +7442,7 @@
     "description": "13% increased ranged damage & critical strike chance ; 20% chance to save ammo",
     "stats": {
       "Internal ID": "1549",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "6 Gold",
@@ -7469,7 +7469,7 @@
     "description": "Increases gun damage by 12% ; 5% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1547",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "7 Gold 50 Silver",
@@ -7496,7 +7496,7 @@
     "description": "Increases bow damage by 12% ; 5% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1546",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "7 Gold 50 Silver",
@@ -7523,7 +7523,7 @@
     "description": "Increases specialist ranged damage by 12% ; These are launchers, dartguns, or anything else that doesn't shoot arrows/bullets ; 5% increased ranged critical strike chance",
     "stats": {
       "Internal ID": "1548",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "7 Gold 50 Silver",
@@ -7545,16 +7545,16 @@
   },
   {
     "id": "item-chlorophyte-armor",
-    "name": "Chlorophyte armor",
+    "name": "Chlorophyte Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "7",
       "Sell price": "14 Gold 40 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Chlorophyte Mask.png|link=|Chlorophyte Mask|20x16px]] : 51 / [[File:Chlorophyte Visor.png|link=|Chlorophyte Visor|20x16px]] : 33 / [[File:Chlorophyte Headgear.png|link=|Chlorophyte Headgear|20x16px]] : 38 / [[File:Chlorophyte Helmet.png|link=|Chlorophyte Helmet|20x16px]] : 44 (set)"
+      "Defense": "Chlorophyte Mask: 51 / Chlorophyte Visor: 33 / Chlorophyte Headgear: 38 / Chlorophyte Helmet: 44 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
@@ -7565,7 +7565,7 @@
     "description": "8% increased critical strike chance ; 5% increased movement speed",
     "stats": {
       "Internal ID": "1005",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Sell price": "3 Gold 60 Silver",
@@ -7592,7 +7592,7 @@
     "description": "5% increased damage ; 7% increased critical strike chance",
     "stats": {
       "Internal ID": "1004",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Sell price": "4 Gold 80 Silver",
@@ -7619,7 +7619,7 @@
     "description": "16% increased ranged damage ; 20% chance to save ammo",
     "stats": {
       "Internal ID": "1002",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Sell price": "6 Gold",
@@ -7646,7 +7646,7 @@
     "description": "16% increased melee damage ; 6% increased melee critical strike chance",
     "stats": {
       "Internal ID": "1001",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Sell price": "6 Gold",
@@ -7673,7 +7673,7 @@
     "description": "Increases maximum mana by 80 and 17% reduced mana cost ; 16% increased magic damage",
     "stats": {
       "Internal ID": "1003",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Sell price": "6 Gold",
@@ -7700,7 +7700,7 @@
     "description": "Increases your max number of minions by 1 ; Increases summon damage by 16%",
     "stats": {
       "Internal ID": "5524",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "7",
       "Sell price": "6 Gold",
@@ -7722,11 +7722,11 @@
   },
   {
     "id": "item-stardust-armor",
-    "name": "Stardust armor",
+    "name": "Stardust Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "31 Gold 50 Silver (set)",
@@ -7747,7 +7747,7 @@
     "description": "Increases your max number of minions by 2 ; Increases summon damage by 22% ; Increases whip range by 15%",
     "stats": {
       "Internal ID": "3382",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "14 Gold",
@@ -7774,7 +7774,7 @@
     "description": "Increases your max number of minions by 1 ; Increases your max number of sentries by 1 ; Increases summon damage by 22%",
     "stats": {
       "Internal ID": "3381",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "7 Gold",
@@ -7801,7 +7801,7 @@
     "description": "Increases your max number of minions by 2 ; Increases summon damage by 22% ; Increases whip range by 15%",
     "stats": {
       "Internal ID": "3383",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "10",
       "Sell price": "10 Gold 50 Silver",
@@ -7823,11 +7823,11 @@
   },
   {
     "id": "item-jungle-armor",
-    "name": "Jungle armor",
+    "name": "Jungle Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "2 Gold 10 Silver (set)",
@@ -7842,7 +7842,7 @@
     "description": "Increases maximum mana by 20 ; 6% increased magic damage",
     "stats": {
       "Internal ID": "229",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "60 Silver",
@@ -7876,7 +7876,7 @@
     "description": "Increases maximum mana by 40 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "228",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "90 Silver",
@@ -7911,7 +7911,7 @@
     "description": "Increases maximum mana by 20 ; 6% increased magic critical strike chance",
     "stats": {
       "Internal ID": "230",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "3",
       "Sell price": "60 Silver",
@@ -7941,7 +7941,7 @@
     "description": "50% reduced damage and debuff time from traps",
     "stats": {
       "Internal ID": "5007",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "2",
       "Sell price": "20 Silver",
@@ -7963,11 +7963,11 @@
   },
   {
     "id": "item-turtle-armor",
-    "name": "Turtle armor",
+    "name": "Turtle Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "14 Gold 40 Silver (set)",
@@ -7983,7 +7983,7 @@
     "description": "8% increased melee damage and critical strike chance ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "1317",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "4 Gold 80 Silver",
@@ -8005,7 +8005,7 @@
     "description": "6% increased melee damage ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "1316",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "6 Gold",
@@ -8027,7 +8027,7 @@
     "description": "4% increased melee critical strike chance ; Enemies are more likely to target you",
     "stats": {
       "Internal ID": "1318",
-      "Type": "armor^crafting material",
+      "Type": "Armor · Crafting Material",
       "Max stack": "9999",
       "Rarity": "8",
       "Sell price": "3 Gold 60 Silver",
@@ -8044,11 +8044,11 @@
   },
   {
     "id": "item-prospector-armor",
-    "name": "Prospector armor",
+    "name": "Prospector Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "7 Gold 50 Silver (set)",
@@ -8069,7 +8069,7 @@
     "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "5589",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 50 Silver",
@@ -8096,7 +8096,7 @@
     "description": "Provides light when worn",
     "stats": {
       "Internal ID": "5588",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 50 Silver",
@@ -8123,7 +8123,7 @@
     "description": "10% increased mining speed",
     "stats": {
       "Internal ID": "5590",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "2 Gold 50 Silver",
@@ -8145,11 +8145,11 @@
   },
   {
     "id": "item-ninja-armor",
-    "name": "Ninja armor",
+    "name": "Ninja Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "40 Silver (set)",
@@ -8169,7 +8169,7 @@
     "description": "3% increased critical strike chance",
     "stats": {
       "Internal ID": "257",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "10 Silver",
@@ -8201,7 +8201,7 @@
     "description": "3% increased critical strike chance",
     "stats": {
       "Internal ID": "256",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "20 Silver",
@@ -8233,7 +8233,7 @@
     "description": "3% increased critical strike chance",
     "stats": {
       "Internal ID": "258",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "9999",
       "Rarity": "1",
       "Sell price": "10 Silver",
@@ -8260,11 +8260,11 @@
   },
   {
     "id": "item-obsidian-armor",
-    "name": "Obsidian armor",
+    "name": "Obsidian Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "1",
       "Rarity": "1",
       "Sell price": "27 Silver (set)",
@@ -8284,7 +8284,7 @@
     "description": "Increases your max number of minions by 1",
     "stats": {
       "Internal ID": "3267",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "1",
       "Rarity": "1",
       "Sell price": "9 Silver",
@@ -8314,7 +8314,7 @@
     "description": "Increases summon damage by 8%",
     "stats": {
       "Internal ID": "3266",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "1",
       "Rarity": "1",
       "Sell price": "9 Silver",
@@ -8344,7 +8344,7 @@
     "description": "Increases summon damage by 8%",
     "stats": {
       "Internal ID": "3268",
-      "Type": "armor",
+      "Type": "Armor",
       "Max stack": "1",
       "Rarity": "1",
       "Sell price": "9 Silver",
