@@ -255,6 +255,41 @@ class EntityVariantMergeTests(unittest.TestCase):
         self.assertEqual([row["name"] for row in drop_set_bonus_listings(rows)], ["Molten Helmet"])
 
 
+class EnemyFamilyVariantTests(unittest.TestCase):
+    def test_canonical_page_tiers_merge_and_keep_individual_stats(self):
+        from scripts.build_data import merge_enemy_family_variants
+
+        rows = [
+            {"id": "npc-goblin-t1", "name": "Etherian Goblin (T1)", "category": "enemies",
+             "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
+             "stats": {"Life": "30", "Defense": "14"}},
+            {"id": "npc-goblin-t2", "name": "Etherian Goblin (T2)", "category": "enemies",
+             "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
+             "stats": {"Life": "170", "Defense": "20"}},
+            {"id": "npc-goblin-t3", "name": "Etherian Goblin (T3)", "category": "enemies",
+             "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
+             "stats": {"Life": "560", "Defense": "28"}},
+        ]
+        result = merge_enemy_family_variants(rows)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["name"], "Etherian Goblin")
+        self.assertEqual([v["name"] for v in result[0]["variants"]], ["T1", "T2", "T3"])
+        self.assertEqual(result[0]["stats"], {})
+        self.assertEqual(result[0]["variants"][0]["stats"]["Life"], "30")
+
+    def test_does_not_merge_unrelated_parenthetical_entry(self):
+        from scripts.build_data import merge_enemy_family_variants
+
+        rows = [{
+            "id": "npc-owl-mimic", "name": "Owl (Mimic)", "category": "enemies",
+            "sourceUrl": "https://terraria.wiki.gg/wiki/Owl_Mimic",
+            "stats": {"Life": "100"},
+        }]
+        result = merge_enemy_family_variants(rows)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["name"], "Owl (Mimic)")
+
+
 class SegmentedEntityComponentTests(unittest.TestCase):
     def test_blood_eel_parts_merge_into_sprite_matched_family(self):
         from scripts.build_data import merge_entity_components
