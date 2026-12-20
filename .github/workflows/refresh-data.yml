@@ -6,6 +6,7 @@ on:
     branches: ["main"]
     paths:
       - "scripts/build_data.py"
+      - ".github/workflows/refresh-data.yml"
 
 permissions:
   contents: write
@@ -72,12 +73,19 @@ jobs:
                   f"Combat stat coverage too low: weapon damage {weapon_damage}/{len(weapons)}, "
                   f"ammunition damage {ammo_damage}/{len(ammunition)}"
               )
-          combat_recipe_rows = sum(
-              len(entry.get("recipes", [])) for entry in items
+          import re
+          combat_names = {
+              re.sub(r"[^a-z0-9]", "", str(entry.get("name") or "").casefold())
+              for entry in items
               if entry.get("category") in {"weapons", "ammunition", "armor", "accessories"}
+          }
+          combat_recipe_rows = sum(
+              len(entry.get("recipes", []))
+              for entry in recipes
+              if re.sub(r"[^a-z0-9]", "", str(entry.get("name") or "").casefold()) in combat_names
           )
           if combat_recipe_rows < 100:
-              raise SystemExit(f"Combat recipes unexpectedly low: {combat_recipe_rows}")
+              raise SystemExit(f"Linked combat recipe rows unexpectedly low: {combat_recipe_rows}")
           if len(recipes) < 1000 or len(enemies) < 500 or len(bosses) < 10 or len(biomes) < 10:
               raise SystemExit("Database validation failed: recipe, enemy, boss or biome data is incomplete")
           recipe_rows = [recipe for entry in recipes for recipe in entry.get("recipes", [])]
