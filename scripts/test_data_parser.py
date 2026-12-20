@@ -118,6 +118,27 @@ class EntityVariantMergeTests(unittest.TestCase):
         self.assertEqual(base["description"], "Wall-dwelling form.")
         self.assertEqual(base["drops"], [{"item": "Gel", "quantity": "1"}])
 
+    def test_parenthesized_on_wall_crawler_merges_into_base_crawler(self):
+        from scripts.build_data import merge_entity_variants
+
+        crawler = {
+            "id": "npc-blood-crawler", "name": "Blood Crawler",
+            "category": "enemies",
+            "stats": {"Life": "60", "Defense": "8", "Contact damage": "30"},
+        }
+        wall_form = {
+            "id": "npc-blood-crawler-on-wall", "name": "Blood Crawler (On Wall)",
+            "category": "enemies",
+            "stats": {"Life": "60 · Expert 120 · Master 180",
+                      "Defense": "8", "Contact damage": "30 · Expert 60 · Master 90"},
+        }
+        result = merge_entity_variants([crawler, wall_form])
+        self.assertEqual(len(result), 1)
+        self.assertIs(result[0], crawler)
+        self.assertEqual(crawler["stats"]["Life"], "60")
+        self.assertEqual(crawler["stats"]["Contact damage"], "30")
+        self.assertNotIn("Blood Crawler (On Wall)", [row["name"] for row in result])
+
     def test_parts_variant_merges_into_base_entity(self):
         from scripts.build_data import merge_entity_variants
 
