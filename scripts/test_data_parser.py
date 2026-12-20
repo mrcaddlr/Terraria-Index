@@ -216,9 +216,6 @@ class SegmentedEntityComponentTests(unittest.TestCase):
         self.assertEqual(len(boss["variants"]), 3)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class WeaponCategoryTests(unittest.TestCase):
     def test_mechanisms_and_placed_items_are_not_weapons(self):
@@ -252,3 +249,7 @@ class WeaponCategoryTests(unittest.TestCase):
         reclassify_item(rocket)
         self.assertEqual(rocket["category"], "items")
         self.assertNotIn("Damage", rocket["stats"])
+
+
+if __name__ == "__main__":
+    unittest.main()
