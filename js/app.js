@@ -373,16 +373,29 @@ function placeholder(x, large = false) {
   return `<span class="sprite-placeholder${large ? " large" : ""}" aria-hidden="true">${esc(initials(x?.name))}</span>`;
 }
 
+function spriteFallbackFor(x, sprite) {
+  if (!sprite?.local) return "";
+  const matches = state.namedSprites?.get(compareKey(x.name)) || [];
+  const fallback = matches.find((row) => String(row.id) === String(x.id) && row.url && row.url !== sprite.url);
+  return fallback?.url || "";
+}
+
 function spriteMarkup(x, className) {
   const sprite = spriteFor(x);
   if (!sprite) return placeholder(x, className === "detail-sprite");
-  return `<img class="${className}" src="${esc(sprite.url)}" alt="" data-initials="${esc(initials(x.name))}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
+  const fallback = spriteFallbackFor(x, sprite);
+  return `<img class="${className}" src="${esc(sprite.url)}" ${fallback ? `data-fallback-src="${esc(fallback)}"` : ""} alt="" data-initials="${esc(initials(x.name))}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 }
 
 // If a sprite fails to load, show the placeholder in its place.
 document.addEventListener("error", (event) => {
   const img = event.target;
   if (!(img instanceof HTMLImageElement) || !img.classList.contains("slot-sprite") && !img.classList.contains("detail-sprite")) return;
+  if (img.dataset.fallbackSrc && img.dataset.fallbackTried !== "1") {
+    img.dataset.fallbackTried = "1";
+    img.src = img.dataset.fallbackSrc;
+    return;
+  }
   const replacement = document.createElement("span");
   replacement.className = "sprite-placeholder" + (img.classList.contains("detail-sprite") ? " large" : "");
   replacement.setAttribute("aria-hidden", "true");
@@ -790,8 +803,9 @@ function renderDetail(x) {
     : "";
   const rarity = rarityName(x);
   const sprite = spriteFor(x);
+  const detailFallback = spriteFallbackFor(x, sprite);
   const spriteHtml = sprite
-    ? `<img class="detail-sprite" src="${esc(sprite.url)}" alt="${esc(name)}" data-initials="${esc(initials(name))}" decoding="async" referrerpolicy="no-referrer">`
+    ? `<img class="detail-sprite" src="${esc(sprite.url)}" ${detailFallback ? `data-fallback-src="${esc(detailFallback)}"` : ""} alt="${esc(name)}" data-initials="${esc(initials(name))}" decoding="async" referrerpolicy="no-referrer">`
     : placeholder(x, true);
 
   panel.innerHTML = `<div class="detail-content" style="--rarity:${rarityColor(x)}">`
