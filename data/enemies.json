@@ -2532,82 +2532,74 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-angry-bones-big-angry-bones",
+        "name": "Big Angry Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "70 · Expert 140 · Master 210",
+          "Defense": "6",
+          "Contact damage": "34 · Expert 68 · Master 102",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones"
+      },
+      {
+        "id": "npc-angry-bones-big-boned",
+        "name": "Big Boned",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "101 · Expert 202 · Master 303",
+          "Defense": "9",
+          "Contact damage": "32 · Expert 65 · Master 98",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones"
+      },
+      {
+        "id": "npc-angry-bones-big-helmet-angry-bones",
+        "name": "Big Helmet Angry Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "120 · Expert 240 · Master 360",
+          "Defense": "14",
+          "Contact damage": "24 · Expert 48 · Master 72",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones"
+      },
+      {
+        "id": "npc-angry-bones-big-muscle-angry-bones",
+        "name": "Big Muscle Angry Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "70 · Expert 140 · Master 210",
+          "Defense": "12",
+          "Contact damage": "28 · Expert 56 · Master 84",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones"
+      },
+      {
+        "id": "npc-angry-bones-short-bones",
+        "name": "Short Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "72 · Expert 144 · Master 216",
+          "Defense": "7",
+          "Contact damage": "23 · Expert 46 · Master 70",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-angry-bones-short-bones",
-    "name": "Angry Bones (Short Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "72 · Expert 144 · Master 216",
-      "Defense": "7",
-      "Contact damage": "23 · Expert 46 · Master 70",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-angry-bones-big-boned",
-    "name": "Angry Bones (Big Boned)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "101 · Expert 202 · Master 303",
-      "Defense": "9",
-      "Contact damage": "32 · Expert 65 · Master 98",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-angry-bones-big-angry-bones",
-    "name": "Angry Bones (Big Angry Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "70 · Expert 140 · Master 210",
-      "Defense": "6",
-      "Contact damage": "34 · Expert 68 · Master 102",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-angry-bones-big-muscle-angry-bones",
-    "name": "Angry Bones (Big Muscle Angry Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "70 · Expert 140 · Master 210",
-      "Defense": "12",
-      "Contact damage": "28 · Expert 56 · Master 84",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-angry-bones-big-helmet-angry-bones",
-    "name": "Angry Bones (Big Helmet Angry Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "120 · Expert 240 · Master 360",
-      "Defense": "14",
-      "Contact damage": "24 · Expert 48 · Master 72",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Bones",
-    "category": "enemies"
   },
   {
     "id": "npc-illuminant-bat",
@@ -13473,112 +13465,48 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-blue-armored-bones-mace-blue-armored-bones",
+        "name": "Mace Blue Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "350 · Expert 700 · Master 1050",
+          "Defense": "34",
+          "Contact damage": "65 · Expert 130 · Master 195",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones"
+      },
+      {
+        "id": "npc-blue-armored-bones-no-pants-blue-armored-bones",
+        "name": "No Pants Blue Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "550 · Expert 1100 · Master 1650",
+          "Defense": "50",
+          "Contact damage": "45 · Expert 90 · Master 135",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones"
+      },
+      {
+        "id": "npc-blue-armored-bones-sword-blue-armored-bones",
+        "name": "Sword Blue Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "54",
+          "Contact damage": "85 · Expert 170 · Master 255",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-blue-armored-bones-mace-blue-armored-bones",
-    "name": "Blue Armored Bones (Mace Blue Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "350 · Expert 700 · Master 1050",
-      "Defense": "34",
-      "Contact damage": "65 · Expert 130 · Master 195",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-blue-armored-bones-no-pants-blue-armored-bones",
-    "name": "Blue Armored Bones (No Pants Blue Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "550 · Expert 1100 · Master 1650",
-      "Defense": "50",
-      "Contact damage": "45 · Expert 90 · Master 135",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-blue-armored-bones-sword-blue-armored-bones",
-    "name": "Blue Armored Bones (Sword Blue Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "54",
-      "Contact damage": "85 · Expert 170 · Master 255",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Blue_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-rusty-armored-bones-axe-rusty-armored-bones",
-    "name": "Rusty Armored Bones (Axe Rusty Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "550 · Expert 1100 · Master 1650",
-      "Defense": "34",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-rusty-armored-bones-flail-rusty-armored-bones",
-    "name": "Rusty Armored Bones (Flail Rusty Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "400 · Expert 800 · Master 1200",
-      "Defense": "50",
-      "Contact damage": "55 · Expert 110 · Master 165",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-rusty-armored-bones-sword-rusty-armored-bones",
-    "name": "Rusty Armored Bones (Sword Rusty Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "450 · Expert 900 · Master 1350",
-      "Defense": "40",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-rusty-armored-bones-sword-no-armor-rusty-armored-bones",
-    "name": "Rusty Armored Bones (Sword No Armor Rusty Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "400 · Expert 800 · Master 1200",
-      "Defense": "28",
-      "Contact damage": "75 · Expert 150 · Master 225",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
-    "category": "enemies"
   },
   {
     "id": "npc-hell-armored-bones",
@@ -13603,52 +13531,48 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-hell-armored-bones-mace-hell-armored-bones",
+        "name": "Mace Hell Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "54",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones"
+      },
+      {
+        "id": "npc-hell-armored-bones-spike-shield-hell-armored-bones",
+        "name": "Spike Shield Hell Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "450 · Expert 900 · Master 1350",
+          "Defense": "48",
+          "Contact damage": "65 · Expert 130 · Master 195",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones"
+      },
+      {
+        "id": "npc-hell-armored-bones-sword-hell-armored-bones",
+        "name": "Sword Hell Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "500 · Expert 1000 · Master 1500",
+          "Defense": "34",
+          "Contact damage": "75 · Expert 150 · Master 225",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-hell-armored-bones-spike-shield-hell-armored-bones",
-    "name": "Hell Armored Bones (Spike Shield Hell Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "450 · Expert 900 · Master 1350",
-      "Defense": "48",
-      "Contact damage": "65 · Expert 130 · Master 195",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hell-armored-bones-mace-hell-armored-bones",
-    "name": "Hell Armored Bones (Mace Hell Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "54",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hell-armored-bones-sword-hell-armored-bones",
-    "name": "Hell Armored Bones (Sword Hell Armored Bones)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "500 · Expert 1000 · Master 1500",
-      "Defense": "34",
-      "Contact damage": "75 · Expert 150 · Master 225",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hell_Armored_Bones",
-    "category": "enemies"
   },
   {
     "id": "npc-skeleton-commando",
@@ -14110,5 +14034,67 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Bunny",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
+  },
+  {
+    "id": "npc-rusty-armored-bones",
+    "name": "Rusty Armored Bones",
+    "category": "enemies",
+    "description": "Rusty Armored Bones variants found in the Dungeon.",
+    "stats": {},
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
+    "variants": [
+      {
+        "id": "npc-rusty-armored-bones-axe-rusty-armored-bones",
+        "name": "Axe Rusty Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "550 · Expert 1100 · Master 1650",
+          "Defense": "34",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones"
+      },
+      {
+        "id": "npc-rusty-armored-bones-flail-rusty-armored-bones",
+        "name": "Flail Rusty Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "400 · Expert 800 · Master 1200",
+          "Defense": "50",
+          "Contact damage": "55 · Expert 110 · Master 165",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones"
+      },
+      {
+        "id": "npc-rusty-armored-bones-sword-no-armor-rusty-armored-bones",
+        "name": "Sword No Armor Rusty Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "400 · Expert 800 · Master 1200",
+          "Defense": "28",
+          "Contact damage": "75 · Expert 150 · Master 225",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones"
+      },
+      {
+        "id": "npc-rusty-armored-bones-sword-rusty-armored-bones",
+        "name": "Sword Rusty Armored Bones",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "450 · Expert 900 · Master 1350",
+          "Defense": "40",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones"
+      }
+    ]
   }
 ]
