@@ -1,0 +1,65 @@
+name: Refresh Terraria sprite manifest
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/build_sprites.py"
+      - "data/items.json"
+      - "data/items-refresh.json"
+      - "data/npcs.json"
+      - "data/enemies.json"
+      - "data/bosses.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  refresh-sprites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependency
+        run: python -m pip install --disable-pip-version-check requests
+
+      - name: Build exact image manifest
+        run: python scripts/build_sprites.py
+
+      - name: Validate manifest
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          rows = json.loads(Path("data/sprites.json").read_text())
+          if not rows:
+              raise SystemExit("Sprite manifest is empty")
+          if any(not row.get("id") or not row.get("url", "").startswith("https://") for row in rows):
+              raise SystemExit("Sprite manifest contains an invalid mapping")
+          print(f"Validated {len(rows)} exact image mappings.")
+          PY
+
+      - name: Commit refreshed manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin main
+          git add data/sprites.json
+          if git diff --cached --quiet; then
+            echo "Sprite manifest is already current."
+          else
+            git commit -m "Refresh exact Terraria sprite mappings"
+            git push origin HEAD:main
+          fi
