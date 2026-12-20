@@ -182,6 +182,79 @@ def file_images(session: requests.Session, titles: list[str]) -> dict[str, dict]
     return result
 
 
+def collection_images(session: requests.Session, missing_titles: list[str]) -> dict[str, dict]:
+    """Resolve item sprites that are listed on shared category pages rather than their own pages."""
+    targets = {
+        "Trapped Chests": {
+            "Fake_newchest1": {"fakenewchest1", "fakenewchest1itemsprite"},
+            "Fake_newchest2": {"fakenewchest2", "fakenewchest2itemsprite"},
+        },
+        "Timers": {
+            "1/2 Second Timer": {"12secondtimer"},
+            "1/4 Second Timer": {"14secondtimer"},
+        },
+        "Paintings": {
+            "r/Terraria": {"rterraria"},
+            "r/Terraria 2023": {"rterraria2023"},
+            "Remix": {"remix"},
+        },
+    }
+    missing_keys = {normalise(title) for title in missing_titles}
+    resolved_files: dict[str, str] = {}
+    for page_title, page_targets in targets.items():
+        wanted = {name: keys for name, keys in page_targets.items() if normalise(name) in missing_keys}
+        if not wanted:
+            continue
+        payload = api_get(session, {
+            "action": "query",
+            "prop": "images",
+            "imlimit": "max",
+            "titles": page_title,
+        })
+        file_titles = [
+            image.get("title", "")
+            for page in payload.get("query", {}).get("pages", [])
+            for image in page.get("images", [])
+            if image.get("title", "").startswith("File:")
+        ]
+        by_key = {
+            key(re.sub(r"^File:", "", file_title, flags=re.I).rsplit(".", 1)[0]): file_title
+            for file_title in file_titles
+        }
+        for entry_title, aliases in wanted.items():
+            match = next((by_key[alias] for alias in aliases if alias in by_key), None)
+            if match:
+                resolved_files[normalise(entry_title)] = match
+        time.sleep(DELAY)
+
+    if not resolved_files:
+        return {}
+    file_titles = list(dict.fromkeys(resolved_files.values()))
+    payload = api_get(session, {
+        "action": "query",
+        "prop": "imageinfo",
+        "iiprop": "url",
+        "iiurlwidth": str(THUMB_SIZE),
+        "titles": "|".join(file_titles),
+    })
+    file_info: dict[str, dict] = {}
+    for page in payload.get("query", {}).get("pages", []):
+        info = (page.get("imageinfo") or [{}])[0]
+        url = info.get("thumburl") or info.get("url")
+        if url:
+            file_info[str(page.get("title") or "")] = {
+                "url": url,
+                "imageTitle": str(page.get("title") or "").removeprefix("File:"),
+            }
+    result: dict[str, dict] = {}
+    for entry_title, file_title in resolved_files.items():
+        info = file_info.get(file_title)
+        if info:
+            display_title = next((name for page in targets.values() for name in page if normalise(name) == entry_title), entry_title)
+            result[entry_title] = {**info, "pageTitle": display_title}
+    return result
+
+
 def main() -> int:
     entries = load_entries()
     title_to_entries: dict[str, list[dict]] = {}
@@ -202,6 +275,10 @@ def main() -> int:
     still_missing = [t for t in titles if normalise(t) not in images]
     log(f"{len(still_missing)} entries need their own File: image; checking files.")
     images.update(file_images(session, still_missing))
+    still_missing = [t for t in titles if normalise(t) not in images]
+    collection = collection_images(session, still_missing)
+    images.update(collection)
+    log(f"Resolved {len(collection)} additional sprites from shared category pages.")
 
     # Keep existing mappings first so ID-only consumers retain their prior
     # fallback. New supported mappings are stored by both ID and page title,
