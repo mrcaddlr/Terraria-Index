@@ -55,7 +55,29 @@ jobs:
           biomes = load("biomes")
           recipes = load("recipes")
           if len(items) < 5000 or len(npcs) < 20:
-              raise SystemExit("Database validation failed: non-combat item or town NPC data is incomplete")
+              raise SystemExit("Database validation failed: item or town NPC data is incomplete")
+          from collections import Counter
+          categories = Counter(entry.get("category") for entry in items)
+          weapons = [entry for entry in items if entry.get("category") == "weapons"]
+          ammunition = [entry for entry in items if entry.get("category") == "ammunition"]
+          if len(weapons) < 400 or len(ammunition) < 50:
+              raise SystemExit(
+                  f"Combat catalogue incomplete: {len(weapons)} weapons, "
+                  f"{len(ammunition)} ammunition entries"
+              )
+          weapon_damage = sum(bool((entry.get("stats") or {}).get("Damage")) for entry in weapons)
+          ammo_damage = sum(bool((entry.get("stats") or {}).get("Damage")) for entry in ammunition)
+          if weapon_damage / len(weapons) < 0.95 or ammo_damage / len(ammunition) < 0.70:
+              raise SystemExit(
+                  f"Combat stat coverage too low: weapon damage {weapon_damage}/{len(weapons)}, "
+                  f"ammunition damage {ammo_damage}/{len(ammunition)}"
+              )
+          combat_recipe_rows = sum(
+              len(entry.get("recipes", [])) for entry in items
+              if entry.get("category") in {"weapons", "ammunition", "armor", "accessories"}
+          )
+          if combat_recipe_rows < 100:
+              raise SystemExit(f"Combat recipes unexpectedly low: {combat_recipe_rows}")
           if len(recipes) < 1000 or len(enemies) < 500 or len(bosses) < 10 or len(biomes) < 10:
               raise SystemExit("Database validation failed: recipe, enemy, boss or biome data is incomplete")
           recipe_rows = [recipe for entry in recipes for recipe in entry.get("recipes", [])]
@@ -79,7 +101,10 @@ jobs:
           missing_stats = sum(not entry.get("stats") for entry in items)
           missing_npc_stats = sum(not entry.get("stats") for entry in npcs)
           print(
-              f"Validated {len(items)} refreshed items ({missing_descriptions} without source descriptions, "
+              f"Validated {len(items)} refreshed items, including {len(weapons)} weapons and "
+              f"{len(ammunition)} ammunition entries ({combat_recipe_rows} combat recipe rows; "
+              f"{weapon_damage}/{len(weapons)} weapons and {ammo_damage}/{len(ammunition)} ammunition with damage; "
+              f"{missing_descriptions} without source descriptions, "
               f"{missing_stats} without stats), {len(npcs)} town NPCs ({missing_npc_stats} without stats), "
               f"{len(recipes)} recipe entries ({len(recipe_rows)} recipes, "
               f"{len(empty_rows)} missing ingredient lists), {len(enemies)} enemies, "
