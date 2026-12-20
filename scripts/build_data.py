@@ -295,7 +295,7 @@ def parse_cargo_recipe_ingredients(row: dict, by_name: dict[str, dict]) -> list[
 
 
 def import_terrustia_npc_data(items: list[dict], records: list[dict]) -> int:
-    """Merge protocol-crate NPC stats and safe, unconditional non-weapon drops."""
+    """Merge protocol-crate NPC stats and unconditional NPC drop metadata."""
     npc_source = rust_table("npc_data.rs")
     npc_stats = {}
     pattern = re.compile(r'(?m)^\s*(\d+)\s*=>\s*NpcStats\s*\{(.*?)^\s*\},', re.S)
@@ -469,14 +469,14 @@ def fetch_page_extracts(wiki: Wiki, page_names: list[str]) -> dict[str, str]:
 
 
 def enrich_missing_item_descriptions(wiki: Wiki, items: list[dict], raw_items: list[dict]) -> int:
-    """Fill blank descriptions from official page introductions for indexed non-combat items."""
+    """Fill blank descriptions from official page introductions for every indexed item."""
     source_by_name = {
         clean_wiki_value(row.get("name")): row
         for row in raw_items if row.get("name")
     }
     missing = [
         item for item in items
-        if not item.get("description") and item.get("category") not in {"weapons", "ammunition"}
+        if not item.get("description")
     ]
     page_by_name = {}
     for item in missing:
@@ -492,12 +492,12 @@ def enrich_missing_item_descriptions(wiki: Wiki, items: list[dict], raw_items: l
             item["description"] = extract[:700].rstrip()
             item["descriptionSource"] = "Official Terraria Wiki page introduction"
             filled += 1
-    log(f"  enriched {filled}/{len(missing)} missing non-combat item descriptions from page introductions")
+    log(f"  enriched {filled}/{len(missing)} missing item descriptions from page introductions")
     return filled
 
 
 def build():
-    """Refresh the non-combat catalogue and its connected reference data."""
+    """Refresh the complete catalogue, including weapons and ammunition, and connected reference data."""
     DATA.mkdir(parents=True, exist_ok=True)
     wiki = Wiki()
     log("Terraria Index: querying the official wiki's all item categories…")
@@ -530,6 +530,7 @@ def build():
             "crit": "Critical chance", "mana": "Mana cost", "defense": "Defense",
             "shootspeed": "Projectile speed", "speed": "Speed", "pick": "Pickaxe power",
             "axe": "Axe power", "hammer": "Hammer power", "useanimation": "Use animation",
+            "ammo": "Ammunition type", "shoot": "Projectile", "material": "Crafting material",
         }
         for field, label in stat_names.items():
             value = row.get(field)
@@ -553,11 +554,11 @@ def build():
             record["versions"] = [str(introduced)]
         items.append(record)
 
-    # This reference omits weapon and ammunition entries.
-    items = [item for item in items if item["category"] not in {"weapons", "ammunition"}]
+    # Keep every item category, including weapons and ammunition. Combat
+    # entries use the same canonical Cargo fields and enrichment pipeline.
 
     # Use the official page introduction when the structured item row has no
-    # description. This only enriches the non-combat catalogue above.
+    # description, including weapon and ammunition pages.
     try:
         enrich_missing_item_descriptions(wiki, items, raw_items)
     except Exception as exc:
@@ -651,10 +652,6 @@ def build():
                 for row in rows:
                     result = str(row.get(result_field) or "")
                     if result not in by_name:
-                        continue
-                    # Keep this data pass focused on general reference content.
-                    # Do not expand combat-equipment recipe records.
-                    if by_name[result].get("category") in {"weapons", "ammunition"}:
                         continue
                     station = row.get("station") or row.get("craftingstation") or ""
                     ingredients = parse_cargo_recipe_ingredients(row, by_name)
