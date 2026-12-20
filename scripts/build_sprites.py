@@ -122,9 +122,7 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
                 # Pageimages may return a collection/redirect image rather than
                 # the individual entry icon. Reject those instead of assigning
                 # the same unrelated artwork to dozens of entries.
-                if normalise(resolved_title) != normalise(page.get("title") or ""):
-                    continue
-                image_key = normalise(re.sub(r"\\.[^.]+$", "", image_title))
+                image_key = normalise(image_title.rsplit(".", 1)[0])
                 page_key = normalise(resolved_title)
                 if not image_key or not (image_key in page_key or page_key in image_key):
                     continue
