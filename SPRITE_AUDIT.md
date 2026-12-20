@@ -1,14 +1,14 @@
 # Terraria Index sprite audit
 
-Generated from the current checked-in data and data/sprites.json.
+Generated from checked-in category data and data/sprites.json.
 
 - Unique supported entries checked: 7207
 - Entries without an exact ID + page-title sprite mapping: 277
-- Segmented enemy components expected to merge: 63
-- Remaining entries without an exact mapping after excluding those components: 214
+- Segmented enemy components identified for consolidation: 58
+- Remaining entries without an exact mapping after consolidation candidates: 219
 - Manifest rows with missing or non-HTTP URLs: 0
 
-Scope: this identifies entries without an exact sprite mapping. It does not verify remote image HTTP responses. Some missing enemy variants should inherit a canonical family sprite rather than receive unique artwork.
+Scope: this detects missing exact mappings. It does not verify remote image HTTP responses. Many non-segmented enemy variants also need family-level merging or shared sprite mappings.
 
 ## furniture (3)
 
@@ -36,7 +36,7 @@ Scope: this identifies entries without an exact sprite mapping. It does not veri
 - Capricorn set [item-capricorn-set]
 - Country Club set [item-country-club-set]
 
-## enemies (186)
+## enemies (191)
 
 - Armored Skeleton (Heavy Skeleton) [npc-armored-skeleton-heavy-skeleton]
 - Bee (Small Bee) [npc-bee-small-bee]
@@ -52,12 +52,17 @@ Scope: this identifies entries without an exact sprite mapping. It does not veri
 - Crimslime (Little Crimslime) [npc-crimslime-little-crimslime]
 - Dark Mage (T1) [npc-dark-mage-t1]
 - Dark Mage (T3) [npc-dark-mage-t3]
+- Demon Eye (Cataract Eye) [npc-demon-eye-cataract-eye]
 - Demon Eye (Cataract Eye) (Variant 2) [npc-demon-eye-cataract-eye-variant-2]
 - Demon Eye (Demon Eye) (Variant 2) [npc-demon-eye-demon-eye-variant-2]
+- Demon Eye (Dilated Eye) [npc-demon-eye-dilated-eye]
 - Demon Eye (Dilated Eye) (Variant 2) [npc-demon-eye-dilated-eye-variant-2]
+- Demon Eye (Green Eye) [npc-demon-eye-green-eye]
 - Demon Eye (Green Eye) (Variant 2) [npc-demon-eye-green-eye-variant-2]
 - Demon Eye (Owl Demon Eye) (Halloween Variant 1) [npc-demon-eye-owl-demon-eye-halloween-variant-1]
+- Demon Eye (Purple Eye) [npc-demon-eye-purple-eye]
 - Demon Eye (Purple Eye) (Variant 2) [npc-demon-eye-purple-eye-variant-2]
+- Demon Eye (Sleepy Eye) [npc-demon-eye-sleepy-eye]
 - Demon Eye (Sleepy Eye) (Variant 2) [npc-demon-eye-sleepy-eye-variant-2]
 - Demon Eye (Spaceship Demon Eye) (Halloween Variant 2) [npc-demon-eye-spaceship-demon-eye-halloween-variant-2]
 - Diabolist (Red Diabolist) [npc-diabolist-red-diabolist]
@@ -245,7 +250,7 @@ Scope: this identifies entries without an exact sprite mapping. It does not veri
 
 - Well Stuffed [buff-well-stuffed]
 
-## Segmented enemy components pending consolidation
+## Segmented enemy components to consolidate
 
 - Blood Eel (Blood Eel Body) [npc-blood-eel-blood-eel-body]
 - Blood Eel (Blood Eel Head) [npc-blood-eel-blood-eel-head]
@@ -256,11 +261,6 @@ Scope: this identifies entries without an exact sprite mapping. It does not veri
 - Crawltipede (Solar Crawltipede Body) [npc-crawltipede-solar-crawltipede-body]
 - Crawltipede (Solar Crawltipede Head) [npc-crawltipede-solar-crawltipede-head]
 - Crawltipede (Solar Crawltipede Tail) [npc-crawltipede-solar-crawltipede-tail]
-- Demon Eye (Cataract Eye) [npc-demon-eye-cataract-eye]
-- Demon Eye (Dilated Eye) [npc-demon-eye-dilated-eye]
-- Demon Eye (Green Eye) [npc-demon-eye-green-eye]
-- Demon Eye (Purple Eye) [npc-demon-eye-purple-eye]
-- Demon Eye (Sleepy Eye) [npc-demon-eye-sleepy-eye]
 - Devourer (Devourer Body) [npc-devourer-devourer-body]
 - Devourer (Devourer Head) [npc-devourer-devourer-head]
 - Devourer (Devourer Tail) [npc-devourer-devourer-tail]
