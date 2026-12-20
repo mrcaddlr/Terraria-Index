@@ -1,1 +1,93 @@
-[{"id":"event-blood-moon","name":"Blood Moon","category":"events","description":"A nighttime event that changes enemy spawns and several world interactions.","sourceUrl":"https://terraria.wiki.gg/wiki/Blood_Moon"},{"id":"event-slime-rain","name":"Slime Rain","category":"events","description":"An event in which slimes fall from the sky.","sourceUrl":"https://terraria.wiki.gg/wiki/Slime_Rain"},{"id":"event-goblin-army","name":"Goblin Army","category":"events","description":"An invasion event that approaches the world spawn area.","sourceUrl":"https://terraria.wiki.gg/wiki/Goblin_Army"},{"id":"event-pirate-invasion","name":"Pirate Invasion","category":"events","description":"An invasion event involving pirates.","sourceUrl":"https://terraria.wiki.gg/wiki/Pirate_Invasion"},{"id":"event-frost-legion","name":"Frost Legion","category":"events","description":"A seasonal invasion event.","sourceUrl":"https://terraria.wiki.gg/wiki/Frost_Legion"},{"id":"event-martian-madness","name":"Martian Madness","category":"events","description":"A late-game invasion event triggered by Martian probes.","sourceUrl":"https://terraria.wiki.gg/wiki/Martian_Madness"},{"id":"event-solar-eclipse","name":"Solar Eclipse","category":"events","description":"A daytime event with unusual enemy spawns.","sourceUrl":"https://terraria.wiki.gg/wiki/Solar_Eclipse"},{"id":"event-pumpkin-moon","name":"Pumpkin Moon","category":"events","description":"A nighttime wave event that begins with a Pumpkin Moon Medallion.","sourceUrl":"https://terraria.wiki.gg/wiki/Pumpkin_Moon"},{"id":"event-frost-moon","name":"Frost Moon","category":"events","description":"A nighttime wave event that begins with a Naughty Present.","sourceUrl":"https://terraria.wiki.gg/wiki/Frost_Moon"},{"id":"event-old-one-s-army","name":"Old One's Army","category":"events","description":"A tower-defense style event started at an Eternia Crystal Stand.","sourceUrl":"https://terraria.wiki.gg/wiki/Old_One's_Army"},{"id":"event-sandstorm","name":"Sandstorm","category":"events","description":"A weather event that can occur in the Desert.","sourceUrl":"https://terraria.wiki.gg/wiki/Sandstorm"},{"id":"event-party","name":"Party","category":"events","description":"A town event with decorations and special NPC behavior.","sourceUrl":"https://terraria.wiki.gg/wiki/Party"},{"id":"event-lantern-night","name":"Lantern Night","category":"events","description":"A peaceful town event that follows certain milestones.","sourceUrl":"https://terraria.wiki.gg/wiki/Lantern_Night"}]
+[
+  {
+    "id": "event-blood-moon",
+    "name": "Blood Moon",
+    "category": "events",
+    "description": "A nighttime event that changes enemy spawns and several world interactions.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Moon"
+  },
+  {
+    "id": "event-slime-rain",
+    "name": "Slime Rain",
+    "category": "events",
+    "description": "An event in which slimes fall from the sky.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slime_Rain"
+  },
+  {
+    "id": "event-goblin-army",
+    "name": "Goblin Army",
+    "category": "events",
+    "description": "An invasion event that approaches the world spawn area.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Goblin_Army"
+  },
+  {
+    "id": "event-pirate-invasion",
+    "name": "Pirate Invasion",
+    "category": "events",
+    "description": "An invasion event involving pirates.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pirate_Invasion"
+  },
+  {
+    "id": "event-frost-legion",
+    "name": "Frost Legion",
+    "category": "events",
+    "description": "A seasonal invasion event.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Frost_Legion"
+  },
+  {
+    "id": "event-martian-madness",
+    "name": "Martian Madness",
+    "category": "events",
+    "description": "A late-game invasion event triggered by Martian probes.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Martian_Madness"
+  },
+  {
+    "id": "event-solar-eclipse",
+    "name": "Solar Eclipse",
+    "category": "events",
+    "description": "A daytime event with unusual enemy spawns.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Solar_Eclipse"
+  },
+  {
+    "id": "event-pumpkin-moon",
+    "name": "Pumpkin Moon",
+    "category": "events",
+    "description": "A nighttime wave event that begins with a Pumpkin Moon Medallion.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pumpkin_Moon"
+  },
+  {
+    "id": "event-frost-moon",
+    "name": "Frost Moon",
+    "category": "events",
+    "description": "A nighttime wave event that begins with a Naughty Present.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Frost_Moon"
+  },
+  {
+    "id": "event-old-one-s-army",
+    "name": "Old One's Army",
+    "category": "events",
+    "description": "A tower-defense style event started at an Eternia Crystal Stand.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Army"
+  },
+  {
+    "id": "event-sandstorm",
+    "name": "Sandstorm",
+    "category": "events",
+    "description": "A weather event that can occur in the Desert.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sandstorm"
+  },
+  {
+    "id": "event-party",
+    "name": "Party",
+    "category": "events",
+    "description": "A town event with decorations and special NPC behavior.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Party"
+  },
+  {
+    "id": "event-lantern-night",
+    "name": "Lantern Night",
+    "category": "events",
+    "description": "A peaceful town event that follows certain milestones.",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lantern_Night"
+  }
+]

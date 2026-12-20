@@ -1,1 +1,138 @@
-[{"id":"biome-forest","name":"Forest","category":"biomes","description":"A common surface biome with trees, grass and early-game wildlife.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Forest"},{"id":"biome-desert","name":"Desert","category":"biomes","description":"A sandy biome with surface and underground variants.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Desert"},{"id":"biome-ocean","name":"Ocean","category":"biomes","description":"The large body of water at either edge of the world.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Ocean"},{"id":"biome-snow-biome","name":"Snow biome","category":"biomes","description":"A cold biome with snow, ice and unique underground areas.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Snow_biome"},{"id":"biome-jungle","name":"Jungle","category":"biomes","description":"A dense, hazardous biome with surface and underground regions.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Jungle"},{"id":"biome-underground-jungle","name":"Underground Jungle","category":"biomes","description":"The cavernous Jungle region containing unique plants and structures.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Underground_Jungle"},{"id":"biome-glowing-mushroom-biome","name":"Glowing Mushroom biome","category":"biomes","description":"A biome characterized by glowing mushroom grass and vegetation.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Glowing_Mushroom_biome"},{"id":"biome-the-corruption","name":"The Corruption","category":"biomes","description":"An evil biome with purple terrain and unique world-generation features.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/The_Corruption"},{"id":"biome-the-crimson","name":"The Crimson","category":"biomes","description":"An evil biome with red terrain and unique world-generation features.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/The_Crimson"},{"id":"biome-the-hallow","name":"The Hallow","category":"biomes","description":"A bright biome that appears after Hardmode begins.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/The_Hallow"},{"id":"biome-the-underworld","name":"The Underworld","category":"biomes","description":"The deepest layer of the world, beneath the Caverns.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/The_Underworld"},{"id":"biome-space","name":"Space","category":"biomes","description":"The uppermost layer of the world.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Space"},{"id":"biome-dungeon","name":"Dungeon","category":"biomes","description":"A large underground structure guarded at its entrance.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Dungeon"},{"id":"biome-underground-desert","name":"Underground Desert","category":"biomes","description":"The underground region beneath a surface Desert.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Underground_Desert"},{"id":"biome-granite-cave","name":"Granite Cave","category":"biomes","description":"An underground mini-biome made of granite.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Granite_Cave"},{"id":"biome-marble-cave","name":"Marble Cave","category":"biomes","description":"An underground mini-biome made of marble.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Marble_Cave"},{"id":"biome-aether","name":"Aether","category":"biomes","description":"A rare underground mini-biome containing Shimmer.","source":"Official Terraria Wiki","sourceUrl":"https://terraria.wiki.gg/wiki/Aether"}]
+[
+  {
+    "id": "biome-forest",
+    "name": "Forest",
+    "category": "biomes",
+    "description": "A common surface biome with trees, grass and early-game wildlife.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Forest"
+  },
+  {
+    "id": "biome-desert",
+    "name": "Desert",
+    "category": "biomes",
+    "description": "A sandy biome with surface and underground variants.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Desert"
+  },
+  {
+    "id": "biome-ocean",
+    "name": "Ocean",
+    "category": "biomes",
+    "description": "The large body of water at either edge of the world.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ocean"
+  },
+  {
+    "id": "biome-snow-biome",
+    "name": "Snow biome",
+    "category": "biomes",
+    "description": "A cold biome with snow, ice and unique underground areas.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Snow_biome"
+  },
+  {
+    "id": "biome-jungle",
+    "name": "Jungle",
+    "category": "biomes",
+    "description": "A dense, hazardous biome with surface and underground regions.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle"
+  },
+  {
+    "id": "biome-underground-jungle",
+    "name": "Underground Jungle",
+    "category": "biomes",
+    "description": "The cavernous Jungle region containing unique plants and structures.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Underground_Jungle"
+  },
+  {
+    "id": "biome-glowing-mushroom-biome",
+    "name": "Glowing Mushroom biome",
+    "category": "biomes",
+    "description": "A biome characterized by glowing mushroom grass and vegetation.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Glowing_Mushroom_biome"
+  },
+  {
+    "id": "biome-the-corruption",
+    "name": "The Corruption",
+    "category": "biomes",
+    "description": "An evil biome with purple terrain and unique world-generation features.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Corruption"
+  },
+  {
+    "id": "biome-the-crimson",
+    "name": "The Crimson",
+    "category": "biomes",
+    "description": "An evil biome with red terrain and unique world-generation features.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Crimson"
+  },
+  {
+    "id": "biome-the-hallow",
+    "name": "The Hallow",
+    "category": "biomes",
+    "description": "A bright biome that appears after Hardmode begins.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Hallow"
+  },
+  {
+    "id": "biome-the-underworld",
+    "name": "The Underworld",
+    "category": "biomes",
+    "description": "The deepest layer of the world, beneath the Caverns.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Underworld"
+  },
+  {
+    "id": "biome-space",
+    "name": "Space",
+    "category": "biomes",
+    "description": "The uppermost layer of the world.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Space"
+  },
+  {
+    "id": "biome-dungeon",
+    "name": "Dungeon",
+    "category": "biomes",
+    "description": "A large underground structure guarded at its entrance.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dungeon"
+  },
+  {
+    "id": "biome-underground-desert",
+    "name": "Underground Desert",
+    "category": "biomes",
+    "description": "The underground region beneath a surface Desert.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Underground_Desert"
+  },
+  {
+    "id": "biome-granite-cave",
+    "name": "Granite Cave",
+    "category": "biomes",
+    "description": "An underground mini-biome made of granite.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Granite_Cave"
+  },
+  {
+    "id": "biome-marble-cave",
+    "name": "Marble Cave",
+    "category": "biomes",
+    "description": "An underground mini-biome made of marble.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Marble_Cave"
+  },
+  {
+    "id": "biome-aether",
+    "name": "Aether",
+    "category": "biomes",
+    "description": "A rare underground mini-biome containing Shimmer.",
+    "source": "Official Terraria Wiki",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Aether"
+  }
+]

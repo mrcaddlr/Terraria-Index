@@ -1,21 +1,37 @@
 [
   {
-    "generatedAt": "2026-12-20T03:56:12Z",
+    "generatedAt": "2026-12-20T08:24:24Z",
     "source": "Official Terraria Wiki Cargo API",
     "itemEntries": 6394,
-    "itemMissingDescriptions": 2019,
+    "itemMissingDescriptions": 2099,
     "itemMissingStats": 0,
-    "recipeEntries": 4238,
-    "recipeRows": 4238,
+    "recipeEntries": 4006,
+    "recipeRows": 4006,
     "recipesMissingIngredients": 0,
     "npcEntries": 29,
     "npcsMissingStats": 0,
-    "enemyEntries": 771,
+    "enemyEntries": 727,
     "enemiesMissingStats": 0,
-    "bossEntries": 18,
+    "bossEntries": 20,
     "bossesMissingSummonInfo": 0,
-    "terrustiaNpcStatRecords": 47,
+    "terrustiaNpcStatRecords": 373,
     "terrustiaSourceCommit": "70c8ab328a0f87671c885083b382f127e3dbaf88",
+    "recipeScope": "Non-combat catalogue categories only",
+    "recipeCrossCheck": {
+      "source": "https://www.terraria.tools/recipes",
+      "referenceVersion": "Terraria 1.4.5",
+      "referenceCounts": {
+        "recipes": 3603,
+        "stations": 35,
+        "stationFreeRecipes": 421
+      },
+      "use": "Station coverage and station-free recipe sanity check; not merged as item-level records."
+    },
+    "supplementalReference": {
+      "source": "https://github.com/cr0wst/terraria-info",
+      "license": "CC BY-NC-SA 3.0",
+      "use": "Schema and platform-variation reference only; source records require item-level verification before import."
+    },
     "note": "Item descriptions are left blank when the source has no description; placeholder text is not substituted."
   }
 ]

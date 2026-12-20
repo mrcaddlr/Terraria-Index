@@ -1,1 +1,384 @@
-[{"id":"buff-well-fed","name":"Well Fed","category":"buffs","description":"Food buff that improves several player stats.","stats":{"Effect type":"Buff","Defense":"+2"},"sourceUrl":"https://terraria.wiki.gg/wiki/Well_Fed"},{"id":"buff-well-stuffed","name":"Well Stuffed","category":"buffs","description":"A stronger food buff with improved stat bonuses.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Well_Stuffed"},{"id":"buff-plenty-satisfied","name":"Plenty Satisfied","category":"buffs","description":"The highest standard food-buff tier.","stats":{"Effect type":"Buff","Defense":"+3"},"sourceUrl":"https://terraria.wiki.gg/wiki/Plenty_Satisfied"},{"id":"buff-regeneration","name":"Regeneration","category":"buffs","description":"Gradually restores health over time.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Regeneration"},{"id":"buff-ironskin","name":"Ironskin","category":"buffs","description":"Increases defense.","stats":{"Effect type":"Buff","Defense":"+8"},"sourceUrl":"https://terraria.wiki.gg/wiki/Ironskin"},{"id":"buff-swiftness","name":"Swiftness","category":"buffs","description":"Increases movement speed.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Swiftness"},{"id":"buff-shine","name":"Shine","category":"buffs","description":"Emits light around the player.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Shine"},{"id":"buff-night-owl","name":"Night Owl","category":"buffs","description":"Improves vision in darkness.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Night_Owl"},{"id":"buff-archery","name":"Archery","category":"buffs","description":"Improves arrows fired by the player.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Archery"},{"id":"buff-magic-power","name":"Magic Power","category":"buffs","description":"Increases magic damage.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Magic_Power"},{"id":"buff-mana-regeneration","name":"Mana Regeneration","category":"buffs","description":"Improves mana regeneration.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Mana_Regeneration"},{"id":"buff-thorns","name":"Thorns","category":"buffs","description":"Reflects a portion of contact damage.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Thorns"},{"id":"buff-water-walking","name":"Water Walking","category":"buffs","description":"Allows the player to walk on water surfaces.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Water_Walking"},{"id":"buff-obsidian-skin","name":"Obsidian Skin","category":"buffs","description":"Protects the player from lava and other hot hazards.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Obsidian_Skin"},{"id":"buff-mining","name":"Mining","category":"buffs","description":"Increases mining speed.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Mining"},{"id":"buff-builder","name":"Builder","category":"buffs","description":"Increases placement and tool range.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Builder"},{"id":"buff-summoning","name":"Summoning","category":"buffs","description":"Increases minion capacity.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Summoning"},{"id":"buff-wrath","name":"Wrath","category":"buffs","description":"Increases damage dealt.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Wrath"},{"id":"buff-rage","name":"Rage","category":"buffs","description":"Increases critical strike chance.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Rage"},{"id":"buff-endurance","name":"Endurance","category":"buffs","description":"Reduces damage taken.","stats":{"Effect type":"Buff","Damage reduction":"10%"},"sourceUrl":"https://terraria.wiki.gg/wiki/Endurance"},{"id":"buff-lifeforce","name":"Lifeforce","category":"buffs","description":"Increases maximum life.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Lifeforce"},{"id":"buff-inferno","name":"Inferno","category":"buffs","description":"Creates a damaging aura around the player.","stats":{"Effect type":"Buff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Inferno"},{"id":"debuff-poisoned","name":"Poisoned","category":"buffs","description":"A damage-over-time status effect.","stats":{"Effect type":"Debuff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Poisoned"},{"id":"debuff-on-fire","name":"On Fire!","category":"buffs","description":"A damage-over-time status effect.","stats":{"Effect type":"Debuff"},"sourceUrl":"https://terraria.wiki.gg/wiki/On_Fire%21"},{"id":"debuff-frostburn","name":"Frostburn","category":"buffs","description":"A cold damage-over-time status effect.","stats":{"Effect type":"Debuff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Frostburn"},{"id":"debuff-cursed","name":"Cursed","category":"buffs","description":"Prevents item use while the effect is active.","stats":{"Effect type":"Debuff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Cursed"},{"id":"debuff-silenced","name":"Silenced","category":"buffs","description":"Prevents use of magic weapons and items.","stats":{"Effect type":"Debuff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Silenced"},{"id":"debuff-broken-armor","name":"Broken Armor","category":"buffs","description":"Reduces defense.","stats":{"Effect type":"Debuff","Defense":"-50% (players)"},"sourceUrl":"https://terraria.wiki.gg/wiki/Broken_Armor"},{"id":"debuff-confused","name":"Confused","category":"buffs","description":"Reverses enemy movement controls.","stats":{"Effect type":"Debuff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Confused"},{"id":"debuff-potion-sickness","name":"Potion Sickness","category":"buffs","description":"Temporarily prevents consuming another healing potion.","stats":{"Effect type":"Debuff"},"sourceUrl":"https://terraria.wiki.gg/wiki/Potion_Sickness"},{"id":"buff-exquisitely-stuffed","name":"Exquisitely Stuffed","category":"buffs","description":"The highest food-buff tier. Increases several player stats, including defense.","stats":{"Effect type":"Buff","Defense":"+4"},"sourceUrl":"https://terraria.wiki.gg/wiki/Exquisitely_Stuffed"},{"id":"buff-the-bast-defense","name":"The Bast Defense","category":"buffs","description":"A defensive buff that increases the player's defense.","stats":{"Effect type":"Buff","Defense":"+5"},"sourceUrl":"https://terraria.wiki.gg/wiki/The_Bast_Defense"},{"id":"buff-dryads-blessing","name":"Dryad's Blessing","category":"buffs","description":"A defensive buff that increases player defense while active.","stats":{"Effect type":"Buff","Defense":"+8 (players)"},"sourceUrl":"https://terraria.wiki.gg/wiki/Dryad%27s_Blessing"},{"id":"buff-tipsy","name":"Tipsy","category":"buffs","description":"A status buff that lowers player defense while active.","stats":{"Effect type":"Buff","Defense":"-4 (players)"},"sourceUrl":"https://terraria.wiki.gg/wiki/Tipsy"},{"id":"debuff-weak","name":"Weak","category":"buffs","description":"A debuff that reduces player defense.","stats":{"Effect type":"Debuff","Defense":"-4"},"sourceUrl":"https://terraria.wiki.gg/wiki/Weak"},{"id":"debuff-ichor","name":"Ichor","category":"buffs","description":"A debuff that reduces defense.","stats":{"Effect type":"Debuff","Defense":"-15"},"sourceUrl":"https://terraria.wiki.gg/wiki/Ichor"},{"id":"debuff-withered-armor","name":"Withered Armor","category":"buffs","description":"A debuff that reduces defense by 50%.","stats":{"Effect type":"Debuff","Defense":"-50%"},"sourceUrl":"https://terraria.wiki.gg/wiki/Withered_Armor"}]
+[
+  {
+    "id": "buff-well-fed",
+    "name": "Well Fed",
+    "category": "buffs",
+    "description": "Food buff that improves several player stats.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+2"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Well_Fed"
+  },
+  {
+    "id": "buff-well-stuffed",
+    "name": "Well Stuffed",
+    "category": "buffs",
+    "description": "A stronger food buff with improved stat bonuses.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Well_Stuffed"
+  },
+  {
+    "id": "buff-plenty-satisfied",
+    "name": "Plenty Satisfied",
+    "category": "buffs",
+    "description": "A food buff that improves several player stats.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+3"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Plenty_Satisfied"
+  },
+  {
+    "id": "buff-regeneration",
+    "name": "Regeneration",
+    "category": "buffs",
+    "description": "Gradually restores health over time.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Regeneration"
+  },
+  {
+    "id": "buff-ironskin",
+    "name": "Ironskin",
+    "category": "buffs",
+    "description": "Increases player defense.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+8"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ironskin"
+  },
+  {
+    "id": "buff-swiftness",
+    "name": "Swiftness",
+    "category": "buffs",
+    "description": "Increases movement speed.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Swiftness"
+  },
+  {
+    "id": "buff-shine",
+    "name": "Shine",
+    "category": "buffs",
+    "description": "Emits light around the player.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Shine"
+  },
+  {
+    "id": "buff-night-owl",
+    "name": "Night Owl",
+    "category": "buffs",
+    "description": "Improves vision in darkness.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Night_Owl"
+  },
+  {
+    "id": "buff-archery",
+    "name": "Archery",
+    "category": "buffs",
+    "description": "Improves arrows fired by the player.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Archery"
+  },
+  {
+    "id": "buff-magic-power",
+    "name": "Magic Power",
+    "category": "buffs",
+    "description": "Increases magic damage.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Magic_Power"
+  },
+  {
+    "id": "buff-mana-regeneration",
+    "name": "Mana Regeneration",
+    "category": "buffs",
+    "description": "Improves mana regeneration.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mana_Regeneration"
+  },
+  {
+    "id": "buff-thorns",
+    "name": "Thorns",
+    "category": "buffs",
+    "description": "Reflects a portion of contact damage.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Thorns"
+  },
+  {
+    "id": "buff-water-walking",
+    "name": "Water Walking",
+    "category": "buffs",
+    "description": "Allows the player to walk on water surfaces.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Water_Walking"
+  },
+  {
+    "id": "buff-obsidian-skin",
+    "name": "Obsidian Skin",
+    "category": "buffs",
+    "description": "Protects the player from lava and other hot hazards.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Obsidian_Skin"
+  },
+  {
+    "id": "buff-mining",
+    "name": "Mining",
+    "category": "buffs",
+    "description": "Increases mining speed.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Mining"
+  },
+  {
+    "id": "buff-builder",
+    "name": "Builder",
+    "category": "buffs",
+    "description": "Increases placement and tool range.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Builder"
+  },
+  {
+    "id": "buff-summoning",
+    "name": "Summoning",
+    "category": "buffs",
+    "description": "Increases minion capacity.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Summoning"
+  },
+  {
+    "id": "buff-wrath",
+    "name": "Wrath",
+    "category": "buffs",
+    "description": "Increases damage dealt.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wrath"
+  },
+  {
+    "id": "buff-rage",
+    "name": "Rage",
+    "category": "buffs",
+    "description": "Increases critical strike chance.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Rage"
+  },
+  {
+    "id": "buff-endurance",
+    "name": "Endurance",
+    "category": "buffs",
+    "description": "Reduces damage taken.",
+    "stats": {
+      "Effect type": "Buff",
+      "Damage reduction": "10%"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Endurance"
+  },
+  {
+    "id": "buff-lifeforce",
+    "name": "Lifeforce",
+    "category": "buffs",
+    "description": "Increases maximum life.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lifeforce"
+  },
+  {
+    "id": "buff-inferno",
+    "name": "Inferno",
+    "category": "buffs",
+    "description": "Creates a damaging aura around the player.",
+    "stats": {
+      "Effect type": "Buff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Inferno"
+  },
+  {
+    "id": "buff-exquisitely-stuffed",
+    "name": "Exquisitely Stuffed",
+    "category": "buffs",
+    "description": "The highest food-buff tier. Increases several player stats, including defense.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+4"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Exquisitely_Stuffed"
+  },
+  {
+    "id": "buff-the-bast-defense",
+    "name": "The Bast Defense",
+    "category": "buffs",
+    "description": "A defensive buff that increases the player's defense.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+5"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Bast_Defense"
+  },
+  {
+    "id": "buff-dryads-blessing",
+    "name": "Dryad's Blessing",
+    "category": "buffs",
+    "description": "A defensive buff that increases player defense while active.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+8 (players)"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dryad's_Blessing"
+  },
+  {
+    "id": "buff-tipsy",
+    "name": "Tipsy",
+    "category": "buffs",
+    "description": "A status buff that lowers player defense while active.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "-4 (players)"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tipsy"
+  },
+  {
+    "id": "debuff-weak",
+    "name": "Weak",
+    "category": "buffs",
+    "description": "A debuff that reduces player defense.",
+    "stats": {
+      "Effect type": "Debuff",
+      "Defense": "-4"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Weak"
+  },
+  {
+    "id": "debuff-ichor",
+    "name": "Ichor",
+    "category": "buffs",
+    "description": "A debuff that reduces defense.",
+    "stats": {
+      "Effect type": "Debuff",
+      "Defense": "-15"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ichor"
+  },
+  {
+    "id": "debuff-withered-armor",
+    "name": "Withered Armor",
+    "category": "buffs",
+    "description": "A debuff that reduces defense by 50%.",
+    "stats": {
+      "Effect type": "Debuff",
+      "Defense": "-50%"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Withered_Armor"
+  },
+  {
+    "id": "debuff-poisoned",
+    "name": "Poisoned",
+    "category": "buffs",
+    "description": "A damage-over-time status effect.",
+    "stats": {
+      "Effect type": "Debuff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Poisoned"
+  },
+  {
+    "id": "debuff-on-fire",
+    "name": "On Fire!",
+    "category": "buffs",
+    "description": "A damage-over-time status effect.",
+    "stats": {
+      "Effect type": "Debuff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/On_Fire%21"
+  },
+  {
+    "id": "debuff-frostburn",
+    "name": "Frostburn",
+    "category": "buffs",
+    "description": "A cold damage-over-time status effect.",
+    "stats": {
+      "Effect type": "Debuff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Frostburn"
+  },
+  {
+    "id": "debuff-cursed",
+    "name": "Cursed",
+    "category": "buffs",
+    "description": "Prevents item use while the effect is active.",
+    "stats": {
+      "Effect type": "Debuff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cursed"
+  },
+  {
+    "id": "debuff-silenced",
+    "name": "Silenced",
+    "category": "buffs",
+    "description": "Prevents use of magic weapons and items.",
+    "stats": {
+      "Effect type": "Debuff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Silenced"
+  },
+  {
+    "id": "debuff-broken-armor",
+    "name": "Broken Armor",
+    "category": "buffs",
+    "description": "Reduces player defense by 50%.",
+    "stats": {
+      "Effect type": "Debuff",
+      "Defense": "-50% (players)"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Broken_Armor"
+  },
+  {
+    "id": "debuff-confused",
+    "name": "Confused",
+    "category": "buffs",
+    "description": "Reverses enemy movement controls.",
+    "stats": {
+      "Effect type": "Debuff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Confused"
+  },
+  {
+    "id": "debuff-potion-sickness",
+    "name": "Potion Sickness",
+    "category": "buffs",
+    "description": "Temporarily prevents consuming another healing potion.",
+    "stats": {
+      "Effect type": "Debuff"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Potion_Sickness"
+  }
+]
