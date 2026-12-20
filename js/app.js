@@ -284,7 +284,7 @@ async function load() {
   state.linkEntries = null;
   buildFilters();
   render();
-  $("#database-status").textContent = `${state.data.length.toLocaleString()} entries`;
+  $("#database-status").textContent = "Database ready";
   openFromHash();
 }
 
@@ -297,8 +297,8 @@ function buildFilters() {
   }
   const categories = [...counts.keys()].sort((a, b) => (CATEGORY_NAMES[a] || a).localeCompare(CATEGORY_NAMES[b] || b));
   const total = [...counts.values()].reduce((sum, n) => sum + n, 0);
-  $("#category").innerHTML = `<option value="all">All categories (${total.toLocaleString()})</option>`
-    + categories.map((c) => `<option value="${esc(c)}">${esc(CATEGORY_NAMES[c] || c)} (${counts.get(c).toLocaleString()})</option>`).join("");
+  $("#category").innerHTML = `<option value="all">All categories</option>`
+    + categories.map((c) => `<option value="${esc(c)}">${esc(CATEGORY_NAMES[c] || c)}</option>`).join("");
   $("#category").value = state.category;
 }
 
@@ -463,14 +463,14 @@ function render() {
   $("#heading").textContent = state.query
     ? "Search results"
     : state.category === "all" ? "All entries" : (CATEGORY_NAMES[state.category] || state.category);
-  $("#count").textContent = `${total.toLocaleString()} ${total === 1 ? "entry" : "entries"}`;
+  $("#count").textContent = "";
   $("#entries").innerHTML = shown.map(slotMarkup).join("");
   updateWeaponClassControl();
   $("#entries").hidden = shown.length === 0;
   $("#empty").hidden = shown.length > 0;
   $("#list-footer").textContent = total > shown.length
-    ? `Showing ${shown.length} of ${total}. Keep scrolling to load more.`
-    : total ? `All ${total} entries loaded.` : "";
+    ? "Keep scrolling to load more."
+    : total ? "End of results." : "";
   watchMore();
   renderDetailForSelection();
   if (!state.selected) resetListScroll();
@@ -920,6 +920,26 @@ window.addEventListener("hashchange", () => {
   resetListScroll();
 });
 window.addEventListener("popstate", resetListScroll);
+
+/* Keep inventory tooltips inside the visible viewport, including edge slots. */
+function positionSlotTooltip(slot) {
+  if (!slot) return;
+  const rect = slot.getBoundingClientRect();
+  const maxWidth = Math.min(240, window.innerWidth - 16);
+  const center = rect.left + rect.width / 2;
+  const left = Math.max(8, Math.min(center - maxWidth / 2, window.innerWidth - maxWidth - 8));
+  const top = rect.top > 64 ? rect.top - 48 : rect.bottom + 8;
+  slot.style.setProperty("--tooltip-left", `${left}px`);
+  slot.style.setProperty("--tooltip-top", `${Math.max(8, top)}px`);
+}
+document.addEventListener("pointerover", (event) => {
+  const slot = event.target.closest?.("#entries .slot-entry");
+  if (slot) positionSlotTooltip(slot);
+});
+document.addEventListener("focusin", (event) => {
+  const slot = event.target.closest?.("#entries .slot-entry");
+  if (slot) positionSlotTooltip(slot);
+});
 
 /* ---------- Events ---------- */
 
