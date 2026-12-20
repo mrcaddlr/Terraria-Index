@@ -12,7 +12,7 @@ import json
 import re
 import time
 from pathlib import Path
-from urllib.parse import quote, unquote, urljoin, urlparse
+from urllib.parse import unquote, urlparse
 
 import requests
 
@@ -64,9 +64,6 @@ def load_entries() -> list[dict]:
         for entry in records:
             if not isinstance(entry, dict):
                 continue
-            category = str(entry.get("category") or "").casefold()
-            if category in {"weapons", "ammunition"} or path.stem in {"weapons", "ammunition"}:
-                continue
             title = page_title(entry)
             if not title:
                 continue
@@ -82,7 +79,7 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
         "redirects": "1",
         "prop": "pageimages",
         "piprop": "thumbnail|name",
-        "pithumbsize": "128",
+        "pithumbsize": "256",
         "titles": "|".join(titles),
         "maxlag": "5",
     }
@@ -116,11 +113,14 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
             for page in query.get("pages", []):
                 thumbnail = page.get("thumbnail") or {}
                 source = thumbnail.get("source")
-                if not source:
+                image_title = page.get("pageimage", "")
+                if not source or not image_title:
                     continue
                 found[normalise(page.get("title"))] = {
-                    "url": "https://terraria.wiki.gg/wiki/Special:FilePath/" + quote(page.get("pageimage", ""), safe=""),
-                    "imageTitle": page.get("pageimage", ""),
+                    # Use the exact URL returned by MediaWiki instead of
+                    # reconstructing a Special:FilePath URL.
+                    "url": source,
+                    "imageTitle": image_title,
                     "pageTitle": page.get("title", ""),
                 }
             return {title: found.get(resolve(title), {}) for title in titles}
