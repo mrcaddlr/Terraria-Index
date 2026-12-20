@@ -147,9 +147,20 @@
     "stats": {
       "NPC ID": "633",
       "Type": "NPC",
-      "Environment": "Valid house"
+      "Environment": "Valid house",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
     },
-    "statsSource": "Official Terraria Wiki NPC statistics"
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-dryad",
@@ -253,9 +264,20 @@
     "stats": {
       "NPC ID": "550",
       "Type": "NPC",
-      "Environment": "Valid house"
+      "Environment": "Valid house",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
     },
-    "statsSource": "Official Terraria Wiki NPC statistics"
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-stylist",
@@ -612,9 +634,20 @@
     "stats": {
       "NPC ID": "368",
       "Type": "NPC",
-      "Environment": "Valid house"
+      "Environment": "Valid house",
+      "Contact damage": "10",
+      "Defense": "15",
+      "Life": "250",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
     },
-    "statsSource": "Official Terraria Wiki NPC statistics"
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
     "id": "npc-skeleton-merchant",

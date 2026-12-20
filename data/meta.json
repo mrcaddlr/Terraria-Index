@@ -1,6 +1,6 @@
 [
   {
-    "generatedAt": "2026-12-20T02:47:08Z",
+    "generatedAt": "2026-12-20T03:04:14Z",
     "source": "Official Terraria Wiki Cargo API",
     "itemEntries": 5827,
     "itemMissingDescriptions": 2423,
@@ -14,7 +14,7 @@
     "enemiesMissingStats": 0,
     "bossEntries": 18,
     "bossesMissingSummonInfo": 0,
-    "terrustiaNpcStatRecords": 44,
+    "terrustiaNpcStatRecords": 47,
     "terrustiaSourceCommit": "70c8ab328a0f87671c885083b382f127e3dbaf88",
     "note": "Item descriptions are left blank when the source has no description; placeholder text is not substituted."
   }
