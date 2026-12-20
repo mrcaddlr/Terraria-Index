@@ -921,25 +921,57 @@ window.addEventListener("hashchange", () => {
 });
 window.addEventListener("popstate", resetListScroll);
 
-/* Keep inventory tooltips inside the visible viewport, including edge slots. */
-function positionSlotTooltip(slot) {
+/* Inventory tooltip is rendered at document level so no grid/panel can clip it. */
+const slotTooltip = document.createElement("div");
+slotTooltip.className = "slot-tooltip";
+slotTooltip.id = "slot-tooltip";
+slotTooltip.setAttribute("role", "tooltip");
+slotTooltip.hidden = true;
+document.body.append(slotTooltip);
+
+let activeTooltipSlot = null;
+function showSlotTooltip(slot) {
   if (!slot) return;
+  activeTooltipSlot = slot;
+  slotTooltip.textContent = slot.dataset.name || "";
+  slotTooltip.hidden = false;
+  slotTooltip.style.visibility = "hidden";
   const rect = slot.getBoundingClientRect();
-  const maxWidth = Math.min(240, window.innerWidth - 16);
-  const center = rect.left + rect.width / 2;
-  const left = Math.max(maxWidth / 2 + 8, Math.min(center, window.innerWidth - maxWidth / 2 - 8));
-  const top = rect.top > 64 ? rect.top - 48 : rect.bottom + 8;
-  slot.style.setProperty("--tooltip-left", `${left}px`);
-  slot.style.setProperty("--tooltip-top", `${Math.max(8, top)}px`);
+  const tip = slotTooltip.getBoundingClientRect();
+  const margin = 8;
+  const left = Math.max(margin, Math.min(
+    rect.left + rect.width / 2 - tip.width / 2,
+    window.innerWidth - tip.width - margin
+  ));
+  const below = rect.bottom + tip.height + margin <= window.innerHeight;
+  const top = below ? rect.bottom + margin : Math.max(margin, rect.top - tip.height - margin);
+  slotTooltip.style.left = `${left}px`;
+  slotTooltip.style.top = `${top}px`;
+  slotTooltip.style.visibility = "visible";
+}
+function hideSlotTooltip(slot) {
+  if (slot && activeTooltipSlot !== slot) return;
+  activeTooltipSlot = null;
+  slotTooltip.hidden = true;
 }
 document.addEventListener("pointerover", (event) => {
   const slot = event.target.closest?.("#entries .slot-entry");
-  if (slot) positionSlotTooltip(slot);
+  if (slot) showSlotTooltip(slot);
+});
+document.addEventListener("pointerout", (event) => {
+  const slot = event.target.closest?.("#entries .slot-entry");
+  if (slot && !slot.contains(event.relatedTarget)) hideSlotTooltip(slot);
 });
 document.addEventListener("focusin", (event) => {
   const slot = event.target.closest?.("#entries .slot-entry");
-  if (slot) positionSlotTooltip(slot);
+  if (slot) showSlotTooltip(slot);
 });
+document.addEventListener("focusout", (event) => {
+  const slot = event.target.closest?.("#entries .slot-entry");
+  if (slot) hideSlotTooltip(slot);
+});
+window.addEventListener("resize", () => activeTooltipSlot && showSlotTooltip(activeTooltipSlot));
+window.addEventListener("scroll", () => activeTooltipSlot && showSlotTooltip(activeTooltipSlot), true);
 
 /* ---------- Events ---------- */
 
