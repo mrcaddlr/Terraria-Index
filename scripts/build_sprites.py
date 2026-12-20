@@ -1,9 +1,9 @@
-"#!/Build exact Terraria Wiki image URLs for every Terraria Index entry.\n\nThe site uses the Wiki MediaWiki pageimages API to resolve each article's actual lead image. It includes weapons and ammunition, without copying artwork into this repository.Build exact, non-combat Terraria Wiki image URLs for Terraria Index.
+#!/usr/bin/env python3
+"""Build exact Terraria Wiki image URLs for every Terraria Index entry.
 
-The site uses the Wiki's MediaWiki pageimages API to resolve each article's
-actual lead image. It does not guess filenames or copy copyrighted game art
-into this repository. Combat equipment and ammunition are intentionally
-excluded from the sprite manifest.
+The site uses the Wiki MediaWiki pageimages API to resolve each article's
+actual lead image. Weapons and ammunition are included. Artwork is referenced
+from the Wiki rather than copied into this repository.
 """
 from __future__ import annotations
 
@@ -22,7 +22,7 @@ API = "https://terraria.wiki.gg/api.php"
 UA = "TerrariaIndexSpriteManifest/1.0 (https://github.com/mrcaddlr/Terraria-Index)"
 BATCH_SIZE = 40
 DELAY = 0.2
-# Resolve only the index's non-combat catalogue and creature reference pages.
+# Resolve every catalogue category, including combat equipment and ammunition.
 
 
 def log(message: str) -> None:
