@@ -660,9 +660,9 @@ def merge_accessory_modifier_duplicates(items: list[dict]) -> list[dict]:
 
 
 
-SET_BONUS_LISTING = re.compile(r"\\b(?:armor\\s+)?set\\s+bonuses?\\b", re.I)
-WALL_VARIANT = re.compile(r"^(?P<base>.+?)\\s+on\\s+walls?$", re.I)
-PARTS_VARIANT = re.compile(r"^(?P<base>.+?)\\s+parts?$", re.I)
+SET_BONUS_LISTING = re.compile(r"\b(?:armor\s+)?set\s+bonuses?\b", re.I)
+WALL_VARIANT = re.compile(r"^(?P<base>.+?)\s+on\s+walls?$", re.I)
+PARTS_VARIANT = re.compile(r"^(?P<base>.+?)\s+parts?$", re.I)
 
 
 def drop_set_bonus_listings(items: list[dict]) -> list[dict]:
