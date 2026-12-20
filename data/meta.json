@@ -1,6 +1,6 @@
 [
   {
-    "generatedAt": "2026-12-20T09:34:27Z",
+    "generatedAt": "2026-12-20T09:45:58Z",
     "source": "Official Terraria Wiki Cargo API",
     "itemEntries": 6394,
     "itemMissingDescriptions": 2099,
@@ -10,8 +10,8 @@
     "recipesMissingIngredients": 0,
     "npcEntries": 29,
     "npcsMissingStats": 0,
-    "enemyEntries": 668,
-    "enemiesMissingStats": 1,
+    "enemyEntries": 667,
+    "enemiesMissingStats": 0,
     "bossEntries": 20,
     "bossesMissingSummonInfo": 0,
     "terrustiaNpcStatRecords": 373,

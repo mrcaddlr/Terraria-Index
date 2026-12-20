@@ -10204,22 +10204,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Armored_Skeleton",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-armored-skeleton-heavy-skeleton",
+        "name": "Heavy Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "400 · Expert 800 · Master 1200",
+          "Defense": "32",
+          "Contact damage": "50 · Expert 101 · Master 151",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Armored_Skeleton"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-armored-skeleton-heavy-skeleton",
-    "name": "Armored Skeleton (Heavy Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "400 · Expert 800 · Master 1200",
-      "Defense": "32",
-      "Contact damage": "50 · Expert 101 · Master 151",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Armored_Skeleton",
-    "category": "enemies"
   },
   {
     "id": "npc-cattiva-cattiva-distressed",
@@ -14006,7 +14006,10 @@
     "name": "Rusty Armored Bones",
     "category": "enemies",
     "description": "Rusty Armored Bones variants found in the Dungeon.",
-    "stats": {},
+    "stats": {
+      "Type": "undead Enemy",
+      "Environment": "Dungeon"
+    },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones",
     "variants": [
       {
