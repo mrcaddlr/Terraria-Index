@@ -138,6 +138,43 @@ class EntityVariantMergeTests(unittest.TestCase):
         variant = {"id": "enemy-example", "name": "Crawler on Walls", "category": "enemies"}
         self.assertEqual(len(merge_entity_variants([base, variant])), 2)
 
+    def test_armored_skeleton_heavy_form_merges_and_bone_family_keeps_shared_stats(self):
+        from scripts.build_data import merge_bone_family_variants
+
+        armored = {
+            "id": "npc-armored-skeleton", "name": "Armored Skeleton",
+            "category": "enemies", "stats": {"Life": "260", "Defense": "28"},
+        }
+        heavy = {
+            "id": "npc-armored-skeleton-heavy-skeleton",
+            "name": "Armored Skeleton (Heavy Skeleton)", "category": "enemies",
+            "stats": {"Life": "400 · Expert 800 · Master 1200", "Defense": "32",
+                      "Contact damage": "50 · Expert 101 · Master 151",
+                      "Environment": "Cavern"},
+        }
+        rusty = {
+            "id": "npc-rusty-armored-bones", "name": "Rusty Armored Bones",
+            "category": "enemies", "stats": {},
+        }
+        rusty_variants = [
+            {"id": "rusty-axe", "name": "Rusty Armored Bones (Axe Rusty Armored Bones)",
+             "category": "enemies", "stats": {"Type": "undead Enemy", "Environment": "Dungeon",
+             "Life": "550", "Defense": "34"}},
+            {"id": "rusty-flail", "name": "Rusty Armored Bones (Flail Rusty Armored Bones)",
+             "category": "enemies", "stats": {"Type": "undead Enemy", "Environment": "Dungeon",
+             "Life": "400", "Defense": "50"}},
+        ]
+        result = merge_bone_family_variants([armored, heavy, rusty, *rusty_variants])
+        self.assertEqual(len(result), 2)
+        armored_result = next(row for row in result if row["name"] == "Armored Skeleton")
+        self.assertEqual(len(armored_result["variants"]), 1)
+        self.assertEqual(armored_result["variants"][0]["name"], "Heavy Skeleton")
+        rusty_result = next(row for row in result if row["name"] == "Rusty Armored Bones")
+        self.assertEqual(rusty_result["stats"], {
+            "Type": "undead Enemy", "Environment": "Dungeon",
+        })
+        self.assertEqual(len(rusty_result["variants"]), 2)
+
     def test_set_bonus_only_entries_are_removed(self):
         from scripts.build_data import drop_set_bonus_listings
 
