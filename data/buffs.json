@@ -279,7 +279,8 @@
     "category": "buffs",
     "description": "Reduces defense.",
     "stats": {
-      "Effect type": "Debuff"
+      "Effect type": "Debuff",
+      "Defense": "-50% (players)"
     },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Broken_Armor"
   },
