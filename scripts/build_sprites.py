@@ -119,8 +119,16 @@ def load_entries() -> list[dict]:
         if not isinstance(records, list):
             continue
         for entry in records:
-            if not isinstance(entry, dict) or entry.get("category") not in SPRITE_CATEGORIES:
+            if not isinstance(entry, dict):
                 continue
+            # Several curated data files omit a redundant category field.
+            # Infer it from the source filename so events and buffs are not
+            # silently skipped by the sprite builder.
+            inferred_category = "items" if path.stem == "items-refresh" else path.stem
+            category = entry.get("category") or inferred_category
+            if category not in SPRITE_CATEGORIES:
+                continue
+            entry = {**entry, "category": category}
             title = page_title(entry)
             if not title or not entry.get("id"):
                 continue
@@ -500,6 +508,16 @@ def main() -> int:
     still_missing = [t for t in titles if normalise(t) not in images]
     log(f"{len(still_missing)} entries need their own File: image; checking files.")
     images.update(file_images(session, still_missing))
+    # The Format:C page uses the game's internal sprite filename without punctuation.
+    if normalise("Format:C") in {normalise(t) for t in still_missing}:
+        format_art = file_images(session, ["FormatC", "Format C"])
+        format_result = format_art.get(normalise("FormatC")) or format_art.get(normalise("Format C"))
+        if format_result:
+            images[normalise("Format:C")] = {
+                **format_result,
+                "pageTitle": "Format:C",
+            }
+
     # The wiki filename omits punctuation from this entry's display name.
     if normalise("Advanced Combat Techniques: Volume Two") in {normalise(t) for t in still_missing}:
         alias_payload = api_get(session, {
