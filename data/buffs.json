@@ -5,7 +5,8 @@
     "category": "buffs",
     "description": "Food buff that improves several player stats.",
     "stats": {
-      "Effect type": "Buff"
+      "Effect type": "Buff",
+      "Defense": "+2"
     },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Well_Fed"
   },
@@ -25,7 +26,8 @@
     "category": "buffs",
     "description": "The highest standard food-buff tier.",
     "stats": {
-      "Effect type": "Buff"
+      "Effect type": "Buff",
+      "Defense": "+3"
     },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Plenty_Satisfied"
   },
@@ -45,7 +47,8 @@
     "category": "buffs",
     "description": "Increases defense.",
     "stats": {
-      "Effect type": "Buff"
+      "Effect type": "Buff",
+      "Defense": "+8"
     },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Ironskin"
   },
@@ -195,7 +198,8 @@
     "category": "buffs",
     "description": "Reduces damage taken.",
     "stats": {
-      "Effect type": "Buff"
+      "Effect type": "Buff",
+      "Damage reduction": "10%"
     },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Endurance"
   },
@@ -298,5 +302,82 @@
       "Effect type": "Debuff"
     },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Potion_Sickness"
+  },
+  {
+    "id": "buff-exquisitely-stuffed",
+    "name": "Exquisitely Stuffed",
+    "category": "buffs",
+    "description": "The highest food-buff tier. Increases several player stats, including defense.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+4"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Exquisitely_Stuffed"
+  },
+  {
+    "id": "buff-the-bast-defense",
+    "name": "The Bast Defense",
+    "category": "buffs",
+    "description": "A defensive buff that increases the player's defense.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+5"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Bast_Defense"
+  },
+  {
+    "id": "buff-dryads-blessing",
+    "name": "Dryad's Blessing",
+    "category": "buffs",
+    "description": "A defensive buff that increases player defense while active.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "+8 (players)"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dryad%27s_Blessing"
+  },
+  {
+    "id": "buff-tipsy",
+    "name": "Tipsy",
+    "category": "buffs",
+    "description": "A status buff that lowers player defense while active.",
+    "stats": {
+      "Effect type": "Buff",
+      "Defense": "-4 (players)"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Tipsy"
+  },
+  {
+    "id": "debuff-weak",
+    "name": "Weak",
+    "category": "buffs",
+    "description": "A debuff that reduces player defense.",
+    "stats": {
+      "Effect type": "Debuff",
+      "Defense": "-4"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Weak"
+  },
+  {
+    "id": "debuff-ichor",
+    "name": "Ichor",
+    "category": "buffs",
+    "description": "A debuff that reduces defense.",
+    "stats": {
+      "Effect type": "Debuff",
+      "Defense": "-15"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ichor"
+  },
+  {
+    "id": "debuff-withered-armor",
+    "name": "Withered Armor",
+    "category": "buffs",
+    "description": "A debuff that reduces defense by 50%.",
+    "stats": {
+      "Effect type": "Debuff",
+      "Defense": "-50%"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Withered_Armor"
   }
 ]
