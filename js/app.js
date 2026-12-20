@@ -343,11 +343,11 @@ function canonicalSpriteFor(x) {
   // while the Wiki stores the creature's sprite on its canonical family page.
   // Prefer the explicit source page, then the family name before parentheses.
   const source = String(x.sourceUrl || "");
-  const sourceMatch = source.match(/\\/wiki\\/([^?#]+)/i);
+  const sourceMatch = source.match(/\/wiki\/([^?#]+)/i);
   const sourceTitle = sourceMatch
     ? decodeURIComponent(sourceMatch[1]).replace(/_/g, " ")
     : "";
-  const familyTitle = plain(x.name).replace(/\\s*\\([^)]*\\).*$/, "").trim();
+  const familyTitle = plain(x.name).replace(/\s*\([^)]*\).*$/, "").trim();
   for (const title of [sourceTitle, familyTitle]) {
     if (!title) continue;
     const rows = state.namedSprites?.get(compareKey(title)) || [];
