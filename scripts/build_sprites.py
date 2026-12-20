@@ -135,7 +135,10 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
                     "imageTitle": image_title,
                     "pageTitle": page.get("title", ""),
                 }
-            return {title: found.get(resolve(title), {}) for title in titles}
+            return {
+                title: found.get(resolve(title), {}) if resolve(title) == normalise(title) else {}
+                for title in titles
+            }
         except (requests.RequestException, ValueError, RuntimeError) as exc:
             last_error = exc
             if attempt < 5:
