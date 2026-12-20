@@ -463,7 +463,7 @@ function render() {
   $("#heading").textContent = state.query
     ? "Search results"
     : state.category === "all" ? "All entries" : (CATEGORY_NAMES[state.category] || state.category);
-  $("#count").textContent = "";
+
   $("#entries").innerHTML = shown.map(slotMarkup).join("");
   updateWeaponClassControl();
   $("#entries").hidden = shown.length === 0;
