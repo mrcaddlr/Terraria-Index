@@ -178,7 +178,7 @@ body {
 /* ---------- Inventory grid ---------- */
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 76px), 1fr));
   gap: 7px;
   padding: 4px;
   background: linear-gradient(180deg, #1a1e47, #14183a);
@@ -191,7 +191,7 @@ body {
   position: relative;
   z-index: 0;
   min-width: 0;
-  min-height: 94px;
+  min-height: 88px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -216,14 +216,14 @@ body {
 .slot-entry.selected { box-shadow: 0 0 0 3px var(--gold), 0 0 0 4px var(--frame); }
 .slot-art {
   position: relative; z-index: 1;
-  width: 100%; height: 58px;
+  width: 100%; height: 48px;
   display: grid; place-items: center;
   pointer-events: none;
 }
 .slot-entry .slot-sprite,
 .slot-entry .sprite-placeholder { position: relative; z-index: 1; }
-.slot-entry .slot-sprite { width: 54px; height: 54px; object-fit: contain; image-rendering: pixelated; pointer-events: none; }
-.slot-entry .sprite-placeholder { width: 54px; height: 54px; font-size: 11px; }
+.slot-entry .slot-sprite { width: 44px; height: 44px; object-fit: contain; image-rendering: pixelated; pointer-events: none; }
+.slot-entry .sprite-placeholder { width: 44px; height: 44px; font-size: 10px; }
 .slot-name {
   position: relative; z-index: 1;
   display: -webkit-box;
@@ -247,9 +247,9 @@ body {
 /* Tooltip shown when an inventory slot is hovered or focused. */
 .slot-entry::after {
   content: attr(data-name);
-  position: absolute; left: 50%; bottom: calc(100% + 8px);
-  transform: translateX(-50%);
-  width: max-content; max-width: 240px;
+  position: fixed; left: var(--tooltip-left, 8px); top: var(--tooltip-top, 8px);
+  transform: none;
+  width: max-content; max-width: min(240px, calc(100vw - 16px));
   padding: 6px 10px;
   font: 16px/1.2 var(--body);
   color: var(--rarity, #fff);
@@ -426,8 +426,8 @@ body {
   .panel { padding: 10px; }
   .panel-head { align-items: center; gap: 8px; }
   .panel-head h2 { font-size: 21px; }
-  .grid { grid-template-columns: repeat(auto-fill, minmax(68px, 1fr)); gap: 5px; }
-  .slot-entry .slot-sprite, .slot-entry .sprite-placeholder { width: 56px; height: 56px; }
+  .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 72px), 1fr)); gap: 5px; }
+   .slot-entry .slot-sprite, .slot-entry .sprite-placeholder { width: 40px; height: 40px; }
   .detail-content { padding: 12px; }
   .tooltip-frame { padding: 12px; }
 }
@@ -460,7 +460,7 @@ body {
 }
 @media (orientation: portrait) and (max-width: 700px) {
   .grid {
-    grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 72px), 1fr));
   }
   .title-bar {
     flex-direction: column;
