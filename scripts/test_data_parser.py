@@ -131,12 +131,14 @@ class EntityVariantMergeTests(unittest.TestCase):
             "category": "enemies",
             "stats": {"Life": "60 · Expert 120 · Master 180",
                       "Defense": "8", "Contact damage": "30 · Expert 60 · Master 90"},
+            "drops": [{"item": "Vertebra", "chance": "1/2"}],
         }
         result = merge_entity_variants([crawler, wall_form])
         self.assertEqual(len(result), 1)
         self.assertIs(result[0], crawler)
         self.assertEqual(crawler["stats"]["Life"], "60")
         self.assertEqual(crawler["stats"]["Contact damage"], "30")
+        self.assertEqual(crawler["drops"], [{"item": "Vertebra", "chance": "1/2"}])
         self.assertNotIn("Blood Crawler (On Wall)", [row["name"] for row in result])
 
     def test_wall_forms_support_both_parenthesized_and_plural_names(self):
