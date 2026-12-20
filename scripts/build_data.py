@@ -965,7 +965,7 @@ def build():
         {"id": "debuff-frostburn", "name": "Frostburn", "category": "buffs", "description": "A cold damage-over-time status effect.", "stats": {"Effect type": "Debuff"}, "sourceUrl": wiki_url("Frostburn")},
         {"id": "debuff-cursed", "name": "Cursed", "category": "buffs", "description": "Prevents item use while the effect is active.", "stats": {"Effect type": "Debuff"}, "sourceUrl": wiki_url("Cursed")},
         {"id": "debuff-silenced", "name": "Silenced", "category": "buffs", "description": "Prevents use of magic weapons and items.", "stats": {"Effect type": "Debuff"}, "sourceUrl": wiki_url("Silenced")},
-        {"id": "debuff-broken-armor", "name": "Broken Armor", "category": "buffs", "description": "Reduces defense.", "stats": {"Effect type": "Debuff"}, "sourceUrl": wiki_url("Broken_Armor")},
+        {"id": "debuff-broken-armor", "name": "Broken Armor", "category": "buffs", "description": "Reduces player defense by 50%.", "stats": {"Effect type": "Debuff", "Defense": "-50% (players)"}, "sourceUrl": wiki_url("Broken_Armor")},
         {"id": "debuff-confused", "name": "Confused", "category": "buffs", "description": "Reverses enemy movement controls.", "stats": {"Effect type": "Debuff"}, "sourceUrl": wiki_url("Confused")},
         {"id": "debuff-potion-sickness", "name": "Potion Sickness", "category": "buffs", "description": "Temporarily prevents consuming another healing potion.", "stats": {"Effect type": "Debuff"}, "sourceUrl": wiki_url("Potion_Sickness")}
     ])
