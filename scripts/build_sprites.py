@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""Refresh exact Wiki image mappings for item catalogue categories.
+"""Refresh exact Wiki image mappings for supported item and creature categories.
 
-Every item category gets an image mapping, including weapons, armour,
-accessories, ammunition and tools. A mapping is only kept when the image
-belongs to the entry itself:
+A mapping is only kept when the image belongs to the entry itself:
 
 * the entry's own page (or a redirect to a page with the same name) must
   provide the image, and the image file must be named after that page;
@@ -34,7 +32,7 @@ DELAY = 0.2
 THUMB_SIZE = 256  # 8x for 32px pixel art; rendered at 2x with pixelated scaling
 
 ITEM_SPRITE_CATEGORIES = {
-    "items", "seeds", "weapons", "armor", "accessories", "tools", "ammunition",
+    "items", "seeds", "armor", "accessories", "tools",
     "tiles", "furniture", "materials", "consumables", "currency", "vanity",
     "fishing", "pets", "mounts",
 }
@@ -70,10 +68,10 @@ def page_title(entry: dict) -> str:
 
 
 def load_entries() -> list[dict]:
-    """Load item entries from every item-bearing data file, merged by id."""
-    merged: dict[str, dict] = {}
+    """Load supported entries while keeping distinct names that share an ID."""
+    merged: dict[tuple[str, str], dict] = {}
     for path in sorted(DATA.glob("*.json")):
-        if path.name in NON_ENTRY_FILES:
+        if path.name in NON_ENTRY_FILES or path.name in {"weapons.json", "ammunition.json"}:
             continue
         try:
             records = json.loads(path.read_text(encoding="utf-8"))
@@ -88,7 +86,8 @@ def load_entries() -> list[dict]:
             title = page_title(entry)
             if not title or not entry.get("id"):
                 continue
-            merged[str(entry["id"])] = {**merged.get(str(entry["id"]), {}), **entry}
+            entry_key = (str(entry["id"]), normalise(title))
+            merged[entry_key] = {**merged.get(entry_key, {}), **entry}
     return list(merged.values())
 
 
@@ -185,9 +184,9 @@ def file_images(session: requests.Session, titles: list[str]) -> dict[str, dict]
 
 def main() -> int:
     entries = load_entries()
-    title_to_ids: dict[str, list[str]] = {}
+    title_to_entries: dict[str, list[dict]] = {}
     for entry in entries:
-        title_to_ids.setdefault(normalise(page_title(entry)), []).append(str(entry["id"]))
+        title_to_entries.setdefault(normalise(page_title(entry)), []).append(entry)
     titles = sorted({page_title(entry) for entry in entries}, key=normalise)
 
     session = requests.Session()
@@ -204,25 +203,29 @@ def main() -> int:
     log(f"{len(still_missing)} entries need their own File: image; checking files.")
     images.update(file_images(session, still_missing))
 
-    # Keep mappings for non-item entries (biomes, NPCs, enemies, bosses) that this
-    # refresh does not rebuild. Item mappings are rebuilt from scratch above.
-    managed_ids = {str(entry["id"]) for entry in entries}
+    # Keep existing mappings first so ID-only consumers retain their prior
+    # fallback. New supported mappings are stored by both ID and page title,
+    # allowing distinct catalogue entries to share an internal ID safely.
     try:
         previous = json.loads((DATA / "sprites.json").read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         previous = []
-    manifest: dict[str, dict] = {
-        str(row["id"]): row for row in previous
-        if isinstance(row, dict) and str(row.get("id", "")).startswith(KEPT_PREFIXES)
-    }
+    manifest: dict[tuple[str, str], dict] = {}
+    for row in previous:
+        if not isinstance(row, dict) or not row.get("id"):
+            continue
+        manifest[(str(row["id"]), normalise(row.get("pageTitle", "")))] = row
+
     missing = 0
     for title in titles:
         result = images.get(normalise(title))
+        matching_entries = title_to_entries.get(normalise(title), [])
         if not result:
-            missing += len(title_to_ids.get(normalise(title), []))
+            missing += len(matching_entries)
             continue
-        for entry_id in title_to_ids.get(normalise(title), []):
-            manifest[entry_id] = {
+        for entry in matching_entries:
+            entry_id = str(entry["id"])
+            manifest[(entry_id, normalise(title))] = {
                 "id": entry_id,
                 "url": result["url"],
                 "imageTitle": result["imageTitle"],
@@ -231,8 +234,8 @@ def main() -> int:
             }
 
     if not images:
-        raise RuntimeError("No item sprites were resolved; refusing to replace the manifest with an empty file.")
-    output = [manifest[key_] for key_ in sorted(manifest)]
+        raise RuntimeError("No supported item sprites were resolved; refusing to replace the manifest with an empty file.")
+    output = list(manifest.values())
     target = DATA / "sprites.json"
     target.write_text(json.dumps(output, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
     log(f"Wrote {len(output)} exact image mappings to {target.relative_to(ROOT)}; {missing} entries have no image of their own.")
