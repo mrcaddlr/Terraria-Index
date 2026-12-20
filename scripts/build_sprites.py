@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Build exact Terraria Wiki image URLs for every Terraria Index entry.
+"""Refresh Wiki image mappings for non-combat catalogue categories.
 
-The site uses the Wiki MediaWiki pageimages API to resolve each article's
-actual lead image. Weapons and ammunition are included. Artwork is referenced
-from the Wiki rather than copied into this repository.
+Existing mappings for other categories are preserved without being refreshed.
+Artwork is referenced from the Wiki rather than copied into this repository.
 """
 from __future__ import annotations
 
@@ -22,7 +21,10 @@ API = "https://terraria.wiki.gg/api.php"
 UA = "TerrariaIndexSpriteManifest/1.0 (https://github.com/mrcaddlr/Terraria-Index)"
 BATCH_SIZE = 40
 DELAY = 0.2
-# Resolve every catalogue category, including combat equipment and ammunition.
+SAFE_SPRITE_CATEGORIES = {
+    "seeds", "fishing", "vanity", "consumables", "currency",
+    "materials", "furniture", "tiles", "pets", "mounts",
+}
 
 
 def log(message: str) -> None:
@@ -49,7 +51,7 @@ def page_title(entry: dict) -> str:
 
 
 def load_entries() -> list[dict]:
-    """Load all catalogue JSON files, including weapons and ammunition."""
+    """Load only non-combat entries whose image mappings may be refreshed."""
     merged: dict[str, dict] = {}
     for path in sorted(DATA.glob("*.json")):
         if path.name in {"corrections.json", "meta.json", "sprites.json"}:
@@ -63,6 +65,8 @@ def load_entries() -> list[dict]:
             continue
         for entry in records:
             if not isinstance(entry, dict):
+                continue
+            if entry.get("category") not in SAFE_SPRITE_CATEGORIES:
                 continue
             title = page_title(entry)
             if not title:
@@ -141,7 +145,16 @@ def main() -> int:
     titles = sorted({page_title(entry) for entry in entries}, key=normalise)
     session = requests.Session()
     session.headers.update({"User-Agent": UA})
-    manifest: dict[str, dict] = {}
+    # Preserve mappings for categories that this refresh does not touch.
+    target = DATA / "sprites.json"
+    try:
+        previous = json.loads(target.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        previous = []
+    manifest: dict[str, dict] = {
+        str(entry["id"]): entry for entry in previous
+        if isinstance(entry, dict) and entry.get("id") is not None
+    }
     missing = 0
 
     for start in range(0, len(titles), BATCH_SIZE):
