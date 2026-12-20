@@ -930,6 +930,85 @@ def merge_bone_family_variants(items: list[dict]) -> list[dict]:
         log(f"  consolidated {merged} Angry/Armored Bones/Skeleton variants into family entries")
     return result
 
+def merge_enemy_family_variants(items: list[dict]) -> list[dict]:
+    """Fold named forms that share a canonical Wiki page into one family entry."""
+    groups: dict[str, list[tuple[dict, str]]] = {}
+    bases: dict[str, dict] = {}
+    for row in items:
+        if str(row.get("category") or "").casefold() != "enemies":
+            continue
+        name = clean_wiki_value(row.get("name", ""))
+        match = COMPONENT_VARIANT_SUFFIX.match(name)
+        if not match:
+            bases[normalized_name(name)] = row
+            continue
+        family = match.group("base").strip()
+        source = str(row.get("sourceUrl") or "")
+        source_match = re.search(r"/wiki/([^?#]+)", source, flags=re.I)
+        source_title = source_match.group(1).replace("_", " ") if source_match else ""
+        family_key = normalized_name(family)
+        source_key = normalized_name(source_title)
+        # Only fold forms when their source explicitly points to the same
+        # family page (including plural page titles such as Ducks or Slimes).
+        if not source_key or source_key not in {family_key, family_key + "s", family_key.removesuffix("s")}:
+            continue
+        groups.setdefault(family_key, []).append((row, match.group("part").strip()))
+
+    removed_ids: set[str] = set()
+    added: list[dict] = []
+    for family_key, forms in groups.items():
+        family_name = forms[0][0].get("name", "").split(" (", 1)[0].strip()
+        base = bases.get(family_key)
+        if base is None:
+            source_row = forms[0][0]
+            base = {
+                "id": "npc-" + re.sub(r"[^a-z0-9]+", "-", family_name.casefold()).strip("-"),
+                "name": family_name,
+                "category": "enemies",
+                "description": f"{family_name} enemy family.",
+                "stats": {},
+                "sourceUrl": source_row.get("sourceUrl") or wiki_url(family_name),
+                "source": source_row.get("source", "Official Terraria Wiki"),
+            }
+            added.append(base)
+            bases[family_key] = base
+
+        variants = base.setdefault("variants", [])
+        existing_ids = {str(v.get("id")) for v in variants}
+        for row, label in forms:
+            row_id = str(row.get("id") or "")
+            if row_id in existing_ids:
+                removed_ids.add(row_id)
+                continue
+            variant = {
+                "id": row.get("id"),
+                "name": label,
+                "stats": dict(row.get("stats") or {}),
+            }
+            for field in ("description", "drops", "obtaining", "sourceUrl"):
+                if row.get(field):
+                    variant[field] = row[field]
+            variants.append(variant)
+            existing_ids.add(row_id)
+            removed_ids.add(row_id)
+
+        # If this family needed a synthetic base, only expose stats shared by
+        # every form. Tier-specific life, damage, and defense stay on variants.
+        if base in added:
+            stat_sets = [row.get("stats") or {} for row, _ in forms]
+            common = dict(stat_sets[0]) if stat_sets else {}
+            for stats in stat_sets[1:]:
+                common = {key: value for key, value in common.items() if stats.get(key) == value}
+            base["stats"].update(common)
+        variants.sort(key=lambda variant: str(variant.get("name", "")).casefold())
+
+    result = [row for row in items if str(row.get("id") or "") not in removed_ids]
+    result.extend(added)
+    if removed_ids:
+        log(f"  consolidated {len(removed_ids)} canonical-page enemy forms into {len(groups)} family entries")
+    return result
+
+
 def apply_item_data_corrections(items: list[dict]) -> list[dict]:
     """Normalize armor labels, merge accessory modifier duplicates, and apply corrections."""
     items = merge_accessory_modifier_duplicates(items)
@@ -1474,7 +1553,7 @@ def build():
     items = drop_set_bonus_listings(items)
 
     # Collapse duplicate multi-form entity pages before importing supplemental stats.
-    merged_entities = merge_bone_family_variants(merge_entity_components(merge_entity_variants(npcs + enemies + bosses)))
+    merged_entities = merge_enemy_family_variants(merge_bone_family_variants(merge_entity_components(merge_entity_variants(npcs + enemies + bosses))))
     npcs = [entry for entry in merged_entities if entry.get("category") == "npcs"]
     enemies = [entry for entry in merged_entities if entry.get("category") == "enemies"]
     bosses = [entry for entry in merged_entities if entry.get("category") == "bosses"]
