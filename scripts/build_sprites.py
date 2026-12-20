@@ -35,7 +35,7 @@ THUMB_SIZE = 256  # 8x for 32px pixel art; rendered at 2x with pixelated scaling
 ITEM_SPRITE_CATEGORIES = {
     "items", "seeds", "armor", "accessories", "tools",
     "tiles", "furniture", "materials", "consumables", "currency", "vanity", "buffs",
-    "fishing", "pets", "mounts", "weapons", "ammunition",
+    "fishing", "pets", "mounts",
 }
 # Creatures and bosses have artwork on their own pages, so they follow the same rules.
 CREATURE_SPRITE_CATEGORIES = {"npcs", "enemies", "bosses"}
