@@ -149,6 +149,49 @@ class EntityVariantMergeTests(unittest.TestCase):
         self.assertEqual([row["name"] for row in drop_set_bonus_listings(rows)], ["Molten Helmet"])
 
 
+class SegmentedEntityComponentTests(unittest.TestCase):
+    def test_blood_eel_parts_merge_into_sprite_matched_family(self):
+        from scripts.build_data import merge_entity_components
+
+        parts = [
+            {"id": "npc-blood-eel-blood-eel-head", "name": "Blood Eel (Blood Eel Head)",
+             "category": "enemies", "stats": {"Defense": "0", "Life": "6000"}},
+            {"id": "npc-blood-eel-blood-eel-body", "name": "Blood Eel (Blood Eel Body)",
+             "category": "enemies", "stats": {"Defense": "30", "Life": "6000"}},
+            {"id": "npc-blood-eel-blood-eel-tail", "name": "Blood Eel (Blood Eel Tail)",
+             "category": "enemies", "stats": {"Defense": "40", "Life": "6000"}},
+        ]
+        result = merge_entity_components(parts)
+        self.assertEqual(len(result), 1)
+        self.assertEqual(result[0]["id"], "npc-blood-eel")
+        self.assertEqual(result[0]["name"], "Blood Eel")
+        self.assertEqual(
+            {variant["name"] for variant in result[0]["variants"]},
+            {"Blood Eel Head", "Blood Eel Body", "Blood Eel Tail"},
+        )
+
+    def test_segment_parts_merge_into_existing_boss_without_duplicate(self):
+        from scripts.build_data import merge_entity_components
+
+        boss = {"id": "boss-eater-of-worlds", "name": "Eater of Worlds",
+                "category": "bosses", "stats": {"Life": "150"}}
+        parts = [
+            {"id": "npc-eater-of-worlds-eater-of-worlds-head",
+             "name": "Eater of Worlds (Eater of Worlds Head)",
+             "category": "enemies", "stats": {"Defense": "2"}},
+            {"id": "npc-eater-of-worlds-eater-of-worlds-body",
+             "name": "Eater of Worlds (Eater of Worlds Body)",
+             "category": "enemies", "stats": {"Defense": "4"}},
+            {"id": "npc-eater-of-worlds-eater-of-worlds-tail",
+             "name": "Eater of Worlds (Eater of Worlds Tail)",
+             "category": "enemies", "stats": {"Defense": "8"}},
+        ]
+        result = merge_entity_components([boss, *parts])
+        self.assertEqual(len(result), 1)
+        self.assertIs(result[0], boss)
+        self.assertEqual(len(boss["variants"]), 3)
+
+
 if __name__ == "__main__":
     unittest.main()
 
