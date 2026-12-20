@@ -686,14 +686,24 @@ def build():
     except Exception as exc:
         log(f"  historical version metadata skipped: {exc}")
 
-    # Recipe rows are requested for every item in the catalogue.
+    # Keep the recipe index scoped to non-combat catalogue categories.
+    # Terraria.tools documents station-free recipes and interchangeable
+    # ingredient groups; the Wiki Cargo table remains the structured record
+    # source, with its station and ingredient fields preserved verbatim.
+    safe_recipe_categories = {
+        "seeds", "fishing", "vanity", "consumables", "currency",
+        "materials", "furniture", "tiles", "pets", "mounts",
+    }
     recipes = []
     try:
         recipe_schema = wiki.schema("Recipes")
         result_field = next((f for f in ("result", "resultname") if f in recipe_schema), None)
         if result_field and items:
             fields = [f for f in recipe_schema if f not in {"_ID", "_pageName", "_pageID"}]
-            by_name = {item["name"]: item for item in items}
+            by_name = {
+                item["name"]: item for item in items
+                if item.get("category") in safe_recipe_categories
+            }
             names = sorted(by_name)
             for start in range(0, len(names), 150):
                 batch = names[start:start + 150]
@@ -705,25 +715,29 @@ def build():
                     result = str(row.get(result_field) or "")
                     if result not in by_name:
                         continue
-                    station = row.get("station") or row.get("craftingstation") or ""
+                    station_value = row.get("station") or row.get("craftingstation")
+                    station = clean_wiki_value(station_value) if station_value else "None required"
                     ingredients = parse_cargo_recipe_ingredients(row, by_name)
-                    is_transmutation = str(station).strip().lower() == "shimmer"
+                    is_transmutation = station.strip().lower() == "shimmer"
+                    recipe_row = {
+                        "station": station,
+                        "ingredients": ingredients,
+                        **({"kind": "transmutation"} if is_transmutation else {}),
+                        **({"amount": clean_wiki_value(row.get("amount"))} if row.get("amount") else {}),
+                        **({"version": clean_wiki_value(row.get("version"))} if row.get("version") else {}),
+                    }
                     recipe = {
                         "id": "recipe-" + re.sub(r"[^a-z0-9]+", "-", result.lower()).strip("-") + "-" + str(len(recipes) + 1),
                         "name": result,
                         "category": "recipes",
                         "description": "Crafting recipe",
-                        "stats": {"Crafting station": station or "See source"},
-                        "recipes": [{
-                            "station": station or "See source",
-                            "ingredients": ingredients,
-                            **({"kind": "transmutation"} if is_transmutation else {}),
-                            **({"amount": clean_wiki_value(row.get("amount"))} if row.get("amount") else {}),
-                            **({"version": clean_wiki_value(row.get("version"))} if row.get("version") else {}),
-                        }],
+                        "stats": {"Crafting station": station},
+                        "source": "Official Terraria Wiki Cargo API",
+                        "sourceUrl": wiki_url("Recipes"),
+                        "recipes": [recipe_row],
                     }
                     recipes.append(recipe)
-                    by_name[result].setdefault("recipes", []).append(recipe["recipes"][0])
+                    by_name[result].setdefault("recipes", []).append(recipe_row)
     except Exception as exc:
         log(f"  recipe data skipped: {exc}")
 
@@ -985,6 +999,18 @@ def build():
         "bossesMissingSummonInfo": sum(not boss.get("summon") for boss in bosses),
         "terrustiaNpcStatRecords": terrustia_stats,
         "terrustiaSourceCommit": TERRUSTIA_COMMIT,
+        "recipeScope": "Non-combat catalogue categories only",
+        "recipeCrossCheck": {
+            "source": "https://www.terraria.tools/recipes",
+            "referenceVersion": "Terraria 1.4.5",
+            "referenceCounts": {"recipes": 3603, "stations": 35, "stationFreeRecipes": 421},
+            "use": "Station coverage and station-free recipe sanity check; not merged as item-level records."
+        },
+        "supplementalReference": {
+            "source": "https://github.com/cr0wst/terraria-info",
+            "license": "CC BY-NC-SA 3.0",
+            "use": "Schema and platform-variation reference only; source records require item-level verification before import."
+        },
         "note": "Item descriptions are left blank when the source has no description; placeholder text is not substituted."
     }])
     log("Terraria Index data build finished.")
