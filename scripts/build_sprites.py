@@ -230,6 +230,66 @@ def file_images(session: requests.Session, titles: list[str]) -> dict[str, dict]
     return result
 
 
+
+def searched_file_images(session: requests.Session, targets: dict[str, list[str]]) -> dict[str, dict]:
+    """Find exact Wiki file titles for catalogue entries whose files are not on their own pages."""
+    selected: dict[str, str] = {}
+    for entry_title, candidates in targets.items():
+        accepted = set()
+        for candidate in candidates:
+            stem = re.sub(r"\s*\((?:buff|debuff)\)$", "", candidate, flags=re.I)
+            accepted.add(key(stem))
+        for candidate in candidates:
+            payload = api_get(session, {
+                "action": "query",
+                "list": "search",
+                "srnamespace": "6",
+                "srlimit": "30",
+                "srsearch": candidate,
+            })
+            results = payload.get("query", {}).get("search", [])
+            for row in results:
+                file_title = str(row.get("title") or "")
+                if not file_title.startswith("File:"):
+                    continue
+                stem = re.sub(r"^File:", "", file_title, flags=re.I)
+                stem = re.sub(r"\.(png|gif|webp|jpg|jpeg)$", "", stem, flags=re.I)
+                stem = re.sub(r"\s*\((?:buff|debuff)\)$", "", stem, flags=re.I)
+                if key(stem) in accepted:
+                    selected[entry_title] = file_title
+                    break
+            if entry_title in selected:
+                break
+            time.sleep(DELAY)
+
+    if not selected:
+        return {}
+    payload = api_get(session, {
+        "action": "query",
+        "prop": "imageinfo",
+        "iiprop": "url",
+        "iiurlwidth": str(THUMB_SIZE),
+        "titles": "|".join(dict.fromkeys(selected.values())),
+    })
+    info_by_title: dict[str, dict] = {}
+    for page in payload.get("query", {}).get("pages", []):
+        info = (page.get("imageinfo") or [{}])[0]
+        url = info.get("thumburl") or info.get("url")
+        if url:
+            info_by_title[str(page.get("title") or "")] = {
+                "url": url,
+                "imageTitle": str(page.get("title") or "").removeprefix("File:"),
+            }
+    return {
+        normalise(entry_title): {
+            **info_by_title[file_title],
+            "pageTitle": entry_title,
+        }
+        for entry_title, file_title in selected.items()
+        if file_title in info_by_title
+    }
+
+
 def biome_images(session: requests.Session, entries: list[dict]) -> dict[tuple[str, str], dict]:
     """Resolve biome and mini-biome banner art from each biome page's own image gallery."""
     result: dict[tuple[str, str], dict] = {}
@@ -526,6 +586,17 @@ def main() -> int:
                     "pageTitle": "Advanced Combat Techniques: Volume Two",
                 }
     still_missing = [t for t in titles if normalise(t) not in images]
+
+    # Resolve special-case catalogue records through exact Wiki file searches.
+    targeted_art = searched_file_images(session, {
+        "Slime": ["Green Slime"],
+        "Fake_newchest1": ["Fake_newchest1 item sprite", "Fake_newchest1", "Trapped Chest"],
+        "Fake_newchest2": ["Fake_newchest2 item sprite", "Fake_newchest2", "Trapped Chest"],
+        "Well Stuffed": ["Well Stuffed", "Well Stuffed (buff)"],
+        "Remix": ["Remix (placed)"],
+    })
+    images.update(targeted_art)
+    log(f"Resolved {len(targeted_art)} targeted special-case sprites.")
 
     # Cargo often stores an NPC's canonical Wiki page in sourceUrl while the
     # display name includes a variant label (e.g. "Scarecrow (Variant 2)").
