@@ -248,7 +248,7 @@ body {
 .slot-entry::after {
   content: attr(data-name);
   position: fixed; left: var(--tooltip-left, 8px); top: var(--tooltip-top, 8px);
-  transform: none;
+  transform: translateX(-50%);
   width: max-content; max-width: min(240px, calc(100vw - 16px));
   padding: 6px 10px;
   font: 16px/1.2 var(--body);
