@@ -6,8 +6,6 @@ on:
     branches: ["main"]
     paths:
       - "scripts/build_data.py"
-      - "scripts/build_sprites.py"
-      - "scripts/audit_sprites.py"
       - "scripts/test_data_parser.py"
       - ".github/workflows/refresh-data.yml"
 
@@ -46,12 +44,6 @@ jobs:
         env:
           WIKI_CONTACT: https://github.com/mrcaddlr/Terraria-Index
         run: python scripts/build_data.py
-
-      - name: Refresh exact sprite manifest
-        run: python scripts/build_sprites.py
-
-      - name: Audit sprite coverage
-        run: python scripts/audit_sprites.py
 
       - name: Validate generated database
         run: |
@@ -140,7 +132,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/ SPRITE_AUDIT.md
+          git add -A data/
           if git diff --cached --quiet; then
             echo "Database is already up to date."
           else
