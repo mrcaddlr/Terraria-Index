@@ -1368,21 +1368,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-sand-poacher-on-wall",
-    "name": "Sand Poacher (On Wall)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "320 · Expert 640 · Master 960",
-      "Defense": "24",
-      "Contact damage": "66 · Expert 132 · Master 198",
-      "Environment": "Underground Desert"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Poacher",
-    "category": "enemies"
-  },
-  {
     "id": "npc-scorpion-black-scorpion",
     "name": "Scorpion (Black Scorpion)",
     "description": "critter",
@@ -4986,21 +4971,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-jungle-creeper-on-wall",
-    "name": "Jungle Creeper (On Wall)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "400 · Expert 800 · Master 1200",
-      "Defense": "28",
-      "Contact damage": "100 · Expert 200 · Master 300",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle_Creeper",
-    "category": "enemies"
-  },
-  {
     "id": "npc-black-recluse",
     "name": "Black Recluse",
     "description": "enemy",
@@ -5024,21 +4994,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Black_Recluse",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-black-recluse-on-wall",
-    "name": "Black Recluse (On Wall)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "350 · Expert 700 · Master 1050",
-      "Defense": "40",
-      "Contact damage": "100 · Expert 200 · Master 300",
-      "Environment": "Spider Nest"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Black_Recluse",
-    "category": "enemies"
   },
   {
     "id": "npc-snow-balla",
@@ -8957,21 +8912,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-wall-creeper-on-wall",
-    "name": "Wall Creeper (On Wall)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "80 · Expert 160 · Master 240",
-      "Defense": "10",
-      "Contact damage": "30 · Expert 60 · Master 90",
-      "Environment": "Spider Nest"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_Creeper",
-    "category": "enemies"
-  },
-  {
     "id": "npc-giant-tortoise",
     "name": "Giant Tortoise",
     "description": "enemy",
@@ -10599,21 +10539,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Crawler",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-blood-crawler-on-wall",
-    "name": "Blood Crawler (On Wall)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "8",
-      "Contact damage": "30 · Expert 60 · Master 90",
-      "Environment": "The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Crawler",
-    "category": "enemies"
   },
   {
     "id": "npc-blood-feeder",

@@ -1,6 +1,10 @@
 [
   {
+<<<<<<< Updated upstream
     "generatedAt": "2026-12-20T09:45:58Z",
+=======
+    "generatedAt": "2026-12-20T09:50:55Z",
+>>>>>>> Stashed changes
     "source": "Official Terraria Wiki Cargo API",
     "itemEntries": 6394,
     "itemMissingDescriptions": 2099,
@@ -10,7 +14,11 @@
     "recipesMissingIngredients": 0,
     "npcEntries": 29,
     "npcsMissingStats": 0,
+<<<<<<< Updated upstream
     "enemyEntries": 667,
+=======
+    "enemyEntries": 662,
+>>>>>>> Stashed changes
     "enemiesMissingStats": 0,
     "bossEntries": 20,
     "bossesMissingSummonInfo": 0,
