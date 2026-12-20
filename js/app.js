@@ -308,6 +308,20 @@ function spriteFor(x) {
 
   const category = categoryOf(x);
   const isWeaponCategory = category === "weapons" || category === "ammunition";
+  if (!isWeaponCategory && category === "armor") {
+    const wizardSet = plain(x.name).match(/^(.+?) Wizard set$/i);
+    if (wizardSet) {
+      const robe = state.data.find((entry) => categoryOf(entry) === "armor"
+        && compareKey(entry.name) === compareKey(`${wizardSet[1]} Robe`));
+      if (robe) {
+        const robeLocal = localArt(robe);
+        if (robeLocal) return robeLocal;
+        const robeMatches = state.namedSprites?.get(compareKey(robe.name)) || [];
+        const robeSprite = robeMatches.find((row) => String(row.id) === String(robe.id) && row.url);
+        if (robeSprite) return robeSprite;
+      }
+    }
+  }
   if (!isWeaponCategory && (ITEM_CATEGORIES.has(category) || CREATURE_CATEGORIES.has(category))) {
     const matches = state.namedSprites?.get(compareKey(x.name)) || [];
     const named = matches.find((row) => String(row.id) === String(x.id) && row.url);
@@ -629,17 +643,37 @@ function recipeSection(x) {
 
 function armorSetItems(x) {
   if (categoryOf(x) !== "armor") return [];
-  const base = plain(x.name).replace(/\s+(?:Helmet|Breastplate|Greaves|Mask|Hood|Headgear|Cap|Hat|Visage|Headpiece|Helm|armor)$/i, "").trim();
-  if (!base) return [];
-  const prefix = (base + " ").toLowerCase();
-  return state.data
-    .filter((y) => y !== x && categoryOf(y) === "armor" && y.$name.startsWith(prefix))
-    .slice(0, 12)
-    .map((y) => ({
-      title: plain(y.name),
-      html: `<button type="button" class="inline-entry-link" data-entry-link="${esc(y.id)}">${esc(plain(y.name))}</button>`,
-      meta: stat(y, "Defense") ? `${stat(y, "Defense")} defense` : (stat(y, "Type") || "Armor entry"),
-    }));
+  const wizardSet = plain(x.name).match(/^(.+?) Wizard set$/i);
+  let pieces = [];
+  if (wizardSet) {
+    const robeName = `${wizardSet[1]} Robe`;
+    const robe = state.data.find((y) => categoryOf(y) === "armor" && compareKey(y.name) === compareKey(robeName));
+    const hats = ["Wizard Hat", "Magic Hat"]
+      .map((name) => state.data.find((y) => categoryOf(y) === "armor" && compareKey(y.name) === compareKey(name)))
+      .filter(Boolean);
+    if (robe) pieces.push({ entry: robe, meta: "Required robe · body slot" });
+    for (const hat of hats) {
+      pieces.push({
+        entry: hat,
+        meta: plain(hat.name) === "Wizard Hat"
+          ? "Headgear option · +10% magic critical strike chance set bonus"
+          : "Headgear option · +60 maximum mana set bonus",
+      });
+    }
+  } else {
+    const base = plain(x.name).replace(/\s+(?:Helmet|Breastplate|Greaves|Mask|Hood|Headgear|Cap|Hat|Visage|Headpiece|Helm|armor)$/i, "").trim();
+    if (!base) return [];
+    const prefix = (base + " ").toLowerCase();
+    pieces = state.data
+      .filter((y) => y !== x && categoryOf(y) === "armor" && y.$name.startsWith(prefix))
+      .slice(0, 12)
+      .map((entry) => ({ entry, meta: stat(entry, "Defense") ? `${stat(entry, "Defense")} defense` : (stat(entry, "Type") || "Armor entry") }));
+  }
+  return pieces.map(({ entry, meta }) => ({
+    title: plain(entry.name),
+    html: `<button type="button" class="inline-entry-link" data-entry-link="${esc(entry.id)}">${esc(plain(entry.name))}</button>`,
+    meta,
+  }));
 }
 
 function usedIn(x) {
