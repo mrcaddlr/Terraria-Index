@@ -440,6 +440,10 @@ function slotMarkup(x) {
     + "</button>";
 }
 
+function resetListScroll() {
+  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
+}
+
 function render() {
   state.rows = filtered();
   const shown = state.rows.slice(0, state.visible);
@@ -459,6 +463,7 @@ function render() {
     : total ? `All ${total} entries loaded.` : "";
   watchMore();
   renderDetailForSelection();
+  if (!state.selected) resetListScroll();
 }
 
 const CRUMB_GROUPS = {
@@ -884,7 +889,9 @@ function openFromHash() {
 window.addEventListener("hashchange", () => {
   if (location.hash.startsWith("#entry=")) openFromHash();
   else if (state.selected) closeDetail({ returnFocus: false });
+  resetListScroll();
 });
+window.addEventListener("popstate", resetListScroll);
 
 /* ---------- Events ---------- */
 
@@ -918,6 +925,8 @@ $("#random").addEventListener("click", () => {
     if (index >= state.visible) state.visible = index + 1;
     render();
     openEntry(pick.id);
+    queueMicrotask(resetListScroll);
+    setTimeout(resetListScroll, 0);
   }
 });
 
