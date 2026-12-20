@@ -36,10 +36,8 @@ def normalise(value: str) -> str:
 
 
 def page_title(entry: dict) -> str:
-    source = str(entry.get("sourceUrl") or "")
-    parsed = urlparse(source)
-    if parsed.netloc.endswith("terraria.wiki.gg") and "/wiki/" in parsed.path:
-        return unquote(parsed.path.split("/wiki/", 1)[1]).replace("_", " ").strip()
+    # Always resolve the individual entry page from its own name. sourceUrl can
+    # point to a category or set page shared by hundreds of unrelated entries.
     name = str(entry.get("name") or "")
     name = re.sub(r"<[^>]*>", " ", name)
     name = re.sub(
@@ -118,9 +116,19 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
                 thumbnail = page.get("thumbnail") or {}
                 source = thumbnail.get("source")
                 image_title = page.get("pageimage", "")
+                resolved_title = str(page.get("title") or "")
                 if not source or not image_title:
                     continue
-                found[normalise(page.get("title"))] = {
+                # Pageimages may return a collection/redirect image rather than
+                # the individual entry icon. Reject those instead of assigning
+                # the same unrelated artwork to dozens of entries.
+                if normalise(resolved_title) != normalise(page.get("title") or ""):
+                    continue
+                image_key = normalise(re.sub(r"\\.[^.]+$", "", image_title))
+                page_key = normalise(resolved_title)
+                if not image_key or not (image_key in page_key or page_key in image_key):
+                    continue
+                found[normalise(resolved_title)] = {
                     # Use the exact URL returned by MediaWiki instead of
                     # reconstructing a Special:FilePath URL.
                     "url": source,
@@ -151,9 +159,18 @@ def main() -> int:
         previous = json.loads(target.read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError):
         previous = []
+    # Drop old mappings for the categories being refreshed. Keeping stale
+    # mappings when a lookup fails is what allowed wrong collection images to
+    # survive every rebuild.
+    target_ids = {
+        str(entry.get("id") or page_title(entry))
+        for entry in entries
+    }
     manifest: dict[str, dict] = {
         str(entry["id"]): entry for entry in previous
-        if isinstance(entry, dict) and entry.get("id") is not None
+        if isinstance(entry, dict)
+        and entry.get("id") is not None
+        and str(entry["id"]) not in target_ids
     }
     missing = 0
 
