@@ -445,7 +445,8 @@ function slotMarkup(x) {
   return `<button type="button" class="slot-entry${selected ? " selected" : ""}" data-open="${esc(x.id)}" `
     + `data-name="${esc(name)}" aria-label="${esc(name)}, ${esc(CATEGORY_NAMES[categoryOf(x)] || categoryOf(x))}"`
     + `${selected ? ' aria-current="true"' : ""} style="--rarity:${rarityColor(x)}">`
-    + spriteMarkup(x, "slot-sprite")
+    + `<span class="slot-art">${spriteMarkup(x, "slot-sprite")}</span>`
+    + `<span class="slot-name">${esc(name)}</span>`
     + "</button>";
 }
 
