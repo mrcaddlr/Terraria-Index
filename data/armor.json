@@ -6143,16 +6143,16 @@
   },
   {
     "id": "item-adamantite-armor",
-    "name": "Adamantite armor",
+    "name": "Adamantite Armor",
     "category": "armor",
-    "description": "armor^set.",
+    "description": "Armor set.",
     "stats": {
-      "Type": "armor^set",
+      "Type": "Armor set",
       "Max stack": "9999",
       "Rarity": "4",
       "Sell price": "7 Gold 20 Silver (set)",
       "Hardmode": "1",
-      "Defense": "[[File:Adamantite Headgear.png|link=|Adamantite Headgear|20x16px]] : 32 / [[File:Adamantite Helmet.png|link=|Adamantite Helmet|20x16px]] : 50 / [[File:Adamantite Mask.png|link=|Adamantite Mask|20x16px]] : 36 (set)"
+      "Defense": "Adamantite Headgear: 32 / Adamantite Helmet: 50 / Adamantite Mask: 36 (set)"
     },
     "source": "Official Terraria Wiki Cargo data"
   },
