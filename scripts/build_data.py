@@ -430,7 +430,7 @@ def apply_item_data_corrections(items: list[dict]) -> list[dict]:
     for item in items:
         stats = item.setdefault("stats", {})
         item_type = str(stats.get("Type") or "").strip().casefold()
-        if item_type in {"armorset", "armor set", "armourset", "armour set"}:
+        if item_type in {"armorset", "armor set", "armourset", "armour set", "armor^set", "armor · set", "armour^set", "armour · set"}:
             stats["Type"] = "Armor set"
             name = str(item.get("name") or "").strip()
             if re.search(r"\s+armor$", name, flags=re.I):
