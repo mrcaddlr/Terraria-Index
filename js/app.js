@@ -795,6 +795,23 @@ function entryLink(entry) {
   return `<button type="button" class="inline-entry-link" data-entry-link="${esc(entry.id)}">${esc(plain(entry.name))}</button>`;
 }
 
+
+function variantSection(x) {
+  const variants = Array.isArray(x.variants) ? x.variants : [];
+  if (!variants.length) return "";
+  return `<section class="detail-section"><h3>Enemy variants</h3><div class="variant-list">`
+    + variants.map((variant) => {
+      const stats = Object.entries(variant.stats || {})
+        .filter(([, value]) => value !== null && value !== "")
+        .map(([key, value]) => `<span><b>${esc(key)}:</b> ${esc(value)}</span>`)
+        .join(" · ");
+      return `<article class="variant-row"><strong>${esc(plain(variant.name))}</strong>`
+        + (stats ? `<p class="detail-description">${stats}</p>` : "")
+        + `</article>`;
+    }).join("")
+    + `</div></section>`;
+}
+
 function renderDetail(x) {
   const panel = $("#details");
   const category = categoryOf(x);
@@ -843,6 +860,7 @@ function renderDetail(x) {
     + (x.dropNotes ? `<section class="detail-section"><p class="detail-description">${linkedText(x.dropNotes)}</p></section>` : "")
     + listSection("Creatures found here", biomeCreatures)
     + listSection("Related entries", related)
+     + variantSection(x)
     + source
     + "</div>";
   panel.scrollTop = 0;
