@@ -663,7 +663,7 @@ def merge_accessory_modifier_duplicates(items: list[dict]) -> list[dict]:
 
 
 SET_BONUS_LISTING = re.compile(r"\b(?:armor\s+)?set\s+bonus(?:es)?\b", re.I)
-WALL_VARIANT = re.compile(r"^(?P<base>.+?)\s+on\s+walls?$", re.I)
+WALL_VARIANT = re.compile(r"^(?P<base>.+?)(?:\s+on\s+walls?|\s+\(on\s+walls?\))$", re.I)
 PARTS_VARIANT = re.compile(r"^(?P<base>.+?)\s+parts?$", re.I)
 
 
@@ -1490,7 +1490,6 @@ def build():
     write_json("enemies", enemies)
     write_json("bosses", bosses)
     write_json("biomes", biome_rows)
-    write_json("events", event_rows)
     write_json("buffs", [
         {"id": "buff-well-fed", "name": "Well Fed", "category": "buffs", "description": "Food buff that improves several player stats.", "stats": {"Effect type": "Buff", "Defense": "+2"}, "sourceUrl": wiki_url("Well_Fed")},
         {"id": "buff-well-stuffed", "name": "Well Stuffed", "category": "buffs", "description": "A stronger food buff with improved stat bonuses.", "stats": {"Effect type": "Buff"}, "sourceUrl": wiki_url("Well_Stuffed")},
