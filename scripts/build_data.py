@@ -663,7 +663,7 @@ def merge_accessory_modifier_duplicates(items: list[dict]) -> list[dict]:
 
 
 SET_BONUS_LISTING = re.compile(r"\b(?:armor\s+)?set\s+bonus(?:es)?\b", re.I)
-WALL_VARIANT = re.compile(r"^(?P<base>.+?)(?:\s+on\s+walls?|\s+\(on\s+walls?\))$", re.I)
+WALL_VARIANT = re.compile(r"^(?P<base>.+?)(?:\s+on\s+(?:the\s+)?walls?|\s+\(on\s+(?:the\s+)?walls?\))$", re.I)
 PARTS_VARIANT = re.compile(r"^(?P<base>.+?)\s+parts?$", re.I)
 
 
@@ -730,6 +730,18 @@ def merge_entity_variants(items: list[dict]) -> list[dict]:
         if match:
             base = find_base(category, match.group("base").strip())
             if base is not None and base is not item:
+                if WALL_VARIANT.match(name):
+                    # Keep form-specific stats visible instead of silently flattening
+                    # different wall-form values into the canonical enemy.
+                    variant_name = "On Wall"
+                    variants = base.setdefault("variants", [])
+                    if not any(str(v.get("name", "")).casefold() == variant_name.casefold() for v in variants):
+                        variants.append({
+                            "id": item.get("id"),
+                            "name": variant_name,
+                            "stats": dict(item.get("stats") or {}),
+                            **({"description": item["description"]} if item.get("description") else {}),
+                        })
                 _merge_variant_into(base, item)
                 removed += 1
                 continue
