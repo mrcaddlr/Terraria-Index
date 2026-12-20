@@ -588,7 +588,7 @@ def main() -> int:
     for entry in entries:
         if entry.get("category") != "vanity" or normalise(page_title(entry)) in images:
             continue
-        set_name = re.sub(r"\\s+set$", "", page_title(entry), flags=re.I)
+        set_name = re.sub(r"\s+set$", "", page_title(entry), flags=re.I)
         members = [
             candidate for candidate in entries
             if candidate.get("category") == "vanity"
