@@ -742,11 +742,11 @@ def merge_entity_variants(items: list[dict]) -> list[dict]:
 
 
 COMPONENT_VARIANT_SUFFIX = re.compile(
-    r"^(?P<base>.+?)\\s+\\((?P<part>.+)\\)$",
+    r"^(?P<base>.+?)\s+\((?P<part>.+)\)$",
     re.I,
 )
 COMPONENT_PART = re.compile(
-    r"^(?:(?:.+?)\\s+)?(?:head|body(?:\\s+\\d+)?|tail|legs?|hand|eye|mouth|core)$",
+    r"^(?:(?:.+?)\s+)?(?:head|body(?:\s+\d+)?|tail|legs?|hand|eye|mouth|core)$",
     re.I,
 )
 
@@ -789,7 +789,7 @@ def merge_entity_components(items: list[dict]) -> list[dict]:
             head = next((row for row, label in parts if label.casefold().endswith(" head")), parts[0][0])
             base_name = clean_wiki_value(parts[0][0].get("name", "")).split(" (", 1)[0]
             base = {
-                "id": "enemy-family-" + re.sub(r"[^a-z0-9]+", "-", base_name.casefold()).strip("-"),
+                "id": "npc-" + re.sub(r"[^a-z0-9]+", "-", base_name.casefold()).strip("-"),
                 "name": base_name,
                 "category": "enemies",
                 "description": head.get("description") or f"{base_name}, a segmented enemy with multiple body parts.",
