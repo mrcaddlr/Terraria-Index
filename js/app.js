@@ -253,7 +253,7 @@ async function load() {
     const category = String(entry.category || "").toLowerCase();
     // Defense reference pages are mechanics, not standalone catalogue entries.
     // Real items such as Aegis Fruit remain in their normal item category.
-    if (category === "defense") return false;
+    if (category === "defense" || category === "events") return false;
     return !/\b(?:armor\s+)?set\s+bonuses?\b/i.test(plain(entry.name));
   });
 
@@ -356,7 +356,7 @@ function spriteFor(x) {
     }
   }
   if (!isWeaponCategory && (ITEM_CATEGORIES.has(category) || CREATURE_CATEGORIES.has(category)
-    || category === "biomes" || category === "events")) {
+    || category === "biomes")) {
     const matches = state.namedSprites?.get(compareKey(x.name)) || [];
     const named = matches.find((row) => String(row.id) === String(x.id) && row.url);
     if (named) return named;
@@ -921,7 +921,7 @@ window.addEventListener("hashchange", () => {
 });
 window.addEventListener("popstate", resetListScroll);
 
-/* ---------- Events ---------- */
+/* ---------- Interactions ---------- */
 
 $("#entries").addEventListener("click", (event) => {
   const slot = event.target.closest("[data-open]");
