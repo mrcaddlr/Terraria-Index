@@ -38,7 +38,7 @@ ITEM_SPRITE_CATEGORIES = {
 }
 # Creatures and bosses have artwork on their own pages, so they follow the same rules.
 CREATURE_SPRITE_CATEGORIES = {"npcs", "enemies", "bosses"}
-SPRITE_CATEGORIES = ITEM_SPRITE_CATEGORIES | CREATURE_SPRITE_CATEGORIES
+SPRITE_CATEGORIES = ITEM_SPRITE_CATEGORIES | CREATURE_SPRITE_CATEGORIES | {"biomes"}
 # Biome and event artwork is refreshed by hand-curated mappings, so those rows are kept.
 KEPT_PREFIXES = ("biome-", "event-")
 NON_ENTRY_FILES = {"corrections.json", "meta.json", "sprites.json"}
@@ -208,7 +208,7 @@ def biome_images(session: requests.Session, entries: list[dict]) -> dict[tuple[s
         if not preferred:
             preferred = [
                 f for f in files
-                if title_key in key(f) and key(f).endswith(("png", "jpg", "jpeg", "webp"))
+                if title_key in key(f)
             ]
         if not preferred and title == "Space":
             preferred = [f for f in files if key(f).endswith("bestiarysky")]
