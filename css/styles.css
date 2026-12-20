@@ -248,24 +248,6 @@ body {
 }
 .sprite-placeholder.large { width: 96px; height: 96px; font-size: 22px; }
 
-/* One floating tooltip appended to body, clamped to the viewport by JS. */
-.slot-tooltip {
-  position: fixed;
-  z-index: 9999;
-  width: max-content;
-  max-width: min(240px, calc(100vw - 16px));
-  padding: 6px 10px;
-  font: 16px/1.2 var(--body);
-  color: #fff;
-  background: var(--tooltip-bg);
-  box-shadow: 0 0 0 2px var(--tooltip-edge), inset 0 0 0 2px var(--tooltip-inner);
-  white-space: normal;
-  overflow-wrap: anywhere;
-  text-align: center;
-  pointer-events: none;
-}
-.slot-tooltip[hidden] { display: none; }
-
 .slot-skeleton {
   aspect-ratio: 1 / 1;
   background: linear-gradient(135deg, #2c3370, #232a5c);
