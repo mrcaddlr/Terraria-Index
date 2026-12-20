@@ -426,26 +426,44 @@ def deduplicate_item_ids(items: list[dict]) -> list[dict]:
 
 
 def apply_item_data_corrections(items: list[dict]) -> list[dict]:
-    """Apply verified global corrections before writing the refreshed catalogue."""
+    """Normalize repeated armor Cargo labels and apply verified corrections."""
     for item in items:
+        if str(item.get("category") or "").casefold() != "armor":
+            continue
+        name = str(item.get("name") or "").strip()
+        if re.search(r"\\s+armor$", name, flags=re.I):
+            item["name"] = re.sub(r"\\s+armor$", " Armor", name, flags=re.I)
+
         stats = item.setdefault("stats", {})
-        item_type = str(stats.get("Type") or "").strip().casefold()
-        if item_type in {"armorset", "armor set", "armourset", "armour set", "armor^set", "armor · set", "armour^set", "armour · set"}:
-            stats["Type"] = "Armor set"
-            name = str(item.get("name") or "").strip()
-            if re.search(r"\s+armor$", name, flags=re.I):
-                item["name"] = re.sub(r"\s+armor$", " Armor", name, flags=re.I)
+        raw_type = str(stats.get("Type") or "").strip()
+        if re.fullmatch(r"armor(?:\\s*(?:\\^|·)\\s*set)?", raw_type, flags=re.I):
+            stats["Type"] = "Armor set" if re.search(r"set$", raw_type, flags=re.I) else "Armor"
+        else:
+            type_match = re.fullmatch(r"armor\\s*(?:\\^|·)\\s*(.+)", raw_type, flags=re.I)
+            if type_match:
+                stats["Type"] = "Armor · " + type_match.group(1).strip().title()
+
+        description = str(item.get("description") or "").strip()
+        if re.fullmatch(r"armor\\s*(?:\\^|·)\\s*set\\.?", description, flags=re.I):
             item["description"] = "Armor set."
-            defense = str(stats.get("Defense") or "")
-            if defense:
-                pattern = re.compile(r"\[\[File:([^|\]]+?)(?:\|[^\]]*)?\]\]\s*:\s*(\d+)")
-                matches = pattern.findall(defense)
-                if matches:
-                    labels = []
-                    for filename, value in matches:
-                        label = re.sub(r"\.[^.]+$", "", filename).replace("_", " ")
-                        labels.append(f"{label}: {value}")
-                    stats["Defense"] = " / ".join(labels) + " (set)"
+        elif re.fullmatch(r"armor\\.?", description, flags=re.I):
+            item["description"] = "Armor piece."
+        else:
+            description_match = re.fullmatch(r"armor\\s*(?:\\^|·)\\s*(.+?)\\.?", description, flags=re.I)
+            if description_match:
+                item["description"] = "Armor " + description_match.group(1).strip().rstrip(".") + "."
+
+        defense = str(stats.get("Defense") or "")
+        if "[[File:" in defense:
+            pattern = re.compile(r"\\[\\[File:([^|\\]]+)(?:\\|[^\\]]*)?\\]\\]\\s*:\\s*(\\d+)")
+            matches = pattern.findall(defense)
+            if matches:
+                labels = []
+                for filename, value in matches:
+                    label = re.sub(r"\\.[^.]+$", "", filename).replace("_", " ")
+                    labels.append(f"{label}: {value}")
+                stats["Defense"] = " / ".join(labels) + " (set)"
+
     for item in items:
         if str(item.get("id")) != "item-27":
             continue
@@ -461,7 +479,6 @@ def apply_item_data_corrections(items: list[dict]) -> list[dict]:
             {"method": "Sold by", "source": "Dryad", "chance": "10 Copper each"},
         ]
     return items
-
 
 def fetch_page_extracts(wiki: Wiki, page_names: list[str]) -> dict[str, str]:
     """Fetch short plain-text introductions for pages missing Cargo descriptions."""
