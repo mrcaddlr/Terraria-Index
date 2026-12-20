@@ -1,12 +1,12 @@
 [
   {
-    "generatedAt": "2026-12-20T03:04:14Z",
+    "generatedAt": "2026-12-20T03:48:02Z",
     "source": "Official Terraria Wiki Cargo API",
-    "itemEntries": 5827,
-    "itemMissingDescriptions": 2423,
+    "itemEntries": 6394,
+    "itemMissingDescriptions": 2051,
     "itemMissingStats": 0,
-    "recipeEntries": 3863,
-    "recipeRows": 3863,
+    "recipeEntries": 4238,
+    "recipeRows": 4238,
     "recipesMissingIngredients": 0,
     "npcEntries": 29,
     "npcsMissingStats": 0,
