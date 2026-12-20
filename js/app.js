@@ -16,7 +16,7 @@ const CATEGORY_NAMES = {
 
 // Categories that hold inventory items. Their sprites must match the entry's own page.
 const CREATURE_CATEGORIES = new Set(["npcs", "enemies", "bosses"]);
-const SPRITE_TRACKED_CATEGORIES = new Set([...ITEM_CATEGORIES, ...CREATURE_CATEGORIES, "biomes", "buffs"]);
+const SPRITE_TRACKED_CATEGORIES = new Set([...ITEM_CATEGORIES].filter((category) => !["weapons", "ammunition"].includes(category)).concat([...CREATURE_CATEGORIES, "biomes", "buffs"]));
 const UNSUPPORTED_SPRITE_IDS = new Set(["item-3315"]);
 const ITEM_CATEGORIES = new Set([
   "items", "seeds", "weapons", "armor", "accessories", "tools", "ammunition", "tiles",
