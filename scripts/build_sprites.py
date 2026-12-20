@@ -341,7 +341,7 @@ def buff_icon_images(session: requests.Session, entries: list[dict]) -> dict[str
     def icon_key(file_title: str) -> str:
         stem = re.sub(r"^File:", "", file_title, flags=re.I)
         stem = re.sub(r"\.(png|gif|jpg|jpeg|webp)$", "", stem, flags=re.I)
-        stem = re.sub(r"\s*\((?:buff|debuff)\\)$", "", stem, flags=re.I)
+        stem = re.sub(r"\s*\((?:buff|debuff)\)$", "", stem, flags=re.I)
         return key(stem)
 
     by_key: dict[str, str] = {}
