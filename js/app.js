@@ -113,7 +113,7 @@ const WEAPON_CLASS_ORDER = ["Melee", "Ranged", "Magic", "Summon", "Throwing", "U
 
 function belongs(x, category) {
   if (category === "all") return true;
-  if (category === "missing-sprites") return !spriteFor(x);
+  if (category === "missing-sprites") return categoryOf(x) !== "recipes" && !spriteFor(x);
   return categoryOf(x) === category;
 }
 
@@ -299,7 +299,7 @@ function buildFilters() {
     counts.set(c, (counts.get(c) || 0) + 1);
   }
   const missingSprites = state.data.filter((x) => categoryOf(x) !== "recipes" && !spriteFor(x)).length;
-  if (missingSprites) counts.set("missing-sprites", missingSprites);
+  counts.set("missing-sprites", missingSprites);
   const categories = [...counts.keys()].sort((a, b) => (CATEGORY_NAMES[a] || a).localeCompare(CATEGORY_NAMES[b] || b));
   const total = [...counts.values()].reduce((sum, n) => sum + n, 0);
   $("#category").innerHTML = `<option value="all">All categories</option>`
