@@ -346,7 +346,8 @@ function spriteFor(x) {
       if (named) return named;
     }
   }
-  if (!isWeaponCategory && (ITEM_CATEGORIES.has(category) || CREATURE_CATEGORIES.has(category))) {
+  if (!isWeaponCategory && (ITEM_CATEGORIES.has(category) || CREATURE_CATEGORIES.has(category)
+    || category === "biomes" || category === "events")) {
     const matches = state.namedSprites?.get(compareKey(x.name)) || [];
     const named = matches.find((row) => String(row.id) === String(x.id) && row.url);
     if (named) return named;
@@ -705,6 +706,16 @@ function armorSetItems(x) {
   }));
 }
 
+function shortDescription(value) {
+  const text = plain(value).replace(/\s+/g, " ").trim();
+  if (!text) return "";
+  if (text.length <= 260) return text;
+  const firstSentence = text.match(/^.{1,260}?[.!?](?:\s|$)/);
+  if (firstSentence && firstSentence[0].length <= 260) return firstSentence[0].trim();
+  const cut = text.slice(0, 257).lastIndexOf(" ");
+  return text.slice(0, cut > 180 ? cut : 257).trimEnd() + "…";
+}
+
 function setDescription(x) {
   const category = categoryOf(x);
   if (category !== "armor" && category !== "vanity") return "";
@@ -761,7 +772,8 @@ function renderDetail(x) {
   const panel = $("#details");
   const category = categoryOf(x);
   const name = plain(x.name);
-  const description = (isGenericText(x.description) ? "" : plain(x.description)) || setDescription(x);
+  const rawDescription = (isGenericText(x.description) ? "" : plain(x.description)) || setDescription(x);
+  const description = shortDescription(rawDescription);
   const related = (x.related || []).map((id) => state.index.get(String(id))).filter(Boolean).map((v) => ({
     title: plain(v.name), html: entryLink(v), meta: CATEGORY_NAMES[categoryOf(v)] || categoryOf(v),
   }));
