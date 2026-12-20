@@ -99,6 +99,56 @@ class GlobalItemCorrectionTests(unittest.TestCase):
         self.assertEqual(next(row for row in result if row["id"] == "item-28")["category"], "items")
 
 
+class EntityVariantMergeTests(unittest.TestCase):
+    def test_wall_variant_merges_into_singular_enemy(self):
+        from scripts.build_data import merge_entity_variants
+
+        base = {
+            "id": "enemy-crawler", "name": "Crawler", "category": "enemies",
+            "description": "", "stats": {"Defense": "8"}, "drops": [],
+        }
+        variant = {
+            "id": "enemy-crawler-wall", "name": "Crawlers on Walls", "category": "enemies",
+            "description": "Wall-dwelling form.", "stats": {"Damage": "12"},
+            "drops": [{"item": "Gel", "quantity": "1"}],
+        }
+        result = merge_entity_variants([base, variant])
+        self.assertEqual([row["name"] for row in result], ["Crawler"])
+        self.assertEqual(base["stats"], {"Defense": "8", "Damage": "12"})
+        self.assertEqual(base["description"], "Wall-dwelling form.")
+        self.assertEqual(base["drops"], [{"item": "Gel", "quantity": "1"}])
+
+    def test_parts_variant_merges_into_base_entity(self):
+        from scripts.build_data import merge_entity_variants
+
+        base = {"id": "enemy-blood-eel", "name": "Blood Eel", "category": "enemies", "stats": {}}
+        parts = {
+            "id": "enemy-blood-eel-parts", "name": "Blood Eel Parts", "category": "enemies",
+            "stats": {"Damage": "30"},
+        }
+        result = merge_entity_variants([parts, base])
+        self.assertEqual(len(result), 1)
+        self.assertIs(result[0], base)
+        self.assertEqual(base["stats"]["Damage"], "30")
+
+    def test_variant_does_not_merge_across_categories(self):
+        from scripts.build_data import merge_entity_variants
+
+        base = {"id": "npc-example", "name": "Crawler", "category": "npcs"}
+        variant = {"id": "enemy-example", "name": "Crawler on Walls", "category": "enemies"}
+        self.assertEqual(len(merge_entity_variants([base, variant])), 2)
+
+    def test_set_bonus_only_entries_are_removed(self):
+        from scripts.build_data import drop_set_bonus_listings
+
+        rows = [
+            {"name": "Molten Armor Set Bonus"},
+            {"name": "Armor set bonuses"},
+            {"name": "Molten Helmet"},
+        ]
+        self.assertEqual([row["name"] for row in drop_set_bonus_listings(rows)], ["Molten Helmet"])
+
+
 if __name__ == "__main__":
     unittest.main()
 
