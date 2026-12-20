@@ -666,9 +666,17 @@ def build():
                     source_field = next((f for f in ("source", "sourcepage", "npc", "enemy", "container", "_pageName") if row.get(f)), None)
                     chance_field = next((f for f in ("rate", "chance", "dropchance") if row.get(f) not in (None, "")), None)
                     quantity_field = next((f for f in ("quantity", "amount", "stack") if row.get(f) not in (None, "")), None)
-                    detail = {"method": "Dropped by" if source_field else "Source not recorded"}
+                    source_name = clean_wiki_value(row.get(source_field)) if source_field else ""
+                    source_lower = source_name.lower()
+                    if "tree" in source_lower:
+                        method = "Shaken from"
+                    elif "chest" in source_lower or "crate" in source_lower:
+                        method = "Found in"
+                    else:
+                        method = "Dropped by" if source_field else "Source not recorded"
+                    detail = {"method": method}
                     if source_field:
-                        detail["source"] = str(row.get(source_field))
+                        detail["source"] = source_name
                     if chance_field:
                         detail["chance"] = str(row.get(chance_field))
                     if quantity_field:
