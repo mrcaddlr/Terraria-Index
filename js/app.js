@@ -628,6 +628,14 @@ function linkedText(value, selfName = "") {
   let result = "";
   let pos = 0;
   while (pos < source.length) {
+    // Do not link a shorter entry name inside the selected entry's own name.
+    // Example: "The Torch God" must not turn its word "Torch" into a link
+    // to the separate Torch item.
+    if (self && lower.startsWith(self, pos)) {
+      result += esc(source.slice(pos, pos + self.length));
+      pos += self.length;
+      continue;
+    }
     let found = null;
     let at = -1;
     for (const entry of names) {
