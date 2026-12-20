@@ -443,7 +443,7 @@ function slotMarkup(x) {
   const name = plain(x.name);
   const selected = state.selected && String(state.selected.id) === String(x.id);
   return `<button type="button" class="slot-entry${selected ? " selected" : ""}" data-open="${esc(x.id)}" `
-    + `data-name="${esc(name)}" aria-label="${esc(name)}, ${esc(CATEGORY_NAMES[categoryOf(x)] || categoryOf(x))}"`
+    + `aria-label="${esc(name)}, ${esc(CATEGORY_NAMES[categoryOf(x)] || categoryOf(x))}"`
     + `${selected ? ' aria-current="true"' : ""} style="--rarity:${rarityColor(x)}">`
     + `<span class="slot-art">${spriteMarkup(x, "slot-sprite")}</span>`
     + `<span class="slot-name">${esc(name)}</span>`
@@ -920,58 +920,6 @@ window.addEventListener("hashchange", () => {
   resetListScroll();
 });
 window.addEventListener("popstate", resetListScroll);
-
-/* Inventory tooltip is rendered at document level so no grid/panel can clip it. */
-const slotTooltip = document.createElement("div");
-slotTooltip.className = "slot-tooltip";
-slotTooltip.id = "slot-tooltip";
-slotTooltip.setAttribute("role", "tooltip");
-slotTooltip.hidden = true;
-document.body.append(slotTooltip);
-
-let activeTooltipSlot = null;
-function showSlotTooltip(slot) {
-  if (!slot) return;
-  activeTooltipSlot = slot;
-  slotTooltip.textContent = slot.dataset.name || "";
-  slotTooltip.hidden = false;
-  slotTooltip.style.visibility = "hidden";
-  const rect = slot.getBoundingClientRect();
-  const tip = slotTooltip.getBoundingClientRect();
-  const margin = 8;
-  const left = Math.max(margin, Math.min(
-    rect.left + rect.width / 2 - tip.width / 2,
-    window.innerWidth - tip.width - margin
-  ));
-  const below = rect.bottom + tip.height + margin <= window.innerHeight;
-  const top = below ? rect.bottom + margin : Math.max(margin, rect.top - tip.height - margin);
-  slotTooltip.style.left = `${left}px`;
-  slotTooltip.style.top = `${top}px`;
-  slotTooltip.style.visibility = "visible";
-}
-function hideSlotTooltip(slot) {
-  if (slot && activeTooltipSlot !== slot) return;
-  activeTooltipSlot = null;
-  slotTooltip.hidden = true;
-}
-document.addEventListener("pointerover", (event) => {
-  const slot = event.target.closest?.("#entries .slot-entry");
-  if (slot) showSlotTooltip(slot);
-});
-document.addEventListener("pointerout", (event) => {
-  const slot = event.target.closest?.("#entries .slot-entry");
-  if (slot && !slot.contains(event.relatedTarget)) hideSlotTooltip(slot);
-});
-document.addEventListener("focusin", (event) => {
-  const slot = event.target.closest?.("#entries .slot-entry");
-  if (slot) showSlotTooltip(slot);
-});
-document.addEventListener("focusout", (event) => {
-  const slot = event.target.closest?.("#entries .slot-entry");
-  if (slot) hideSlotTooltip(slot);
-});
-window.addEventListener("resize", () => activeTooltipSlot && showSlotTooltip(activeTooltipSlot));
-window.addEventListener("scroll", () => activeTooltipSlot && showSlotTooltip(activeTooltipSlot), true);
 
 /* ---------- Events ---------- */
 
