@@ -740,6 +740,90 @@ def merge_entity_variants(items: list[dict]) -> list[dict]:
     return drop_set_bonus_listings(result)
 
 
+
+COMPONENT_VARIANT_SUFFIX = re.compile(
+    r"^(?P<base>.+?)\\s+\\((?P<part>.+)\\)$",
+    re.I,
+)
+COMPONENT_PART = re.compile(
+    r"^(?:(?:.+?)\\s+)?(?:head|body(?:\\s+\\d+)?|tail|legs?|hand|eye|mouth|core)$",
+    re.I,
+)
+
+
+def merge_entity_components(items: list[dict]) -> list[dict]:
+    """Collapse segmented enemy hitboxes into one enemy entry, retaining part data."""
+    by_name = {
+        normalized_name(clean_wiki_value(row.get("name", ""))): row
+        for row in items
+        if str(row.get("category") or "").casefold() == "enemies"
+        and clean_wiki_value(row.get("name", ""))
+    }
+    groups: dict[str, list[tuple[dict, str]]] = {}
+    for row in items:
+        if str(row.get("category") or "").casefold() != "enemies":
+            continue
+        name = clean_wiki_value(row.get("name", ""))
+        match = COMPONENT_VARIANT_SUFFIX.match(name)
+        if not match:
+            continue
+        base_name, part_name = match.group("base").strip(), match.group("part").strip()
+        # Only merge actual segmented body parts, not ordinary named enemy variants.
+        base_key = normalized_name(base_name)
+        part_key = normalized_name(part_name)
+        base_words = base_key.split()
+        part_words = part_key.split()
+        if not part_words or part_words[-1] not in {"head", "body", "tail", "legs", "leg", "hand", "eye", "mouth", "core"}:
+            continue
+        # Component label must contain the base creature name (e.g. Solar Crawltipede Head).
+        if base_key not in part_key and not part_key.startswith(base_key + " "):
+            continue
+        groups.setdefault(base_key, []).append((row, part_name))
+
+    removed_ids = set()
+    added_bases = []
+    for base_key, parts in groups.items():
+        base = by_name.get(base_key)
+        if base is None:
+            # Terraria's segmented enemies often have no separate root record.
+            head = next((row for row, label in parts if label.casefold().endswith(" head")), parts[0][0])
+            base_name = clean_wiki_value(parts[0][0].get("name", "")).split(" (", 1)[0]
+            base = {
+                "id": "enemy-family-" + re.sub(r"[^a-z0-9]+", "-", base_name.casefold()).strip("-"),
+                "name": base_name,
+                "category": "enemies",
+                "description": head.get("description") or f"{base_name}, a segmented enemy with multiple body parts.",
+                "stats": dict(head.get("stats") or {}),
+                "sourceUrl": head.get("sourceUrl") or wiki_url(base_name),
+                "source": head.get("source", "Official Terraria Wiki"),
+            }
+            added_bases.append(base)
+            by_name[base_key] = base
+        variants = base.setdefault("variants", [])
+        existing_ids = {str(v.get("id")) for v in variants}
+        for row, part_name in parts:
+            row_id = str(row.get("id") or "")
+            if row_id in existing_ids:
+                continue
+            variant = {
+                "id": row.get("id"),
+                "name": part_name,
+                "stats": dict(row.get("stats") or {}),
+            }
+            for field in ("description", "drops", "obtaining", "sourceUrl"):
+                if row.get(field):
+                    variant[field] = row[field]
+            variants.append(variant)
+            existing_ids.add(row_id)
+            removed_ids.add(row_id)
+        variants.sort(key=lambda v: str(v.get("name", "")).casefold())
+
+    result = [row for row in items if str(row.get("id") or "") not in removed_ids]
+    result.extend(added_bases)
+    if removed_ids:
+        log(f"  consolidated {len(removed_ids)} segmented enemy parts into {len(groups)} creature entries")
+    return result
+
 BONE_VARIANT = re.compile(
     r"^(?P<family>Angry Bones|Blue Armored Bones|Rusty Armored Bones|Hell Armored Bones)\s+\((?P<variant>.+)\\)$",
     re.I,
@@ -1359,7 +1443,7 @@ def build():
     items = drop_set_bonus_listings(items)
 
     # Collapse duplicate multi-form entity pages before importing supplemental stats.
-    merged_entities = merge_bone_family_variants(merge_entity_variants(npcs + enemies + bosses))
+    merged_entities = merge_bone_family_variants(merge_entity_components(merge_entity_variants(npcs + enemies + bosses)))
     npcs = [entry for entry in merged_entities if entry.get("category") == "npcs"]
     enemies = [entry for entry in merged_entities if entry.get("category") == "enemies"]
     bosses = [entry for entry in merged_entities if entry.get("category") == "bosses"]
