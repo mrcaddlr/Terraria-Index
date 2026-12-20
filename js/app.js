@@ -314,8 +314,8 @@ function vanitySetMembers(x) {
   if (special) return special
     .map((id) => state.data.find((entry) => String(entry.id) === id))
     .filter(Boolean);
-  if (!/\\s+set$/i.test(plain(x.name))) return [];
-  const base = plain(x.name).replace(/\\s+set$/i, "").toLowerCase() + " ";
+  if (!/\s+set$/i.test(plain(x.name))) return [];
+  const base = plain(x.name).replace(/\s+set$/i, "").toLowerCase() + " ";
   return state.data.filter((entry) => entry !== x && categoryOf(entry) === "vanity"
     && entry.$name.startsWith(base));
 }
