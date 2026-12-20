@@ -146,5 +146,23 @@
       "Sell price": "3 Gold 60 Silver / 3 Gold 20 Silver (Magic Hat / Wizard Hat)"
     },
     "sourceUrl": "https://terraria.wiki.gg/wiki/Wizard_set"
+  },
+  {
+    "id": "item-capricorn-set",
+    "category": "vanity",
+    "description": "A vanity set consisting of the Capricorn Helmet, Capricorn Chestplate, Capricorn Hooves, and Capricorn Tail. The Hooves and Tail can be transformed with right-click.",
+    "stats": {
+      "Set pieces": "Capricorn Helmet, Capricorn Chestplate, Capricorn Hooves, Capricorn Tail"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Capricorn_set"
+  },
+  {
+    "id": "item-country-club-set",
+    "category": "vanity",
+    "description": "A vanity set consisting of the Country Club Cap, Country Club Visor, Country Club Vest, and Country Club Trousers.",
+    "stats": {
+      "Set pieces": "Country Club Cap, Country Club Visor, Country Club Vest, Country Club Trousers"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Country_Club_set"
   }
 ]
