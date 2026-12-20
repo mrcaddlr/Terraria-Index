@@ -144,7 +144,12 @@
     "description": "Sells animal and creature-related items.",
     "source": "Official Terraria Wiki",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Zoologist",
-    "stats": {}
+    "stats": {
+      "NPC ID": "633",
+      "Type": "NPC",
+      "Environment": "Valid house"
+    },
+    "statsSource": "Official Terraria Wiki NPC statistics"
   },
   {
     "id": "npc-dryad",
@@ -245,7 +250,12 @@
     "description": "Trades items used for the Old One's Army event.",
     "source": "Official Terraria Wiki",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Tavernkeep",
-    "stats": {}
+    "stats": {
+      "NPC ID": "550",
+      "Type": "NPC",
+      "Environment": "Valid house"
+    },
+    "statsSource": "Official Terraria Wiki NPC statistics"
   },
   {
     "id": "npc-stylist",
@@ -599,7 +609,12 @@
     "description": "Visits periodically with a rotating inventory.",
     "source": "Official Terraria Wiki",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Traveling_Merchant",
-    "stats": {}
+    "stats": {
+      "NPC ID": "368",
+      "Type": "NPC",
+      "Environment": "Valid house"
+    },
+    "statsSource": "Official Terraria Wiki NPC statistics"
   },
   {
     "id": "npc-skeleton-merchant",
