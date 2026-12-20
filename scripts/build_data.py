@@ -659,6 +659,84 @@ def merge_accessory_modifier_duplicates(items: list[dict]) -> list[dict]:
     return [item for item in items if str(item.get("id") or "") not in removed]
 
 
+
+SET_BONUS_LISTING = re.compile(r"\\b(?:armor\\s+)?set\\s+bonuses?\\b", re.I)
+WALL_VARIANT = re.compile(r"^(?P<base>.+?)\\s+on\\s+walls?$", re.I)
+PARTS_VARIANT = re.compile(r"^(?P<base>.+?)\\s+parts?$", re.I)
+
+
+def drop_set_bonus_listings(items: list[dict]) -> list[dict]:
+    """Remove bonus-only pseudo-entries; the bonus belongs with the armor set."""
+    kept = [
+        item for item in items
+        if not SET_BONUS_LISTING.search(clean_wiki_value(item.get("name", "")))
+    ]
+    removed = len(items) - len(kept)
+    if removed:
+        log(f"  removed {removed} armor set bonus-only listings")
+    return kept
+
+
+def _merge_variant_into(base: dict, variant: dict) -> None:
+    """Fold useful entity data into its canonical base listing without overwriting it."""
+    for key, value in (variant.get("stats") or {}).items():
+        if value not in (None, ""):
+            base.setdefault("stats", {}).setdefault(key, value)
+    if not base.get("description") and variant.get("description"):
+        base["description"] = variant["description"]
+
+    for field in ("drops", "obtaining"):
+        values = variant.get(field)
+        if not isinstance(values, list) or not values:
+            continue
+        target = base.setdefault(field, [])
+        seen = {json.dumps(row, sort_keys=True, ensure_ascii=False) for row in target}
+        for row in values:
+            marker = json.dumps(row, sort_keys=True, ensure_ascii=False)
+            if marker not in seen:
+                target.append(row)
+                seen.add(marker)
+
+
+def merge_entity_variants(items: list[dict]) -> list[dict]:
+    """Merge 'X on Walls' and 'X Parts' records into their base entity."""
+    by_name = {}
+    for item in items:
+        category = str(item.get("category") or "").casefold()
+        name = clean_wiki_value(item.get("name", ""))
+        if name:
+            by_name[(category, normalized_name(name))] = item
+
+    def find_base(category: str, name: str):
+        candidates = [name]
+        if name.casefold().endswith("s"):
+            candidates.append(name[:-1])
+        else:
+            candidates.append(name + "s")
+        for candidate in candidates:
+            match = by_name.get((category, normalized_name(candidate)))
+            if match is not None:
+                return match
+        return None
+
+    result = []
+    removed = 0
+    for item in items:
+        name = clean_wiki_value(item.get("name", ""))
+        category = str(item.get("category") or "").casefold()
+        match = WALL_VARIANT.match(name) or PARTS_VARIANT.match(name)
+        if match:
+            base = find_base(category, match.group("base").strip())
+            if base is not None and base is not item:
+                _merge_variant_into(base, item)
+                removed += 1
+                continue
+        result.append(item)
+
+    if removed:
+        log(f"  merged {removed} wall/parts entity variants into their base listings")
+    return drop_set_bonus_listings(result)
+
 def apply_item_data_corrections(items: list[dict]) -> list[dict]:
     """Normalize armor labels, merge accessory modifier duplicates, and apply corrections."""
     items = merge_accessory_modifier_duplicates(items)
@@ -1200,6 +1278,13 @@ def build():
             items.append(row)
 
     items = apply_item_data_corrections(collapse_accessory_modifiers(deduplicate_item_ids(items)))
+    items = drop_set_bonus_listings(items)
+
+    # Collapse duplicate multi-form entity pages before importing supplemental stats.
+    merged_entities = merge_entity_variants(npcs + enemies + bosses)
+    npcs = [entry for entry in merged_entities if entry.get("category") == "npcs"]
+    enemies = [entry for entry in merged_entities if entry.get("category") == "enemies"]
+    bosses = [entry for entry in merged_entities if entry.get("category") == "bosses"]
 
     terrustia_stats = 0
     try:
