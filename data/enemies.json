@@ -50,21 +50,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-kobold-glider-t2",
-    "name": "Kobold Glider (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "170 · Expert 340 · Master 434",
-      "Defense": "16",
-      "Contact damage": "50 · Expert 100 · Master 150",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold_Glider",
-    "category": "enemies"
-  },
-  {
     "id": "npc-gold-dragonfly",
     "name": "Gold Dragonfly",
     "description": "gold Critter",
@@ -88,21 +73,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Dragonfly",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-kobold-glider-t3",
-    "name": "Kobold Glider (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "580 · Expert 1160 · Master 1479",
-      "Defense": "32",
-      "Contact damage": "80 · Expert 160 · Master 240",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold_Glider",
-    "category": "enemies"
   },
   {
     "id": "npc-scutlix",
@@ -220,21 +190,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-etherian-goblin-t1",
-    "name": "Etherian Goblin (T1)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "30 · Expert 60 · Master 76",
-      "Defense": "14 · Expert 14",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
-    "category": "enemies"
-  },
-  {
     "id": "npc-sea-turtle",
     "name": "Sea Turtle",
     "description": "critter^aquatic",
@@ -258,36 +213,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Sea_Turtle",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-etherian-goblin-t2",
-    "name": "Etherian Goblin (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "170 · Expert 340 · Master 434",
-      "Defense": "20",
-      "Contact damage": "46 · Expert 92 · Master 138",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-etherian-goblin-t3",
-    "name": "Etherian Goblin (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "560 · Expert 1120 · Master 1428",
-      "Defense": "28",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
-    "category": "enemies"
   },
   {
     "id": "npc-ray-gunner",
@@ -735,37 +660,35 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-zombie-elf-beard-zombie-elf",
+        "name": "Beard Zombie Elf",
+        "stats": {
+          "Type": "enemy",
+          "Life": "700 · Expert 1050 · Master 1575",
+          "Defense": "24",
+          "Contact damage": "52 · Expert 78 · Master 117",
+          "Environment": "Frost Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf"
+      },
+      {
+        "id": "npc-zombie-elf-girl-zombie-elf",
+        "name": "Girl Zombie Elf",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 750 · Master 1125",
+          "Defense": "14",
+          "Contact damage": "78 · Expert 117 · Master 176",
+          "Environment": "Frost Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-zombie-elf-beard-zombie-elf",
-    "name": "Zombie Elf (Beard Zombie Elf)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "700 · Expert 1050 · Master 1575",
-      "Defense": "24",
-      "Contact damage": "52 · Expert 78 · Master 117",
-      "Environment": "Frost Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-elf-girl-zombie-elf",
-    "name": "Zombie Elf (Girl Zombie Elf)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 750 · Master 1125",
-      "Defense": "14",
-      "Contact damage": "78 · Expert 117 · Master 176",
-      "Environment": "Frost Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie_Elf",
-    "category": "enemies"
   },
   {
     "id": "npc-mini-star-cell",
@@ -798,21 +721,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-etherian-goblin-bomber-t1",
-    "name": "Etherian Goblin Bomber (T1)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "50 · Expert 100 · Master 128",
-      "Defense": "16",
-      "Contact damage": "26 · Expert 52 · Master 78",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber",
-    "category": "enemies"
-  },
-  {
     "id": "npc-angry-dandelion",
     "name": "Angry Dandelion",
     "description": "enemy",
@@ -825,36 +733,6 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Angry_Dandelion",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-etherian-goblin-bomber-t2",
-    "name": "Etherian Goblin Bomber (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "200 · Expert 400 · Master 510",
-      "Defense": "26",
-      "Contact damage": "55 · Expert 110 · Master 165",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-etherian-goblin-bomber-t3",
-    "name": "Etherian Goblin Bomber (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "700 · Expert 1400 · Master 1785",
-      "Defense": "34",
-      "Contact damage": "75 · Expert 150 · Master 225",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber",
     "category": "enemies"
   },
   {
@@ -1193,36 +1071,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-drakin-t2",
-    "name": "Drakin (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "900 · Expert 1800 · Master 2295",
-      "Defense": "30",
-      "Contact damage": "60 · Expert 120 · Master 180",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakin",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-drakin-t3",
-    "name": "Drakin (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "3000 · Expert 6000 · Master 7650",
-      "Defense": "40",
-      "Contact damage": "90 · Expert 180 · Master 270",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakin",
-    "category": "enemies"
-  },
-  {
     "id": "npc-shadowflame-apparition",
     "name": "Shadowflame Apparition",
     "description": "flying Enemy^undead Enemy",
@@ -1365,22 +1213,21 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Sand_Poacher",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scorpion-black-scorpion",
-    "name": "Scorpion (Black Scorpion)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Desert"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scorpions",
-    "category": "enemies"
+    "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-sand-poacher-on-wall",
+        "name": "On Wall",
+        "stats": {
+          "Type": "enemy",
+          "Life": "320 · Expert 640 · Master 960",
+          "Defense": "24",
+          "Contact damage": "66 · Expert 132 · Master 198",
+          "Environment": "Underground Desert"
+        },
+        "description": "enemy"
+      }
+    ]
   },
   {
     "id": "npc-scorpion",
@@ -1405,6 +1252,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Scorpions",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-scorpion-black-scorpion",
+        "name": "Black Scorpion",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Desert"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scorpions"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -1960,36 +1822,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-kobold-t2",
-    "name": "Kobold (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "260 · Expert 520 · Master 663",
-      "Defense": "26",
-      "Contact damage": "60 · Expert 120 · Master 180",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-kobold-t3",
-    "name": "Kobold (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "800 · Expert 1600 · Master 2040",
-      "Defense": "32",
-      "Contact damage": "80 · Expert 160 · Master 240",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold",
-    "category": "enemies"
-  },
-  {
     "id": "npc-fungi-spore",
     "name": "Fungi Spore",
     "description": "projectile NPC",
@@ -2187,66 +2019,6 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Squirrel",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-duck-mallard-duck",
-    "name": "Duck (Mallard Duck)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Surface"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-duck-mallard-duck-2",
-    "name": "Duck (Mallard Duck 2)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Surface"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-duck-white-duck",
-    "name": "Duck (White Duck)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Surface"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-duck-white-duck-2",
-    "name": "Duck (White Duck 2)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Surface"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
     "category": "enemies"
   },
   {
@@ -2869,142 +2641,126 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-2",
-    "name": "Scarecrow (Variant 2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "400 · Expert 600 · Master 900",
-      "Defense": "14",
-      "Contact damage": "52 · Expert 78 · Master 117",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-3",
-    "name": "Scarecrow (Variant 3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "600 · Expert 900 · Master 1350",
-      "Defense": "16",
-      "Contact damage": "78 · Expert 117 · Master 176",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-4",
-    "name": "Scarecrow (Variant 4)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "650 · Expert 975 · Master 1462",
-      "Defense": "14",
-      "Contact damage": "66 · Expert 99 · Master 148",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-5",
-    "name": "Scarecrow (Variant 5)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "450 · Expert 675 · Master 1012",
-      "Defense": "26",
-      "Contact damage": "52 · Expert 78 · Master 117",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-6",
-    "name": "Scarecrow (Variant 6)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 750 · Master 1125",
-      "Defense": "18",
-      "Contact damage": "60 · Expert 90 · Master 135",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-7",
-    "name": "Scarecrow (Variant 7)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "400 · Expert 600 · Master 900",
-      "Defense": "14",
-      "Contact damage": "52 · Expert 78 · Master 117",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-8",
-    "name": "Scarecrow (Variant 8)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "600 · Expert 900 · Master 1350",
-      "Defense": "16",
-      "Contact damage": "78 · Expert 117 · Master 176",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-9",
-    "name": "Scarecrow (Variant 9)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "650 · Expert 975 · Master 1462",
-      "Defense": "14",
-      "Contact damage": "66 · Expert 99 · Master 148",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-scarecrow-variant-10",
-    "name": "Scarecrow (Variant 10)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "450 · Expert 675 · Master 1012",
-      "Defense": "26",
-      "Contact damage": "52 · Expert 78 · Master 117",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow",
-    "category": "enemies"
+    "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-scarecrow-variant-10",
+        "name": "Variant 10",
+        "stats": {
+          "Type": "enemy",
+          "Life": "450 · Expert 675 · Master 1012",
+          "Defense": "26",
+          "Contact damage": "52 · Expert 78 · Master 117",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-2",
+        "name": "Variant 2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "400 · Expert 600 · Master 900",
+          "Defense": "14",
+          "Contact damage": "52 · Expert 78 · Master 117",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-3",
+        "name": "Variant 3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "600 · Expert 900 · Master 1350",
+          "Defense": "16",
+          "Contact damage": "78 · Expert 117 · Master 176",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-4",
+        "name": "Variant 4",
+        "stats": {
+          "Type": "enemy",
+          "Life": "650 · Expert 975 · Master 1462",
+          "Defense": "14",
+          "Contact damage": "66 · Expert 99 · Master 148",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-5",
+        "name": "Variant 5",
+        "stats": {
+          "Type": "enemy",
+          "Life": "450 · Expert 675 · Master 1012",
+          "Defense": "26",
+          "Contact damage": "52 · Expert 78 · Master 117",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-6",
+        "name": "Variant 6",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 750 · Master 1125",
+          "Defense": "18",
+          "Contact damage": "60 · Expert 90 · Master 135",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-7",
+        "name": "Variant 7",
+        "stats": {
+          "Type": "enemy",
+          "Life": "400 · Expert 600 · Master 900",
+          "Defense": "14",
+          "Contact damage": "52 · Expert 78 · Master 117",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-8",
+        "name": "Variant 8",
+        "stats": {
+          "Type": "enemy",
+          "Life": "600 · Expert 900 · Master 1350",
+          "Defense": "16",
+          "Contact damage": "78 · Expert 117 · Master 176",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      },
+      {
+        "id": "npc-scarecrow-variant-9",
+        "name": "Variant 9",
+        "stats": {
+          "Type": "enemy",
+          "Life": "650 · Expert 975 · Master 1462",
+          "Defense": "14",
+          "Contact damage": "66 · Expert 99 · Master 148",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Scarecrow"
+      }
+    ]
   },
   {
     "id": "npc-martian-officer",
@@ -3069,22 +2825,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Ragged_Caster",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-ragged-caster-open-coat-ragged-caster",
+        "name": "Open Coat Ragged Caster",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "450 · Expert 900 · Master 1350",
+          "Defense": "28",
+          "Contact damage": "35 · Expert 70 · Master 105",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Ragged_Caster"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-ragged-caster-open-coat-ragged-caster",
-    "name": "Ragged Caster (Open Coat Ragged Caster)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "450 · Expert 900 · Master 1350",
-      "Defense": "28",
-      "Contact damage": "35 · Expert 70 · Master 105",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Ragged_Caster",
-    "category": "enemies"
   },
   {
     "id": "npc-baby-slime",
@@ -3414,22 +3170,22 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Frozen_Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-frozen-zombie-armed-frozen-zombie",
-    "name": "Frozen Zombie (Armed Frozen Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "100 › 220 / 150 › 330",
-      "Defense": "8 › 16",
-      "Contact damage": "32 › 56 / 48 › 84",
-      "Environment": "Snow biome+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Frozen_Zombie",
-    "category": "enemies"
+    "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-frozen-zombie-armed-frozen-zombie",
+        "name": "Armed Frozen Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "100 › 220 / 150 › 330",
+          "Defense": "8 › 16",
+          "Contact damage": "32 › 56 / 48 › 84",
+          "Environment": "Snow biome+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Frozen_Zombie"
+      }
+    ]
   },
   {
     "id": "npc-ice-queen",
@@ -3604,22 +3360,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Nutcracker",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-nutcracker-spinning-nutcracker",
+        "name": "Spinning Nutcracker",
+        "stats": {
+          "Type": "enemy",
+          "Life": "990 · Expert 1485 · Master 2227",
+          "Defense": "42",
+          "Contact damage": "100 · Expert 150 · Master 225",
+          "Environment": "Frost Moon"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Nutcracker"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-nutcracker-spinning-nutcracker",
-    "name": "Nutcracker (Spinning Nutcracker)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "990 · Expert 1485 · Master 2227",
-      "Defense": "42",
-      "Contact damage": "100 · Expert 150 · Master 225",
-      "Environment": "Frost Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Nutcracker",
-    "category": "enemies"
   },
   {
     "id": "npc-martian-walker",
@@ -3744,22 +3500,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Bee",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-bee-small-bee",
+        "name": "Small Bee",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "10 · Expert 12 · Master 18",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "15 · Expert 18 · Master 27",
+          "Environment": "Bee Hive (biome)/Jungle/Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Bee"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-bee-small-bee",
-    "name": "Bee (Small Bee)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "10 · Expert 12 · Master 18",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "15 · Expert 18 · Master 27",
-      "Environment": "Bee Hive (biome)/Jungle/Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Bee",
-    "category": "enemies"
   },
   {
     "id": "npc-pirate-crossbower",
@@ -3874,51 +3630,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Skeleton",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-etherian-wyvern-t1",
-    "name": "Etherian Wyvern (T1)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "60 · Expert 120 · Master 153",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "30 · Expert 60 · Master 90",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-etherian-wyvern-t2",
-    "name": "Etherian Wyvern (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "180 · Expert 360 · Master 459",
-      "Defense": "16",
-      "Contact damage": "75 · Expert 150 · Master 225",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-etherian-wyvern-t3",
-    "name": "Etherian Wyvern (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "600 · Expert 1200 · Master 1530",
-      "Defense": "30",
-      "Contact damage": "100 · Expert 200 · Master 300",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern",
-    "category": "enemies"
   },
   {
     "id": "npc-martian-drone",
@@ -4416,36 +4127,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-ogre-t2",
-    "name": "Ogre (T2)",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "5000 · Expert 10000 · Master 12750",
-      "Defense": "34",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-ogre-t3",
-    "name": "Ogre (T3)",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "13000 · Expert 26000 · Master 33150",
-      "Defense": "40",
-      "Contact damage": "90 · Expert 180 · Master 270",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre",
-    "category": "enemies"
-  },
-  {
     "id": "npc-worm",
     "name": "Worm",
     "description": "critter",
@@ -4469,66 +4150,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Worm",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-sharkron-variant-1",
-    "name": "Sharkron (Variant 1)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "100 · Expert 150 · Master 225",
-      "Defense": "100",
-      "Contact damage": "100 · Expert 150 · Master 225",
-      "Environment": "Ocean"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Sharkron",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-sharkron-variant-2",
-    "name": "Sharkron (Variant 2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "100 · Expert 150 · Master 225",
-      "Defense": "100",
-      "Contact damage": "120 · Expert 180 · Master 270",
-      "Environment": "Ocean"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Sharkron",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-old-one-s-skeleton-t1",
-    "name": "Old One's Skeleton (T1)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "25 · Expert 50 · Master 64",
-      "Defense": "12 · Expert 12",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-old-one-s-skeleton-t3",
-    "name": "Old One's Skeleton (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "480 · Expert 960 · Master 1224",
-      "Defense": "22",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Skeleton",
-    "category": "enemies"
   },
   {
     "id": "npc-ancient-doom",
@@ -4581,66 +4202,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-wither-beast-t2",
-    "name": "Wither Beast (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "500 · Expert 1000 · Master 1275",
-      "Defense": "30",
-      "Contact damage": "50 · Expert 100 · Master 150",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wither_Beast",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-wither-beast-t3",
-    "name": "Wither Beast (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "1400 · Expert 2800 · Master 3570",
-      "Defense": "40",
-      "Contact damage": "80 · Expert 160 · Master 240",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Wither_Beast",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-moss-hornet-tiny-moss-hornet",
-    "name": "Moss Hornet (Tiny Moss Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "176 · Expert 352 · Master 528",
-      "Defense": "17",
-      "Contact damage": "56 · Expert 112 · Master 168",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-moss-hornet-little-moss-hornet",
-    "name": "Moss Hornet (Little Moss Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "198 · Expert 396 · Master 594",
-      "Defense": "19",
-      "Contact damage": "63 · Expert 126 · Master 189",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
-    "category": "enemies"
-  },
-  {
     "id": "npc-moss-hornet",
     "name": "Moss Hornet",
     "description": "flying Enemy",
@@ -4663,37 +4224,61 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-moss-hornet-big-moss-hornet",
+        "name": "Big Moss Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "242 · Expert 484 · Master 726",
+          "Defense": "24",
+          "Contact damage": "77 · Expert 154 · Master 231",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet"
+      },
+      {
+        "id": "npc-moss-hornet-giant-moss-hornet",
+        "name": "Giant Moss Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "264 · Expert 528 · Master 792",
+          "Defense": "26",
+          "Contact damage": "84 · Expert 168 · Master 252",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet"
+      },
+      {
+        "id": "npc-moss-hornet-little-moss-hornet",
+        "name": "Little Moss Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "198 · Expert 396 · Master 594",
+          "Defense": "19",
+          "Contact damage": "63 · Expert 126 · Master 189",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet"
+      },
+      {
+        "id": "npc-moss-hornet-tiny-moss-hornet",
+        "name": "Tiny Moss Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "176 · Expert 352 · Master 528",
+          "Defense": "17",
+          "Contact damage": "56 · Expert 112 · Master 168",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-moss-hornet-big-moss-hornet",
-    "name": "Moss Hornet (Big Moss Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "242 · Expert 484 · Master 726",
-      "Defense": "24",
-      "Contact damage": "77 · Expert 154 · Master 231",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-moss-hornet-giant-moss-hornet",
-    "name": "Moss Hornet (Giant Moss Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "264 · Expert 528 · Master 792",
-      "Defense": "26",
-      "Contact damage": "84 · Expert 168 · Master 252",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Moss_Hornet",
-    "category": "enemies"
   },
   {
     "id": "npc-eyezor",
@@ -4841,36 +4426,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-lamia-dark-lamia",
-    "name": "Lamia (Dark Lamia)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "350 · Expert 700 · Master 1050",
-      "Defense": "28",
-      "Contact damage": "52 · Expert 104 · Master 156",
-      "Environment": "Underground Desert+The Corruption/Underground Desert+The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Lamia",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-lamia-light-lamia",
-    "name": "Lamia (Light Lamia)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "350 · Expert 700 · Master 1050",
-      "Defense": "28",
-      "Contact damage": "52 · Expert 104 · Master 156",
-      "Environment": "Underground Desert/Underground Desert+The Hallow"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Lamia",
-    "category": "enemies"
-  },
-  {
     "id": "npc-turtle",
     "name": "Turtle",
     "description": "critter",
@@ -4968,6 +4523,20 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Jungle_Creeper",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-jungle-creeper-on-wall",
+        "name": "On Wall",
+        "stats": {
+          "Type": "enemy",
+          "Life": "400 · Expert 800 · Master 1200",
+          "Defense": "28",
+          "Contact damage": "100 · Expert 200 · Master 300",
+          "Environment": "Underground Jungle"
+        },
+        "description": "enemy"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -4993,6 +4562,20 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Black_Recluse",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-black-recluse-on-wall",
+        "name": "On Wall",
+        "stats": {
+          "Type": "enemy",
+          "Life": "350 · Expert 700 · Master 1050",
+          "Defense": "40",
+          "Contact damage": "100 · Expert 200 · Master 300",
+          "Environment": "Spider Nest"
+        },
+        "description": "enemy"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -5123,262 +4706,230 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-hornet-big-fatty-hornet",
+        "name": "Big Fatty Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "62 · Expert 125 · Master 187",
+          "Defense": "20 · Expert 20",
+          "Contact damage": "27 · Expert 55 · Master 82",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-big-honey-hornet",
+        "name": "Big Honey Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "48 · Expert 96 · Master 144",
+          "Defense": "13 · Expert 13",
+          "Contact damage": "32 · Expert 64 · Master 96",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-big-leafy-hornet",
+        "name": "Big Leafy Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "41 · Expert 83 · Master 125",
+          "Defense": "15",
+          "Contact damage": "33 · Expert 66 · Master 99",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-big-spikey-hornet",
+        "name": "Big Spikey Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "48 · Expert 97 · Master 146",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "37 · Expert 74 · Master 111",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-big-stinger",
+        "name": "Big Stinger",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "57 · Expert 115 · Master 172",
+          "Defense": "14 · Expert 14",
+          "Contact damage": "31 · Expert 62 · Master 93",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-big-stingy-hornet",
+        "name": "Big Stingy Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "45 · Expert 91 · Master 137",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "41 · Expert 82 · Master 123",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-fatty-hornet",
+        "name": "Fatty Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "50 · Expert 100 · Master 150",
+          "Defense": "16 · Expert 16",
+          "Contact damage": "22 · Expert 44 · Master 66",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-honey-hornet",
+        "name": "Honey Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "42 · Expert 84 · Master 126",
+          "Defense": "12 · Expert 12",
+          "Contact damage": "28 · Expert 56 · Master 84",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-leafy-hornet",
+        "name": "Leafy Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "38 · Expert 76 · Master 114",
+          "Defense": "14",
+          "Contact damage": "30 · Expert 60 · Master 90",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-little-fatty-hornet",
+        "name": "Little Fatty Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "42 · Expert 85 · Master 127",
+          "Defense": "13 · Expert 13",
+          "Contact damage": "18 · Expert 37 · Master 56",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-little-honey-hornet",
+        "name": "Little Honey Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "33 · Expert 67 · Master 100",
+          "Defense": "9 · Expert 9",
+          "Contact damage": "22 · Expert 44 · Master 67",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-little-leafy-hornet",
+        "name": "Little Leafy Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "34 · Expert 69 · Master 104",
+          "Defense": "12",
+          "Contact damage": "27 · Expert 55 · Master 82",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-little-spikey-hornet",
+        "name": "Little Spikey Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "32 · Expert 65 · Master 98",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "24 · Expert 49 · Master 74",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-little-stinger",
+        "name": "Little Stinger",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "40 · Expert 81 · Master 122",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "22 · Expert 44 · Master 66",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-little-stingy-hornet",
+        "name": "Little Stingy Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "33 · Expert 66 · Master 99",
+          "Defense": "3 · Expert 3",
+          "Contact damage": "29 · Expert 59 · Master 88",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-spikey-hornet",
+        "name": "Spikey Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "42 · Expert 84 · Master 126",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "32 · Expert 64 · Master 96",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      },
+      {
+        "id": "npc-hornet-stingy-hornet",
+        "name": "Stingy Hornet",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "38 · Expert 76 · Master 114",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "34 · Expert 68 · Master 102",
+          "Environment": "Underground Jungle"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-hornet-little-stinger",
-    "name": "Hornet (Little Stinger)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "40 · Expert 81 · Master 122",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "22 · Expert 44 · Master 66",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-big-stinger",
-    "name": "Hornet (Big Stinger)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "57 · Expert 115 · Master 172",
-      "Defense": "14 · Expert 14",
-      "Contact damage": "31 · Expert 62 · Master 93",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-fatty-hornet",
-    "name": "Hornet (Fatty Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "50 · Expert 100 · Master 150",
-      "Defense": "16 · Expert 16",
-      "Contact damage": "22 · Expert 44 · Master 66",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-little-fatty-hornet",
-    "name": "Hornet (Little Fatty Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "42 · Expert 85 · Master 127",
-      "Defense": "13 · Expert 13",
-      "Contact damage": "18 · Expert 37 · Master 56",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-big-fatty-hornet",
-    "name": "Hornet (Big Fatty Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "62 · Expert 125 · Master 187",
-      "Defense": "20 · Expert 20",
-      "Contact damage": "27 · Expert 55 · Master 82",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-honey-hornet",
-    "name": "Hornet (Honey Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "42 · Expert 84 · Master 126",
-      "Defense": "12 · Expert 12",
-      "Contact damage": "28 · Expert 56 · Master 84",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-little-honey-hornet",
-    "name": "Hornet (Little Honey Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "33 · Expert 67 · Master 100",
-      "Defense": "9 · Expert 9",
-      "Contact damage": "22 · Expert 44 · Master 67",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-big-honey-hornet",
-    "name": "Hornet (Big Honey Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "48 · Expert 96 · Master 144",
-      "Defense": "13 · Expert 13",
-      "Contact damage": "32 · Expert 64 · Master 96",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-leafy-hornet",
-    "name": "Hornet (Leafy Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "38 · Expert 76 · Master 114",
-      "Defense": "14",
-      "Contact damage": "30 · Expert 60 · Master 90",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-little-leafy-hornet",
-    "name": "Hornet (Little Leafy Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "34 · Expert 69 · Master 104",
-      "Defense": "12",
-      "Contact damage": "27 · Expert 55 · Master 82",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-big-leafy-hornet",
-    "name": "Hornet (Big Leafy Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "41 · Expert 83 · Master 125",
-      "Defense": "15",
-      "Contact damage": "33 · Expert 66 · Master 99",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-spikey-hornet",
-    "name": "Hornet (Spikey Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "42 · Expert 84 · Master 126",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "32 · Expert 64 · Master 96",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-little-spikey-hornet",
-    "name": "Hornet (Little Spikey Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "32 · Expert 65 · Master 98",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "24 · Expert 49 · Master 74",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-big-spikey-hornet",
-    "name": "Hornet (Big Spikey Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "48 · Expert 97 · Master 146",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "37 · Expert 74 · Master 111",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-stingy-hornet",
-    "name": "Hornet (Stingy Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "38 · Expert 76 · Master 114",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "34 · Expert 68 · Master 102",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-little-stingy-hornet",
-    "name": "Hornet (Little Stingy Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "33 · Expert 66 · Master 99",
-      "Defense": "3 · Expert 3",
-      "Contact damage": "29 · Expert 59 · Master 88",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-hornet-big-stingy-hornet",
-    "name": "Hornet (Big Stingy Hornet)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "45 · Expert 91 · Master 137",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "41 · Expert 82 · Master 123",
-      "Environment": "Underground Jungle"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Hornet",
-    "category": "enemies"
   },
   {
     "id": "npc-slimeling",
@@ -5528,127 +5079,113 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-salamander-variant-2",
+        "name": "Variant 2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      },
+      {
+        "id": "npc-salamander-variant-3",
+        "name": "Variant 3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      },
+      {
+        "id": "npc-salamander-variant-4",
+        "name": "Variant 4",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      },
+      {
+        "id": "npc-salamander-variant-5",
+        "name": "Variant 5",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      },
+      {
+        "id": "npc-salamander-variant-6",
+        "name": "Variant 6",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      },
+      {
+        "id": "npc-salamander-variant-7",
+        "name": "Variant 7",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      },
+      {
+        "id": "npc-salamander-variant-8",
+        "name": "Variant 8",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      },
+      {
+        "id": "npc-salamander-variant-9",
+        "name": "Variant 9",
+        "stats": {
+          "Type": "enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-salamander-variant-2",
-    "name": "Salamander (Variant 2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-salamander-variant-3",
-    "name": "Salamander (Variant 3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-salamander-variant-4",
-    "name": "Salamander (Variant 4)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-salamander-variant-5",
-    "name": "Salamander (Variant 5)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-salamander-variant-6",
-    "name": "Salamander (Variant 6)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-salamander-variant-7",
-    "name": "Salamander (Variant 7)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-salamander-variant-8",
-    "name": "Salamander (Variant 8)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-salamander-variant-9",
-    "name": "Salamander (Variant 9)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Salamander",
-    "category": "enemies"
   },
   {
     "id": "npc-storm-diver",
@@ -5844,51 +5381,6 @@
     "sourceUrl": "https://terraria.wiki.gg/wiki/Fire_Imp",
     "category": "enemies",
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-etherian-javelin-thrower-t1",
-    "name": "Etherian Javelin Thrower (T1)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "60 · Expert 120 · Master 153",
-      "Defense": "18",
-      "Contact damage": "30 · Expert 60 · Master 90",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-etherian-javelin-thrower-t2",
-    "name": "Etherian Javelin Thrower (T2)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "300 · Expert 600 · Master 765",
-      "Defense": "28",
-      "Contact damage": "60 · Expert 120 · Master 180",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-etherian-javelin-thrower-t3",
-    "name": "Etherian Javelin Thrower (T3)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "1000 · Expert 2000 · Master 2550",
-      "Defense": "38",
-      "Contact damage": "80 · Expert 160 · Master 240",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower",
-    "category": "enemies"
   },
   {
     "id": "npc-mystic-frog",
@@ -6338,22 +5830,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Lihzahrd",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-lihzahrd-crawler-form",
+        "name": "Crawler Form",
+        "stats": {
+          "Type": "enemy",
+          "Life": "220 · Expert 440 · Master 660",
+          "Defense": "30",
+          "Contact damage": "60 · Expert 120 · Master 180",
+          "Environment": "Jungle Temple"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Lihzahrd"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-lihzahrd-crawler-form",
-    "name": "Lihzahrd (Crawler Form)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "220 · Expert 440 · Master 660",
-      "Defense": "30",
-      "Contact damage": "60 · Expert 120 · Master 180",
-      "Environment": "Jungle Temple"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Lihzahrd",
-    "category": "enemies"
   },
   {
     "id": "npc-flying-snake",
@@ -7161,21 +6653,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-truffle-worm-burrowing",
-    "name": "Truffle Worm (burrowing)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Glowing Mushroom biome"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Truffle_Worm",
-    "category": "enemies"
-  },
-  {
     "id": "npc-truffle-worm",
     "name": "Truffle Worm",
     "description": "critter",
@@ -7198,6 +6675,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Truffle_Worm",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-truffle-worm-burrowing",
+        "name": "burrowing",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Glowing Mushroom biome"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Truffle_Worm"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -7263,22 +6755,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Penguin",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-penguin-black-variant",
+        "name": "Black Variant",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Snow biome"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Penguin"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-penguin-black-variant",
-    "name": "Penguin (Black Variant)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Snow biome"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Penguin",
-    "category": "enemies"
   },
   {
     "id": "npc-stinkbug",
@@ -7468,22 +6960,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Lava_Slime",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-lava-slime-remix-variant",
+        "name": "Remix variant",
+        "stats": {
+          "Type": "slime",
+          "Life": "25 · Expert 50 · Master 75",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "7 · Expert 14 · Master 21",
+          "Environment": "The Underworld"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Lava_Slime"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-lava-slime-remix-variant",
-    "name": "Lava Slime (Remix variant)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "25 · Expert 50 · Master 75",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "7 · Expert 14 · Master 21",
-      "Environment": "The Underworld"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Lava_Slime",
-    "category": "enemies"
   },
   {
     "id": "npc-hellbat",
@@ -7538,51 +7030,6 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Heavenly_Slime",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-pigron-corruption-pigron",
-    "name": "Pigron (Corruption Pigron)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "210 · Expert 420 · Master 630",
-      "Defense": "16",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Ice biome+Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-pigron-hallow-pigron",
-    "name": "Pigron (Hallow Pigron)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "210 · Expert 420 · Master 630",
-      "Defense": "16",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Ice biome+Underground Hallow"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-pigron-crimson-pigron",
-    "name": "Pigron (Crimson Pigron)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "210 · Expert 420 · Master 630",
-      "Defense": "16",
-      "Contact damage": "70 · Expert 140 · Master 210",
-      "Environment": "Ice biome+Underground Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron",
     "category": "enemies"
   },
   {
@@ -8062,31 +7509,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Owl",
     "category": "enemies",
-    "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-owl-mimic",
-    "name": "Owl (Mimic)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Forest+Night",
-      "NPC ID": "689",
-      "AI style": "24",
-      "Size": "18 × 34 px",
-      "Knockback resistance": "0.8",
-      "Coin value (copper)": "0.0",
-      "NPC slots": "0.4",
-      "Boss": "No",
-      "Town NPC": "No",
-      "Friendly": "No"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Owl",
-    "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-owl-mimic",
+        "name": "Mimic",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Forest+Night"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Owl"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -8286,22 +7723,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Goldfish",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-goldfish-goldfish-walker",
+        "name": "Goldfish Walker",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Rain"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Goldfish"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-goldfish-goldfish-walker",
-    "name": "Goldfish (Goldfish Walker)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Rain"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Goldfish",
-    "category": "enemies"
   },
   {
     "id": "npc-pixie",
@@ -8350,22 +7787,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Goldfish",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-gold-goldfish-gold-goldfish-walker",
+        "name": "Gold Goldfish Walker",
+        "stats": {
+          "Type": "gold Critter^aquatic",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Rain"
+        },
+        "description": "gold Critter^aquatic",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Goldfish"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-gold-goldfish-gold-goldfish-walker",
-    "name": "Gold Goldfish (Gold Goldfish Walker)",
-    "description": "gold Critter^aquatic",
-    "stats": {
-      "Type": "gold Critter^aquatic",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Rain"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Gold_Goldfish",
-    "category": "enemies"
   },
   {
     "id": "npc-explosive-bunny",
@@ -8662,36 +8099,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-diabolist-red-diabolist",
-    "name": "Diabolist (Red Diabolist)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "200 · Expert 400 · Master 600",
-      "Defense": "12",
-      "Contact damage": "50 · Expert 100 · Master 150",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Diabolist",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-diabolist-white-diabolist",
-    "name": "Diabolist (White Diabolist)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "250 · Expert 500 · Master 750",
-      "Defense": "10",
-      "Contact damage": "60 · Expert 120 · Master 180",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Diabolist",
-    "category": "enemies"
-  },
-  {
     "id": "npc-giant-flying-fox",
     "name": "Giant Flying Fox",
     "description": "flying Enemy",
@@ -8909,6 +8316,20 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Wall_Creeper",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-wall-creeper-on-wall",
+        "name": "On Wall",
+        "stats": {
+          "Type": "enemy",
+          "Life": "80 · Expert 160 · Master 240",
+          "Defense": "10",
+          "Contact damage": "30 · Expert 60 · Master 90",
+          "Environment": "Spider Nest"
+        },
+        "description": "enemy"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -8959,277 +8380,243 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-skeleton-alien-skeleton-halloween-variant-3",
+        "name": "Alien Skeleton) (Halloween Variant 3",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "70 · Expert 140 · Master 210",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "22 · Expert 44 · Master 66",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-astronaut-skeleton-halloween-variant-2",
+        "name": "Astronaut Skeleton) (Halloween Variant 2",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "10 · Expert 10",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-big-headache-skeleton",
+        "name": "Big Headache Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "58 · Expert 117 · Master 176",
+          "Defense": "12 · Expert 12",
+          "Contact damage": "21 · Expert 42 · Master 64",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-big-misassembled-skeleton",
+        "name": "Big Misassembled Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "73 · Expert 146 · Master 220",
+          "Defense": "9 · Expert 9",
+          "Contact damage": "20 · Expert 40 · Master 61",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-big-pantless-skeleton",
+        "name": "Big Pantless Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "69 · Expert 138 · Master 206",
+          "Defense": "9 · Expert 9",
+          "Contact damage": "25 · Expert 50 · Master 75",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-big-skeleton",
+        "name": "Big Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "66 · Expert 132 · Master 198",
+          "Defense": "8 · Expert 8",
+          "Contact damage": "22 · Expert 44 · Master 66",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-bone-throwing-headache-skeleton",
+        "name": "Bone Throwing Headache Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "110 › 120 › 242 / 165 › 180 › 363",
+          "Defense": "12 › 12 › 24",
+          "Contact damage": "30 · Expert 40 · Master 60",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-bone-throwing-misassembled-skeleton",
+        "name": "Bone Throwing Misassembled Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "130 › 142 › 286 / 195 › 213 › 429",
+          "Defense": "8 › 8 › 16",
+          "Contact damage": "30 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-bone-throwing-pantless-skeleton",
+        "name": "Bone Throwing Pantless Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "120 › 132 › 264 / 180 › 198 › 396",
+          "Defense": "8 › 8 › 16",
+          "Contact damage": "30 · Expert 44 · Master 66",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-bone-throwing-skeleton",
+        "name": "Bone Throwing Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "8 · Expert 8",
+          "Contact damage": "20 · Expert 40 · Master 60",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-headache-skeleton",
+        "name": "Headache Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "55 · Expert 110 · Master 165",
+          "Defense": "12 · Expert 12",
+          "Contact damage": "20 · Expert 40 · Master 60",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-misassembled-skeleton",
+        "name": "Misassembled Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "8 · Expert 8",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-pantless-skeleton",
+        "name": "Pantless Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "8 · Expert 8",
+          "Contact damage": "22 · Expert 44 · Master 66",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-small-headache-skeleton",
+        "name": "Small Headache Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "51 · Expert 102 · Master 153",
+          "Defense": "11 · Expert 11",
+          "Contact damage": "18 · Expert 37 · Master 55",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-small-misassembled-skeleton",
+        "name": "Small Misassembled Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "56 · Expert 113 · Master 169",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "15 · Expert 31 · Master 46",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-small-pantless-skeleton",
+        "name": "Small Pantless Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "51 · Expert 102 · Master 153",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "18 · Expert 37 · Master 56",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-small-skeleton",
+        "name": "Small Skeleton",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "54 · Expert 108 · Master 162",
+          "Defense": "7 · Expert 7",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      },
+      {
+        "id": "npc-skeleton-top-hat-skeleton-halloween-variant-1",
+        "name": "Top Hat Skeleton) (Halloween Variant 1",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "115 · Expert 230 · Master 345",
+          "Defense": "0",
+          "Contact damage": "23 · Expert 46 · Master 69",
+          "Environment": "Cavern"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-skeleton-bone-throwing-skeleton",
-    "name": "Skeleton (Bone Throwing Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "8 · Expert 8",
-      "Contact damage": "20 · Expert 40 · Master 60",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-small-skeleton",
-    "name": "Skeleton (Small Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "54 · Expert 108 · Master 162",
-      "Defense": "7 · Expert 7",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-big-skeleton",
-    "name": "Skeleton (Big Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "66 · Expert 132 · Master 198",
-      "Defense": "8 · Expert 8",
-      "Contact damage": "22 · Expert 44 · Master 66",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-headache-skeleton",
-    "name": "Skeleton (Headache Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "55 · Expert 110 · Master 165",
-      "Defense": "12 · Expert 12",
-      "Contact damage": "20 · Expert 40 · Master 60",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-bone-throwing-headache-skeleton",
-    "name": "Skeleton (Bone Throwing Headache Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "110 › 120 › 242 / 165 › 180 › 363",
-      "Defense": "12 › 12 › 24",
-      "Contact damage": "30 · Expert 40 · Master 60",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-small-headache-skeleton",
-    "name": "Skeleton (Small Headache Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "51 · Expert 102 · Master 153",
-      "Defense": "11 · Expert 11",
-      "Contact damage": "18 · Expert 37 · Master 55",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-big-headache-skeleton",
-    "name": "Skeleton (Big Headache Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "58 · Expert 117 · Master 176",
-      "Defense": "12 · Expert 12",
-      "Contact damage": "21 · Expert 42 · Master 64",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-misassembled-skeleton",
-    "name": "Skeleton (Misassembled Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "8 · Expert 8",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-bone-throwing-misassembled-skeleton",
-    "name": "Skeleton (Bone Throwing Misassembled Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "130 › 142 › 286 / 195 › 213 › 429",
-      "Defense": "8 › 8 › 16",
-      "Contact damage": "30 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-small-misassembled-skeleton",
-    "name": "Skeleton (Small Misassembled Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "56 · Expert 113 · Master 169",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "15 · Expert 31 · Master 46",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-big-misassembled-skeleton",
-    "name": "Skeleton (Big Misassembled Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "73 · Expert 146 · Master 220",
-      "Defense": "9 · Expert 9",
-      "Contact damage": "20 · Expert 40 · Master 61",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-pantless-skeleton",
-    "name": "Skeleton (Pantless Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "8 · Expert 8",
-      "Contact damage": "22 · Expert 44 · Master 66",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-bone-throwing-pantless-skeleton",
-    "name": "Skeleton (Bone Throwing Pantless Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "120 › 132 › 264 / 180 › 198 › 396",
-      "Defense": "8 › 8 › 16",
-      "Contact damage": "30 · Expert 44 · Master 66",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-small-pantless-skeleton",
-    "name": "Skeleton (Small Pantless Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "51 · Expert 102 · Master 153",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "18 · Expert 37 · Master 56",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-big-pantless-skeleton",
-    "name": "Skeleton (Big Pantless Skeleton)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "69 · Expert 138 · Master 206",
-      "Defense": "9 · Expert 9",
-      "Contact damage": "25 · Expert 50 · Master 75",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-top-hat-skeleton-halloween-variant-1",
-    "name": "Skeleton (Top Hat Skeleton) (Halloween Variant 1)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "115 · Expert 230 · Master 345",
-      "Defense": "0",
-      "Contact damage": "23 · Expert 46 · Master 69",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-astronaut-skeleton-halloween-variant-2",
-    "name": "Skeleton (Astronaut Skeleton) (Halloween Variant 2)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-skeleton-alien-skeleton-halloween-variant-3",
-    "name": "Skeleton (Alien Skeleton) (Halloween Variant 3)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "70 · Expert 140 · Master 210",
-      "Defense": "10 · Expert 10",
-      "Contact damage": "22 · Expert 44 · Master 66",
-      "Environment": "Cavern"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Skeleton",
-    "category": "enemies"
   },
   {
     "id": "npc-selenian",
@@ -9362,81 +8749,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-slime-bunny-slime",
-    "name": "Slime (Bunny Slime)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "25 · Expert 50 · Master 75",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "7 · Expert 14 · Master 21",
-      "Environment": "Surface+Day+Halloween"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-slime-white-present-slime",
-    "name": "Slime (White Present Slime)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "25 · Expert 50 · Master 75",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "7 · Expert 14 · Master 21",
-      "Environment": "Surface+Day+Christmas"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-slime-yellow-present-slime",
-    "name": "Slime (Yellow Present Slime)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "23 · Expert 46 · Master 69",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "6 · Expert 12 · Master 18",
-      "Environment": "Surface+Day+Christmas"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-slime-green-present-slime",
-    "name": "Slime (Green Present Slime)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "29 · Expert 58 · Master 87",
-      "Defense": "3 · Expert 3",
-      "Contact damage": "8 · Expert 16 · Master 24",
-      "Environment": "Surface+Day+Christmas"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-slime-red-present-slime",
-    "name": "Slime (Red Present Slime)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "22 · Expert 44 · Master 66",
-      "Defense": "1 · Expert 1",
-      "Contact damage": "5 · Expert 10 · Master 15",
-      "Environment": "Surface+Day+Christmas"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
-    "category": "enemies"
-  },
-  {
     "id": "npc-black-slime",
     "name": "Black Slime",
     "description": "slime",
@@ -9474,52 +8786,22 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Necromancer",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-necromancer-armored-necromancer",
+        "name": "Armored Necromancer",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "450 · Expert 900 · Master 1350",
+          "Defense": "24",
+          "Contact damage": "35 · Expert 70 · Master 105",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Necromancer"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-necromancer-armored-necromancer",
-    "name": "Necromancer (Armored Necromancer)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "450 · Expert 900 · Master 1350",
-      "Defense": "24",
-      "Contact damage": "35 · Expert 70 · Master 105",
-      "Environment": "Dungeon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Necromancer",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-spore-zombie-mushroom-zombie",
-    "name": "Spore Zombie (Mushroom Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "180 · Expert 360 · Master 540",
-      "Defense": "10",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Glowing Mushroom biome"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-spore-zombie-hat-mushroom-zombie",
-    "name": "Spore Zombie (Hat Mushroom Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "220 · Expert 440 · Master 660",
-      "Defense": "16",
-      "Contact damage": "38 · Expert 76 · Master 114",
-      "Environment": "Glowing Mushroom biome"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Zombie",
-    "category": "enemies"
   },
   {
     "id": "npc-flow-invader",
@@ -10057,21 +9339,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-vampire-vampire-bat",
-    "name": "Vampire (Vampire Bat)",
-    "description": "undead Enemy^flying Enemy",
-    "stats": {
-      "Type": "undead Enemy^flying Enemy",
-      "Life": "750 · Expert 1500 · Master 2250",
-      "Defense": "32",
-      "Contact damage": "60 · Expert 120 · Master 180",
-      "Environment": "Solar Eclipse"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Vampire",
-    "category": "enemies"
-  },
-  {
     "id": "npc-vampire",
     "name": "Vampire",
     "description": "undead Enemy",
@@ -10094,6 +9361,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Vampire",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-vampire-vampire-bat",
+        "name": "Vampire Bat",
+        "stats": {
+          "Type": "undead Enemy^flying Enemy",
+          "Life": "750 · Expert 1500 · Master 2250",
+          "Defense": "32",
+          "Contact damage": "60 · Expert 120 · Master 180",
+          "Environment": "Solar Eclipse"
+        },
+        "description": "undead Enemy^flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Vampire"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -10162,20 +9444,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-cattiva-cattiva-distressed",
-    "name": "Cattiva (Cattiva Distressed)",
-    "description": "Cattiva is a pre-Hardmode summon weapon that summons a Cattiva minion. It runs and jumps towards enemies, dealing contact damage. When Cattiva is falling and its target is more than 6.25 tiles above it, it can also perform a double jump with visuals similar to the Cloud in a Bottle to reach its target. Unlike the double jumps used by the player, Cattiva does not need to land on the ground to refresh its double jump and can use it endlessly while mid-air. Cattiva can also mine alongside the player...",
-    "stats": {
-      "Life": "250",
-      "Defense": "15",
-      "Contact damage": "0"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Cattiva",
-    "category": "enemies",
-    "descriptionSource": "Official Terraria Wiki page introduction"
-  },
-  {
     "id": "npc-demon-eye",
     "name": "Demon Eye",
     "description": "flying Enemy",
@@ -10198,232 +9466,178 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-demon-eye-cataract-eye",
+        "name": "Cataract Eye",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "65 · Expert 130 · Master 195",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-cataract-eye-variant-2",
+        "name": "Cataract Eye) (Variant 2",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "74 · Expert 149 · Master 224",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "20 · Expert 41 · Master 62",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-demon-eye-variant-2",
+        "name": "Demon Eye) (Variant 2",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "69 · Expert 138 · Master 206",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "20 · Expert 41 · Master 62",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-dilated-eye",
+        "name": "Dilated Eye",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "50 · Expert 100 · Master 150",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-dilated-eye-variant-2",
+        "name": "Dilated Eye) (Variant 2",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "45 · Expert 90 · Master 135",
+          "Defense": "1 · Expert 1",
+          "Contact damage": "16 · Expert 32 · Master 48",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-green-eye",
+        "name": "Green Eye",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "0",
+          "Contact damage": "20 · Expert 40 · Master 60",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-green-eye-variant-2",
+        "name": "Green Eye) (Variant 2",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "51 · Expert 102 · Master 153",
+          "Defense": "0",
+          "Contact damage": "17 · Expert 34 · Master 51",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-owl-demon-eye-halloween-variant-1",
+        "name": "Owl Demon Eye) (Halloween Variant 1",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "75 · Expert 150 · Master 225",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "16 · Expert 32 · Master 48",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-purple-eye",
+        "name": "Purple Eye",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "14 · Expert 28 · Master 42",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-purple-eye-variant-2",
+        "name": "Purple Eye) (Variant 2",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "66 · Expert 132 · Master 198",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "15 · Expert 30 · Master 46",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-sleepy-eye",
+        "name": "Sleepy Eye",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "16 · Expert 32 · Master 48",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-sleepy-eye-variant-2",
+        "name": "Sleepy Eye) (Variant 2",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "66 · Expert 132 · Master 198",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "17 · Expert 35 · Master 52",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      },
+      {
+        "id": "npc-demon-eye-spaceship-demon-eye-halloween-variant-2",
+        "name": "Spaceship Demon Eye) (Halloween Variant 2",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "20 · Expert 40 · Master 60",
+          "Environment": "Surface+Night"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-demon-eye-demon-eye-variant-2",
-    "name": "Demon Eye (Demon Eye) (Variant 2)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "69 · Expert 138 · Master 206",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "20 · Expert 41 · Master 62",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-cataract-eye",
-    "name": "Demon Eye (Cataract Eye)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "65 · Expert 130 · Master 195",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-cataract-eye-variant-2",
-    "name": "Demon Eye (Cataract Eye) (Variant 2)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "74 · Expert 149 · Master 224",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "20 · Expert 41 · Master 62",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-sleepy-eye",
-    "name": "Demon Eye (Sleepy Eye)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "16 · Expert 32 · Master 48",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-sleepy-eye-variant-2",
-    "name": "Demon Eye (Sleepy Eye) (Variant 2)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "66 · Expert 132 · Master 198",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "17 · Expert 35 · Master 52",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-dilated-eye",
-    "name": "Demon Eye (Dilated Eye)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "50 · Expert 100 · Master 150",
-      "Defense": "2 · Expert 2",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-dilated-eye-variant-2",
-    "name": "Demon Eye (Dilated Eye) (Variant 2)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "45 · Expert 90 · Master 135",
-      "Defense": "1 · Expert 1",
-      "Contact damage": "16 · Expert 32 · Master 48",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-green-eye",
-    "name": "Demon Eye (Green Eye)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "0",
-      "Contact damage": "20 · Expert 40 · Master 60",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-green-eye-variant-2",
-    "name": "Demon Eye (Green Eye) (Variant 2)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "51 · Expert 102 · Master 153",
-      "Defense": "0",
-      "Contact damage": "17 · Expert 34 · Master 51",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-purple-eye",
-    "name": "Demon Eye (Purple Eye)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "14 · Expert 28 · Master 42",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-purple-eye-variant-2",
-    "name": "Demon Eye (Purple Eye) (Variant 2)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "66 · Expert 132 · Master 198",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "15 · Expert 30 · Master 46",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-owl-demon-eye-halloween-variant-1",
-    "name": "Demon Eye (Owl Demon Eye) (Halloween Variant 1)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "75 · Expert 150 · Master 225",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "16 · Expert 32 · Master 48",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-demon-eye-spaceship-demon-eye-halloween-variant-2",
-    "name": "Demon Eye (Spaceship Demon Eye) (Halloween Variant 2)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "20 · Expert 40 · Master 60",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Demon_Eye",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-dark-mage-t1",
-    "name": "Dark Mage (T1)",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "800 · Expert 1600 · Master 2040",
-      "Defense": "18",
-      "Contact damage": "40 · Expert 80 · Master 120",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Mage",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-dark-mage-t3",
-    "name": "Dark Mage (T3)",
-    "description": "boss",
-    "stats": {
-      "Type": "boss",
-      "Life": "4000 · Expert 8000 · Master 10200",
-      "Defense": "38",
-      "Contact damage": "90 · Expert 180 · Master 270",
-      "Environment": "Old One's Army"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Mage",
-    "category": "enemies"
   },
   {
     "id": "npc-water-strider",
@@ -10538,6 +9752,20 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Blood_Crawler",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-blood-crawler-on-wall",
+        "name": "On Wall",
+        "stats": {
+          "Type": "enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "8",
+          "Contact damage": "30 · Expert 60 · Master 90",
+          "Environment": "The Crimson"
+        },
+        "description": "enemy"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -10663,37 +9891,35 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-crimera-big-crimera",
+        "name": "Big Crimera",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "46 · Expert 92 · Master 138",
+          "Defense": "9 · Expert 9",
+          "Contact damage": "25 · Expert 50 · Master 75",
+          "Environment": "The Crimson"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera"
+      },
+      {
+        "id": "npc-crimera-little-crimera",
+        "name": "Little Crimera",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "34 · Expert 68 · Master 102",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "18 · Expert 37 · Master 56",
+          "Environment": "The Crimson"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-crimera-little-crimera",
-    "name": "Crimera (Little Crimera)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "34 · Expert 68 · Master 102",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "18 · Expert 37 · Master 56",
-      "Environment": "The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-crimera-big-crimera",
-    "name": "Crimera (Big Crimera)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "46 · Expert 92 · Master 138",
-      "Defense": "9 · Expert 9",
-      "Contact damage": "25 · Expert 50 · Master 75",
-      "Environment": "The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimera",
-    "category": "enemies"
   },
   {
     "id": "npc-crimslime",
@@ -10718,37 +9944,35 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-crimslime-big-crimslime",
+        "name": "Big Crimslime",
+        "stats": {
+          "Type": "slime",
+          "Life": "229 · Expert 459 · Master 690",
+          "Defense": "29",
+          "Contact damage": "69 · Expert 138 · Master 206",
+          "Environment": "The Crimson"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime"
+      },
+      {
+        "id": "npc-crimslime-little-crimslime",
+        "name": "Little Crimslime",
+        "stats": {
+          "Type": "slime",
+          "Life": "170 · Expert 340 · Master 510",
+          "Defense": "22",
+          "Contact damage": "51 · Expert 102 · Master 153",
+          "Environment": "The Crimson"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-crimslime-little-crimslime",
-    "name": "Crimslime (Little Crimslime)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "170 · Expert 340 · Master 510",
-      "Defense": "22",
-      "Contact damage": "51 · Expert 102 · Master 153",
-      "Environment": "The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-crimslime-big-crimslime",
-    "name": "Crimslime (Big Crimslime)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "229 · Expert 459 · Master 690",
-      "Defense": "29",
-      "Contact damage": "69 · Expert 138 · Master 206",
-      "Environment": "The Crimson"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Crimslime",
-    "category": "enemies"
   },
   {
     "id": "npc-eater-of-souls",
@@ -10773,37 +9997,35 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-eater-of-souls-big-eater",
+        "name": "Big Eater",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "46 · Expert 92 · Master 138",
+          "Defense": "9 · Expert 9",
+          "Contact damage": "25 · Expert 50 · Master 75",
+          "Environment": "The Corruption"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls"
+      },
+      {
+        "id": "npc-eater-of-souls-little-eater",
+        "name": "Little Eater",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "34 · Expert 68 · Master 102",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "18 · Expert 37 · Master 56",
+          "Environment": "The Corruption"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-eater-of-souls-little-eater",
-    "name": "Eater of Souls (Little Eater)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "34 · Expert 68 · Master 102",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "18 · Expert 37 · Master 56",
-      "Environment": "The Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-eater-of-souls-big-eater",
-    "name": "Eater of Souls (Big Eater)",
-    "description": "flying Enemy",
-    "stats": {
-      "Type": "flying Enemy",
-      "Life": "46 · Expert 92 · Master 138",
-      "Defense": "9 · Expert 9",
-      "Contact damage": "25 · Expert 50 · Master 75",
-      "Environment": "The Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Eater_of_Souls",
-    "category": "enemies"
   },
   {
     "id": "npc-face-monster",
@@ -10881,21 +10103,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-slimer-without-wings",
-    "name": "Slimer (Without Wings)",
-    "description": "slime",
-    "stats": {
-      "Type": "slime",
-      "Life": "90 · Expert 180 · Master 270",
-      "Defense": "20",
-      "Contact damage": "45 · Expert 90 · Master 135",
-      "Environment": "The Corruption/Underground Corruption"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimer",
-    "category": "enemies"
-  },
-  {
     "id": "npc-slimer",
     "name": "Slimer",
     "description": "flying Enemy^slime",
@@ -10918,6 +10125,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Slimer",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-slimer-without-wings",
+        "name": "Without Wings",
+        "stats": {
+          "Type": "slime",
+          "Life": "90 · Expert 180 · Master 270",
+          "Defense": "20",
+          "Contact damage": "45 · Expert 90 · Master 135",
+          "Environment": "The Corruption/Underground Corruption"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Slimer"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -11193,502 +10415,438 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-zombie-armed-female-zombie",
+        "name": "Armed Female Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "76 › 250 › 334 / 114 › 375 › 501",
+          "Defense": "4 › 12 › 16",
+          "Contact damage": "24 › 64 › 86 / 36 › 96 › 129; 45 › 120 › 161 67 › 180 › 241 (claw attack)",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-armed-pincushion-zombie",
+        "name": "Armed Pincushion Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "100 › 220 / 150 › 330",
+          "Defense": "8 › 16",
+          "Contact damage": "32 › 56 / 48 › 84; 60 › 105 › 105 90 › 157 › 157 (claw attack)",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-armed-slimed-zombie",
+        "name": "Armed Slimed Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "80 › 176 › 264 / 120 › 264 › 396",
+          "Defense": "6 › 12 › 18",
+          "Contact damage": "26 › 46 › 70 / 39 › 69 › 105; 48 › 86 › 131 73 › 129 › 196 (claw attack)",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-armed-swamp-zombie",
+        "name": "Armed Swamp Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "90 › 198 › 296 / 135 › 297 › 444",
+          "Defense": "8 › 16 › 24",
+          "Contact damage": "26 › 46 › 70 / 39 › 69 › 105; 48 › 86 › 131 73 › 129 › 196 (claw attack)",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-armed-torch-zombie",
+        "name": "Armed Torch Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "90 › 198 › 296 / 135 › 297 › 444",
+          "Defense": "6 › 12 › 18",
+          "Contact damage": "28 › 50 › 74 / 42 › 75 › 111; 52 › 93 › 138 78 › 140 › 208 (claw attack)",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-armed-twiggy-zombie",
+        "name": "Armed Twiggy Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "90 › 198 › 296 / 135 › 297 › 444",
+          "Defense": "4 › 8 › 12",
+          "Contact damage": "32 › 56 › 86 / 48 › 84 › 129; 60 › 105 › 161 90 › 157 › 241 (claw attack)",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-armed-zombie",
+        "name": "Armed Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "45 · Expert 90 · Master 135",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "14 · Expert 28 · Master 42",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-bald-zombie",
+        "name": "Bald Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "40 · Expert 80 · Master 120",
+          "Defense": "5 · Expert 5",
+          "Contact damage": "15 · Expert 30 · Master 45",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-big-bald-zombie",
+        "name": "Big Bald Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "46 · Expert 92 · Master 138",
+          "Defense": "5 · Expert 5",
+          "Contact damage": "17 · Expert 34 · Master 51",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-big-female-zombie",
+        "name": "Big Female Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "39 · Expert 79 · Master 119",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "12 · Expert 25 · Master 37",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-big-pincushion-zombie",
+        "name": "Big Pincushion Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "56 · Expert 112 · Master 169",
+          "Defense": "9 · Expert 9",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-big-slimed-zombie",
+        "name": "Big Slimed Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "44 · Expert 88 · Master 133",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "14 · Expert 28 · Master 43",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-big-swamp-zombie",
+        "name": "Big Swamp Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "50 · Expert 101 · Master 152",
+          "Defense": "9 · Expert 9",
+          "Contact damage": "14 · Expert 29 · Master 44",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-big-twiggy-zombie",
+        "name": "Big Twiggy Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "48 · Expert 97 · Master 145",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "17 · Expert 34 · Master 51",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-big-zombie",
+        "name": "Big Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "49 · Expert 99 · Master 148",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "15 · Expert 30 · Master 46",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-doctor-zombie-halloween-variant-1",
+        "name": "Doctor Zombie) (Halloween Variant 1",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "40 · Expert 80 · Master 120",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "20 · Expert 40 · Master 60",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-female-zombie",
+        "name": "Female Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "38 · Expert 76 · Master 114",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "12 · Expert 24 · Master 36",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-pincushion-zombie",
+        "name": "Pincushion Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "50 · Expert 100 · Master 150",
+          "Defense": "8 · Expert 8",
+          "Contact damage": "16 · Expert 32 · Master 48",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-pixie-zombie-halloween-variant-3",
+        "name": "Pixie Zombie) (Halloween Variant 3",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "34 · Expert 68 · Master 102",
+          "Defense": "14 · Expert 14",
+          "Contact damage": "20 · Expert 40 · Master 60",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-slimed-zombie",
+        "name": "Slimed Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "40 · Expert 80 · Master 120",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "13 · Expert 26 · Master 39",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-small-bald-zombie",
+        "name": "Small Bald Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "34 · Expert 68 · Master 102",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "12 · Expert 25 · Master 38",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-small-female-zombie",
+        "name": "Small Female Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "33 · Expert 66 · Master 99",
+          "Defense": "3 · Expert 3",
+          "Contact damage": "10 · Expert 20 · Master 31",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-small-pincushion-zombie",
+        "name": "Small Pincushion Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "46 · Expert 93 · Master 139",
+          "Defense": "7 · Expert 7",
+          "Contact damage": "14 · Expert 29 · Master 44",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-small-slimed-zombie",
+        "name": "Small Slimed Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "35 · Expert 71 · Master 106",
+          "Defense": "5 · Expert 5",
+          "Contact damage": "11 · Expert 23 · Master 34",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-small-swamp-zombie",
+        "name": "Small Swamp Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "39 · Expert 78 · Master 117",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "11 · Expert 22 · Master 33",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-small-twiggy-zombie",
+        "name": "Small Twiggy Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "41 · Expert 82 · Master 124",
+          "Defense": "3 · Expert 3",
+          "Contact damage": "14 · Expert 29 · Master 44",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-small-zombie",
+        "name": "Small Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "40 · Expert 81 · Master 121",
+          "Defense": "5 · Expert 5",
+          "Contact damage": "12 · Expert 25 · Master 37",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-superman-zombie-halloween-variant-2",
+        "name": "Superman Zombie) (Halloween Variant 2",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "60 · Expert 120 · Master 180",
+          "Defense": "8 · Expert 8",
+          "Contact damage": "15 · Expert 30 · Master 45",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-swamp-zombie",
+        "name": "Swamp Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "45 · Expert 90 · Master 135",
+          "Defense": "8 · Expert 8",
+          "Contact damage": "13 · Expert 26 · Master 39",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-sweater-zombie-christmas-variant-2",
+        "name": "Sweater Zombie) (Christmas Variant 2",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "45 · Expert 90 · Master 135",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "14 · Expert 28 · Master 42",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-torch-zombie",
+        "name": "Torch Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "45 · Expert 90 · Master 135",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "14 · Expert 28 · Master 42",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-twiggy-zombie",
+        "name": "Twiggy Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "45 · Expert 90 · Master 135",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "16 · Expert 32 · Master 48",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      },
+      {
+        "id": "npc-zombie-xmas-zombie-christmas-variant-1",
+        "name": "Xmas Zombie) (Christmas Variant 1",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "45 · Expert 90 · Master 135",
+          "Defense": "6 · Expert 6",
+          "Contact damage": "14 · Expert 28 · Master 42",
+          "Environment": "Surface+Night"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-zombie-small-zombie",
-    "name": "Zombie (Small Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "40 · Expert 81 · Master 121",
-      "Defense": "5 · Expert 5",
-      "Contact damage": "12 · Expert 25 · Master 37",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-big-zombie",
-    "name": "Zombie (Big Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "49 · Expert 99 · Master 148",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "15 · Expert 30 · Master 46",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-armed-zombie",
-    "name": "Zombie (Armed Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "45 · Expert 90 · Master 135",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "14 · Expert 28 · Master 42",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-bald-zombie",
-    "name": "Zombie (Bald Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "40 · Expert 80 · Master 120",
-      "Defense": "5 · Expert 5",
-      "Contact damage": "15 · Expert 30 · Master 45",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-small-bald-zombie",
-    "name": "Zombie (Small Bald Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "34 · Expert 68 · Master 102",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "12 · Expert 25 · Master 38",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-big-bald-zombie",
-    "name": "Zombie (Big Bald Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "46 · Expert 92 · Master 138",
-      "Defense": "5 · Expert 5",
-      "Contact damage": "17 · Expert 34 · Master 51",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-pincushion-zombie",
-    "name": "Zombie (Pincushion Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "50 · Expert 100 · Master 150",
-      "Defense": "8 · Expert 8",
-      "Contact damage": "16 · Expert 32 · Master 48",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-small-pincushion-zombie",
-    "name": "Zombie (Small Pincushion Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "46 · Expert 93 · Master 139",
-      "Defense": "7 · Expert 7",
-      "Contact damage": "14 · Expert 29 · Master 44",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-big-pincushion-zombie",
-    "name": "Zombie (Big Pincushion Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "56 · Expert 112 · Master 169",
-      "Defense": "9 · Expert 9",
-      "Contact damage": "18 · Expert 36 · Master 54",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-armed-pincushion-zombie",
-    "name": "Zombie (Armed Pincushion Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "100 › 220 / 150 › 330",
-      "Defense": "8 › 16",
-      "Contact damage": "32 › 56 / 48 › 84; 60 › 105 › 105 90 › 157 › 157 (claw attack)",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-slimed-zombie",
-    "name": "Zombie (Slimed Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "40 · Expert 80 · Master 120",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "13 · Expert 26 · Master 39",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-small-slimed-zombie",
-    "name": "Zombie (Small Slimed Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "35 · Expert 71 · Master 106",
-      "Defense": "5 · Expert 5",
-      "Contact damage": "11 · Expert 23 · Master 34",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-big-slimed-zombie",
-    "name": "Zombie (Big Slimed Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "44 · Expert 88 · Master 133",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "14 · Expert 28 · Master 43",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-armed-slimed-zombie",
-    "name": "Zombie (Armed Slimed Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "80 › 176 › 264 / 120 › 264 › 396",
-      "Defense": "6 › 12 › 18",
-      "Contact damage": "26 › 46 › 70 / 39 › 69 › 105; 48 › 86 › 131 73 › 129 › 196 (claw attack)",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-swamp-zombie",
-    "name": "Zombie (Swamp Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "45 · Expert 90 · Master 135",
-      "Defense": "8 · Expert 8",
-      "Contact damage": "13 · Expert 26 · Master 39",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-small-swamp-zombie",
-    "name": "Zombie (Small Swamp Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "39 · Expert 78 · Master 117",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "11 · Expert 22 · Master 33",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-big-swamp-zombie",
-    "name": "Zombie (Big Swamp Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "50 · Expert 101 · Master 152",
-      "Defense": "9 · Expert 9",
-      "Contact damage": "14 · Expert 29 · Master 44",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-armed-swamp-zombie",
-    "name": "Zombie (Armed Swamp Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "90 › 198 › 296 / 135 › 297 › 444",
-      "Defense": "8 › 16 › 24",
-      "Contact damage": "26 › 46 › 70 / 39 › 69 › 105; 48 › 86 › 131 73 › 129 › 196 (claw attack)",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-twiggy-zombie",
-    "name": "Zombie (Twiggy Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "45 · Expert 90 · Master 135",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "16 · Expert 32 · Master 48",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-small-twiggy-zombie",
-    "name": "Zombie (Small Twiggy Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "41 · Expert 82 · Master 124",
-      "Defense": "3 · Expert 3",
-      "Contact damage": "14 · Expert 29 · Master 44",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-big-twiggy-zombie",
-    "name": "Zombie (Big Twiggy Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "48 · Expert 97 · Master 145",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "17 · Expert 34 · Master 51",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-armed-twiggy-zombie",
-    "name": "Zombie (Armed Twiggy Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "90 › 198 › 296 / 135 › 297 › 444",
-      "Defense": "4 › 8 › 12",
-      "Contact damage": "32 › 56 › 86 / 48 › 84 › 129; 60 › 105 › 161 90 › 157 › 241 (claw attack)",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-female-zombie",
-    "name": "Zombie (Female Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "38 · Expert 76 · Master 114",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "12 · Expert 24 · Master 36",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-small-female-zombie",
-    "name": "Zombie (Small Female Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "33 · Expert 66 · Master 99",
-      "Defense": "3 · Expert 3",
-      "Contact damage": "10 · Expert 20 · Master 31",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-big-female-zombie",
-    "name": "Zombie (Big Female Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "39 · Expert 79 · Master 119",
-      "Defense": "4 · Expert 4",
-      "Contact damage": "12 · Expert 25 · Master 37",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-armed-female-zombie",
-    "name": "Zombie (Armed Female Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "76 › 250 › 334 / 114 › 375 › 501",
-      "Defense": "4 › 12 › 16",
-      "Contact damage": "24 › 64 › 86 / 36 › 96 › 129; 45 › 120 › 161 67 › 180 › 241 (claw attack)",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-torch-zombie",
-    "name": "Zombie (Torch Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "45 · Expert 90 · Master 135",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "14 · Expert 28 · Master 42",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-armed-torch-zombie",
-    "name": "Zombie (Armed Torch Zombie)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "90 › 198 › 296 / 135 › 297 › 444",
-      "Defense": "6 › 12 › 18",
-      "Contact damage": "28 › 50 › 74 / 42 › 75 › 111; 52 › 93 › 138 78 › 140 › 208 (claw attack)",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-doctor-zombie-halloween-variant-1",
-    "name": "Zombie (Doctor Zombie) (Halloween Variant 1)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "40 · Expert 80 · Master 120",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "20 · Expert 40 · Master 60",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-superman-zombie-halloween-variant-2",
-    "name": "Zombie (Superman Zombie) (Halloween Variant 2)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "60 · Expert 120 · Master 180",
-      "Defense": "8 · Expert 8",
-      "Contact damage": "15 · Expert 30 · Master 45",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-pixie-zombie-halloween-variant-3",
-    "name": "Zombie (Pixie Zombie) (Halloween Variant 3)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "34 · Expert 68 · Master 102",
-      "Defense": "14 · Expert 14",
-      "Contact damage": "20 · Expert 40 · Master 60",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-xmas-zombie-christmas-variant-1",
-    "name": "Zombie (Xmas Zombie) (Christmas Variant 1)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "45 · Expert 90 · Master 135",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "14 · Expert 28 · Master 42",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-zombie-sweater-zombie-christmas-variant-2",
-    "name": "Zombie (Sweater Zombie) (Christmas Variant 2)",
-    "description": "undead Enemy",
-    "stats": {
-      "Type": "undead Enemy",
-      "Life": "45 · Expert 90 · Master 135",
-      "Defense": "6 · Expert 6",
-      "Contact damage": "14 · Expert 28 · Master 42",
-      "Environment": "Surface+Night"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Zombie",
-    "category": "enemies"
   },
   {
     "id": "npc-ice-mimic",
@@ -12205,21 +11363,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-pumpking-pumpking-blade",
-    "name": "Pumpking (Pumpking Blade)",
-    "description": "boss Part^invincible",
-    "stats": {
-      "Type": "boss Part^invincible",
-      "Life": "5000 · Expert 10000 · Master 15000",
-      "Defense": "14",
-      "Contact damage": "65 · Expert 130 · Master 195",
-      "Environment": "Pumpkin Moon"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Pumpking",
-    "category": "enemies"
-  },
-  {
     "id": "npc-pumpking",
     "name": "Pumpking",
     "description": "boss",
@@ -12242,6 +11385,21 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Pumpking",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-pumpking-pumpking-blade",
+        "name": "Pumpking Blade",
+        "stats": {
+          "Type": "boss Part^invincible",
+          "Life": "5000 · Expert 10000 · Master 15000",
+          "Defense": "14",
+          "Contact damage": "65 · Expert 130 · Master 195",
+          "Environment": "Pumpkin Moon"
+        },
+        "description": "boss Part^invincible",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Pumpking"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
@@ -12297,21 +11455,6 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Prismatic_Lacewing",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-golfer-golfer-rescue",
-    "name": "Golfer (Golfer Rescue)",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "250",
-      "Defense": "15",
-      "Contact damage": "10",
-      "Environment": "Underground Desert"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Golfer",
     "category": "enemies"
   },
   {
@@ -12395,20 +11538,6 @@
     "statsSource": "terrustia-proto NPC.SetDefaults table"
   },
   {
-    "id": "npc-foxparks-foxparks-distressed",
-    "name": "Foxparks (Foxparks Distressed)",
-    "description": "Foxparks is a pre-Hardmode summon weapon that summons a Foxparks minion. It does not deal contact damage, but runs and shoots fireballs towards enemies that inflict the On Fire! debuff for 5–10 seconds. When the weapon is held down using ⚒ Use / Attack, Foxparks will teleport to the player and be held while using a special flamethrower attack that does not consume any ammunition. The flamethrower attack rapidly shoots flames that inflict the On Fire! debuff for 5 seconds, can pierce through enemies...",
-    "stats": {
-      "Life": "250",
-      "Defense": "0",
-      "Contact damage": "0"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Foxparks",
-    "category": "enemies",
-    "descriptionSource": "Official Terraria Wiki page introduction"
-  },
-  {
     "id": "npc-giant-cursed-skull",
     "name": "Giant Cursed Skull",
     "description": "undead Enemy^flying Enemy",
@@ -12456,81 +11585,48 @@
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
     "category": "enemies",
+    "variants": [
+      {
+        "id": "npc-bunny-party-bunny",
+        "name": "Party Bunny",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Surface"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny"
+      },
+      {
+        "id": "npc-bunny-slimed-bunny",
+        "name": "Slimed Bunny",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Surface"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny"
+      },
+      {
+        "id": "npc-bunny-xmas-bunny",
+        "name": "Xmas Bunny",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Surface+Day+Christmas"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny"
+      }
+    ],
     "statsSource": "terrustia-proto NPC.SetDefaults table"
-  },
-  {
-    "id": "npc-bunny-slimed-bunny",
-    "name": "Bunny (Slimed Bunny)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Surface"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-bunny-xmas-bunny",
-    "name": "Bunny (Xmas Bunny)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Surface+Day+Christmas"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-bunny-party-bunny",
-    "name": "Bunny (Party Bunny)",
-    "description": "critter",
-    "stats": {
-      "Type": "critter",
-      "Life": "5",
-      "Defense": "0",
-      "Contact damage": "0",
-      "Environment": "Surface"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Bunny",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-lunatic-cultist-ancient-cultist",
-    "name": "Lunatic Cultist (Ancient Cultist)",
-    "description": "enemy^invincible",
-    "stats": {
-      "Type": "enemy^invincible",
-      "Life": "10000",
-      "Defense": "35",
-      "Contact damage": "0",
-      "Environment": "Dungeon entrance"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Lunatic_Cultist",
-    "category": "enemies"
-  },
-  {
-    "id": "npc-the-torch-god-dummy",
-    "name": "The Torch God (dummy)",
-    "description": "enemy",
-    "stats": {
-      "Type": "enemy",
-      "Life": "20",
-      "Defense": "0",
-      "Contact damage": "0"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Torch_God",
-    "category": "enemies"
   },
   {
     "id": "npc-martian-probe",
@@ -13988,6 +13084,1043 @@
         },
         "description": "undead Enemy",
         "sourceUrl": "https://terraria.wiki.gg/wiki/Rusty_Armored_Bones"
+      }
+    ]
+  },
+  {
+    "id": "npc-kobold-glider",
+    "name": "Kobold Glider",
+    "category": "enemies",
+    "description": "Kobold Glider enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold_Glider",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-kobold-glider-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "170 · Expert 340 · Master 434",
+          "Defense": "16",
+          "Contact damage": "50 · Expert 100 · Master 150",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold_Glider"
+      },
+      {
+        "id": "npc-kobold-glider-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "580 · Expert 1160 · Master 1479",
+          "Defense": "32",
+          "Contact damage": "80 · Expert 160 · Master 240",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold_Glider"
+      }
+    ]
+  },
+  {
+    "id": "npc-etherian-goblin",
+    "name": "Etherian Goblin",
+    "category": "enemies",
+    "description": "Etherian Goblin enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-etherian-goblin-t1",
+        "name": "T1",
+        "stats": {
+          "Type": "enemy",
+          "Life": "30 · Expert 60 · Master 76",
+          "Defense": "14 · Expert 14",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin"
+      },
+      {
+        "id": "npc-etherian-goblin-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "170 · Expert 340 · Master 434",
+          "Defense": "20",
+          "Contact damage": "46 · Expert 92 · Master 138",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin"
+      },
+      {
+        "id": "npc-etherian-goblin-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "560 · Expert 1120 · Master 1428",
+          "Defense": "28",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin"
+      }
+    ]
+  },
+  {
+    "id": "npc-etherian-goblin-bomber",
+    "name": "Etherian Goblin Bomber",
+    "category": "enemies",
+    "description": "Etherian Goblin Bomber enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-etherian-goblin-bomber-t1",
+        "name": "T1",
+        "stats": {
+          "Type": "enemy",
+          "Life": "50 · Expert 100 · Master 128",
+          "Defense": "16",
+          "Contact damage": "26 · Expert 52 · Master 78",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber"
+      },
+      {
+        "id": "npc-etherian-goblin-bomber-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "200 · Expert 400 · Master 510",
+          "Defense": "26",
+          "Contact damage": "55 · Expert 110 · Master 165",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber"
+      },
+      {
+        "id": "npc-etherian-goblin-bomber-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "700 · Expert 1400 · Master 1785",
+          "Defense": "34",
+          "Contact damage": "75 · Expert 150 · Master 225",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Goblin_Bomber"
+      }
+    ]
+  },
+  {
+    "id": "npc-drakin",
+    "name": "Drakin",
+    "category": "enemies",
+    "description": "Drakin enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Drakin",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-drakin-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "900 · Expert 1800 · Master 2295",
+          "Defense": "30",
+          "Contact damage": "60 · Expert 120 · Master 180",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Drakin"
+      },
+      {
+        "id": "npc-drakin-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "3000 · Expert 6000 · Master 7650",
+          "Defense": "40",
+          "Contact damage": "90 · Expert 180 · Master 270",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Drakin"
+      }
+    ]
+  },
+  {
+    "id": "npc-kobold",
+    "name": "Kobold",
+    "category": "enemies",
+    "description": "Kobold enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-kobold-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "260 · Expert 520 · Master 663",
+          "Defense": "26",
+          "Contact damage": "60 · Expert 120 · Master 180",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold"
+      },
+      {
+        "id": "npc-kobold-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "800 · Expert 1600 · Master 2040",
+          "Defense": "32",
+          "Contact damage": "80 · Expert 160 · Master 240",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Kobold"
+      }
+    ]
+  },
+  {
+    "id": "npc-duck",
+    "name": "Duck",
+    "category": "enemies",
+    "description": "Duck enemy family.",
+    "stats": {
+      "Type": "critter",
+      "Life": "5",
+      "Defense": "0",
+      "Contact damage": "0",
+      "Environment": "Surface",
+      "NPC ID": "362",
+      "AI style": "7",
+      "Size": "22 × 26 px",
+      "Knockback resistance": "1.0",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-duck-mallard-duck",
+        "name": "Mallard Duck",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Surface"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks"
+      },
+      {
+        "id": "npc-duck-mallard-duck-2",
+        "name": "Mallard Duck 2",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Surface"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks"
+      },
+      {
+        "id": "npc-duck-white-duck",
+        "name": "White Duck",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Surface"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks"
+      },
+      {
+        "id": "npc-duck-white-duck-2",
+        "name": "White Duck 2",
+        "stats": {
+          "Type": "critter",
+          "Life": "5",
+          "Defense": "0",
+          "Contact damage": "0",
+          "Environment": "Surface"
+        },
+        "description": "critter",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Ducks"
+      }
+    ],
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
+  },
+  {
+    "id": "npc-etherian-wyvern",
+    "name": "Etherian Wyvern",
+    "category": "enemies",
+    "description": "Etherian Wyvern enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-etherian-wyvern-t1",
+        "name": "T1",
+        "stats": {
+          "Type": "enemy",
+          "Life": "60 · Expert 120 · Master 153",
+          "Defense": "4 · Expert 4",
+          "Contact damage": "30 · Expert 60 · Master 90",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern"
+      },
+      {
+        "id": "npc-etherian-wyvern-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "180 · Expert 360 · Master 459",
+          "Defense": "16",
+          "Contact damage": "75 · Expert 150 · Master 225",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern"
+      },
+      {
+        "id": "npc-etherian-wyvern-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "600 · Expert 1200 · Master 1530",
+          "Defense": "30",
+          "Contact damage": "100 · Expert 200 · Master 300",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Wyvern"
+      }
+    ]
+  },
+  {
+    "id": "npc-ogre",
+    "name": "Ogre",
+    "category": "enemies",
+    "description": "Ogre enemy family.",
+    "stats": {
+      "Type": "boss",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-ogre-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "boss",
+          "Life": "5000 · Expert 10000 · Master 12750",
+          "Defense": "34",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Old One's Army"
+        },
+        "description": "boss",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre"
+      },
+      {
+        "id": "npc-ogre-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "boss",
+          "Life": "13000 · Expert 26000 · Master 33150",
+          "Defense": "40",
+          "Contact damage": "90 · Expert 180 · Master 270",
+          "Environment": "Old One's Army"
+        },
+        "description": "boss",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Ogre"
+      }
+    ]
+  },
+  {
+    "id": "npc-sharkron",
+    "name": "Sharkron",
+    "category": "enemies",
+    "description": "Sharkron enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Life": "100",
+      "Defense": "100",
+      "Environment": "Ocean",
+      "NPC ID": "372",
+      "Contact damage": "100",
+      "AI style": "71",
+      "Size": "120 × 24 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Sharkron",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-sharkron-variant-1",
+        "name": "Variant 1",
+        "stats": {
+          "Type": "enemy",
+          "Life": "100 · Expert 150 · Master 225",
+          "Defense": "100",
+          "Contact damage": "100 · Expert 150 · Master 225",
+          "Environment": "Ocean"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Sharkron"
+      },
+      {
+        "id": "npc-sharkron-variant-2",
+        "name": "Variant 2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "100 · Expert 150 · Master 225",
+          "Defense": "100",
+          "Contact damage": "120 · Expert 180 · Master 270",
+          "Environment": "Ocean"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Sharkron"
+      }
+    ],
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
+  },
+  {
+    "id": "npc-old-one-s-skeleton",
+    "name": "Old One's Skeleton",
+    "category": "enemies",
+    "description": "Old One's Skeleton enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Skeleton",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-old-one-s-skeleton-t1",
+        "name": "T1",
+        "stats": {
+          "Type": "enemy",
+          "Life": "25 · Expert 50 · Master 64",
+          "Defense": "12 · Expert 12",
+          "Contact damage": "18 · Expert 36 · Master 54",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Skeleton"
+      },
+      {
+        "id": "npc-old-one-s-skeleton-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "480 · Expert 960 · Master 1224",
+          "Defense": "22",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Old_One's_Skeleton"
+      }
+    ]
+  },
+  {
+    "id": "npc-wither-beast",
+    "name": "Wither Beast",
+    "category": "enemies",
+    "description": "Wither Beast enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Wither_Beast",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-wither-beast-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "500 · Expert 1000 · Master 1275",
+          "Defense": "30",
+          "Contact damage": "50 · Expert 100 · Master 150",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wither_Beast"
+      },
+      {
+        "id": "npc-wither-beast-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "1400 · Expert 2800 · Master 3570",
+          "Defense": "40",
+          "Contact damage": "80 · Expert 160 · Master 240",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Wither_Beast"
+      }
+    ]
+  },
+  {
+    "id": "npc-lamia",
+    "name": "Lamia",
+    "category": "enemies",
+    "description": "Lamia enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Life": "350 · Expert 700 · Master 1050",
+      "Defense": "28",
+      "Contact damage": "52 · Expert 104 · Master 156"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lamia",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-lamia-dark-lamia",
+        "name": "Dark Lamia",
+        "stats": {
+          "Type": "enemy",
+          "Life": "350 · Expert 700 · Master 1050",
+          "Defense": "28",
+          "Contact damage": "52 · Expert 104 · Master 156",
+          "Environment": "Underground Desert+The Corruption/Underground Desert+The Crimson"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Lamia"
+      },
+      {
+        "id": "npc-lamia-light-lamia",
+        "name": "Light Lamia",
+        "stats": {
+          "Type": "enemy",
+          "Life": "350 · Expert 700 · Master 1050",
+          "Defense": "28",
+          "Contact damage": "52 · Expert 104 · Master 156",
+          "Environment": "Underground Desert/Underground Desert+The Hallow"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Lamia"
+      }
+    ]
+  },
+  {
+    "id": "npc-etherian-javelin-thrower",
+    "name": "Etherian Javelin Thrower",
+    "category": "enemies",
+    "description": "Etherian Javelin Thrower enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-etherian-javelin-thrower-t1",
+        "name": "T1",
+        "stats": {
+          "Type": "enemy",
+          "Life": "60 · Expert 120 · Master 153",
+          "Defense": "18",
+          "Contact damage": "30 · Expert 60 · Master 90",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower"
+      },
+      {
+        "id": "npc-etherian-javelin-thrower-t2",
+        "name": "T2",
+        "stats": {
+          "Type": "enemy",
+          "Life": "300 · Expert 600 · Master 765",
+          "Defense": "28",
+          "Contact damage": "60 · Expert 120 · Master 180",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower"
+      },
+      {
+        "id": "npc-etherian-javelin-thrower-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "enemy",
+          "Life": "1000 · Expert 2000 · Master 2550",
+          "Defense": "38",
+          "Contact damage": "80 · Expert 160 · Master 240",
+          "Environment": "Old One's Army"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Etherian_Javelin_Thrower"
+      }
+    ]
+  },
+  {
+    "id": "npc-pigron",
+    "name": "Pigron",
+    "category": "enemies",
+    "description": "Pigron enemy family.",
+    "stats": {
+      "Type": "flying Enemy",
+      "Life": "210 · Expert 420 · Master 630",
+      "Defense": "16",
+      "Contact damage": "70 · Expert 140 · Master 210"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-pigron-corruption-pigron",
+        "name": "Corruption Pigron",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "210 · Expert 420 · Master 630",
+          "Defense": "16",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Ice biome+Underground Corruption"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron"
+      },
+      {
+        "id": "npc-pigron-crimson-pigron",
+        "name": "Crimson Pigron",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "210 · Expert 420 · Master 630",
+          "Defense": "16",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Ice biome+Underground Crimson"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron"
+      },
+      {
+        "id": "npc-pigron-hallow-pigron",
+        "name": "Hallow Pigron",
+        "stats": {
+          "Type": "flying Enemy",
+          "Life": "210 · Expert 420 · Master 630",
+          "Defense": "16",
+          "Contact damage": "70 · Expert 140 · Master 210",
+          "Environment": "Ice biome+Underground Hallow"
+        },
+        "description": "flying Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Pigron"
+      }
+    ]
+  },
+  {
+    "id": "npc-diabolist",
+    "name": "Diabolist",
+    "category": "enemies",
+    "description": "Diabolist enemy family.",
+    "stats": {
+      "Type": "undead Enemy",
+      "Environment": "Dungeon"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Diabolist",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-diabolist-red-diabolist",
+        "name": "Red Diabolist",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "200 · Expert 400 · Master 600",
+          "Defense": "12",
+          "Contact damage": "50 · Expert 100 · Master 150",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Diabolist"
+      },
+      {
+        "id": "npc-diabolist-white-diabolist",
+        "name": "White Diabolist",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "250 · Expert 500 · Master 750",
+          "Defense": "10",
+          "Contact damage": "60 · Expert 120 · Master 180",
+          "Environment": "Dungeon"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Diabolist"
+      }
+    ]
+  },
+  {
+    "id": "npc-slime",
+    "name": "Slime",
+    "category": "enemies",
+    "description": "Slime enemy family.",
+    "stats": {
+      "Type": "slime"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-slime-bunny-slime",
+        "name": "Bunny Slime",
+        "stats": {
+          "Type": "slime",
+          "Life": "25 · Expert 50 · Master 75",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "7 · Expert 14 · Master 21",
+          "Environment": "Surface+Day+Halloween"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes"
+      },
+      {
+        "id": "npc-slime-green-present-slime",
+        "name": "Green Present Slime",
+        "stats": {
+          "Type": "slime",
+          "Life": "29 · Expert 58 · Master 87",
+          "Defense": "3 · Expert 3",
+          "Contact damage": "8 · Expert 16 · Master 24",
+          "Environment": "Surface+Day+Christmas"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes"
+      },
+      {
+        "id": "npc-slime-red-present-slime",
+        "name": "Red Present Slime",
+        "stats": {
+          "Type": "slime",
+          "Life": "22 · Expert 44 · Master 66",
+          "Defense": "1 · Expert 1",
+          "Contact damage": "5 · Expert 10 · Master 15",
+          "Environment": "Surface+Day+Christmas"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes"
+      },
+      {
+        "id": "npc-slime-white-present-slime",
+        "name": "White Present Slime",
+        "stats": {
+          "Type": "slime",
+          "Life": "25 · Expert 50 · Master 75",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "7 · Expert 14 · Master 21",
+          "Environment": "Surface+Day+Christmas"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes"
+      },
+      {
+        "id": "npc-slime-yellow-present-slime",
+        "name": "Yellow Present Slime",
+        "stats": {
+          "Type": "slime",
+          "Life": "23 · Expert 46 · Master 69",
+          "Defense": "2 · Expert 2",
+          "Contact damage": "6 · Expert 12 · Master 18",
+          "Environment": "Surface+Day+Christmas"
+        },
+        "description": "slime",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Slimes"
+      }
+    ]
+  },
+  {
+    "id": "npc-spore-zombie",
+    "name": "Spore Zombie",
+    "category": "enemies",
+    "description": "Spore Zombie enemy family.",
+    "stats": {
+      "Type": "undead Enemy",
+      "Environment": "Glowing Mushroom biome"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Zombie",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-spore-zombie-hat-mushroom-zombie",
+        "name": "Hat Mushroom Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "220 · Expert 440 · Master 660",
+          "Defense": "16",
+          "Contact damage": "38 · Expert 76 · Master 114",
+          "Environment": "Glowing Mushroom biome"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Zombie"
+      },
+      {
+        "id": "npc-spore-zombie-mushroom-zombie",
+        "name": "Mushroom Zombie",
+        "stats": {
+          "Type": "undead Enemy",
+          "Life": "180 · Expert 360 · Master 540",
+          "Defense": "10",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Glowing Mushroom biome"
+        },
+        "description": "undead Enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Spore_Zombie"
+      }
+    ]
+  },
+  {
+    "id": "npc-cattiva",
+    "name": "Cattiva",
+    "category": "enemies",
+    "description": "Cattiva enemy family.",
+    "stats": {
+      "Life": "250",
+      "Defense": "15",
+      "Contact damage": "0"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Cattiva",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-cattiva-cattiva-distressed",
+        "name": "Cattiva Distressed",
+        "stats": {
+          "Life": "250",
+          "Defense": "15",
+          "Contact damage": "0"
+        },
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Cattiva"
+      }
+    ]
+  },
+  {
+    "id": "npc-dark-mage",
+    "name": "Dark Mage",
+    "category": "enemies",
+    "description": "Dark Mage enemy family.",
+    "stats": {
+      "Type": "boss",
+      "Environment": "Old One's Army"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Mage",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-dark-mage-t1",
+        "name": "T1",
+        "stats": {
+          "Type": "boss",
+          "Life": "800 · Expert 1600 · Master 2040",
+          "Defense": "18",
+          "Contact damage": "40 · Expert 80 · Master 120",
+          "Environment": "Old One's Army"
+        },
+        "description": "boss",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Mage"
+      },
+      {
+        "id": "npc-dark-mage-t3",
+        "name": "T3",
+        "stats": {
+          "Type": "boss",
+          "Life": "4000 · Expert 8000 · Master 10200",
+          "Defense": "38",
+          "Contact damage": "90 · Expert 180 · Master 270",
+          "Environment": "Old One's Army"
+        },
+        "description": "boss",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Dark_Mage"
+      }
+    ]
+  },
+  {
+    "id": "npc-golfer",
+    "name": "Golfer",
+    "category": "enemies",
+    "description": "Golfer enemy family.",
+    "stats": {
+      "Type": "nPC",
+      "Life": "250",
+      "Defense": "15",
+      "Contact damage": "10",
+      "Environment": "Underground Desert",
+      "NPC ID": "588",
+      "AI style": "7",
+      "Size": "18 × 40 px",
+      "Knockback resistance": "0.5",
+      "Coin value (copper)": "0.0",
+      "NPC slots": "1.0",
+      "Boss": "No",
+      "Town NPC": "Yes",
+      "Friendly": "Yes"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Golfer",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-golfer-golfer-rescue",
+        "name": "Golfer Rescue",
+        "stats": {
+          "Type": "nPC",
+          "Life": "250",
+          "Defense": "15",
+          "Contact damage": "10",
+          "Environment": "Underground Desert"
+        },
+        "description": "nPC",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Golfer"
+      }
+    ],
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
+  },
+  {
+    "id": "npc-foxparks",
+    "name": "Foxparks",
+    "category": "enemies",
+    "description": "Foxparks enemy family.",
+    "stats": {
+      "Life": "250",
+      "Defense": "0",
+      "Contact damage": "0"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Foxparks",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-foxparks-foxparks-distressed",
+        "name": "Foxparks Distressed",
+        "stats": {
+          "Life": "250",
+          "Defense": "0",
+          "Contact damage": "0"
+        },
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Foxparks"
+      }
+    ]
+  },
+  {
+    "id": "npc-lunatic-cultist",
+    "name": "Lunatic Cultist",
+    "category": "enemies",
+    "description": "Lunatic Cultist enemy family.",
+    "stats": {
+      "Type": "enemy^invincible",
+      "Life": "32000",
+      "Defense": "42",
+      "Contact damage": "50",
+      "Environment": "Dungeon entrance",
+      "NPC ID": "439",
+      "AI style": "84",
+      "Size": "24 × 50 px",
+      "Knockback resistance": "0.0",
+      "Coin value (copper)": "100000.0",
+      "NPC slots": "10.0",
+      "Boss": "Yes",
+      "Town NPC": "No",
+      "Friendly": "No"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Lunatic_Cultist",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-lunatic-cultist-ancient-cultist",
+        "name": "Ancient Cultist",
+        "stats": {
+          "Type": "enemy^invincible",
+          "Life": "10000",
+          "Defense": "35",
+          "Contact damage": "0",
+          "Environment": "Dungeon entrance"
+        },
+        "description": "enemy^invincible",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/Lunatic_Cultist"
+      }
+    ],
+    "statsSource": "terrustia-proto NPC.SetDefaults table"
+  },
+  {
+    "id": "npc-the-torch-god",
+    "name": "The Torch God",
+    "category": "enemies",
+    "description": "The Torch God enemy family.",
+    "stats": {
+      "Type": "enemy",
+      "Life": "20",
+      "Defense": "0",
+      "Contact damage": "0"
+    },
+    "sourceUrl": "https://terraria.wiki.gg/wiki/The_Torch_God",
+    "source": "Official Terraria Wiki Cargo data",
+    "variants": [
+      {
+        "id": "npc-the-torch-god-dummy",
+        "name": "dummy",
+        "stats": {
+          "Type": "enemy",
+          "Life": "20",
+          "Defense": "0",
+          "Contact damage": "0"
+        },
+        "description": "enemy",
+        "sourceUrl": "https://terraria.wiki.gg/wiki/The_Torch_God"
       }
     ]
   }
