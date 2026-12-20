@@ -43,6 +43,8 @@ SPRITE_CATEGORIES = ITEM_SPRITE_CATEGORIES | CREATURE_SPRITE_CATEGORIES | {"biom
 # Biome and event artwork is refreshed by hand-curated mappings, so those rows are kept.
 KEPT_PREFIXES = ("biome-", "event-")
 NON_ENTRY_FILES = {"corrections.json", "meta.json", "sprites.json"}
+# Keep the one unsupported weapon entry out of automatic sprite discovery.
+EXCLUDED_SPRITE_IDS = {"item-3315"}
 
 
 def log(message: str) -> None:
@@ -126,7 +128,7 @@ def load_entries() -> list[dict]:
             # silently skipped by the sprite builder.
             inferred_category = "items" if path.stem == "items-refresh" else path.stem
             category = entry.get("category") or inferred_category
-            if category not in SPRITE_CATEGORIES:
+            if category not in SPRITE_CATEGORIES or str(entry.get("id") or "") in EXCLUDED_SPRITE_IDS:
                 continue
             entry = {**entry, "category": category}
             title = page_title(entry)
@@ -608,7 +610,7 @@ def main() -> int:
         previous = []
     manifest: dict[tuple[str, str], dict] = {}
     for row in previous:
-        if not isinstance(row, dict) or not row.get("id"):
+        if not isinstance(row, dict) or not row.get("id") or str(row["id"]) in EXCLUDED_SPRITE_IDS:
             continue
         manifest[(str(row["id"]), normalise(row.get("pageTitle", "")))] = row
 
