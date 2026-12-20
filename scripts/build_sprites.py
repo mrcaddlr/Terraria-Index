@@ -32,7 +32,7 @@ DELAY = 0.2
 THUMB_SIZE = 256  # 8x for 32px pixel art; rendered at 2x with pixelated scaling
 
 ITEM_SPRITE_CATEGORIES = {
-    "items", "seeds", "armor", "accessories", "tools", "weapons", "ammunition",
+    "items", "seeds", "armor", "accessories", "tools",
     "tiles", "furniture", "materials", "consumables", "currency", "vanity", "buffs",
     "fishing", "pets", "mounts",
 }
