@@ -191,8 +191,10 @@ def biome_images(session: requests.Session, entries: list[dict]) -> dict[tuple[s
         title = page_title(entry)
         if not title:
             continue
+        lookup_title = "The Aether" if normalise(title) == "aether" else title
         payload = api_get(session, {
-            "action": "query", "prop": "images", "imlimit": "max", "titles": title,
+            "action": "query", "redirects": "1", "prop": "images",
+            "imlimit": "max", "titles": lookup_title,
         })
         files = [
             image.get("title", "")
