@@ -248,7 +248,11 @@ async function load() {
     ...(defense || []),
   ];
 
-  state.data = merged.map((x) => {
+  // Exclude bonus-only pseudo-entries even when they survive in legacy JSON files.
+  const visibleEntries = merged.filter((entry) =>
+    !/\\b(?:armor\\s+)?set\\s+bonuses?\\b/i.test(plain(entry.name)));
+
+  state.data = visibleEntries.map((x) => {
     const fix = fixes.get(String(x.id));
     const cleaned = {
       ...x,
