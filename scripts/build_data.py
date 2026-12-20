@@ -423,11 +423,13 @@ def apply_item_data_corrections(items: list[dict]) -> list[dict]:
         item["category"] = "seeds"
         item["description"] = "A seed used to grow trees."
         item.setdefault("stats", {})["Type"] = "seeds · crafting material"
+        item["description"] = "A seed used to grow trees. Acorns can be obtained by shaking trees, chopping them down, or buying them from the Dryad."
         item["obtaining"] = [
             {"method": "Shaken from", "source": "Forest tree", "chance": "14.0206%", "quantity": "1–2"},
             {"method": "Shaken from", "source": "Ash tree", "chance": "14.1429%", "quantity": "1–2"},
             {"method": "Shaken from", "source": "Boreal tree", "chance": "14.1429%", "quantity": "1–2"},
             {"method": "Shaken from", "source": "Pearlwood tree", "chance": "14.1429%", "quantity": "1–2"},
+            {"method": "Chopped from", "source": "Trees", "chance": "Chance per leaf patch"},
             {"method": "Sold by", "source": "Dryad", "chance": "10 Copper each"},
         ]
     return items
