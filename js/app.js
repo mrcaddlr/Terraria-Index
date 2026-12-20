@@ -24,6 +24,8 @@ const ITEM_CATEGORIES = new Set([
 const VANITY_SET_COMPONENTS = {
   "fox set (zoologist)": ["item-4770", "item-4771"],
   "princess set (clothier)": ["item-864", "item-865"],
+  "tv head set": ["item-5061", "item-5062", "item-5063"],
+  "cultist set": ["item-2856", "item-2858", "item-2857", "item-2859"],
 };
 
 const DATA_FILES = [
