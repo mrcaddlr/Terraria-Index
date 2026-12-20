@@ -508,16 +508,6 @@ def main() -> int:
     still_missing = [t for t in titles if normalise(t) not in images]
     log(f"{len(still_missing)} entries need their own File: image; checking files.")
     images.update(file_images(session, still_missing))
-    # The Format:C page uses the game's internal sprite filename without punctuation.
-    if normalise("Format:C") in {normalise(t) for t in still_missing}:
-        format_art = file_images(session, ["FormatC", "Format C"])
-        format_result = format_art.get(normalise("FormatC")) or format_art.get(normalise("Format C"))
-        if format_result:
-            images[normalise("Format:C")] = {
-                **format_result,
-                "pageTitle": "Format:C",
-            }
-
     # The wiki filename omits punctuation from this entry's display name.
     if normalise("Advanced Combat Techniques: Volume Two") in {normalise(t) for t in still_missing}:
         alias_payload = api_get(session, {
