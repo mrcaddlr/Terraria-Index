@@ -20,6 +20,12 @@ const ITEM_CATEGORIES = new Set([
   "furniture", "materials", "consumables", "currency", "vanity", "fishing", "pets", "mounts",
 ]);
 
+// Special vanity sets whose pieces do not all share the set name.
+const VANITY_SET_COMPONENTS = {
+  "fox set (zoologist)": ["item-4770", "item-4771"],
+  "princess set (clothier)": ["item-864", "item-865"],
+};
+
 const DATA_FILES = [
   "items", "items-refresh", "npcs", "enemies", "bosses", "recipes", "biomes", "events",
   "progression", "buffs", "corrections", "sprites", "armor", "accessories", "defense",
@@ -302,6 +308,18 @@ function localArt(x) {
   return null;
 }
 
+function vanitySetMembers(x) {
+  if (categoryOf(x) !== "vanity") return [];
+  const special = VANITY_SET_COMPONENTS[plain(x.name).toLowerCase()];
+  if (special) return special
+    .map((id) => state.data.find((entry) => String(entry.id) === id))
+    .filter(Boolean);
+  if (!/\\s+set$/i.test(plain(x.name))) return [];
+  const base = plain(x.name).replace(/\\s+set$/i, "").toLowerCase() + " ";
+  return state.data.filter((entry) => entry !== x && categoryOf(entry) === "vanity"
+    && entry.$name.startsWith(base));
+}
+
 function spriteFor(x) {
   const local = localArt(x);
   if (local) return local;
@@ -315,10 +333,8 @@ function spriteFor(x) {
       const robe = state.data.find((entry) => categoryOf(entry) === "armor"
         && compareKey(entry.name) === compareKey(`${wizardSet[1]} Robe`));
       if (robe) representatives.push(robe);
-    } else if (category === "vanity" && /^(.+?) set(?:\s+\(.+\))?$/i.test(plain(x.name))) {
-      const base = plain(x.name).match(/^(.+?) set(?:\s+\(.+\))?$/i)[1].toLowerCase() + " ";
-      representatives = state.data.filter((entry) => entry !== x && categoryOf(entry) === "vanity"
-        && entry.$name.startsWith(base));
+    } else if (category === "vanity") {
+      representatives = vanitySetMembers(x);
     }
     for (const representative of representatives) {
       const representativeLocal = localArt(representative);
@@ -667,10 +683,8 @@ function armorSetItems(x) {
           : "Headgear option · +60 maximum mana set bonus",
       });
     }
-  } else if (category === "vanity" && /^(.+?) set(?:\s+\(.+\))?$/i.test(plain(x.name))) {
-    const base = plain(x.name).match(/^(.+?) set(?:\s+\(.+\))?$/i)[1].toLowerCase() + " ";
-    pieces = state.data
-      .filter((y) => y !== x && categoryOf(y) === "vanity" && y.$name.startsWith(base))
+  } else if (category === "vanity") {
+    pieces = vanitySetMembers(x)
       .slice(0, 16)
       .map((entry) => ({ entry, meta: stat(entry, "Type") || "Vanity piece" }));
   } else {
