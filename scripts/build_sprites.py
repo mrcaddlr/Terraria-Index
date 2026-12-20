@@ -23,7 +23,7 @@ API = "https://terraria.wiki.gg/api.php"
 UA = "TerrariaIndexSpriteManifest/1.0 (https://github.com/mrcaddlr/Terraria-Index)"
 BATCH_SIZE = 40
 DELAY = 0.2
-# Use the API-provided lead-image URL, not guessed filenames or numeric IDs.
+# Resolve only the index's non-combat catalogue and creature reference pages.
 
 
 def log(message: str) -> None:
