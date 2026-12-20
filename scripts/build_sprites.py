@@ -33,7 +33,7 @@ THUMB_SIZE = 256  # 8x for 32px pixel art; rendered at 2x with pixelated scaling
 
 ITEM_SPRITE_CATEGORIES = {
     "items", "seeds", "armor", "accessories", "tools", "weapons", "ammunition",
-    "tiles", "furniture", "materials", "consumables", "currency", "vanity",
+    "tiles", "furniture", "materials", "consumables", "currency", "vanity", "buffs",
     "fishing", "pets", "mounts",
 }
 # Creatures and bosses have artwork on their own pages, so they follow the same rules.
@@ -306,6 +306,85 @@ def collection_images(session: requests.Session, missing_titles: list[str]) -> d
     return result
 
 
+def buff_icon_images(session: requests.Session, entries: list[dict]) -> dict[str, dict]:
+    """Resolve 32px buff/debuff icons from the Wiki's curated image categories."""
+    wanted = {
+        normalise(page_title(entry)): entry
+        for entry in entries
+        if entry.get("category") == "buffs"
+    }
+    if not wanted:
+        return {}
+
+    files: list[str] = []
+    for category in ("Category:Buff images", "Category:Debuff images"):
+        continuation: dict = {}
+        while True:
+            payload = api_get(session, {
+                "action": "query",
+                "list": "categorymembers",
+                "cmtitle": category,
+                "cmtype": "file",
+                "cmlimit": "max",
+                **continuation,
+            })
+            files.extend(
+                row.get("title", "")
+                for row in payload.get("query", {}).get("categorymembers", [])
+                if row.get("title", "").startswith("File:")
+            )
+            continuation = payload.get("continue", {})
+            if not continuation:
+                break
+            time.sleep(DELAY)
+
+    def icon_key(file_title: str) -> str:
+        stem = re.sub(r"^File:", "", file_title, flags=re.I)
+        stem = re.sub(r"\\.(png|gif|jpg|jpeg|webp)$", "", stem, flags=re.I)
+        stem = re.sub(r"\\s*\\((?:buff|debuff)\\)$", "", stem, flags=re.I)
+        return key(stem)
+
+    by_key: dict[str, str] = {}
+    for file_title in files:
+        by_key.setdefault(icon_key(file_title), file_title)
+
+    matches: dict[str, str] = {}
+    for title in wanted:
+        match = by_key.get(key(title))
+        if not match:
+            # Wiki file names occasionally omit punctuation or the status suffix.
+            match = by_key.get(key(re.sub(r"[!?.]+$", "", title)))
+        if match:
+            matches[title] = match
+
+    result: dict[str, dict] = {}
+    file_titles = list(dict.fromkeys(matches.values()))
+    for start in range(0, len(file_titles), BATCH_SIZE):
+        batch = file_titles[start:start + BATCH_SIZE]
+        payload = api_get(session, {
+            "action": "query",
+            "prop": "imageinfo",
+            "iiprop": "url",
+            "iiurlwidth": str(THUMB_SIZE),
+            "titles": "|".join(batch),
+        })
+        for page in payload.get("query", {}).get("pages", []):
+            info = (page.get("imageinfo") or [{}])[0]
+            url = info.get("thumburl") or info.get("url")
+            if not url:
+                continue
+            file_title = str(page.get("title") or "")
+            for entry_title, matched_file in matches.items():
+                if matched_file == file_title:
+                    result[entry_title] = {
+                        "url": url,
+                        "imageTitle": file_title.removeprefix("File:"),
+                        "pageTitle": wanted[entry_title].get("name", entry_title),
+                    }
+        time.sleep(DELAY)
+    return result
+
+
 def main() -> int:
     entries = load_entries()
     title_to_entries: dict[str, list[dict]] = {}
@@ -345,6 +424,9 @@ def main() -> int:
     collection = collection_images(session, still_missing)
     images.update(collection)
     log(f"Resolved {len(collection)} additional sprites from shared category pages.")
+    buff_art = buff_icon_images(session, entries)
+    images.update(buff_art)
+    log(f"Resolved {len(buff_art)} buff/debuff icons.")
     biome_art = biome_images(session, entries)
 
     # Keep existing mappings first so ID-only consumers retain their prior
