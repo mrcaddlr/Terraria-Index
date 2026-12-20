@@ -943,6 +943,14 @@ def merge_enemy_family_variants(items: list[dict]) -> list[dict]:
             bases[normalized_name(name)] = row
             continue
         family = match.group("base").strip()
+        # Cargo exposes The Torch God as a single entity named
+        # "The Torch God (dummy)". The suffix is an internal NPC label,
+        # not a real enemy variant or family member.
+        if match.group("part").strip().casefold() == "dummy":
+            row["name"] = family
+            row["id"] = "npc-" + re.sub(r"[^a-z0-9]+", "-", family.casefold()).strip("-")
+            bases[normalized_name(family)] = row
+            continue
         source = str(row.get("sourceUrl") or "")
         source_match = re.search(r"/wiki/([^?#]+)", source, flags=re.I)
         source_title = source_match.group(1).replace("_", " ") if source_match else ""
