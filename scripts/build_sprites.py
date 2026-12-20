@@ -549,7 +549,7 @@ def main() -> int:
     # lead image is a valid representative, even though its filename differs
     # from the family title (for example Pigron or Slimes). Use this fallback
     # only for entries that explicitly contain variants, never for ordinary
-    # standalone entries or item collection pages.
+    # standalone entries or item collection pages. Keep this as an isolated sprite-only refresh.
     grouped_source_titles = sorted({
         source_page_title(entry)
         for entry in missing_enemy_entries
