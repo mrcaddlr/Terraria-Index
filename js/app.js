@@ -31,7 +31,6 @@ function linkedText(value){
  for(const name of externalNames){const key=name.toLowerCase();if(!entries.has(key))entries.set(key,{name,id:null,single:name.split(/\s+/).length===1,kind:"external",url:"https://terraria.wiki.gg/wiki/"+encodeURIComponent(name.replace(/ /g,"_"))});}
  const crimson=state.data.find(x=>categoryOf(x)==="biomes"&&plain(x.name).toLowerCase().includes("crimson"));
  if(crimson)entries.set("crimson",{name:"Crimson",id:String(crimson.id),single:true,kind:"internal"});
- for(const entry of state.linkTargets.values()){const key=entry.name.toLowerCase();if(!entries.has(key))entries.set(key,{name:entry.name,id:entry.id,single:entry.name.trim().split(/\s+/).length===1});}
  const names=[...entries.values()].sort((a,b)=>b.name.length-a.name.length);
  const isWord=c=>!!c&&/[a-z0-9]/i.test(c);
  let result="",pos=0;
