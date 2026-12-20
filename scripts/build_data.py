@@ -772,8 +772,7 @@ def merge_entity_components(items: list[dict]) -> list[dict]:
         base_key = normalized_name(base_name)
         part_key = normalized_name(part_name)
         base_words = base_key.split()
-        part_words = part_key.split()
-        if not part_words or part_words[-1] not in {"head", "body", "tail", "legs", "leg", "hand", "eye", "mouth", "core"}:
+        if not COMPONENT_PART.fullmatch(part_name):
             continue
         # Component label must contain the base creature name (e.g. Solar Crawltipede Head).
         if base_key not in part_key and not part_key.startswith(base_key + " "):
