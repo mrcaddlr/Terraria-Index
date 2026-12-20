@@ -9887,20 +9887,6 @@
     "category": "enemies"
   },
   {
-    "id": "npc-span-class-eil-span-town-bunny-town-bunny-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
-    "name": "<span class=\" eil\"><span>[[Town Bunny|Town Bunny]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
-    "description": "nPC",
-    "stats": {
-      "Type": "nPC",
-      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
-      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
-      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
-    },
-    "source": "Official Terraria Wiki Cargo data",
-    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Bunny",
-    "category": "enemies"
-  },
-  {
     "id": "npc-span-class-eil-span-town-cat-town-cat-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
     "name": "<span class=\" eil\"><span>[[Town Cat|Town Cat]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
     "description": "nPC",
@@ -11523,6 +11509,20 @@
     },
     "source": "Official Terraria Wiki Cargo data",
     "sourceUrl": "https://terraria.wiki.gg/wiki/Duke_Fishron",
+    "category": "enemies"
+  },
+  {
+    "id": "npc-span-class-eil-span-town-bunny-town-bunny-span-span-class-eico-s-i1-i2-i4-title-desktop-console-and-mobile-versions-b-b-i-i-span-desktop-console-and-mobile-versions-span-span-span",
+    "name": "<span class=\" eil\"><span>[[Town Bunny|Town Bunny]]</span><span class=\"eico s i1 i2 i4\" title=\"Desktop, Console and Mobile versions\"><b></b><i></i><span>(Desktop, Console and Mobile versions)</span></span></span>",
+    "description": "nPC",
+    "stats": {
+      "Type": "nPC",
+      "Life": "<span class=\"npcstat\"><span class=\"m-all\">250</span></span>",
+      "Defense": "<span class=\"npcstat\"><span class=\"m-all\">15</span></span>",
+      "Contact damage": "<span class=\"npcstat\"><span class=\"m-all\">10</span></span>"
+    },
+    "source": "Official Terraria Wiki Cargo data",
+    "sourceUrl": "https://terraria.wiki.gg/wiki/Town_Bunny",
     "category": "enemies"
   }
 ]
