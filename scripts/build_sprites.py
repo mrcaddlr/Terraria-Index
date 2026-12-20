@@ -20,6 +20,7 @@ import json
 import re
 import time
 from pathlib import Path
+from urllib.parse import unquote, urlparse
 
 import requests
 
@@ -65,6 +66,43 @@ def page_title(entry: dict) -> str:
     name = re.sub(r"<[^>]*>", " ", name)
     name = re.sub(r"\[\[([^]|]+)\|?([^\]]*)\]\]", lambda m: m.group(2) or m.group(1), name)
     return html.unescape(re.sub(r"\s+", " ", name)).strip()
+
+def source_page_title(entry: dict) -> str:
+    """Read the canonical Wiki page named by an entry's source URL."""
+    source = str(entry.get("sourceUrl") or "")
+    path = urlparse(source).path
+    if "/wiki/" not in path:
+        return ""
+    title = unquote(path.split("/wiki/", 1)[1]).replace("_", " ")
+    return html.unescape(title.split("#", 1)[0]).strip()
+
+
+def page_thumbnail_images(session: requests.Session, titles: list[str]) -> dict[str, dict]:
+    """Get a page's lead image without requiring its filename to match the page title."""
+    if not titles:
+        return {}
+    payload = api_get(session, {
+        "action": "query",
+        "redirects": "1",
+        "prop": "pageimages",
+        "piprop": "thumbnail|name",
+        "pithumbsize": str(THUMB_SIZE),
+        "titles": "|".join(titles),
+    })
+    result: dict[str, dict] = {}
+    for page in payload.get("query", {}).get("pages", []):
+        thumbnail = page.get("thumbnail") or {}
+        source = thumbnail.get("source")
+        image_title = page.get("pageimage", "")
+        page_name = str(page.get("title") or "")
+        if not source or not image_title:
+            continue
+        result[normalise(page_name)] = {
+            "url": source,
+            "imageTitle": image_title,
+            "pageTitle": page_name,
+        }
+    return result
 
 
 def load_entries() -> list[dict]:
@@ -263,7 +301,15 @@ def event_images(session: requests.Session, entries: list[dict]) -> dict[tuple[s
         if not preferred:
             preferred = [file_title for file_title in files if title_key in key(file_title)]
         if not preferred:
-            log(f"No clearly matching event banner found for {title}; leaving placeholder.")
+            lead = page_thumbnail_images(session, [title]).get(normalise(title))
+            if lead:
+                result[(str(entry["id"]), normalise(title))] = {
+                    **lead,
+                    "pageTitle": title,
+                }
+                time.sleep(DELAY)
+                continue
+            log(f"No event artwork found for {title}; leaving placeholder.")
             continue
         file_title = preferred[0]
         info_payload = api_get(session, {
@@ -469,6 +515,72 @@ def main() -> int:
                     "url": url, "imageTitle": "Advanced Combat Techniques Volume Two.png",
                     "pageTitle": "Advanced Combat Techniques: Volume Two",
                 }
+    still_missing = [t for t in titles if normalise(t) not in images]
+
+    # Cargo often stores an NPC's canonical Wiki page in sourceUrl while the
+    # display name includes a variant label (e.g. "Scarecrow (Variant 2)").
+    # Reuse that page's own lead sprite, but write a distinct exact ID/title row.
+    missing_enemy_entries = [
+        entry for entry in entries
+        if entry.get("category") in CREATURE_SPRITE_CATEGORIES
+        and normalise(page_title(entry)) not in images
+        and source_page_title(entry)
+    ]
+    source_titles = sorted(
+        {source_page_title(entry) for entry in missing_enemy_entries},
+        key=normalise,
+    )
+    source_art = page_images(session, source_titles)
+    source_still_missing = [title for title in source_titles if normalise(title) not in source_art]
+    if source_still_missing:
+        source_art.update(file_images(session, source_still_missing))
+    family_mappings = 0
+    for entry in missing_enemy_entries:
+        source_title = source_page_title(entry)
+        art = source_art.get(normalise(source_title))
+        if art:
+            images[normalise(page_title(entry))] = {
+                **art,
+                "pageTitle": page_title(entry),
+            }
+            family_mappings += 1
+    log(f"Resolved {family_mappings} additional creature variants from their canonical Wiki pages.")
+
+    # Wizard set catalogue rows are composites of the matching robe item.
+    for entry in entries:
+        if entry.get("category") != "armor":
+            continue
+        match = re.fullmatch(r"(.+?) Wizard set", page_title(entry), flags=re.I)
+        if match and normalise(page_title(entry)) not in images:
+            robe = images.get(normalise(f"{match.group(1)} Robe"))
+            if robe:
+                images[normalise(page_title(entry))] = {
+                    **robe,
+                    "pageTitle": page_title(entry),
+                }
+
+    # Vanity set rows use one of their actual set pieces as the representative icon.
+    for entry in entries:
+        if entry.get("category") != "vanity" or normalise(page_title(entry)) in images:
+            continue
+        set_name = re.sub(r"\\s+set$", "", page_title(entry), flags=re.I)
+        members = [
+            candidate for candidate in entries
+            if candidate.get("category") == "vanity"
+            and candidate is not entry
+            and normalise(page_title(candidate)).startswith(normalise(set_name) + " ")
+        ]
+        representative = next(
+            (images[normalise(page_title(candidate))] for candidate in members
+             if normalise(page_title(candidate)) in images),
+            None,
+        )
+        if representative:
+            images[normalise(page_title(entry))] = {
+                **representative,
+                "pageTitle": page_title(entry),
+            }
+
     still_missing = [t for t in titles if normalise(t) not in images]
     collection = collection_images(session, still_missing)
     images.update(collection)
