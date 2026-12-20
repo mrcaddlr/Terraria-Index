@@ -6,6 +6,7 @@ on:
     branches: ["main"]
     paths:
       - "scripts/build_data.py"
+      - "scripts/test_data_parser.py"
       - ".github/workflows/refresh-data.yml"
 
 permissions:
