@@ -2,6 +2,12 @@ name: Refresh Terraria sprite manifest
 
 on:
   workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "scripts/build_sprites.py"
+      - "scripts/audit_sprites.py"
+      - "data/**"
 
 permissions:
   contents: write
@@ -32,6 +38,9 @@ jobs:
       - name: Build exact image manifest
         run: python scripts/build_sprites.py
 
+      - name: Audit sprite coverage
+        run: python scripts/audit_sprites.py
+
       - name: Validate manifest
         run: |
           python - <<'PY'
@@ -49,10 +58,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/sprites.json
+          git add data/sprites.json SPRITE_AUDIT.md
           if git diff --cached --quiet; then
             echo "Sprite manifest is already current."
           else
-            git commit -m "Refresh exact Terraria sprite mappings"
+            git commit -m "Refresh Terraria sprite manifest and audit"
             git push origin HEAD:main
           fi
