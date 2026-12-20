@@ -549,8 +549,63 @@ def deduplicate_item_ids(items: list[dict]) -> list[dict]:
     return result
 
 
+def merge_accessory_modifier_duplicates(items: list[dict]) -> list[dict]:
+    """Fold explicitly named modifier variants into an existing base accessory."""
+    modifiers = (
+        "arcane", "armored", "brisk", "demonic", "fleeting", "guarding",
+        "hasty", "intrepid", "keen", "lucky", "menacing", "quick",
+        "rash", "violent", "warding", "wild",
+    )
+
+    def base_name(name: str) -> str:
+        value = re.sub(r"\s+", " ", str(name or "")).strip()
+        choices = "|".join(modifiers)
+        patterns = (
+            (r"^(.*?)\s+\((" + choices + r")\)$", 1),
+            (r"^(.*?)\s+(" + choices + r")$", 1),
+            (r"^(" + choices + r")\s+(.+)$", 2),
+        )
+        for pattern, group in patterns:
+            match = re.match(pattern, value, re.I)
+            if match:
+                return match.group(group).strip()
+        return ""
+
+    base_by_name = {
+        normalized_name(item.get("name", "")): item
+        for item in items
+        if str(item.get("category") or "").casefold() == "accessories"
+    }
+    removed = set()
+    for item in items:
+        if str(item.get("category") or "").casefold() != "accessories":
+            continue
+        base = base_name(str(item.get("name") or ""))
+        canonical = base_by_name.get(normalized_name(base)) if base else None
+        if canonical is None or canonical is item:
+            continue
+        canonical_stats = canonical.setdefault("stats", {})
+        for key, value in (item.get("stats") or {}).items():
+            if key not in canonical_stats and value not in (None, ""):
+                canonical_stats[key] = value
+        if not canonical.get("description") and item.get("description"):
+            canonical["description"] = item["description"]
+        for key, value in item.items():
+            if key in {"id", "name", "category", "stats", "description"}:
+                continue
+            if not canonical.get(key) and value:
+                canonical[key] = value
+            elif isinstance(canonical.get(key), list) and isinstance(value, list):
+                canonical[key] = list(dict.fromkeys(canonical[key] + value))
+        removed.add(str(item.get("id") or ""))
+    if removed:
+        log(f"  merged {len(removed)} accessory modifier variants into their base entries")
+    return [item for item in items if str(item.get("id") or "") not in removed]
+
+
 def apply_item_data_corrections(items: list[dict]) -> list[dict]:
-    """Normalize repeated armor Cargo labels and apply verified corrections."""
+    """Normalize armor labels, merge accessory modifier duplicates, and apply corrections."""
+    items = merge_accessory_modifier_duplicates(items)
     for item in items:
         reclassify_item(item)
         stats = item.get("stats")
@@ -659,20 +714,27 @@ def _page_title_from_source_url(source_url: str) -> str:
     return ""
 
 
+def _short_item_extract(value: str, limit: int = 160) -> str:
+    """Keep a concise first sentence from a Wiki introduction."""
+    text = re.sub(r"\s+", " ", clean_wiki_value(value)).strip()
+    if not text:
+        return ""
+    sentence = re.match(r"^(.{1," + str(limit) + r"}?[.!?])(?:\s|$)", text)
+    if sentence:
+        return sentence.group(1).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rfind(" ")
+    return text[:cut if cut > limit // 2 else limit - 1].rstrip(" ,;:") + "…"
+
+
 def enrich_missing_item_descriptions(wiki: Wiki, items: list[dict], raw_items: list[dict]) -> int:
-    """Fill missing descriptions for non-combat item categories only."""
-    safe_categories = {
-        "seeds", "fishing", "vanity", "consumables", "currency",
-        "materials", "furniture", "tiles", "pets", "mounts",
-    }
+    """Fill missing descriptions for every item category, including combat gear."""
     source_by_name = {
         normalized_name(row.get("name")): row
         for row in raw_items if row.get("name")
     }
-    missing = [
-        item for item in items
-        if item.get("category") in safe_categories and not item.get("description")
-    ]
+    missing = [item for item in items if not item.get("description")]
     page_by_id = {}
     for item in missing:
         source = source_by_name.get(normalized_name(item.get("name", "")), {})
@@ -687,11 +749,12 @@ def enrich_missing_item_descriptions(wiki: Wiki, items: list[dict], raw_items: l
     for item in missing:
         page = page_by_id.get(str(item.get("id") or item.get("name")), "")
         extract = extracts.get(normalized_name(page))
-        if extract:
-            item["description"] = extract[:700].rstrip()
+        concise = _short_item_extract(extract or "")
+        if concise:
+            item["description"] = concise
             item["descriptionSource"] = "Official Terraria Wiki page introduction"
             filled += 1
-    log(f"  enriched {filled}/{len(missing)} missing non-combat item descriptions from page introductions")
+    log(f"  enriched {filled}/{len(missing)} missing item descriptions across all categories")
     return filled
 
 
