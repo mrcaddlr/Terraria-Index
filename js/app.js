@@ -10,6 +10,7 @@ const CATEGORY_NAMES = {
   materials: "Materials", consumables: "Consumables", currency: "Currency", vanity: "Vanity & dyes",
   fishing: "Fishing", pets: "Pets", mounts: "Mounts", npcs: "Town NPCs", enemies: "Enemies",
   bosses: "Bosses", recipes: "Recipes", biomes: "Biomes",
+  "missing-sprites": "Missing or broken sprites",
   progression: "Progression", buffs: "Buffs & debuffs", defense: "Defense mechanics",
 };
 
@@ -66,6 +67,7 @@ const state = {
   visible: 180,
   rows: [],
   linkEntries: null,
+  failedSprites: new Set(),
 };
 
 const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ({
@@ -111,6 +113,7 @@ const WEAPON_CLASS_ORDER = ["Melee", "Ranged", "Magic", "Summon", "Throwing", "U
 
 function belongs(x, category) {
   if (category === "all") return true;
+  if (category === "missing-sprites") return !spriteFor(x);
   return categoryOf(x) === category;
 }
 
@@ -295,6 +298,8 @@ function buildFilters() {
     if (c === "recipes") continue;
     counts.set(c, (counts.get(c) || 0) + 1);
   }
+  const missingSprites = state.data.filter((x) => categoryOf(x) !== "recipes" && !spriteFor(x)).length;
+  if (missingSprites) counts.set("missing-sprites", missingSprites);
   const categories = [...counts.keys()].sort((a, b) => (CATEGORY_NAMES[a] || a).localeCompare(CATEGORY_NAMES[b] || b));
   const total = [...counts.values()].reduce((sum, n) => sum + n, 0);
   $("#category").innerHTML = `<option value="all">All categories</option>`
@@ -332,6 +337,7 @@ function vanitySetMembers(x) {
 }
 
 function spriteFor(x) {
+  if (state.failedSprites.has(String(x.id))) return null;
   const local = localArt(x);
   if (local) return local;
 
@@ -393,7 +399,7 @@ function spriteMarkup(x, className) {
   const sprite = spriteFor(x);
   if (!sprite) return placeholder(x, className === "detail-sprite");
   const fallback = spriteFallbackFor(x, sprite);
-  return `<img class="${className}" src="${esc(sprite.url)}" ${fallback ? `data-fallback-src="${esc(fallback)}"` : ""} alt="" data-initials="${esc(initials(x.name))}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
+  return `<img class="${className}" src="${esc(sprite.url)}" ${fallback ? `data-fallback-src="${esc(fallback)}"` : ""} data-entry-id="${esc(x.id)}" alt="" data-initials="${esc(initials(x.name))}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 }
 
 // If a sprite fails to load, show the placeholder in its place.
@@ -405,11 +411,15 @@ document.addEventListener("error", (event) => {
     img.src = img.dataset.fallbackSrc;
     return;
   }
+  const entryId = img.dataset.entryId;
+  if (entryId) state.failedSprites.add(String(entryId));
   const replacement = document.createElement("span");
   replacement.className = "sprite-placeholder" + (img.classList.contains("detail-sprite") ? " large" : "");
   replacement.setAttribute("aria-hidden", "true");
   replacement.textContent = img.dataset.initials || "?";
   img.replaceWith(replacement);
+  buildFilters();
+  if (state.category === "missing-sprites") render();
 }, true);
 
 /* ---------- Filtering and sorting ---------- */
@@ -837,7 +847,7 @@ function renderDetail(x) {
   const sprite = spriteFor(x);
   const detailFallback = spriteFallbackFor(x, sprite);
   const spriteHtml = sprite
-    ? `<img class="detail-sprite" src="${esc(sprite.url)}" ${detailFallback ? `data-fallback-src="${esc(detailFallback)}"` : ""} alt="${esc(name)}" data-initials="${esc(initials(name))}" decoding="async" referrerpolicy="no-referrer">`
+    ? `<img class="detail-sprite" src="${esc(sprite.url)}" ${detailFallback ? `data-fallback-src="${esc(detailFallback)}"` : ""} data-entry-id="${esc(x.id)}" alt="${esc(name)}" data-initials="${esc(initials(name))}" decoding="async" referrerpolicy="no-referrer">`
     : placeholder(x, true);
 
   panel.innerHTML = `<div class="detail-content" style="--rarity:${rarityColor(x)}">`
