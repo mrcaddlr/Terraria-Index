@@ -756,7 +756,7 @@ def merge_entity_components(items: list[dict]) -> list[dict]:
     by_name = {
         normalized_name(clean_wiki_value(row.get("name", ""))): row
         for row in items
-        if str(row.get("category") or "").casefold() == "enemies"
+        if str(row.get("category") or "").casefold() in {"enemies", "bosses"}
         and clean_wiki_value(row.get("name", ""))
     }
     groups: dict[str, list[tuple[dict, str]]] = {}
