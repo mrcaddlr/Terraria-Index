@@ -1,5 +1,4 @@
-#!/usr/bin/env python3
-"""Build exact, non-combat Terraria Wiki image URLs for Terraria Index.
+"#!/Build exact Terraria Wiki image URLs for every Terraria Index entry.\n\nThe site uses the Wiki MediaWiki pageimages API to resolve each article's actual lead image. It includes weapons and ammunition, without copying artwork into this repository.Build exact, non-combat Terraria Wiki image URLs for Terraria Index.
 
 The site uses the Wiki's MediaWiki pageimages API to resolve each article's
 actual lead image. It does not guess filenames or copy copyrighted game art
@@ -50,26 +49,27 @@ def page_title(entry: dict) -> str:
 
 
 def load_entries() -> list[dict]:
+    """Load all catalogue JSON files, including weapons and ammunition."""
     merged: dict[str, dict] = {}
-    for filename in ("items.json", "items-refresh.json"):
-        path = DATA / filename
-        if not path.exists():
+    for path in sorted(DATA.glob("*.json")):
+        if path.name in {"corrections.json", "meta.json", "sprites.json"}:
             continue
-        for entry in json.loads(path.read_text(encoding="utf-8")):
-            category = str(entry.get("category") or "items").casefold()
-            if category in {"weapons", "ammunition"}:
+        try:
+            records = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            log(f"Skipping unreadable {path.name}: {exc}")
+            continue
+        if not isinstance(records, list):
+            continue
+        for entry in records:
+            if not isinstance(entry, dict):
                 continue
-            key = str(entry.get("id") or page_title(entry))
+            title = page_title(entry)
+            if not title:
+                continue
+            key = str(entry.get("id") or (str(entry.get("category") or path.stem) + ":" + normalise(title)))
             merged[key] = {**merged.get(key, {}), **entry}
-    for filename in ("npcs.json", "enemies.json", "bosses.json"):
-        path = DATA / filename
-        if not path.exists():
-            continue
-        for entry in json.loads(path.read_text(encoding="utf-8")):
-            key = str(entry.get("id") or page_title(entry))
-            merged[key] = {**merged.get(key, {}), **entry}
-    return [entry for entry in merged.values() if page_title(entry)]
-
+    return list(merged.values())
 
 def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]:
     params = {
