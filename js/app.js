@@ -308,18 +308,24 @@ function spriteFor(x) {
 
   const category = categoryOf(x);
   const isWeaponCategory = category === "weapons" || category === "ammunition";
-  if (!isWeaponCategory && category === "armor") {
-    const wizardSet = plain(x.name).match(/^(.+?) Wizard set$/i);
+  if (!isWeaponCategory && (category === "armor" || category === "vanity")) {
+    let representatives = [];
+    const wizardSet = category === "armor" && plain(x.name).match(/^(.+?) Wizard set$/i);
     if (wizardSet) {
       const robe = state.data.find((entry) => categoryOf(entry) === "armor"
         && compareKey(entry.name) === compareKey(`${wizardSet[1]} Robe`));
-      if (robe) {
-        const robeLocal = localArt(robe);
-        if (robeLocal) return robeLocal;
-        const robeMatches = state.namedSprites?.get(compareKey(robe.name)) || [];
-        const robeSprite = robeMatches.find((row) => String(row.id) === String(robe.id) && row.url);
-        if (robeSprite) return robeSprite;
-      }
+      if (robe) representatives.push(robe);
+    } else if (category === "vanity" && /\s+set$/i.test(plain(x.name))) {
+      const base = plain(x.name).replace(/\s+set$/i, "").toLowerCase() + " ";
+      representatives = state.data.filter((entry) => entry !== x && categoryOf(entry) === "vanity"
+        && entry.$name.startsWith(base));
+    }
+    for (const representative of representatives) {
+      const representativeLocal = localArt(representative);
+      if (representativeLocal) return representativeLocal;
+      const matches = state.namedSprites?.get(compareKey(representative.name)) || [];
+      const named = matches.find((row) => String(row.id) === String(representative.id) && row.url);
+      if (named) return named;
     }
   }
   if (!isWeaponCategory && (ITEM_CATEGORIES.has(category) || CREATURE_CATEGORIES.has(category))) {
@@ -642,8 +648,9 @@ function recipeSection(x) {
 }
 
 function armorSetItems(x) {
-  if (categoryOf(x) !== "armor") return [];
-  const wizardSet = plain(x.name).match(/^(.+?) Wizard set$/i);
+  const category = categoryOf(x);
+  if (category !== "armor" && category !== "vanity") return [];
+  const wizardSet = category === "armor" && plain(x.name).match(/^(.+?) Wizard set$/i);
   let pieces = [];
   if (wizardSet) {
     const robeName = `${wizardSet[1]} Robe`;
@@ -660,6 +667,12 @@ function armorSetItems(x) {
           : "Headgear option · +60 maximum mana set bonus",
       });
     }
+  } else if (category === "vanity" && /\s+set$/i.test(plain(x.name))) {
+    const base = plain(x.name).replace(/\s+set$/i, "").toLowerCase() + " ";
+    pieces = state.data
+      .filter((y) => y !== x && categoryOf(y) === "vanity" && y.$name.startsWith(base))
+      .slice(0, 16)
+      .map((entry) => ({ entry, meta: stat(entry, "Type") || "Vanity piece" }));
   } else {
     const base = plain(x.name).replace(/\s+(?:Helmet|Breastplate|Greaves|Mask|Hood|Headgear|Cap|Hat|Visage|Headpiece|Helm|armor)$/i, "").trim();
     if (!base) return [];
@@ -756,7 +769,7 @@ function renderDetail(x) {
     + `</div>`
     + summon
     + recipeSection(x)
-    + listSection("Armor set & pieces", armorSetItems(x))
+    + listSection(category === "vanity" ? "Vanity set & pieces" : "Armor set & pieces", armorSetItems(x))
     + listSection("Used in", usedIn(x))
     + listSection("Obtaining", obtainingItems(x))
     + listSection("Drops", dropItems(x))
