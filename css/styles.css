@@ -21,3 +21,117 @@ footer{display:flex;gap:14px;align-items:center;flex-wrap:wrap;border-top:2px so
 @media(max-width:900px) and (orientation:landscape){.site-header{height:48px}.shell{padding-top:12px;padding-bottom:10px}.search-area{grid-template-columns:minmax(0,1fr) minmax(220px,1fr);align-items:center;gap:15px;padding-bottom:10px}.page-intro h1{font-size:clamp(23px,4vw,30px)}.intro-copy{font-size:9px;margin-top:5px}.search-box{height:36px}.toolbar{padding:8px}.content{padding-top:10px}.entries{grid-template-columns:repeat(auto-fill,minmax(78px,1fr))}.entry{min-height:80px}.detail-panel{padding:8px}.detail-content{max-height:calc(100dvh - 16px);padding:13px}}
 @media(max-height:520px) and (orientation:landscape){.detail-panel{place-items:start center}.detail-content{max-height:calc(100dvh - 12px);margin:0 auto}}
 @media(min-width:761px) and (max-width:1050px){.shell{padding-left:16px;padding-right:16px}.entries{grid-template-columns:repeat(auto-fill,minmax(82px,1fr))}}
+
+/* Terraria inventory-inspired skin */
+:root{
+  --sky:#263d49;
+  --panel:#77786f;
+  --panel2:#55584f;
+  --line:#343a38;
+  --gold:#e4c77f;
+  --text:#f4f0dc;
+  --muted:#c1c1ad;
+  font-family:Tahoma,"Trebuchet MS",system-ui,sans-serif;
+}
+body{
+  background:
+    linear-gradient(180deg,rgba(20,31,37,.25),rgba(13,20,23,.8)),
+    repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 4px),
+    linear-gradient(180deg,#526d78 0%,#344e56 46%,#263a36 47%,#1b2927 100%);
+  background-attachment:fixed;
+}
+.site-header{
+  background:linear-gradient(180deg,#786047 0%,#5d4938 48%,#49382d 100%);
+  border:3px solid #30271f;
+  border-top-color:#9a7b54;
+  box-shadow:inset 0 2px rgba(255,231,178,.18),inset 0 -3px rgba(0,0,0,.28),0 4px 0 rgba(0,0,0,.35);
+}
+.brand-mark{
+  border:2px solid #b9a17a;
+  background:linear-gradient(145deg,#8b9b75,#52684f);
+  box-shadow:inset 2px 2px rgba(255,255,255,.3),inset -2px -2px rgba(0,0,0,.35),0 1px 0 #2c241d;
+}
+.brand b{text-shadow:2px 2px #30251d}
+.brand small{color:#e1d1ad}
+.shell{padding-top:22px}
+.eyebrow{color:#f1d48e;text-shadow:1px 1px #423326}
+.page-intro h1{text-shadow:2px 3px #27302d}
+.search-box{
+  border:3px solid #3b403a;
+  background:linear-gradient(#555b53,#454b44);
+  box-shadow:inset 2px 2px rgba(0,0,0,.3),inset -1px -1px rgba(255,255,255,.12),0 2px #252b28;
+}
+.search-box:focus-within{border-color:#d9c17c}
+.toolbar{
+  background:linear-gradient(180deg,#77796f,#62665d);
+  border:3px solid #3b4039;
+  box-shadow:inset 2px 2px rgba(255,255,255,.18),inset -2px -2px rgba(0,0,0,.25),0 4px rgba(0,0,0,.28);
+}
+.control>span{color:#f0e3bf}
+.control select{
+  border:2px solid #343a36;
+  background:linear-gradient(#303733,#252c29);
+  box-shadow:inset 1px 1px rgba(255,255,255,.08),inset -1px -1px rgba(0,0,0,.4);
+}
+.quiet-button,.back-button{
+  border:2px solid #3b4039;
+  background:linear-gradient(#77796d,#55594f);
+  box-shadow:inset 1px 1px rgba(255,255,255,.22),inset -1px -1px rgba(0,0,0,.28),0 2px #30352f;
+  color:#fff4d6;
+  text-shadow:1px 1px #35352c;
+}
+.results-column{
+  padding:14px;
+  background:linear-gradient(145deg,#85867a,#686c62);
+  border:3px solid #343a35;
+  box-shadow:inset 2px 2px rgba(255,255,255,.2),inset -3px -3px rgba(0,0,0,.28),0 5px rgba(0,0,0,.28);
+}
+.results-heading{border-bottom:2px solid #484d45}
+.results-heading h2{text-shadow:1px 2px #44483f}
+.entries{gap:7px}
+.entry{
+  border:2px solid #353b37;
+  border-radius:0;
+  background:linear-gradient(145deg,#414842,#303832);
+  box-shadow:inset 2px 2px rgba(255,255,255,.11),inset -2px -2px rgba(0,0,0,.38),0 1px 0 rgba(255,255,255,.08);
+}
+.entry:hover,.entry.selected{
+  border-color:#e2c47b;
+  background:linear-gradient(145deg,#5a6255,#40483f);
+  box-shadow:inset 2px 2px rgba(255,255,255,.16),inset -2px -2px rgba(0,0,0,.35),0 0 0 1px #a78c55;
+}
+.entry-sprite{image-rendering:pixelated;filter:drop-shadow(1px 2px 0 rgba(0,0,0,.7))}
+.entry-category{border-top-color:rgba(221,211,173,.2);color:#d0cfba}
+.sprite-placeholder{
+  border:2px solid #343a35;
+  background:linear-gradient(145deg,#5a6256,#3b433c);
+  box-shadow:inset 2px 2px rgba(255,255,255,.15),inset -2px -2px rgba(0,0,0,.35);
+}
+.detail-content{
+  border:4px solid #383d36;
+  border-radius:0;
+  background:linear-gradient(145deg,#85877b,#656a60);
+  box-shadow:inset 2px 2px rgba(255,255,255,.2),inset -3px -3px rgba(0,0,0,.3),0 20px 70px rgba(0,0,0,.65);
+}
+.detail-identity{
+  background:linear-gradient(145deg,#4c554c,#353d37);
+  border:2px solid #333a34;
+  box-shadow:inset 2px 2px rgba(255,255,255,.12),inset -2px -2px rgba(0,0,0,.3);
+}
+.detail-section{border-top-color:#4d554b}
+.combat-metric,.recipe-card,.detail-item,.empty{
+  border:2px solid #424940;
+  border-radius:0;
+  background:linear-gradient(145deg,#4b554b,#343d37);
+  box-shadow:inset 1px 1px rgba(255,255,255,.1),inset -1px -1px rgba(0,0,0,.3);
+}
+.stat-row:nth-child(odd){background:rgba(38,45,39,.24)}
+.ingredient{
+  border:2px solid #454d43;
+  border-radius:0;
+  background:linear-gradient(#65705e,#485344);
+}
+.detail-link,.inline-entry-link{color:#ffe2a0}
+footer{border-top-color:#4c5349}
+footer span:first-child{color:#fff1ca}
+@media(max-width:760px){.results-column{padding:10px}}
