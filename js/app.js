@@ -9,7 +9,7 @@ const CATEGORY_NAMES = {
   tools: "Tools", ammunition: "Ammunition", tiles: "Blocks & tiles", furniture: "Furniture",
   materials: "Materials", consumables: "Consumables", currency: "Currency", vanity: "Vanity & dyes",
   fishing: "Fishing", pets: "Pets", mounts: "Mounts", npcs: "Town NPCs", enemies: "Enemies",
-  bosses: "Bosses", recipes: "Recipes", biomes: "Biomes", events: "Events",
+  bosses: "Bosses", recipes: "Recipes", biomes: "Biomes",
   progression: "Progression", buffs: "Buffs & debuffs", defense: "Defense mechanics",
 };
 
@@ -29,7 +29,7 @@ const VANITY_SET_COMPONENTS = {
 };
 
 const DATA_FILES = [
-  "items", "items-refresh", "npcs", "enemies", "bosses", "recipes", "biomes", "events",
+  "items", "items-refresh", "npcs", "enemies", "bosses", "recipes", "biomes",
   "progression", "buffs", "corrections", "sprites", "armor", "accessories", "defense",
 ];
 
@@ -199,7 +199,7 @@ async function load() {
     fetchOptional("game/item-art", { items: {}, npcs: {} }),
   ]);
   state.art = { items: art.items || {}, npcs: art.npcs || {} };
-  const [base, refresh, npcs, enemies, bosses, recipes, biomes, events, progression, buffs, corrections, sprites, armor, accessories, defense] = groups;
+  const [base, refresh, npcs, enemies, bosses, recipes, biomes, progression, buffs, corrections, sprites, armor, accessories, defense] = groups;
 
   state.sprites = new Map();
   state.namedSprites = new Map();
@@ -244,7 +244,7 @@ async function load() {
   const merged = [
     ...byId.values(),
     ...(npcs || []), ...(enemies || []), ...(bosses || []), ...(recipes || []),
-    ...(biomes || []), ...(events || []), ...(progression || []), ...(buffs || []),
+    ...(biomes || []), ...(progression || []), ...(buffs || []),
     ...(defense || []),
   ];
 
@@ -482,7 +482,7 @@ const CRUMB_GROUPS = {
   furniture: "Items & crafting", materials: "Items & crafting", consumables: "Items & crafting", currency: "Items & crafting",
   vanity: "Items & crafting", fishing: "Items & crafting", pets: "Items & crafting", mounts: "Items & crafting",
   recipes: "Items & crafting", npcs: "Creatures", enemies: "Creatures", bosses: "Creatures",
-  biomes: "World data", events: "World data", progression: "World data", buffs: "World data", defense: "World data",
+  biomes: "World data", progression: "World data", buffs: "World data", defense: "World data",
 };
 const crumbFor = (category) => category === "all" ? "Reference index" : (CRUMB_GROUPS[category] || "Reference index");
 
