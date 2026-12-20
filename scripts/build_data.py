@@ -666,7 +666,7 @@ def build():
                     source_field = next((f for f in ("source", "sourcepage", "npc", "enemy", "container", "_pageName") if row.get(f)), None)
                     chance_field = next((f for f in ("rate", "chance", "dropchance") if row.get(f) not in (None, "")), None)
                     quantity_field = next((f for f in ("quantity", "amount", "stack") if row.get(f) not in (None, "")), None)
-                    detail = {"method": "Dropped by"}
+                    detail = {"method": "Dropped by" if source_field else "Source not recorded"}
                     if source_field:
                         detail["source"] = str(row.get(source_field))
                     if chance_field:
