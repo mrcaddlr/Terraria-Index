@@ -722,11 +722,11 @@ function armorSetItems(x) {
 function shortDescription(value) {
   const text = plain(value).replace(/\s+/g, " ").trim();
   if (!text) return "";
-  if (text.length <= 260) return text;
-  const firstSentence = text.match(/^.{1,260}?[.!?](?:\s|$)/);
-  if (firstSentence && firstSentence[0].length <= 260) return firstSentence[0].trim();
-  const cut = text.slice(0, 257).lastIndexOf(" ");
-  return text.slice(0, cut > 180 ? cut : 257).trimEnd() + "…";
+  if (text.length <= 160) return text;
+  const firstSentence = text.match(/^.{1,160}?[.!?](?:\s|$)/);
+  if (firstSentence && firstSentence[0].length <= 160) return firstSentence[0].trim();
+  const cut = text.slice(0, 159).lastIndexOf(" ");
+  return text.slice(0, cut > 80 ? cut : 159).trimEnd() + "…";
 }
 
 function setDescription(x) {
@@ -918,7 +918,6 @@ $("#random").addEventListener("click", () => {
     if (index >= state.visible) state.visible = index + 1;
     render();
     openEntry(pick.id);
-    document.querySelector(`[data-open="${CSS.escape(String(pick.id))}"]`)?.scrollIntoView({ block: "nearest" });
   }
 });
 
