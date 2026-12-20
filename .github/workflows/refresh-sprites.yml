@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: sprite-manifest
+  group: data-maintenance
   cancel-in-progress: false
 
 jobs:
@@ -22,6 +22,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Sync with latest main
+        run: git pull --rebase origin main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -51,7 +54,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase --autostash origin main
           git add data/sprites.json
           if git diff --cached --quiet; then
             echo "Sprite manifest is already current."
