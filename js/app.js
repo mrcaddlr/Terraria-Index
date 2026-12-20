@@ -193,7 +193,19 @@ async function load() {
   state.art = { items: art.items || {}, npcs: art.npcs || {} };
   const [base, refresh, npcs, enemies, bosses, recipes, biomes, events, progression, buffs, corrections, sprites, armor, accessories, defense] = groups;
 
-  state.sprites = new Map((sprites || []).map((row) => [String(row.id), row]));
+  state.sprites = new Map();
+  state.namedSprites = new Map();
+  for (const row of sprites || []) {
+    const id = String(row.id);
+    // Keep the first ID-only mapping unchanged for legacy consumers.
+    if (!state.sprites.has(id)) state.sprites.set(id, row);
+    const titleKey = compareKey(row.pageTitle);
+    if (titleKey) {
+      const matches = state.namedSprites.get(titleKey) || [];
+      matches.push(row);
+      state.namedSprites.set(titleKey, matches);
+    }
+  }
 
   const keyOf = (x) => String(x.id || "name:" + plain(x.name).toLowerCase());
   const byId = new Map((base || []).map((x) => [keyOf(x), { ...x }]));
@@ -293,9 +305,18 @@ function localArt(x) {
 function spriteFor(x) {
   const local = localArt(x);
   if (local) return local;
+
+  const category = categoryOf(x);
+  const isWeaponCategory = category === "weapons" || category === "ammunition";
+  if (!isWeaponCategory && (ITEM_CATEGORIES.has(category) || CREATURE_CATEGORIES.has(category))) {
+    const matches = state.namedSprites?.get(compareKey(x.name)) || [];
+    const named = matches.find((row) => String(row.id) === String(x.id) && row.url);
+    if (named) return named;
+  }
+
   const sprite = state.sprites.get(String(x.id));
   if (!sprite?.url) return null;
-  if (ITEM_CATEGORIES.has(categoryOf(x)) || CREATURE_CATEGORIES.has(categoryOf(x))) {
+  if (ITEM_CATEGORIES.has(category) || CREATURE_CATEGORIES.has(category)) {
     if (!compareKey(x.name) || compareKey(sprite.pageTitle) !== compareKey(x.name)) return null;
   }
   return sprite;
