@@ -613,6 +613,47 @@ def main() -> int:
     buff_art = buff_icon_images(session, entries)
     images.update(buff_art)
     log(f"Resolved {len(buff_art)} buff/debuff icons.")
+
+    # Some catalogue rows are composites or internal placeholders rather than
+    # standalone Wiki pages. Reuse only verified representative artwork.
+    def use_representative(target: str, source: str) -> None:
+        art = images.get(normalise(source))
+        if art and normalise(target) not in images:
+            images[normalise(target)] = {**art, "pageTitle": target}
+
+    use_representative("Slime", "Green Slime")
+    use_representative("Fake_newchest1", "Trapped Chest")
+    use_representative("Fake_newchest2", "Trapped Chest")
+    use_representative("Well Stuffed", "Well Fed")
+
+    # Composite vanity-set rows use one of their actual set pieces.
+    for entry in entries:
+        if entry.get("category") != "vanity" or normalise(page_title(entry)) in images:
+            continue
+        set_name = re.sub(r"\s+set$", "", page_title(entry), flags=re.I)
+        members = [
+            candidate for candidate in entries
+            if candidate.get("category") == "vanity"
+            and candidate is not entry
+            and normalise(page_title(candidate)).startswith(normalise(set_name) + " ")
+        ]
+        representative = next(
+            (images[normalise(page_title(candidate))] for candidate in members
+             if normalise(page_title(candidate)) in images),
+            None,
+        )
+        if representative:
+            images[normalise(page_title(entry))] = {
+                **representative,
+                "pageTitle": page_title(entry),
+            }
+
+    # The Remix painting's canonical image is exposed as its placed artwork.
+    if normalise("Remix") not in images:
+        placed_art = file_images(session, ["Remix (placed)"]).get(normalise("Remix (placed)"))
+        if placed_art:
+            images[normalise("Remix")] = {**placed_art, "pageTitle": "Remix"}
+
     biome_art = biome_images(session, entries)
     event_art = event_images(session, entries)
 
