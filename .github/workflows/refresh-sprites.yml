@@ -2,11 +2,6 @@ name: Refresh Terraria sprite manifest
 
 on:
   workflow_dispatch:
-  push:
-    branches: ["main"]
-    paths:
-      - "scripts/build_sprites.py"
-      - "data/**"
 
 permissions:
   contents: write
