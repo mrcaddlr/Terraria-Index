@@ -124,7 +124,7 @@ def fetch_batch(session: requests.Session, titles: list[str]) -> dict[str, dict]
                 # the same unrelated artwork to dozens of entries.
                 image_key = normalise(image_title.rsplit(".", 1)[0])
                 page_key = normalise(resolved_title)
-                if not image_key or not (image_key in page_key or page_key in image_key):
+                if not image_key or image_key != page_key:
                     continue
                 found[normalise(resolved_title)] = {
                     # Use the exact URL returned by MediaWiki instead of
