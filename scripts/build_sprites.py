@@ -182,6 +182,57 @@ def file_images(session: requests.Session, titles: list[str]) -> dict[str, dict]
     return result
 
 
+def biome_images(session: requests.Session, entries: list[dict]) -> dict[tuple[str, str], dict]:
+    """Resolve biome and mini-biome banner art from each biome page's own image gallery."""
+    result: dict[tuple[str, str], dict] = {}
+    for entry in entries:
+        if entry.get("category") != "biomes":
+            continue
+        title = page_title(entry)
+        if not title:
+            continue
+        payload = api_get(session, {
+            "action": "query", "prop": "images", "imlimit": "max", "titles": title,
+        })
+        files = [
+            image.get("title", "")
+            for page in payload.get("query", {}).get("pages", [])
+            for image in page.get("images", [])
+            if image.get("title", "").startswith("File:")
+        ]
+        title_key = key(title)
+        preferred = [
+            f for f in files
+            if "biomebanner" in key(f) and title_key in key(f)
+        ]
+        if not preferred:
+            preferred = [
+                f for f in files
+                if title_key in key(f) and key(f).endswith(("png", "jpg", "jpeg", "webp"))
+            ]
+        if not preferred and title == "Space":
+            preferred = [f for f in files if key(f).endswith("bestiarysky")]
+        if not preferred:
+            log(f"No clearly matching biome banner found for {title}; leaving placeholder.")
+            continue
+        file_title = preferred[0]
+        info_payload = api_get(session, {
+            "action": "query", "prop": "imageinfo", "iiprop": "url",
+            "iiurlwidth": str(THUMB_SIZE), "titles": file_title,
+        })
+        for page in info_payload.get("query", {}).get("pages", []):
+            info = (page.get("imageinfo") or [{}])[0]
+            url = info.get("thumburl") or info.get("url")
+            if url:
+                result[(str(entry["id"]), normalise(title))] = {
+                    "url": url,
+                    "imageTitle": str(page.get("title") or "").removeprefix("File:"),
+                    "pageTitle": title,
+                }
+        time.sleep(DELAY)
+    return result
+
+
 def collection_images(session: requests.Session, missing_titles: list[str]) -> dict[str, dict]:
     """Resolve item sprites that are listed on shared category pages rather than their own pages."""
     targets = {
@@ -275,10 +326,26 @@ def main() -> int:
     still_missing = [t for t in titles if normalise(t) not in images]
     log(f"{len(still_missing)} entries need their own File: image; checking files.")
     images.update(file_images(session, still_missing))
+    # The wiki filename omits punctuation from this entry's display name.
+    if normalise("Advanced Combat Techniques: Volume Two") in {normalise(t) for t in still_missing}:
+        alias_payload = api_get(session, {
+            "action": "query", "prop": "imageinfo", "iiprop": "url",
+            "iiurlwidth": str(THUMB_SIZE),
+            "titles": "File:Advanced Combat Techniques Volume Two.png",
+        })
+        for page in alias_payload.get("query", {}).get("pages", []):
+            info = (page.get("imageinfo") or [{}])[0]
+            url = info.get("thumburl") or info.get("url")
+            if url:
+                images[normalise("Advanced Combat Techniques: Volume Two")] = {
+                    "url": url, "imageTitle": "Advanced Combat Techniques Volume Two.png",
+                    "pageTitle": "Advanced Combat Techniques: Volume Two",
+                }
     still_missing = [t for t in titles if normalise(t) not in images]
     collection = collection_images(session, still_missing)
     images.update(collection)
     log(f"Resolved {len(collection)} additional sprites from shared category pages.")
+    biome_art = biome_images(session, entries)
 
     # Keep existing mappings first so ID-only consumers retain their prior
     # fallback. New supported mappings are stored by both ID and page title,
@@ -309,8 +376,17 @@ def main() -> int:
                 "pageTitle": title,
                 "sourceUrl": "https://terraria.wiki.gg/wiki/" + title.replace(" ", "_"),
             }
+    for entry in entries:
+        biome_result = biome_art.get((str(entry["id"]), normalise(page_title(entry))))
+        if not biome_result:
+            continue
+        manifest[(str(entry["id"]), normalise(page_title(entry)))] = {
+            "id": str(entry["id"]),
+            **biome_result,
+            "sourceUrl": "https://terraria.wiki.gg/wiki/" + page_title(entry).replace(" ", "_"),
+        }
 
-    if not images:
+    if not images and not biome_art:
         raise RuntimeError("No supported item sprites were resolved; refusing to replace the manifest with an empty file.")
     output = list(manifest.values())
     target = DATA / "sprites.json"
