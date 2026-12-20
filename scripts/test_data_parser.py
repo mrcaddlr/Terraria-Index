@@ -141,6 +141,38 @@ class EntityVariantMergeTests(unittest.TestCase):
         self.assertEqual(crawler["drops"], [{"item": "Vertebra", "chance": "1/2"}])
         self.assertNotIn("Blood Crawler (On Wall)", [row["name"] for row in result])
 
+    def test_all_on_wall_enemy_records_merge_and_keep_form_stats(self):
+        from scripts.build_data import merge_entity_variants
+
+        cases = [
+            ("Sand Poacher", "Sand Poacher (On Wall)"),
+            ("Jungle Creeper", "Jungle Creeper (On Wall)"),
+            ("Black Recluse", "Black Recluse (On Wall)"),
+            ("Wall Creeper", "Wall Creeper (On Wall)"),
+            ("Blood Crawler", "Blood Crawler (On Wall)"),
+        ]
+        for index, (base_name, wall_name) in enumerate(cases):
+            with self.subTest(enemy=base_name):
+                base = {"id": f"base-{index}", "name": base_name, "category": "enemies",
+                        "stats": {"Life": "100"}}
+                wall = {"id": f"wall-{index}", "name": wall_name, "category": "enemies",
+                        "stats": {"Life": "100 · Expert 200", "Defense": "8"}}
+                result = merge_entity_variants([base, wall])
+                self.assertEqual([row["name"] for row in result], [base_name])
+                self.assertEqual(base["variants"][0]["name"], "On Wall")
+                self.assertEqual(base["variants"][0]["stats"]["Life"], "100 · Expert 200")
+                self.assertEqual(base["variants"][0]["stats"]["Defense"], "8")
+
+    def test_wall_phrase_with_the_is_supported(self):
+        from scripts.build_data import merge_entity_variants
+
+        base = {"id": "crawler", "name": "Crawler", "category": "enemies", "stats": {}}
+        wall = {"id": "crawler-wall", "name": "Crawler (On the Wall)",
+                "category": "enemies", "stats": {"Defense": "8"}}
+        result = merge_entity_variants([base, wall])
+        self.assertEqual([row["name"] for row in result], ["Crawler"])
+        self.assertEqual(base["variants"][0]["name"], "On Wall")
+
     def test_wall_forms_support_both_parenthesized_and_plural_names(self):
         from scripts.build_data import merge_entity_variants
 
