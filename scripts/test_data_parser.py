@@ -94,6 +94,8 @@ class GlobalItemCorrectionTests(unittest.TestCase):
         self.assertEqual(acorn["category"], "seeds")
         self.assertEqual(acorn["stats"]["Type"], "seeds · crafting material")
         self.assertTrue(all(row["method"] != "Chopped from" for row in acorn["obtaining"]))
+        self.assertTrue(any(row["method"] == "Chopped from" and row["source"] == "Trees" for row in acorn["obtaining"]))
+        self.assertTrue(any(row["method"] == "Shaken from" and row["source"] == "Forest tree" for row in acorn["obtaining"]))
         self.assertTrue(any(row["method"] == "Sold by" and row["source"] == "Dryad" for row in acorn["obtaining"]))
         self.assertEqual(next(row for row in result if row["id"] == "item-28")["category"], "items")
 
