@@ -985,6 +985,7 @@ def build():
     safe_recipe_categories = {
         "seeds", "fishing", "vanity", "consumables", "currency",
         "materials", "furniture", "tiles", "pets", "mounts",
+        "weapons", "ammunition", "armor", "accessories",
     }
     recipes = []
     try:
