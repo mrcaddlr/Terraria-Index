@@ -741,7 +741,7 @@ def merge_entity_variants(items: list[dict]) -> list[dict]:
 
 
 BONE_VARIANT = re.compile(
-    r"^(?P<family>Angry Bones|Blue Armored Bones|Rusty Armored Bones|Hell Armored Bones)\\s+\\((?P<variant>.+)\\)$",
+    r"^(?P<family>Angry Bones|Blue Armored Bones|Rusty Armored Bones|Hell Armored Bones)\s+\((?P<variant>.+)\\)$",
     re.I,
 )
 
