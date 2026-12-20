@@ -30,6 +30,7 @@ DELAY = 0.15
 # Classify every item returned by the wiki, rather than filtering out combat equipment.
 TYPE_RULES = [
     ("weapons", ("melee weapon", "ranged weapon", "magic weapon", "summon weapon", "whip", "weapon")),
+    ("seeds", ("seed", "seeds")),
     ("ammunition", ("ammunition", "ammo")),
     ("armor", ("armor", "armour", "helmet", "breastplate", "greaves")),
     ("accessories", ("accessory", "accessories")),
