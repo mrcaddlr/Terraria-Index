@@ -415,6 +415,24 @@ def deduplicate_item_ids(items: list[dict]) -> list[dict]:
     return result
 
 
+def apply_item_data_corrections(items: list[dict]) -> list[dict]:
+    """Apply verified global corrections before writing the refreshed catalogue."""
+    for item in items:
+        if str(item.get("id")) != "item-27":
+            continue
+        item["category"] = "seeds"
+        item["description"] = "A seed used to grow trees."
+        item.setdefault("stats", {})["Type"] = "seeds · crafting material"
+        item["obtaining"] = [
+            {"method": "Shaken from", "source": "Forest tree", "chance": "14.0206%", "quantity": "1–2"},
+            {"method": "Shaken from", "source": "Ash tree", "chance": "14.1429%", "quantity": "1–2"},
+            {"method": "Shaken from", "source": "Boreal tree", "chance": "14.1429%", "quantity": "1–2"},
+            {"method": "Shaken from", "source": "Pearlwood tree", "chance": "14.1429%", "quantity": "1–2"},
+            {"method": "Sold by", "source": "Dryad", "chance": "10 Copper each"},
+        ]
+    return items
+
+
 def fetch_page_extracts(wiki: Wiki, page_names: list[str]) -> dict[str, str]:
     """Fetch short plain-text introductions for pages missing Cargo descriptions."""
     extracts = {}
@@ -626,6 +644,7 @@ def build():
                         continue
                     station = row.get("station") or row.get("craftingstation") or ""
                     ingredients = parse_cargo_recipe_ingredients(row, by_name)
+                    is_transmutation = str(station).strip().lower() == "shimmer"
                     recipe = {
                         "id": "recipe-" + re.sub(r"[^a-z0-9]+", "-", result.lower()).strip("-") + "-" + str(len(recipes) + 1),
                         "name": result,
@@ -635,6 +654,7 @@ def build():
                         "recipes": [{
                             "station": station or "See source",
                             "ingredients": ingredients,
+                            **({"kind": "transmutation"} if is_transmutation else {}),
                             **({"amount": clean_wiki_value(row.get("amount"))} if row.get("amount") else {}),
                             **({"version": clean_wiki_value(row.get("version"))} if row.get("version") else {}),
                         }],
@@ -791,7 +811,7 @@ def build():
         else:
             items.append(row)
 
-    items = deduplicate_item_ids(items)
+    items = apply_item_data_corrections(deduplicate_item_ids(items))
 
     terrustia_stats = 0
     try:
