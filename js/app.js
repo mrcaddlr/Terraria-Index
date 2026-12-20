@@ -336,12 +336,35 @@ function vanitySetMembers(x) {
     && entry.$name.startsWith(base));
 }
 
+function canonicalSpriteFor(x) {
+  if (!CREATURE_CATEGORIES.has(categoryOf(x))) return null;
+
+  // Many Cargo rows are named as a form (for example "Bee (Small Bee)")
+  // while the Wiki stores the creature's sprite on its canonical family page.
+  // Prefer the explicit source page, then the family name before parentheses.
+  const source = String(x.sourceUrl || "");
+  const sourceMatch = source.match(/\\/wiki\\/([^?#]+)/i);
+  const sourceTitle = sourceMatch
+    ? decodeURIComponent(sourceMatch[1]).replace(/_/g, " ")
+    : "";
+  const familyTitle = plain(x.name).replace(/\\s*\\([^)]*\\).*$/, "").trim();
+  for (const title of [sourceTitle, familyTitle]) {
+    if (!title) continue;
+    const rows = state.namedSprites?.get(compareKey(title)) || [];
+    const match = rows.find((row) => row.url);
+    if (match) return { ...match, shared: true };
+  }
+  return null;
+}
+
 function spriteFor(x) {
   if (state.failedSprites.has(String(x.id))) return null;
   const local = localArt(x);
   if (local) return local;
 
   const category = categoryOf(x);
+  const canonical = canonicalSpriteFor(x);
+  if (canonical) return canonical;
   const isWeaponCategory = category === "weapons" || category === "ammunition";
   if (!isWeaponCategory && (category === "armor" || category === "vanity")) {
     let representatives = [];
