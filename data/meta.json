@@ -1,6 +1,10 @@
 [
   {
+<<<<<<< Updated upstream
     "generatedAt": "2026-12-20T10:05:37Z",
+=======
+    "generatedAt": "2026-12-20T10:09:31Z",
+>>>>>>> Stashed changes
     "source": "Official Terraria Wiki Cargo API",
     "itemEntries": 6394,
     "itemMissingDescriptions": 2099,
